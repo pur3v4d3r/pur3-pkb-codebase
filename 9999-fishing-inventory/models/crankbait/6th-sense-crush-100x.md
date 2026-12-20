@@ -1,0 +1,151 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/6th-sense
+aliases:
+- 6th Sense Crush 100X Squarebill
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-6th-sense]]'
+- '[[6th-sense-curve-55]]'
+- '[[6th-sense-cloud-9-c10]]'
+model_slug: 6th-sense-crush-100x
+brand: 6th Sense
+model: Crush 100X Squarebill
+size_label: 100X
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 16
+total_quantity: 16
+length_in: 2.68
+weight_oz: 0.625
+depth_min_ft: 2
+depth_max_ft: 5
+sound_profile: faint-rattle
+---
+# 6th Sense Crush 100X Squarebill
+
+> [!abstract] Overview
+> The Crush 100X is the largest 6th Sense squarebill: 68mm, 5/8 oz, rated 2-5 ft, with #2 trebles and a faint rattle (the 100S is the silent version). The inventory holds sixteen colorways, mostly shad patterns with holographic scales plus bluegill, perch and craw finishes. It is the bait for shallow wood, rock and riprap in spring and fall when bass are a long cast from the bank. The color names are unconfirmed, and several crops show owner hook mods (red front trebles, fiber or thread on the rear treble).
+
+[**Inventory**:: 16 colorways, 16 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.68 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| weight_oz | 0.625 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| depth_min_ft | 2 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| depth_max_ft | 5 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| hook_size | #2 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| sound_profile | faint-rattle | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+
+## How it works
+
+A squarebill's job is contact. The Crush's boxy lip deflects off wood and rock, and the buoyant body rises and backs away after a collision, which lets you fish stumps and laydowns without constant snags. The action is a hard, erratic wobble with a side-to-side roll; on contact it stalls, kicks, then recovers. The faint rattle adds a light knock that carries in stained water without spooking fish in clear water. At 5/8 oz it casts well on a baitcaster but wind can push it on long casts.
+
+## Conditions and forage
+
+Prime time is pre-spawn through post-spawn as bass cruise shallow banks at 50-70F, and again in fall when shad and crawfish move shallow. It can also work on warm winter days at the back of creeks. Stained water favors chartreuse, orange-belly and craw patterns; clear water favors translucent shad and ghost finishes. Forage matches are shad (holographic scales), bluegill (olive or green with orange belly) and crawfish (red or orange). It fails in deep water (it only reaches 5 ft), in heavy grass where the lip fouls, and in very cold water when bass will not chase. (Conditions guidance is general practice, not sourced to 6th Sense.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | pre-spawn, spawn, post-spawn, fall, winter |
+| Cover | wood, laydowns, stumps, rock, riprap, docks |
+| Forage | shad, bluegill, crawfish |
+| Target species | bass |
+| Water temp (F) | 50 to 70 |
+
+## Cover tactics
+
+Cast past the target and crank the bait down until it bumps a rock, stump or dock piling; the contact is the whole point. Work laydowns with parallel casts along the limbs so the bait ticks every branch, skip it under docks, and cast along riprap keeping the rod tip low so the bait stays on the deflection angle. Pause after contact so the buoyant body rises in front of the fish. In grass, use it only where grass is short or sparse, since the lip will collect weeds.
+
+## Retrieves
+
+### Crank and bump
+[**Retrieve-Crank-and-bump**:: Medium-fast retrieve ticking the cover on every cast. Let the bait run into limbs; do not steer around them.]
+
+*When:* Active fish, wood or rock banks
+
+### Stall and float
+[**Retrieve-Stall-and-float**:: Crank until contact, stop dead for 1-2 seconds so it floats up, then resume slowly. Bites usually come on the pause or the first turn.]
+
+*When:* Cold water or pressured fish
+
+### Burn it
+[**Retrieve-Burn-it**:: Reel as fast as the reel allows in the top foot of water, imitating a fleeing baitfish.]
+
+*When:* Summer or fall shallow shad schools
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon or 12 lb mono]
+[**Rod**:: 6'8" to 7'2" medium-heavy glass or composite crank rod]
+[**Reel ratio**:: 6.x:1 to 7.x:1 baitcaster]
+[**Knot**:: Rapala loop or small round snap; avoid a tight cinch knot]
+
+General practice, not manufacturer guidance: a 6'8" to 7'2" medium-heavy glass or composite crank rod, a 6.x:1 to 7.x:1 baitcaster for speed, and 12-15 lb fluorocarbon or 12 lb mono for friendlier floating action. A Rapala loop or small round snap lets the bait swing; avoid a tight cinch knot, which dampens the wobble.
+
+## Hardware and tuning
+
+Manufacturer spec: #2 trebles and a faint rattle chamber (do not expect a loud knock). Check that the bait tracks straight and bend the line tie slightly if it veers. Squarebills pound their hooks on every cast, so keep points sharp after rock contact. The red front trebles and rear-hook fiber seen on several inventory crops are owner modifications used for flash and a trigger; they are optional.
+
+## Compared with other models in this inventory
+
+The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are the smaller versions; the 100X is the power size. Versus the Curve 55 (5-9 ft, round bill) it is shallower and more cover-oriented, and versus the Cloud 9 divers it is a cover bait rather than a structure bait.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]] | 1 | high |
+| [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]] | 1 | high |
+| [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-blue-back-holo-white-yellow-throat|Unconfirmed — blue back holo white yellow throat]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-blue-back-pearl-orange-gill|Unconfirmed — blue back pearl orange gill]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly|Unconfirmed — blue bluegill orange belly]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-chartreuse-red-craw-ribs|Unconfirmed — chartreuse red craw ribs]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble|Unconfirmed — gray barred orange belly red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-green-perch-bars-red-treble|Unconfirmed — green perch bars red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad|Unconfirmed — navy back yellow dot shad]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-olive-black-back-holo-shad-chartreuse|Unconfirmed — olive black back holo shad chartreuse]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill|Unconfirmed — olive gold bluegill]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-olive-green-perch|Unconfirmed — olive green perch]] | 1 | medium |
+| [[6th-sense-crush-100x-unconfirmed-teal-back-pearl-olive-holo|Unconfirmed — teal back pearl olive holo]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://6thsensefishing.com/products/crush-series
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[6th-sense-curve-55|6th Sense Curve 55]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-6th-sense|6th Sense brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

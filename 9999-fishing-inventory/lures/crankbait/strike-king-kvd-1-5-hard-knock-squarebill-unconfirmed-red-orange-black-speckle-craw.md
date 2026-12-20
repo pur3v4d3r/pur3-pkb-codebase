@@ -1,0 +1,111 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+- fishing/color/craw-red
+- fishing/id/medium
+aliases:
+- Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly
+- Strike King KVD 1.5 Hard Knock Squarebill Unconfirmed — red back with heavy black speckle craw print, orange belly
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-kvd-1-5-hard-knock-squarebill]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-craw-red]]'
+batch_id: batch_01
+item_slug: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw
+model_slug: strike-king-kvd-1-5-hard-knock-squarebill
+brand: Strike King
+model: KVD 1.5 Hard Knock Squarebill
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+color: Unconfirmed — red back with heavy black speckle craw print, orange belly
+color_confirmed: false
+color_family: craw-red
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.75
+weight_oz: 0.375
+depth_min_ft: 3
+depth_max_ft: 5
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'color candidates (session 4, unverified): Fire Craw, Delta Red, Chili Craw'
+image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual.webp
+---
+# Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly
+
+![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - color candidates (session 4, unverified): Fire Craw, Delta Red, Chili Craw
+
+## Identification
+
+[**Colorway**:: Unconfirmed — red back with heavy black speckle craw print, orange belly]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
+
+[**Appearance**:: Dark red back with dense black speckled craw print and red flake, bright orange belly and head; top view orange with black pepper]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Top-view shots show 'HARD KNOCK' printed on the back and a short steep wide clear bill; body is a squarebill profile. Model confirmed by print. Photos: _SKP6782, _SKP6783. Top view (first id) shows HARD KNOCK print; side view (second id) shows pattern; paired by consecutive shooting order and matching colors.
+>
+> Source photos: _SKP6782, _SKP6783
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.75 |
+| Weight (oz) | 0.375 |
+| Min depth (ft) | 3 |
+| Max depth (ft) | 5 |
+
+Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebill|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Craw / Red at a glance
+> Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
+
+> [!example]- Alternate photo views
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-craw-red|Craw / Red]]
+- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]]
+

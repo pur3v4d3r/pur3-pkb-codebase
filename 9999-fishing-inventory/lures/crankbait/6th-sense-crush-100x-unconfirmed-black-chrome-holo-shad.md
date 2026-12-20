@@ -1,0 +1,115 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/6th-sense
+- fishing/color/chrome-flash
+- fishing/id/medium
+aliases:
+- 6th Sense Crush 100X Squarebill - Unconfirmed — black chrome holo shad
+- 6th Sense Crush 100X Squarebill Unconfirmed — black chrome holo shad
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[6th-sense-crush-100x]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-6th-sense]]'
+- '[[moc-color-chrome-flash]]'
+batch_id: batch_01
+item_slug: 6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad
+model_slug: 6th-sense-crush-100x
+brand: 6th Sense
+model: Crush 100X Squarebill
+size_label: 100X
+category: crankbait
+subcategory: squarebill
+color: Unconfirmed — black chrome holo shad
+color_confirmed: false
+color_family: chrome-flash
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: small white fiber on front treble
+hook_mods: []
+length_in: 2.68
+weight_oz: 0.625
+depth_min_ft: 2
+depth_max_ft: 5
+sound_profile: faint-rattle
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'front treble fiber: verify'
+- 'color candidates (session 4, unverified): Shad Pro, Shad Craft'
+image: 6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad-actual.webp
+---
+# 6th Sense Crush 100X Squarebill - Unconfirmed — black chrome holo shad
+
+![[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - Unconfirmed — black chrome holo shad</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - front treble fiber: verify
+> - color candidates (session 4, unverified): Shad Pro, Shad Craft
+
+## Identification
+
+[**Colorway**:: Unconfirmed — black chrome holo shad]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chrome-flash|Chrome / Flash]]]
+
+[**Appearance**:: Black back, chrome-gray sides with holographic gill flash, black hooks, small white fiber on front treble]
+
+[**Condition**:: small white fiber on front treble]
+
+> [!methodology-and-sources]- Identification evidence
+> Brand 6th Sense; model from folder prior and body shape/bill. Color not verified against a swatch: retailer name lists only, no matching swatch confirmed.
+>
+> Source photos: _SKP6731, _SKP6732
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.68 |
+| Weight (oz) | 0.625 |
+| Min depth (ft) | 2 |
+| Max depth (ft) | 5 |
+| Sound | faint-rattle |
+
+Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chrome / Flash at a glance
+> Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
+
+> [!example]- Alternate photo views
+> ![[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]
+- Brand: [[moc-brand-6th-sense|6th Sense]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chrome-flash|Chrome / Flash]]
+- Other colorways of this model: [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]], [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]], [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]], [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble]]
+

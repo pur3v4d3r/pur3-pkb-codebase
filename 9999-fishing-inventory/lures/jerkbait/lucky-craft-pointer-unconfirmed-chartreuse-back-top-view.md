@@ -1,0 +1,107 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/jerkbait/suspending-jerkbait
+- fishing/brand/lucky-craft
+- fishing/color/chartreuse-bright
+- fishing/id/low
+aliases:
+- Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - bright chartreuse back (top view only)
+- Lucky Craft Pointer (SP / Deep Diver) Unconfirmed - bright chartreuse back (top view only)
+status: seedling
+certainty: speculative
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[lucky-craft-pointer]]'
+link-related:
+- '[[moc-category-jerkbait]]'
+- '[[moc-brand-lucky-craft]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: lucky-craft-pointer-unconfirmed-chartreuse-back-top-view
+model_slug: lucky-craft-pointer
+brand: Lucky Craft
+model: Pointer (SP / Deep Diver)
+category: jerkbait
+subcategory: suspending-jerkbait
+color: Unconfirmed - bright chartreuse back (top view only)
+color_confirmed: false
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: no visible wear noted
+hook_mods: []
+length_in: 4
+weight_oz: 0.625
+buoyancy: suspending
+id_confidence: low
+conf_rank: 0
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'possible-same-lure: _SKP6380,_SKP6381'
+- top view only
+image: lucky-craft-pointer-unconfirmed-chartreuse-back-top-view-actual.webp
+---
+# Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - bright chartreuse back (top view only)
+
+![[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - bright chartreuse back (top view only)</span> - quantity **1**, identification confidence **low**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is low.
+> - color-name-unconfirmed
+> - possible-same-lure: _SKP6380,_SKP6381
+> - top view only
+
+## Identification
+
+[**Colorway**:: Unconfirmed - bright chartreuse back (top view only)]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Top view only: solid bright chartreuse/lime back, clear deep-diver bill; stamp 'POINTER SP'; flank unknown]
+
+[**Condition**:: no visible wear noted]
+
+> [!methodology-and-sources]- Identification evidence
+> Print 'POINTER SP' legible in top view 6380. Flank not shown. Possibly the top view of 6381 (consecutive) but back colors seem inconsistent.
+>
+> Source photos: _SKP6380
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 4 |
+| Weight (oz) | 0.625 |
+| Buoyancy | suspending |
+
+Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]
+- Brand: [[moc-brand-lucky-craft|Lucky Craft]]
+- Category: [[moc-category-jerkbait|Jerkbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]], [[lucky-craft-pointer-unconfirmed-full-chrome-red-eye|Unconfirmed - full chrome, black scale back, red eye]]
+

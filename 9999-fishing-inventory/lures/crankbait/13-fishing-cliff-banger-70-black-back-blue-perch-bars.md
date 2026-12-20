@@ -1,0 +1,99 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/13-fishing
+- fishing/color/black-blue
+- fishing/id/high
+aliases:
+- 13 Fishing Cliff Banger 70 - Rusty Bream
+- 13 Fishing Cliff Banger Rusty Bream
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-cliff-banger-70]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-black-blue]]'
+batch_id: batch_01
+item_slug: 13-fishing-cliff-banger-70-black-back-blue-perch-bars
+model_slug: 13-fishing-cliff-banger-70
+brand: 13 Fishing
+model: Cliff Banger
+size_label: '70'
+category: crankbait
+subcategory: deep-diver
+color: Rusty Bream
+color_confirmed: true
+color_family: black-blue
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'red front treble: verify factory vs swap'
+- chart-matched by agent (session 4); user may re-verify
+image: 13-fishing-cliff-banger-70-black-back-blue-perch-bars-actual.webp
+---
+# 13 Fishing Cliff Banger 70 - Rusty Bream
+
+![[13-fishing-cliff-banger-70-black-back-blue-perch-bars-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Rusty Bream</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - red front treble: verify factory vs swap
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Rusty Bream]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
+
+[**Appearance**:: black back with olive top bars, blue-silver sides with dark vertical bars, white belly; lip stamped 15FT; red front treble, black rear treble]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Body print 'CLIFF BANGER 70' legible on top view _SKP6482, lip 15FT; side _SKP6483. | Session 4 chart match 'Rusty Bream': https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html ; Rusty Bream swatch: dark olive barred back over blue sides; crop _SKP6483 olive bars, blue sides, black head. Old Gregg is the near alternative.
+>
+> Source photos: _SKP6482, _SKP6483
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Black / Blue at a glance
+> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-cliff-banger-70-black-back-blue-perch-bars-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-black-blue|Black / Blue]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]], [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill]]
+

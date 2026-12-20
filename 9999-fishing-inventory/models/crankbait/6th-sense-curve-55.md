@@ -1,0 +1,138 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/medium-diver
+- fishing/brand/6th-sense
+aliases:
+- 6th Sense Curve 55
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-6th-sense]]'
+- '[[6th-sense-cloud-9-c10]]'
+- '[[6th-sense-crush-100x]]'
+model_slug: 6th-sense-curve-55
+brand: 6th Sense
+model: Curve 55
+size_label: '55'
+category: crankbait
+subcategory: medium-diver
+colorways_in_inventory: 4
+total_quantity: 4
+length_in: 2.5
+weight_oz: 0.375
+depth_min_ft: 5
+depth_max_ft: 9
+---
+# 6th Sense Curve 55
+
+> [!abstract] Overview
+> The Curve 55 is a compact round-bill crankbait: 2.5 in (57mm), 3/8 oz, 5-9 ft, with short-shank #4 black nickel trebles. 6th Sense describes a specialized internal weight chamber that produces a tight wobble with sudden direction changes. The four inventory colorways (orange craw with black bars, two gray/purple shads, a bluegill with an orange belly) fit the rock-bank, gravel-flat and mid-depth transition jobs it is built for. One crop has a willow-leaf blade on the front treble, an owner modification.
+
+[**Inventory**:: 4 colorways, 4 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.5 | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+| weight_oz | 0.375 | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+| depth_min_ft | 5 | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+| depth_max_ft | 9 | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+| hook_size | #4 short-shank | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+| hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/curve) |
+
+## How it works
+
+The Curve's signature is the weight chamber: 6th Sense says it is U-shaped, so the weight moves side to side rather than nose to tail, making the bait hunt, dart off line and recover as it runs. With a rounded, rock-deflecting lip and a tight wiggle, a steady retrieve gives a wandering action instead of the dead-straight wobble of a standard medium diver. At 3/8 oz the body is light, so it responds to rod-tip changes (a pause or twitch makes it hunt) and casts best on a good baitcaster with lighter line.
+
+## Conditions and forage
+
+A small bait for small forage: shad, small bluegill and crawfish at 5-9 ft. Use it in spring on rock banks and gravel flats in 55-65F water, in fall along channel swings with shad, and any time the bite is tough and bass want something small. In clear water or on pressured fish the compact profile and erratic action can score when larger cranks do not. It fails in heavy current or wind (the light body gets pushed) and where you need more than 9 ft. (Seasonal guidance is general practice, not sourced to 6th Sense.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear |
+| Season | fall |
+| Cover | chunk-rock, rock, flats, grass-edges, points |
+| Forage | shad, small bluegill, crawfish |
+| Target species | bass |
+| Water temp (F) | 55 to 65 |
+
+## Cover tactics
+
+Best around chunk rock, gravel transitions, submerged grass edges and points. Cast so the bait crosses rock at an angle; each deflection changes the line and the weight chamber amplifies the dart. On grass lines, tick the tops and pause to free it. On steep banks cast parallel with a medium speed so the bill digs down to the base of the rock. Short-shank trebles tuck in well in rock and wood but are less forgiving on hooksets, so sweep rather than snap.
+
+## Retrieves
+
+### Steady wandering
+[**Retrieve-Steady-wandering**:: Constant medium-speed retrieve; let the weight chamber do the work and do not add rod action.]
+
+*When:* Searching rock banks and flats
+
+### Deflect and pause
+[**Retrieve-Deflect-and-pause**:: Drive it into cover, stop the reel, let it float a beat, then restart. Strikes come as it re-accelerates.]
+
+*When:* Rock, wood, grass edges
+
+### Stop-start twitch
+[**Retrieve-Stop-start-twitch**:: Reel a few turns, twitch the rod tip once, pause. The weight shifts and the bait darts off line.]
+
+*When:* Pressured clear-water bass
+
+## Gear and knots
+
+[**Line**:: 8-12 lb fluorocarbon]
+[**Rod**:: 6'6" to 7' medium crankbait rod, moderate action]
+[**Reel ratio**:: 6.x:1 baitcaster]
+[**Knot**:: Loop knot at the nose]
+
+General practice, not manufacturer guidance: a 6'6" to 7' medium crankbait rod with moderate action, a 6.x:1 baitcaster, and 8-12 lb fluorocarbon. Lighter line lets it reach 9 ft and gives a freer wobble. Use a loop knot at the nose; a spinning outfit also works for finesse conditions.
+
+## Hardware and tuning
+
+Manufacturer spec: #4 short-shank black nickel trebles. Tune by bending the line tie if the bait runs off-center; the weight chamber makes it sensitive to small errors. The willow-blade on one inventory bait is an owner mod; it adds flash but may reduce depth slightly and foul in grass. The compact body leaves little margin for oversize hooks, so stay with #4 short-shank equivalents.
+
+## Compared with other models in this inventory
+
+Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rounder lip and more erratic action. Versus the Crush 50X squarebill (2-5 ft, 3/8 oz) it runs deeper and is a subtler, rock-friendly bait rather than a wood-crasher.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]] | 1 | high |
+| [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] | 1 | medium |
+| [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Unconfirmed — blue gray bluegill orange belly]] | 1 | medium |
+| [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Unconfirmed — gray purple shad willow blade]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://6thsensefishing.com/products/curve
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-6th-sense|6th Sense brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

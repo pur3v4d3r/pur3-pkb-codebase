@@ -1,0 +1,155 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/strike-king
+aliases:
+- Strike King Pro Model 3XD
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-5xd]]'
+- '[[strike-king-6xd]]'
+model_slug: strike-king-3xd
+brand: Strike King
+model: Pro Model 3XD
+size_label: 3XD
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 23
+total_quantity: 28
+length_in: 2
+weight_oz: 0.4375
+depth_min_ft: 10
+depth_max_ft: 12
+---
+# Strike King Pro Model 3XD
+
+> [!abstract] Overview
+> The 3XD is the smallest of Strike King's XD deep-diving series: a 2 inch, 7/16 oz fat-bodied crank with a long clear bill, listed by Tackle Warehouse at 10-12 ft. Reach for it when fish are holding on the 8-12 foot band and a full-size 6XD would be overkill or spooky: pressured ledges, early-fall transition banks, clear water where fish want a compact profile. It is the 'finesse deep crank' of the family. Identity note: the 23 inventory items filed here were identified by folder and body size only; no stamp was legible, so every one is a 3XD by folder prior and relative size, not by marking.
+
+[**Inventory**:: 23 colorways, 28 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK3XD.html) |
+| weight_oz | 0.4375 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK3XD.html) |
+| depth_min_ft | 10 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK3XD.html) |
+| depth_max_ft | 12 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK3XD.html) |
+
+## How it works
+
+General practice for short, wide-bodied deep divers: a tight, high-frequency wobble that stays active at slow speed because the body is small and the bill is long relative to it. The long bill does the work of getting to depth on a short cast, and a short bait reaches rated depth faster than a bigger one on the same line, so you waste less of the cast diving. The bill digs and then deflects off bottom; the bait kicks up and over rock rather than hanging. Where it fails: it will not reach rated depth on heavy line or with a long, high-rod-angle retrieve, and in heavy current the small body gets pushed off its line. (General bass-fishing practice, not a Strike King claim.)
+
+## Conditions and forage
+
+Fits clear to lightly stained water, 55-75F, when fish are suspended or staged just off cover on points, ledges, and channel swings. The small profile matches bluegill, young-of-year shad, and small perch and crawfish. In my read of the color range in hand (natural shad, craws, chartreuse/blue), match the 3XD to the clarity: translucent shad patterns in clear water, chartreuse and firetiger when stained. It fails in cold water below roughly 50F, where bass will not chase a moving bait and a crank needs to be bounced very slowly, and in heavy mud where the small vibration is not felt. (General bass-fishing practice, not a Strike King claim.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | fall |
+| Cover | points, ledges, chunk-rock, rock, grass-edges, stumps |
+| Forage | bluegill, shad, perch, crawfish |
+| Target species | bass |
+| Water temp (F) | 55 to 75 |
+
+## Cover tactics
+
+Fish it on the first drop-off past visible cover: gravel and chunk-rock points, rock ledges, the outside edge of grass lines, brush-pile tops at 8-12 ft. The point is contact: let the bill tick rock and stumps, then pause when it hangs so it floats up a few inches. Cast past the target and bring it through the strike zone at an angle, so the bait spends as long as possible at depth. Avoid dense brush and hard wood with this bait; the exposed bill and two trebles will hang on anything with limbs. Where it fails: in 14+ ft, it is under-gunned, go to a 5XD or 6XD. (General bass-fishing practice, not a Strike King claim.)
+
+## Retrieves
+
+### Steady slow-roll
+[**Retrieve-Steady-slow-roll**:: Cast long, reel at a pace that keeps the rod loaded with a bit of bill pressure; keep the rod tip low to hold depth.]
+
+*When:* Cool-to-moderate water, fish on points
+
+### Stop-and-go through contact
+[**Retrieve-Stop-and-go-through-contact**:: Reel until the bill hits cover, stop for a one-count so the bait floats up, then resume. Most bites come on the restart.]
+
+*When:* Bottom is rock or stumps; fish are neutral
+
+### Rod-sweep with pause
+[**Retrieve-Rod-sweep-with-pause**:: Sweep the rod sideways in 2-3 foot pulls and pause, letting the bait suspend slightly higher than it dives.]
+
+*When:* Fish are tight to a ledge and short-striking
+
+## Gear and knots
+
+[**Line**:: 10-12 lb fluorocarbon for max depth, 12-15 lb around rock]
+[**Rod**:: 7-7'6 medium or medium-heavy glass or composite crankbait rod with a parabolic bend]
+[**Reel ratio**:: 5.x:1 to 6.x:1]
+[**Knot**:: Palomar or loop knot (non-slip/Rapala)]
+
+General practice: 7-7'6 medium or medium-heavy glass or composite crankbait rod with a parabolic bend; 5.x:1 to 6.x:1 reel; 10-12 lb fluorocarbon for max depth, 12-15 lb if fishing around rock. Thinner line gets deeper, so line diameter is the first variable to change. A Palomar or a loop knot (non-slip/Rapala knot) lets the bait swing freely and is a common choice for cranks. (General bass-fishing practice, not a Strike King claim.)
+
+## Hardware and tuning
+
+Stock hooks on the retail listing are described only as upgradeable trebles; Tackle Warehouse recommends upgrading. In practice, swap to sharper, stronger trebles one size up in gauge only if the bait's balance still allows it, and check that the bait swims straight out of the box: if it tracks to one side, bend the line tie slightly the opposite direction in tiny increments. Replace split rings that show rust before fishing saltwater-adjacent or brackish water. The inventory items show a mix of silver/black and red-painted front trebles; the red is cosmetic. (General bass-fishing practice, not a Strike King claim.)
+
+## Compared with other models in this inventory
+
+Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same retailer's pages: the 3XD is about half the weight of the 5XD and trades 3-5 feet of depth for a smaller profile and an easier retrieve. Choose 3XD at 8-12 ft in clear water, 5XD for the 12-15 ft ledge, 6XD only when fish are truly deep, since it requires heavier gear and more arm to fish all day.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]] | 1 | high |
+| [[strike-king-3xd-fire-tiger-black-bars|Firetiger]] | 4 | high |
+| [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-black-blue-bars-red-eye|Unconfirmed — black blue bars red eye]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale]] | 2 | medium |
+| [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Unconfirmed — bright orange red black craw]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-cream-olive-back-red-eye-purple-spot|Unconfirmed — cream olive back red eye purple spot]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Unconfirmed — dark red black tiger craw]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly|Unconfirmed — green back black fleck yellow belly]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Unconfirmed — lavender gray back pearl white]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill]] | 2 | medium |
+| [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Unconfirmed — pearl white translucent two spots]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yellow belly]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck]] | 1 | medium |
+| [[strike-king-3xd-black-green-bars|Wicked Firetiger]] | 1 | high |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/descpage-SK3XD.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-5xd|Strike King Pro Model 5XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-6xd|Strike King Pro Model 6XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

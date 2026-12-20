@@ -1,0 +1,148 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+aliases:
+- Strike King KVD 1.0 HC Squarebill (Silent)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-kvd-1-5-squarebill]]'
+- '[[strike-king-kvd-2-5-squarebill]]'
+model_slug: strike-king-kvd-1-0-squarebill
+brand: Strike King
+model: KVD 1.0 HC Squarebill (Silent)
+size_label: '1.0'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 8
+total_quantity: 11
+length_in: 2.0
+weight_oz: 0.25
+depth_min_ft: 2
+depth_max_ft: 4
+sound_profile: silent
+---
+# Strike King KVD 1.0 HC Squarebill (Silent)
+
+> [!abstract] Overview
+> The KVD 1.0 is the smallest bait in Strike King's HC Squarebill Silent line. Tackle Warehouse lists it at 2 inches, 1/4 ounce and 2-4 feet, with a solid, rattle-free body. I reach for it when the bass are in less than four feet of water, the water has been pounded, and the standard 1.5 looks like too much bait. The eight colorways in this inventory are photographed with clear or metal-look bills, and only two match the official chart with confidence. Several look like Sexy Shad, Gizzard Shad and craw patterns from that chart, but the swatches only support candidates.
+
+[**Inventory**:: 8 colorways, 11 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.0 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html) |
+| weight_oz | 0.25 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html) |
+| depth_min_ft | 2 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html) |
+| depth_max_ft | 4 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html) |
+| sound_profile | silent | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html) |
+
+## How it works
+
+The thin squarebill lip grabs water immediately and drives the body into a tight, erratic wobble that kicks sideways off whatever it touches. The lip is short, so the bait reaches its running depth within a few feet of the cast and spends almost no time in the transition zone where bass can't reach it. At 1/4 ounce the body has little inertia, so deflections are quick and the bait recovers fast after a hit. The cost is casting distance and wind performance. Because it is silent, all the attraction is visual and vibrational. General practice: a lighter body also pulls out of snags more easily with a slight rod snap.
+
+## Conditions and forage
+
+Think shallow, clear to lightly stained water, 50-70 degrees, with bass keyed on small bluegill, young shad or crawfish. It excels where fish are pressured or finicky, because the small size and silence read as a natural prey item rather than a lure. Post-spawn bass guarding bluegill fry and early fall fish chasing small shad are the clearest windows. In dirty water or heavy wind the 1.0 gets lost and the larger 1.5 or 2.5 is the better call. General practice: match the dominant forage first, then adjust brightness for clarity.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | post-spawn, fall |
+| Cover | flats, stumps, docks, shallow-grass, riprap, wood |
+| Forage | small bluegill, young shad, crawfish |
+| Target species | bass |
+| Water temp (F) | 50 to 70 |
+
+## Cover tactics
+
+Work it over shallow flats, around isolated stumps, along dock pilings, over the tops of sparse grass and tight to riprap. Because it only runs 2-4 feet it is a poor choice for deeper laydowns, but it shines on the shallow end of a wood pile where a bigger bait would hang. Aim casts to land past the target and rip the bait into contact; the first contact is the strike trigger. Where it fails: heavy weeds that foul the front treble, and any cover deeper than about four feet.
+
+## Retrieves
+
+### Steady shallow crank
+[**Retrieve-Steady-shallow-crank**:: Cast past the cover, reel just fast enough to keep the lip bumping bottom or wood, and let deflections do the work.]
+
+*When:* Bass are active over a flat or along a bank
+
+### Stop-and-go
+[**Retrieve-Stop-and-go**:: Crank down, then pause one to two seconds after bumping a stump or rock. The slow float-up of a floating squarebill (general practice) triggers followers.]
+
+*When:* Cold front or pressured fish, 55-65 degrees
+
+### Slow roll over grass tops
+[**Retrieve-Slow-roll-over-grass-tops**:: Hold the rod tip high and ease the bait over the tips, ripping free when it catches.]
+
+*When:* Sparse submerged grass at 2-3 feet
+
+### Burn-and-pause on points
+[**Retrieve-Burn-and-pause-on-points**:: Use a faster retrieve to maximize deflection, then pause when you feel contact.]
+
+*When:* Aggressive fish on wind-blown points
+
+## Gear and knots
+
+[**Line**:: 10-14 lb fluorocarbon]
+[**Rod**:: 6'10"-7'2" medium-power moderate-action fiberglass or composite crankbait rod]
+[**Reel ratio**:: 6.2:1 to 7.1:1]
+[**Knot**:: non-slip loop knot; a snap is a reasonable alternative]
+
+A 6'10"-7'2" medium-power moderate-action fiberglass or composite crankbait rod, a 6.2:1 to 7.1:1 reel and 10-14 lb fluorocarbon are a practical match; this is general practice, not a Strike King spec. Lighter line improves the wobble on such a small, light bait. A non-slip loop knot gives the body freedom to swing, and a snap is a reasonable alternative.
+
+## Hardware and tuning
+
+The treble hooks hang from split rings on a solid-body bait. Several of the baits I photographed carry feathered rear trebles or a blade, which adds drag and lift and slightly shortens the running depth. If the bait runs off-center, bend the line-tie slightly toward the side it veers away from in tiny increments; confirm it in a bucket or at the dock before fishing. Swap to sharper, stronger trebles when the factory hooks dull.
+
+## Compared with other models in this inventory
+
+The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-3/4 inch, 5/8 oz, 3-6 ft) in this inventory. Pick it for pressured, clear, shallow water; move to the 1.5 for the all-round bait and the 2.5 for dirty water and heavier cover.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]] | 2 | high |
+| [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] | 1 | high |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-green-back-chartreuse-sides-orange-belly|Unconfirmed — dark green back, chartreuse sides, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black bars, orange belly]] | 2 | medium |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Unconfirmed — olive back with scale print, pearl white belly, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Unconfirmed — olive back, pale cream belly, dark vertical bars]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back|Unconfirmed — olive/yellow back, black tiger bars, orange belly and throat]] | 2 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html
+> - Color chart: https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

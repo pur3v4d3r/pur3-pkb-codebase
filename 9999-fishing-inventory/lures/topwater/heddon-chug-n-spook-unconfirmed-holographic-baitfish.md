@@ -1,0 +1,101 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/topwater/chugger
+- fishing/brand/heddon
+- fishing/color/chrome-flash
+- fishing/id/medium
+aliases:
+- Heddon Chug'N Spook - Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye
+- Heddon Chug'N Spook Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[heddon-chug-n-spook]]'
+link-related:
+- '[[moc-category-topwater]]'
+- '[[moc-brand-heddon]]'
+- '[[moc-color-chrome-flash]]'
+batch_id: batch_01
+item_slug: heddon-chug-n-spook-unconfirmed-holographic-baitfish
+model_slug: heddon-chug-n-spook
+brand: Heddon
+model: Chug'N Spook
+category: topwater
+subcategory: chugger
+color: Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye
+color_confirmed: false
+color_family: chrome-flash
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods:
+- 'red front treble: verify factory vs swap'
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'red front treble: verify factory vs swap'
+- 'color candidates (session 4, unverified): Wounded Shad'
+image: heddon-chug-n-spook-unconfirmed-holographic-baitfish-actual.webp
+---
+# Heddon Chug'N Spook - Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye
+
+![[heddon-chug-n-spook-unconfirmed-holographic-baitfish-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Heddon Chug'N Spook - Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-chug-n-spook|Heddon Chug'N Spook]]. Category: [[moc-category-topwater|Topwater Baits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - red front treble: verify factory vs swap
+> - color candidates (session 4, unverified): Wounded Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chrome-flash|Chrome / Flash]]]
+
+[**Appearance**:: Dark gray back, white belly, rainbow holographic scale sides with turquoise lateral stripe, row of black spots, silver 3D eye, Heddon script near tail; red front treble, black rear treble]
+
+[**Hook-Mods**:: red front treble: verify factory vs swap]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Cupped chugger face and Heddon script visible in _SKP6431. No color chart checked.
+>
+> Source photos: _SKP6431
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[heddon-chug-n-spook|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chrome / Flash at a glance
+> Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[heddon-chug-n-spook|Heddon Chug'N Spook]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[heddon-chug-n-spook|Heddon Chug'N Spook]]
+- Brand: [[moc-brand-heddon|Heddon]]
+- Category: [[moc-category-topwater|Topwater Baits]]
+- Color family: [[moc-color-chrome-flash|Chrome / Flash]]
+- Other colorways of this model: [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Unconfirmed - cream white with red gill line, 3D eye]]
+

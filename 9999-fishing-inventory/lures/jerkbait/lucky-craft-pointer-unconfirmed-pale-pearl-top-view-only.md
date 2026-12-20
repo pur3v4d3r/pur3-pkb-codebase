@@ -1,0 +1,109 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/jerkbait/suspending-jerkbait
+- fishing/brand/lucky-craft
+- fishing/color/bone-white
+- fishing/id/low
+aliases:
+- Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pale pearl-gray (seen from top only)
+- Lucky Craft Pointer (SP / Deep Diver) Unconfirmed - pale pearl-gray (seen from top only)
+status: seedling
+certainty: speculative
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[lucky-craft-pointer]]'
+link-related:
+- '[[moc-category-jerkbait]]'
+- '[[moc-brand-lucky-craft]]'
+- '[[moc-color-bone-white]]'
+batch_id: batch_01
+item_slug: lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only
+model_slug: lucky-craft-pointer
+brand: Lucky Craft
+model: Pointer (SP / Deep Diver)
+category: jerkbait
+subcategory: suspending-jerkbait
+color: Unconfirmed - pale pearl-gray (seen from top only)
+color_confirmed: false
+color_family: bone-white
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: no visible wear noted
+hook_mods: []
+length_in: 4
+weight_oz: 0.625
+buoyancy: suspending
+id_confidence: low
+conf_rank: 0
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'possible-same-lure: _SKP6377,_SKP6363'
+- 'possible-same-lure: _SKP6377,_SKP6387'
+- top view only, flank unknown
+image: lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only-actual.webp
+---
+# Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pale pearl-gray (seen from top only)
+
+![[lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pale pearl-gray (seen from top only)</span> - quantity **1**, identification confidence **low**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is low.
+> - color-name-unconfirmed
+> - possible-same-lure: _SKP6377,_SKP6363
+> - possible-same-lure: _SKP6377,_SKP6387
+> - top view only, flank unknown
+
+## Identification
+
+[**Colorway**:: Unconfirmed - pale pearl-gray (seen from top only)]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-bone-white|Bone / White]]]
+
+[**Appearance**:: Top view only: pale pearl white-gray back, clear deep-diver bill; printed stamp 'POINTER SP Deep Diver'; no side view so flank pattern unknown]
+
+[**Condition**:: no visible wear noted]
+
+> [!methodology-and-sources]- Identification evidence
+> Body print legible 'POINTER SP Deep Diver' in top view 6377. Only a top view exists, so colorway is undetermined; could be the top of 6363 or 6387 (pearl) but they are not consecutive.
+>
+> Source photos: _SKP6377
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 4 |
+| Weight (oz) | 0.625 |
+| Buoyancy | suspending |
+
+Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Bone / White at a glance
+> Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]
+- Brand: [[moc-brand-lucky-craft|Lucky Craft]]
+- Category: [[moc-category-jerkbait|Jerkbaits]]
+- Color family: [[moc-color-bone-white|Bone / White]]
+- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
+

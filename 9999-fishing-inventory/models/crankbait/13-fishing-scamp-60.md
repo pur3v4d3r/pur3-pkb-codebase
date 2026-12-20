@@ -1,0 +1,143 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/13-fishing
+aliases:
+- 13 Fishing Scamp 60
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-13-fishing]]'
+- '[[13-fishing-cliff-banger-70]]'
+- '[[13-fishing-jabber-jaw-60]]'
+- '[[13-fishing-magic-man-m65]]'
+- '[[13-fishing-scamp-1-5]]'
+model_slug: 13-fishing-scamp-60
+brand: 13 Fishing
+model: Scamp
+size_label: '60'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 7
+total_quantity: 7
+length_in: 2.375
+weight_oz: 0.5
+---
+# 13 Fishing Scamp 60
+
+> [!abstract] Overview
+> The Scamp 60 is 13 Fishing's shallow squarebill. A retailer lists it as 2-3/8 in and 1/2 oz (the same dimensions as the model sold as Scamp 1.5, so the '60' stamp and the '1.5' print likely describe the same size class under two labels; I could not confirm that with a manufacturer page). Most bodies here carry a 'SCAMP 60' top print and black trebles, with one chrome lure that has a red belly treble and an unreadable print. It is the standard bank-and-cover crankbait: a clear carbon-style bill, a fat body and a floating, rising action.
+
+[**Inventory**:: 7 colorways, 7 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.375 | retailer | [source](https://fishandsave.com/products/13-fishing-scamp-60-2-3-8-1-2-oz) |
+| weight_oz | 0.5 | retailer | [source](https://fishandsave.com/products/13-fishing-scamp-60-2-3-8-1-2-oz) |
+
+## How it works
+
+A squarebill is built to be bumped into things. The short, square bill gives a wide, erratic wobble and kicks off wood and rock, which is how it keeps from hanging up. Retailer copy describes a thin carbon bill that transmits vibration to the rod, a body tapered toward the tail so the rear hook is not blocked, and a high-float design that rises quickly on a pause, a trait borrowed from balsa baits. That quick rise is why it works on a stop-and-go: the bait deflects, floats up, then bites again.
+
+## Conditions and forage
+
+Spring pre-spawn through post-spawn, when bass sit on shallow wood and rock, is prime time; it also works in the fall when fish chase shad into creeks. Stained water with chartreuse or craw colors, and clear water with shad or bluegill, are both fine. It fails in water deeper than three feet, in heavy mats and on calm, bright, cold days when fish want a slower and subtler bait.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained, muddy |
+| Season | pre-spawn, spawn, post-spawn, fall |
+| Cover | wood, laydowns, stumps, riprap, chunk-rock, docks, shallow-grass |
+| Forage | shad, bluegill, crawfish |
+| Target species | largemouth bass |
+
+## Cover tactics
+
+Aim for the first thing in the water: stumps, laydowns, dock corners and riprap. The goal is contact, so cast past the cover and bring it in at a steady rate until it bumps, then pause. Parallel wind-blown banks and run it alongside rock. Around grass, run just above the tops and tick the weeds. Avoid very thick brush: the bait may deflect, but the trebles will hang.
+
+## Retrieves
+
+### Crank and bump
+[**Retrieve-Crank-and-bump**:: Reel steadily until the bill contacts, then pause so it floats up and deflects away.]
+
+*When:* Rock, riprap, wood
+
+### Stop-and-go
+[**Retrieve-Stop-and-go**:: Slow, steady reel with longer pauses than usual; the float-up triggers strikes.]
+
+*When:* Pre-spawn, cold water
+
+### Burn
+[**Retrieve-Burn**:: Reel fast with a high-speed reel so the bait stays at the top of the water and blasts through the cover.]
+
+*When:* Fall shad bite
+
+### Rod-sweep deflection
+[**Retrieve-Rod-sweep-deflection**:: Reel until you contact, then sweep the rod to the side to force the bait off at an angle.]
+
+*When:* Laydowns and stump fields
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon]
+[**Rod**:: 6'10-7'2 medium-heavy, moderate tip]
+[**Reel ratio**:: 6.x:1 to 7.x:1]
+[**Knot**:: Non-slip loop knot]
+
+12 to 15 lb fluorocarbon matches a 6'10 to 7'2 medium-heavy rod with a moderate tip. A 6.x:1 to 7.x:1 reel works for both slow-rolling and burning. A non-slip loop knot gives the nose freedom to swing. General squarebill practice, not a manufacturer recommendation.
+
+## Hardware and tuning
+
+Retailers disagree on the stock hooks (black nickel trebles vs Mustad Triple Grip), so check each bait. The black hooks seen here are consistent with either. One bait has a red belly treble, which is an aftermarket or color swap. Tune by bending the line tie slightly opposite to the direction the bait pulls off; the bill is durable but check for stress cracks after heavy rock use. Replace rusted trebles and keep the split rings tight.
+
+## Compared with other models in this inventory
+
+Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Jabber Jaw adds a metal blade and louder vibration. Versus the Scamp 1.5 in the inventory: likely the same bait; check the bill stamp (1-3FT) when sorting. Versus the Cliff Banger: the Scamp is the shallow bait; the Cliff Banger is for 12 to 15 feet.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[13-fishing-scamp-60-red-crawfish-black-ribs|Mudbug Punch]] | 1 | high |
+| [[13-fishing-scamp-60-unconfirmed-black-back-blue-bars|Unconfirmed — black-green back, blue sides with dark vertical bars, black eye]] | 1 | medium |
+| [[13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye|Unconfirmed — clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]] | 1 | medium |
+| [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]] | 1 | medium |
+| [[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost|Unconfirmed — dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]] | 1 | medium |
+| [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]] | 1 | medium |
+| [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holographic foil, gold eye, black back]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://fishandsave.com/products/13-fishing-scamp-60-2-3-8-1-2-oz
+> - https://www.sportsmans.com/fishing-gear-supplies/lures-bait/hard-baits/13-fishing-scamp-square-bill-crankbait/p/p200506
+> - Color chart: https://www.sportsmans.com/fishing-gear-supplies/lures-bait/hard-baits/13-fishing-scamp-square-bill-crankbait/p/p200506
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-13-fishing|13 Fishing brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

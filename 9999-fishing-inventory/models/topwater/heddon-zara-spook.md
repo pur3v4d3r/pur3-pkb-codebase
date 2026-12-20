@@ -1,0 +1,163 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/topwater/walking-bait
+- fishing/brand/heddon
+aliases:
+- Heddon Zara Spook 4.5
+- Heddon Zara Spook
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-topwater]]'
+link-related:
+- '[[moc-brand-heddon]]'
+- '[[heddon-zara-puppy]]'
+- '[[heddon-chug-n-spook]]'
+model_slug: heddon-zara-spook
+brand: Heddon
+model: Zara Spook
+size_label: '4.5'
+category: topwater
+subcategory: walking-bait
+colorways_in_inventory: 23
+total_quantity: 23
+length_in: 4.5
+weight_oz: 0.75
+---
+# Heddon Zara Spook 4.5
+
+> [!abstract] Overview
+> The Zara Spook is the original cigar-shaped walk-the-dog topwater, and the standard Spook is the 4.5 in, 3/4 oz size (Tackle Warehouse's Heddon table lists it as Zara Spook 4.5 in, 3/4 oz, Topwater). It sits between the 3 in, 1/4 oz Zara Puppy and the larger Super Spook in Heddon's walking-bait family. All 23 Spook-labelled items in this inventory were checked against that size: the six crops that include a scale ruler measure roughly 10-11 cm of body, which fits 4.5 in (11.4 cm) and is clearly longer than a Puppy (7.6 cm); no crop shows 'Super' stamping. Treat the folder identification as solid for size class but the colorways as unconfirmed, because many items carry modern holographic and feather-dressed variants not listed on the retailer chart that was checked.
+
+[**Inventory**:: 23 colorways, 23 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 4.5 | retailer | [source](https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html) |
+| weight_oz | 0.75 | retailer | [source](https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html) |
+
+## How it works
+
+The Spook has no lip, no cup and no prop. The slim, tapered body is weighted toward the tail and the line tie sits at the nose, so when you pull the bait forward with a short rod-tip twitch and then immediately give slack, the nose kicks to one side and the body slides the other way, then the next twitch reverses it. The result is the classic side-to-side 'walk the dog' glide. Rhythm matters more than force: a twitch-slack cadence of about one beat per second gives wide, lazy 12-18 in swings; speed it up and the swings shorten and turn into a frantic skitter. Because the bait is hollow and floats high, it also throws a small bow wave on every glide, which is a large part of why bass hit it from below.
+
+## Conditions and forage
+
+Fish it when bass are looking up: low light, calm to lightly rippled surface, water temperature roughly 65-85F, and shad, herring or bluegill pushed shallow. The walk is a baitfish-fleeing-in-trouble signal, so it shines around schooling shad in early morning and late evening, over summer points with feeding fish, and over shallow grass in post-spawn. It also draws strikes at night, and in muddy or very stained water a loud, bright bait with a large silhouette (white, chartreuse, black) is easier to find than a natural pattern. General practice: in clear, still water, natural patterns (baby bass, shad, clear) get more commitment; in wind or stain, white and chartreuse work better. It fails in cold water under about 55F, in heavy chop where the walk cannot be read, and with finicky bass that follow and short-strike.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained, muddy |
+| Season | post-spawn, summer |
+| Cover | flats, submerged-grass, docks, laydowns, stumps, lily-pads, points |
+| Forage | shad, herring, bluegill |
+| Target species | bass |
+| Water temp (F) | 65 to 85 |
+
+## Cover tactics
+
+Throw it across open flats, over the top of submerged grass, along shaded dock lines, past laydowns and stumps, and over the edge of lily pads and hydrilla mats where there is open pocket water. Bass tend to track it for several feet, so the best casts pass the bait within a few feet of cover and keep walking it for a few more yards after the cover. The Spook is not a weedless bait; do not drag it into thick vegetation. Work the sunny side of cover early and the shade as the day brightens.
+
+## Retrieves
+
+### Walk the dog
+[**Retrieve-Walk-the-dog**:: Rod tip down at 4 o'clock, twitch-pause-twitch with the reel handle turning only to pick up slack; aim for even left-right swings.]
+
+*When:* Default presentation, calm to light chop
+
+### Pause and sit
+[**Retrieve-Pause-and-sit**:: Stop the bait dead for 2-5 seconds after a walk; many strikes come on the first twitch after a pause.]
+
+*When:* Follower or boil on the bait, cooler water
+
+### Speed walk
+[**Retrieve-Speed-walk**:: Faster, shorter twitches so the bait skitters and splashes; keep the rod tip high to keep the line off the water.]
+
+*When:* Aggressive fish, schooling activity, night
+
+### Spit and dig
+[**Retrieve-Spit-and-dig**:: Slow the walk and make bigger swings; let the bait sit between strings of three or four walks.]
+
+*When:* Fish bumping it and missing
+
+### Steady reel
+[**Retrieve-Steady-reel**:: Slow-roll it with a continuous retrieve and a few interspersed twitches to leave a small wake.]
+
+*When:* Fish refusing a walk
+
+## Gear and knots
+
+[**Line**:: Braid 30-50 lb or monofilament 12-17 lb]
+[**Rod**:: 6'6" to 7' medium-heavy, fast-action casting rod with a softer tip]
+[**Reel ratio**:: 6.x-7.x:1]
+[**Knot**:: Loop knot or small split ring at the line tie]
+
+General practice, not manufacturer guidance: a 6'6" to 7' medium-heavy, fast-action casting rod with a softer tip, an 6.x-7.x:1 reel (slack line has to be picked up fast), and braid (30-50 lb) or monofilament (12-17 lb). Braid keeps the bait on the surface and walks a little wider; monofilament floats and gives a bit of stretch for hook-sets. A loop knot or a small split ring at the line tie frees the nose to swing and increases the walk; a direct tight knot makes the bait walk narrower. Set the hook only after you feel weight, not on the splash.
+
+## Hardware and tuning
+
+The standard Spook is fished with two treble hooks and the retailer chart cited here does not give a hook size, so check the packaging if size matters. Several items in the inventory have a feather-dressed rear treble, a factory option on some Heddon colorways that adds motion on pauses but increases the chance of fouling on the hook hanger. Tuning is minimal: if the bait only walks one direction, check the line tie for a bent eye and tie a loop knot. Replace dull trebles with a same-size sharp treble of the same weight (heavier hooks sink the tail and change the walk). Do not let a rear hook rest against the body when the bait is on the surface; if it does, bend it slightly or swap a lighter hook.
+
+## Compared with other models in this inventory
+
+Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller forage and pressured water, with a tighter walk; the Spook is a casting-gear bait with a bigger wake. Versus the Chug'N Spook: the Chug'N has a cupped face that pops and spits water; the Spook only glides, and is quieter. Versus the Super Spook: the Super is longer and has a deeper swing and a bigger body but needs a heavier rod; its stamps would distinguish it from this model.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]] | 1 | high |
+| [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|Unconfirmed - blue head pink purple holo shad]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Unconfirmed - bone white red gill line]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Unconfirmed - clear ghost with feather]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye|Unconfirmed - cream holographic scales red eye]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches|Unconfirmed - frog green yellow black blotches]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-gold-holographic-black-back-orange-belly|Unconfirmed - gold holographic black back orange belly]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-gold-olive-black-spots-baby-bass-style|Unconfirmed - gold olive black spots baby bass style]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-gray-back-yellow-sides-blue-tail-holo|Unconfirmed - gray back yellow sides blue tail holo]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-olive-flake-back-chrome-belly-black-spot|Unconfirmed - olive flake back chrome belly black spot]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body|Unconfirmed - pink head clear silver foil body]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver sides]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-red-head-pearl-white-holographic|Unconfirmed - red head pearl white holographic]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-solid-chartreuse-yellow|Unconfirmed - solid chartreuse yellow]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-yellow-head-clear-smoke-body|Unconfirmed - yellow head clear smoke body]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-yellow-head-white-body|Unconfirmed - yellow head white body]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html
+> - Color chart: https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[heddon-zara-puppy|Heddon Zara Puppy 3]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[heddon-chug-n-spook|Heddon Chug'N Spook]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-heddon|Heddon brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-topwater|Topwater Baits]]**
+   - *Connection*: How this bait fits next to other topwater baits.
+

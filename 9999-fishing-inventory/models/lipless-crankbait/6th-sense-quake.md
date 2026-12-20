@@ -1,0 +1,138 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/lipless-crankbait/lipless
+- fishing/brand/6th-sense
+aliases:
+- 6th Sense Quake Lipless Crankbait
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-lipless-crankbait]]'
+link-related:
+- '[[moc-brand-6th-sense]]'
+model_slug: 6th-sense-quake
+brand: 6th Sense
+model: Quake Lipless Crankbait
+category: lipless-crankbait
+subcategory: lipless
+colorways_in_inventory: 12
+total_quantity: 30
+---
+# 6th Sense Quake Lipless Crankbait
+
+> [!abstract] Overview
+> The Quake is 6th Sense's lipless crankbait line. The manufacturer describes a dual flat-back body that displaces water aggressively for strong vibration and a distinct thump. The line spans 70mm (3/8 or 5/8 oz) and 80mm (1/2, 5/8 or 7/8 oz) bodies in sinking, slow-sink and suspending versions. The twelve colorways in this inventory (chrome shads, perch, orange and pink craws, a firetiger-style perch, bluegill) are unconfirmed, and the exact size and sink variant cannot be read from the photos, so no length, weight or buoyancy is claimed here. If a stamp exists on a belly, update this record.
+
+[**Inventory**:: 12 colorways, 30 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/quake-series-new-final) |
+
+## How it works
+
+A lipless crankbait gets its action from the back-mounted line tie and a flat face, not a bill. The Quake's flat-back body creates a tight, high-frequency vibration you feel through the rod, and the belly-heavy body falls headfirst when you pause, so every stop is a strike opportunity. Standard-sinking models fall faster for deeper water and grass-ripping, slow-sink models spend longer in the strike zone for pressured fish, and the suspending 80 stalls at depth for cold water (sink-rate descriptions from the manufacturer's line page).
+
+## Conditions and forage
+
+Lipless baits are search baits. Spring, post-spawn and fall are prime, when bass follow shad around grass, flats and points. Rip it through emerging hydrilla pre-spawn, yo-yo it along ledges in summer, burn it over flats with fall shad schools, and slow-sink or suspend it for lethargic winter fish. Chrome and shad finishes suit clear water, orange or red craw and firetiger suit stained water, and perch or bluegill suit spawn banks. The manufacturer lists burning, steady, grass-ripping and yo-yo retrieves. It fails in thick mats, heavy wood and when fish are inactive and ignoring reaction baits.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | pre-spawn, post-spawn, summer, fall, winter |
+| Cover | grass-edges, submerged-grass, flats, points, ledges |
+| Forage | shad |
+| Target species | bass |
+
+## Cover tactics
+
+Fish the edges of grass: cast across the grass line and retrieve so the bait ticks the tops; when it snags, rip it free sharply, because the pop triggers bites. Over flats cast long and fish it steady or fast. On points and ledges count the bait down and yo-yo. Avoid wood and rock with many snags, since exposed trebles hang up easily. Fish often hit on the fall after a rip, so keep a firm hookset and sharp hooks.
+
+## Retrieves
+
+### Steady retrieve
+[**Retrieve-Steady-retrieve**:: Medium speed, keeping contact with the tops of vegetation.]
+
+*When:* Open flats, clear grass lines
+
+### Rip and fall
+[**Retrieve-Rip-and-fall**:: Reel to the grass, sweep the rod sharply to free the bait, then let it flutter down. Most strikes come on the fall.]
+
+*When:* Submerged grass
+
+### Yo-yo
+[**Retrieve-Yo-yo**:: Lift the rod tip, let the bait fall on a semi-tight line, repeat; count down to the strike depth.]
+
+*When:* Ledges and deeper points
+
+### Burn
+[**Retrieve-Burn**:: Fast reel just under the surface to match fleeing shad.]
+
+*When:* Fall shad schools
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon (or 15-20 lb braid with a fluoro leader for ripping grass)]
+[**Rod**:: 7' medium-heavy moderate-fast rod in glass or composite]
+[**Reel ratio**:: 6.x:1 to 7.x:1 baitcaster]
+[**Knot**:: Loop knot or small snap]
+
+General practice, not manufacturer guidance: a 7' medium-heavy moderate-fast rod in glass or composite to absorb head shakes so trebles stay pinned, a 6.x:1 to 7.x:1 baitcaster, and 12-15 lb fluorocarbon (or 15-20 lb braid with a fluoro leader for ripping grass). Use a loop knot or a small snap.
+
+## Hardware and tuning
+
+Manufacturer: black nickel trebles, 3D eyes, detailed gill plates and durable hardware. Lipless baits are not tuned like billed cranks, but check that the line tie is straight and the bait does not roll. Heavier trebles are a common upgrade for big fish in grass (general practice). Keep hooks sharp, since a lipless bait lives or dies on the hookset.
+
+## Compared with other models in this inventory
+
+The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 oz, high-pitched rattle) and Duke (55/65mm) are other lipless options in the brand's lineup. Versus the billed crankbaits here it covers water faster and works at any depth, but is less snag-resistant in wood and rock.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]] | 7 | high |
+| [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]] | 3 | high |
+| [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]] | 1 | high |
+| [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]] | 4 | high |
+| [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]] | 1 | high |
+| [[6th-sense-quake-unconfirmed-black-back-chrome|Unconfirmed - black back chrome]] | 5 | medium |
+| [[6th-sense-quake-unconfirmed-blue-back-chrome-hex-scale|Unconfirmed - blue back chrome hex scale]] | 1 | medium |
+| [[6th-sense-quake-unconfirmed-dark-red-craw|Unconfirmed - dark red craw]] | 1 | medium |
+| [[6th-sense-quake-unconfirmed-gold-yellow-perch-bars|Unconfirmed - gold yellow perch bars]] | 1 | medium |
+| [[6th-sense-quake-unconfirmed-holographic-olive-back-chrome|Unconfirmed - holographic olive back chrome]] | 1 | medium |
+| [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail]] | 4 | medium |
+| [[6th-sense-quake-unconfirmed-pink-craw-black-bars|Unconfirmed - pink craw black bars]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://6thsensefishing.com/products/quake-series-new-final
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-6th-sense|6th Sense brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-lipless-crankbait|Lipless Crankbaits]]**
+   - *Connection*: How this bait fits next to other lipless crankbaits.
+
+3. **[[moc-color-black-blue|Black / Blue]]**
+   - *Connection*: Dominant color family among these colorways.
+
+4. **[[moc-color-craw-red|Craw / Red]]**
+   - *Connection*: Dominant color family among these colorways.
+

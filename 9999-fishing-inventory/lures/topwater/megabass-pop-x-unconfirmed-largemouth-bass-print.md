@@ -1,0 +1,113 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/topwater/popper
+- fishing/brand/megabass
+- fishing/color/bluegill-green
+- fishing/id/medium
+aliases:
+- Megabass Pop-X 2.5 - Unconfirmed - largemouth bass print, green/gold sides, black dorsal
+- Megabass Pop-X Unconfirmed - largemouth bass print, green/gold sides, black dorsal
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[megabass-pop-x]]'
+link-related:
+- '[[moc-category-topwater]]'
+- '[[moc-brand-megabass]]'
+- '[[moc-color-bluegill-green]]'
+batch_id: batch_01
+item_slug: megabass-pop-x-unconfirmed-largemouth-bass-print
+model_slug: megabass-pop-x
+brand: Megabass
+model: Pop-X
+size_label: '2.5'
+category: topwater
+subcategory: popper
+color: Unconfirmed - largemouth bass print, green/gold sides, black dorsal
+color_confirmed: false
+color_family: bluegill-green
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods:
+- 'dressed rear treble (black feather + flash): verify factory'
+- 'red front treble: verify factory vs swap'
+length_in: 2.5
+weight_oz: 0.25
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'dressed rear treble: verify factory vs swap'
+- 'color candidates (session 4, unverified): GG Bass'
+image: megabass-pop-x-unconfirmed-largemouth-bass-print-actual.webp
+---
+# Megabass Pop-X 2.5 - Unconfirmed - largemouth bass print, green/gold sides, black dorsal
+
+![[megabass-pop-x-unconfirmed-largemouth-bass-print-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Megabass Pop-X 2.5 - Unconfirmed - largemouth bass print, green/gold sides, black dorsal</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-pop-x|Megabass Pop-X 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - dressed rear treble: verify factory vs swap
+> - color candidates (session 4, unverified): GG Bass
+
+## Identification
+
+[**Colorway**:: Unconfirmed - largemouth bass print, green/gold sides, black dorsal]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
+
+[**Appearance**:: Black back, green-gold sides with dark spot rows, bass-face molded head with gill plate, open mouth, black feather/flash dressed rear treble with red thread; red front treble]
+
+[**Hook-Mods**:: dressed rear treble (black feather + flash): verify factory; red front treble: verify factory vs swap]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Molded bass-head popper form; top view _SKP6433 shows signature-style script on back; side view _SKP6434. No color chart checked.
+>
+> Source photos: _SKP6433, _SKP6434
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.5 |
+| Weight (oz) | 0.25 |
+
+Sources and basis for each spec are on [[megabass-pop-x|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Bluegill / Green at a glance
+> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[megabass-pop-x|Megabass Pop-X 2.5]].
+
+> [!example]- Alternate photo views
+> ![[megabass-pop-x-unconfirmed-largemouth-bass-print-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[megabass-pop-x|Megabass Pop-X 2.5]]
+- Brand: [[moc-brand-megabass|Megabass]]
+- Category: [[moc-category-topwater|Topwater Baits]]
+- Color family: [[moc-color-bluegill-green|Bluegill / Green]]
+- Other colorways of this model: [[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head|Unconfirmed - black/blue back, gold holographic sides, chartreuse head]], [[megabass-pop-x-unconfirmed-translucent-amber-cicada|Unconfirmed - translucent amber/yellow body, brown head, light mark on back]]
+

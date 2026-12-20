@@ -1,0 +1,106 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/strike-king
+- fishing/color/shad-natural
+- fishing/id/medium
+aliases:
+- Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly
+- Strike King Pro Model 6XD Unconfirmed — gray silver yellow line white belly
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-6xd]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly
+model_slug: strike-king-6xd
+brand: Strike King
+model: Pro Model 6XD
+size_label: 6XD
+category: crankbait
+subcategory: deep-diver
+color: Unconfirmed — gray silver yellow line white belly
+color_confirmed: false
+color_family: shad-natural
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 3
+weight_oz: 1
+depth_max_ft: 17
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'color candidates (session 4, unverified): Sexy Shad, Sexy Blue Back Herring'
+image: strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly-actual.webp
+---
+# Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly
+
+![[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - color candidates (session 4, unverified): Sexy Shad, Sexy Blue Back Herring
+
+## Identification
+
+[**Colorway**:: Unconfirmed — gray silver yellow line white belly]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: Gray-blue scaled back, yellow lateral line, white belly, black spot]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Folder prior Strike King 6XD. No printed model text legible. Body about 7.3 cm on 1 cm mat grid with long clear bill, larger than 3-xd folder lures, consistent with the 6XD class. Color: not matched to a verified chart.
+>
+> Source photos: _SKP6457
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 3 |
+| Weight (oz) | 1 |
+| Max depth (ft) | 17 |
+
+Sources and basis for each spec are on [[strike-king-6xd|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-6xd|Strike King Pro Model 6XD]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]], [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]]
+

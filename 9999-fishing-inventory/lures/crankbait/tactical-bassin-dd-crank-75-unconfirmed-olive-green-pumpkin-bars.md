@@ -1,0 +1,115 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/tactical-bassin
+- fishing/color/bluegill-green
+- fishing/id/medium
+aliases:
+- Tactical Bassin DD Crank 75 - Unconfirmed — translucent olive-green body, black bars
+- Tactical Bassin DD Crank 75 Unconfirmed — translucent olive-green body, black bars
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[tactical-bassin-dd-crank-75]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-tactical-bassin]]'
+- '[[moc-color-bluegill-green]]'
+batch_id: batch_01
+item_slug: tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars
+model_slug: tactical-bassin-dd-crank-75
+brand: Tactical Bassin
+model: DD Crank 75
+size_label: '75'
+category: crankbait
+subcategory: deep-diver
+color: Unconfirmed — translucent olive-green body, black bars
+color_confirmed: false
+color_family: bluegill-green
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods:
+- red front treble
+length_in: 3
+weight_oz: 0.75
+depth_max_ft: 18
+buoyancy: floating
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'red front treble: verify factory vs swap'
+- model assumed DD Crank 75 from identical body/lip (no print visible)
+- 'color candidates (session 4, unverified): Green Pumpkin Craw, Natural Gill'
+image: tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars-actual.webp
+---
+# Tactical Bassin DD Crank 75 - Unconfirmed — translucent olive-green body, black bars
+
+![[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Tactical Bassin DD Crank 75 - Unconfirmed — translucent olive-green body, black bars</span> - quantity **1**, identification confidence **medium**. Model note: [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - red front treble: verify factory vs swap
+> - model assumed DD Crank 75 from identical body/lip (no print visible)
+> - color candidates (session 4, unverified): Green Pumpkin Craw, Natural Gill
+
+## Identification
+
+[**Colorway**:: Unconfirmed — translucent olive-green body, black bars]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
+
+[**Appearance**:: Translucent olive-green body with black vertical bars and flecks, black eye, blue patch at gill, clear lip; red front treble, black rear treble]
+
+[**Hook-Mods**:: red front treble]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Body print 'Tactical DD Crank 75' legible in top view _SKP6886; deep-diving crankbait with long clear lip. _SKP6888 has same body shape and lip as 6887; print not visible (side view).
+>
+> Source photos: _SKP6888
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 3 |
+| Weight (oz) | 0.75 |
+| Max depth (ft) | 18 |
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Bluegill / Green at a glance
+> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]]
+- Brand: [[moc-brand-tactical-bassin|Tactical Bassin]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-bluegill-green|Bluegill / Green]]
+- Other colorways of this model: [[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars|Unconfirmed — translucent grey body, dark perch bars, purple sheen]]
+

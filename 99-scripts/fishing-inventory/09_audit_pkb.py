@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""
+09_audit_pkb.py - Fishing inventory pipeline, Stage 9 (Session 7): QA audit of the generated PKB folder.
+
+Read-only. Checks 9999-fishing-inventory/ against data/models + data/items + SCHEMA.json:
+  1 YAML frontmatter validity            6 portable-folder test (no ../, drive paths, md links to files)
+  2 unresolved wiki-links / embeds       7 duplicate aliases / duplicate basenames
+  3 orphan check (2+ in, 2+ out)         8 Dataview inline-field integrity
+  4 enum checks vs SCHEMA.json           9 depth audit (thin models, missing tactics/specs)
+  5 frontmatter vs JSON drift
+Writes QA_REPORT.md into the pipeline workdir. Exit code 1 if any ERROR-level finding. ASCII-only prints.
+"""
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+import yaml
+
+PIPE = Path(r"D:\01-projects\fishing-inventory\pipeline")
+VAULT = Path(r"D:\10_pur3v4d3r's-vault\9999-fishing-inventory")
+DATA = PIPE / "data"
+SKIP_DIRS = {"_attachments", "_private"}
+USER_OWNED = {"quantity", "inventory_status", "storage_location", "confidence_bait", "condition_notes"}
+THIN_WORDS = 600  # model-note body word floor for the depth audit
+
+FENCE = re.compile(r"^```.*?^```", re.S | re.M)
+WIKI = re.compile(r"(!?)\[\[([^\]\n]+?)\]\]")
+INLINE_FIELD = re.compile(r"^\[\*\*([^\]*]+)\*\*::(.*)$")
+
+
+def strip_code(t):
+    return FENCE.sub("", t)
+
+
+def split_fm(text):
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    if not m:
+        return None, text
+    return m.group(1), text[m.end():]
+
+
+def main():
+    findings = []  # (level, check, file, msg)
+
+    def add(level, check, f, msg):
+        findings.append((level, check, str(f), msg))
+
+    schema = json.loads((PIPE / "SCHEMA.json").read_text(encoding="utf8"))["$defs"]
+    enums = {k: set(v["enum"]) for k, v in schema.items() if isinstance(v, dict) and "enum" in v}
+
+    models = {json.loads(p.read_text(encoding="utf8"))["model_slug"]: json.loads(p.read_text(encoding="utf8"))
+              for p in sorted((DATA / "models").glob("*.json"))}
+    items = {json.loads(p.read_text(encoding="utf8"))["item_slug"]: json.loads(p.read_text(encoding="utf8"))
+             for p in sorted((DATA / "items").glob("*.json"))}
+
+    notes = {}  # rel posix path -> dict(fm, body, text)
+    for p in sorted(VAULT.rglob("*.md")):
+        rel = p.relative_to(VAULT)
+        if rel.parts[0] in SKIP_DIRS:
+            continue
+        text = p.read_text(encoding="utf8")
+        raw, body = split_fm(text)
+        fm = None
+        if raw is None:
+            add("INFO", "yaml", rel, "no frontmatter (user-authored file, links not audited)")
+        else:
+            try:
+                fm = yaml.safe_load(raw)
+                if not isinstance(fm, dict):
+                    add("ERROR", "yaml", rel, "frontmatter is not a mapping")
+                    fm = None
+            except yaml.YAMLError as e:
+                add("ERROR", "yaml", rel, "YAML parse error: " + str(e).replace("\n", " ")[:120])
+        notes[rel.as_posix()] = {"path": p, "rel": rel, "fm": fm or {}, "body": body, "text": text}
+
+    base_to_notes = defaultdict(list)
+    for k, n in notes.items():
+        base_to_notes[n["rel"].stem.lower()].append(k)
+    for b, ks in base_to_notes.items():
+        if len(ks) > 1:
+            add("ERROR", "dup-basename", ks[0], "duplicate note basename: " + ", ".join(ks))
+
+    att_files = {}
+    att_dir = VAULT / "_attachments"
+    if att_dir.exists():
+        for p in att_dir.rglob("*"):
+            if p.is_file():
+                att_files.setdefault(p.name.lower(), []).append(p)
+    for n_, ps in att_files.items():
+        if len(ps) > 1:
+            add("ERROR", "dup-attachment", n_, "duplicate attachment filename in %d places" % len(ps))
+
+    # ---- links / embeds / portability
+    out_links = defaultdict(set)
+    in_links = defaultdict(set)
+    used_att = set()
+    for k, n in notes.items():
+        if not n["fm"]:
+            continue  # user-authored / non-generated file: reported under yaml, links not audited
+        body = strip_code(n["text"])
+        for bang, inner in WIKI.findall(body):
+            target = inner.split("|")[0].split("#")[0].strip()
+            if "/" in target or "\\" in target or ".." in target or re.match(r"^[A-Za-z]:", target):
+                add("ERROR", "portable", k, "link/embed with a path: [[%s]]" % inner)
+            name = target.split("/")[-1]
+            if bang:
+                used_att.add(name.lower())
+                if name.lower() not in att_files and name.lower() not in base_to_notes:
+                    add("ERROR", "unresolved", k, "embed not found: ![[%s]]" % target)
+            else:
+                tk = base_to_notes.get(name.lower())
+                if not tk:
+                    add("ERROR", "unresolved", k, "wiki-link not found: [[%s]]" % target)
+                else:
+                    if tk[0] != k:
+                        out_links[k].add(tk[0])
+                        in_links[tk[0]].add(k)
+        # frontmatter link fields count as links too
+        for fld in ("link-up", "link-related"):
+            v = n["fm"].get(fld)
+            vals = [v] if isinstance(v, str) else (v or [])
+            for s in vals:
+                for _, inner in WIKI.findall(str(s)):
+                    name = inner.split("|")[0].split("#")[0].strip()
+                    tk = base_to_notes.get(name.lower())
+                    if not tk:
+                        add("ERROR", "unresolved", k, "frontmatter %s link not found: [[%s]]" % (fld, name))
+                    elif tk[0] != k:
+                        out_links[k].add(tk[0])
+                        in_links[tk[0]].add(k)
+        flat = strip_code(n["body"])
+        if re.search(r"\]\((?!https?://)[^)]*\.(md|webp|jpg|png)\)", flat, re.I):
+            add("ERROR", "portable", k, "markdown link to local file")
+        if re.search(r"(?<![A-Za-z])[A-Za-z]:[\\/]", flat) or "../" in flat or "..\\" in flat:
+            add("ERROR", "portable", k, "drive path or ../ in body")
+
+    for name in att_files:
+        if name not in used_att:
+            add("WARN", "unused-attachment", name, "attachment never embedded")
+
+    # ---- orphans (generated notes only)
+    for k, n in notes.items():
+        if not n["fm"]:
+            continue
+        o, i = len(out_links[k]), len(in_links[k])
+        if o < 2 or i < 2:
+            add("ERROR" if (o < 1 or i < 1) else "WARN", "orphan", k, "out=%d in=%d (need 2+/2+)" % (o, i))
+
+    # ---- enums + drift
+    item_notes, model_notes = {}, {}
+    for k, n in notes.items():
+        t = n["fm"].get("type")
+        if t == "fishing-lure":
+            item_notes[n["fm"].get("item_slug")] = (k, n)
+        elif t == "fishing-lure-model":
+            model_notes[n["fm"].get("model_slug")] = (k, n)
+
+    for s in items:
+        if s not in item_notes:
+            add("ERROR", "drift", s, "item JSON has no note")
+    for s in models:
+        if s not in model_notes:
+            add("ERROR", "drift", s, "model JSON has no note")
+    for s, (k, n) in item_notes.items():
+        if s not in items:
+            add("ERROR", "drift", k, "item note has no JSON (stale file?)")
+            continue
+        fm, js = n["fm"], items[s]
+        m = models[js["model_slug"]]
+        for key, enum in (("color_family", "color_family"), ("inventory_status", "inventory_status"),
+                          ("id_confidence", "id_confidence"), ("category", "category"), ("subcategory", "subcategory"),
+                          ("buoyancy", "buoyancy"), ("sound_profile", "sound_profile")):
+            if key in fm and fm[key] not in enums[enum]:
+                add("ERROR", "enum", k, "%s=%r not in schema enum" % (key, fm[key]))
+        pairs = [("model_slug", js["model_slug"]), ("color", js["color"]), ("color_family", js["color_family"]),
+                 ("color_confirmed", js["color_confirmed"]), ("id_confidence", js["id_confidence"]),
+                 ("needs_human_review", js["needs_human_review"]), ("brand", m["brand"]), ("model", m["model"]),
+                 ("category", m["category"]), ("batch_id", js["batch_id"])]
+        for key, want in pairs:
+            if fm.get(key) != want:
+                add("ERROR", "drift", k, "%s: note=%r json=%r" % (key, fm.get(key), want))
+        for key in sorted(USER_OWNED):
+            if key in ("quantity", "inventory_status") and fm.get(key) != js.get(key):
+                add("INFO", "user-edit", k, "%s edited: note=%r json=%r (user-owned, preserved)" % (key, fm.get(key), js.get(key)))
+        img = fm.get("image")
+        if img and img.lower() not in att_files:
+            add("ERROR", "unresolved", k, "frontmatter image missing: " + str(img))
+        if not img:
+            add("WARN", "image", k, "item has no primary image")
+        if not any(str(t).startswith("fishing/lure") for t in fm.get("tags", [])):
+            add("ERROR", "tags", k, "missing #fishing/lure tag (dashboards depend on it)")
+    for s, (k, n) in model_notes.items():
+        if s not in models:
+            add("ERROR", "drift", k, "model note has no JSON")
+            continue
+        fm, js = n["fm"], models[s]
+        for key, enum in (("category", "category"), ("subcategory", "subcategory"), ("buoyancy", "buoyancy"),
+                          ("sound_profile", "sound_profile")):
+            if key in fm and fm[key] not in enums[enum]:
+                add("ERROR", "enum", k, "%s=%r not in schema enum" % (key, fm[key]))
+        n_items = sum(1 for i in items.values() if i["model_slug"] == s)
+        if fm.get("colorways_in_inventory") != n_items:
+            add("ERROR", "drift", k, "colorways_in_inventory=%r json=%d" % (fm.get("colorways_in_inventory"), n_items))
+        for key in ("length_in", "weight_oz", "depth_min_ft", "depth_max_ft", "buoyancy", "sound_profile"):
+            want = js["specs"].get(key, {}).get("value") if js["specs"].get(key) else None
+            if fm.get(key) != want:
+                add("ERROR", "drift", k, "%s: note=%r json=%r" % (key, fm.get(key), want))
+
+    # ---- duplicate aliases
+    alias_map = defaultdict(set)
+    for k, n in notes.items():
+        al = n["fm"].get("aliases") or []
+        for a in al if isinstance(al, list) else [al]:
+            alias_map[str(a).strip().lower()].add(k)
+    for a, ks in alias_map.items():
+        if len(ks) > 1:
+            add("ERROR", "dup-alias", sorted(ks)[0], "alias %r shared by %d notes: %s" % (a, len(ks), ", ".join(sorted(ks)[:4])))
+        if a in base_to_notes and any(base_to_notes[a][0] != k for k in ks):
+            add("WARN", "alias-vs-name", sorted(ks)[0], "alias %r equals another note's filename" % a)
+
+    # ---- inline-field integrity
+    for k, n in notes.items():
+        for ln, line in enumerate(strip_code(n["body"]).splitlines(), 1):
+            if line.startswith("[**"):
+                if not line.rstrip().endswith("]"):
+                    add("ERROR", "inline-field", k, "line %d: field not closed on same line: %s" % (ln, line[:70]))
+                elif "]" in line.rstrip()[:-1] and "[[" not in line:
+                    add("WARN", "inline-field", k, "line %d: stray ] inside field value" % ln)
+                elif line.count("[") != line.count("]"):
+                    add("WARN", "inline-field", k, "line %d: unbalanced brackets: %s" % (ln, line[:70]))
+
+    # ---- depth audit
+    thin = []
+    for s, (k, n) in sorted(model_notes.items()):
+        js = models.get(s)
+        if not js:
+            continue
+        words = len(re.findall(r"\w+", strip_code(n["body"])))
+        no_tac = not js.get("tactics")
+        no_spec = not js.get("specs")
+        no_rv = not js["body"].get("retrieve_variations")
+        n_it = sum(1 for i in items.values() if i["model_slug"] == s)
+        thin.append((s, words, no_tac, no_spec, no_rv, n_it))
+
+    # ---- report
+    lv = defaultdict(int)
+    for f in findings:
+        lv[f[0]] += 1
+    L = ["# QA_REPORT (Session 7, 09_audit_pkb.py)\n",
+         "Notes scanned: %d (items %d, models %d). Attachments: %d.\n" % (len(notes), len(item_notes), len(model_notes), len(att_files)),
+         "Totals: ERROR %d, WARN %d, INFO %d.\n" % (lv["ERROR"], lv["WARN"], lv["INFO"])]
+    by_check = defaultdict(list)
+    for f in findings:
+        by_check[(f[1])].append(f)
+    L.append("## Findings by check\n")
+    if not findings:
+        L.append("None.\n")
+    for chk, fs in sorted(by_check.items()):
+        L.append("### %s (%d)\n" % (chk, len(fs)))
+        for lvl, _, f, msg in fs[:25]:
+            L.append("- [%s] `%s`: %s" % (lvl, f, msg))
+        if len(fs) > 25:
+            L.append("- ... %d more" % (len(fs) - 25))
+        L.append("")
+    L.append("## Depth audit (models)\n")
+    L.append("| model | body words | tactics | specs | retrieves | items |\n|---|---|---|---|---|---|")
+    for s, w, nt, ns, nr, ni in sorted(thin, key=lambda r: r[1]):
+        L.append("| %s | %d | %s | %s | %s | %d |" % (s, w, "MISSING" if nt else "ok", "MISSING" if ns else "ok", "MISSING" if nr else "ok", ni))
+    L.append("")
+    (PIPE / "QA_REPORT.md").write_text("\n".join(L) + "\n", encoding="utf8")
+    print("notes %d errors %d warns %d info %d" % (len(notes), lv["ERROR"], lv["WARN"], lv["INFO"]))
+    for chk, fs in sorted(by_check.items()):
+        print("  %s: %d" % (chk, len(fs)))
+    print("thin/missing-tactics models: %d" % sum(1 for r in thin if r[2] or r[1] < THIN_WORDS))
+    return 1 if lv["ERROR"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

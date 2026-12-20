@@ -1,0 +1,154 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/13-fishing
+aliases:
+- 13 Fishing Jabber Jaw 60
+- 13 Fishing Jabber Jaw
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-13-fishing]]'
+- '[[13-fishing-cliff-banger-70]]'
+- '[[13-fishing-magic-man-m65]]'
+- '[[13-fishing-scamp-60]]'
+- '[[13-fishing-scamp-1-5]]'
+model_slug: 13-fishing-jabber-jaw-60
+brand: 13 Fishing
+model: Jabber Jaw
+size_label: '60'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 9
+total_quantity: 15
+length_in: 2.375
+weight_oz: 0.625
+depth_max_ft: 4
+buoyancy: floating
+---
+# 13 Fishing Jabber Jaw 60
+
+> [!abstract] Overview
+> The Jabber Jaw 60 is the hybrid: a squarebill body that swaps the plastic lip for a pivoting metal blade, like a bladed jig, with metal cheeks on each side of the mouth that the blade slaps. Retailer listings give it as roughly 2-3/8 in, 5/8 oz, floating, with a maximum depth of about 4 ft (a separate Jabber Jaw Deep, rated 7 to 9 ft, is a different bait). All nine color groups in this inventory carry the 'JABBER JAW 60' top print, a black bill and a silver metal lip with split ring, matching that description. It is a shallow reaction bait for the days when a plain squarebill is not getting bit.
+
+[**Inventory**:: 9 colorways, 15 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.375 | retailer | [source](https://www.fishandsave.com/products/13-fishing-jabber-jaw-60-2-3-8-5-8-oz-floating) |
+| weight_oz | 0.625 | retailer | [source](https://www.fishandsave.com/products/13-fishing-jabber-jaw-60-2-3-8-5-8-oz-floating) |
+| buoyancy | floating | retailer | [source](https://www.fishandsave.com/products/13-fishing-jabber-jaw-60-2-3-8-5-8-oz-floating) |
+| depth_max_ft | 4 | retailer | [source](https://ebay.com/itm/335371126292) |
+| hook_type | VMC treble | retailer | [source](https://www.tackledirect.com/13-fishing-jjc60-2-jabber-jaw-hybrid-squarebill-crankbait.html) |
+| action | squarebill wobble and body roll with a pivoting metal blade clicking on metal cheeks | retailer | [source](https://www.tackledirect.com/13-fishing-jjc60-2-jabber-jaw-hybrid-squarebill-crankbait.html) |
+
+## How it works
+
+The body does the squarebill job: a wide wobble and exaggerated roll that deflect off cover. The pivoting blade adds a thumping vibration you can feel through the rod, and it clicks against the metal cheeks, producing a hard metallic tick instead of a rattle. Because the lip is metal and attached with a ring, the bait is somewhat self-clearing of weeds and comes through light vegetation better than a plastic-lip crank. It floats, so a pause lets it rise slowly, and the blade stops thumping when the bait stops, which is a trigger of its own. Fast retrieves can blow the bait out; slow it down if it rolls over.
+
+## Conditions and forage
+
+Best in stained to muddy water where vibration matters more than visuals, though it still works in clear water with natural shad or bluegill colors. Spring pre-spawn and post-spawn shallows, fall shad migrations into creeks, and wind-blown banks are prime. It is a bad choice on bright, calm, cold days when fish want a subtle presentation, and in water deeper than about four feet you are just wasting casts. Match forage: chartreuse and black for stained water, shad blues for clear, craw browns around rock in spring.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | stained, muddy, clear |
+| Season | pre-spawn, spawn, post-spawn, fall |
+| Cover | wood, laydowns, stumps, riprap, chunk-rock, docks, shallow-grass, flats |
+| Forage | shad, bluegill, crawfish |
+| Target species | largemouth bass |
+
+## Cover tactics
+
+Throw it at riprap, laydowns, dock posts and the edges of shallow grass and let the blade slap into the cover. Crank until it touches something, then stop and let it float; hold the rod tip at 10 o'clock to keep the blade contacting. Over a grass flat, run just above the tops and rip it free when the blade fouls; the metal lip throws weeds better than a plastic bill. Do not cast into dense mats or heavy brush: the hybrid shape is less snag-resistant than a clean squarebill, and the extra hardware can wedge.
+
+## Retrieves
+
+### Steady swim
+[**Retrieve-Steady-swim**:: Reel at medium speed so the blade thumps constantly and the body wobbles; adjust until the bait tracks straight.]
+
+*When:* Open flats and wind-blown banks
+
+### Deflect and pause
+[**Retrieve-Deflect-and-pause**:: Bump the cover, stop the reel until the bait floats up a few inches, then resume.]
+
+*When:* Wood, riprap and docks
+
+### Rip through grass
+[**Retrieve-Rip-through-grass**:: Slow-roll over the tops, snap the rod to pop the bait free of weeds, then let it settle.]
+
+*When:* Edges of shallow vegetation
+
+### Stop-and-go in cold water
+[**Retrieve-Stop-and-go-in-cold-water**:: Slow-roll with long pauses; let the blade go still so followers commit.]
+
+*When:* Pre-spawn in 50 to 60 degree water
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon or 15-17 lb mono]
+[**Rod**:: 6'10-7'3 medium-heavy, moderate tip]
+[**Reel ratio**:: 6.x:1 to 7.x:1]
+[**Knot**:: Non-slip loop or tight knot with a lock-free snap]
+
+Fluorocarbon of 12 to 15 lb is the right default: sinks the line, gives some stretch for treble hook-ups, and keeps the bait at the right depth. Monofilament in 15 to 17 lb is fine if you want more buoyancy and wobble. A 6'10 to 7'3 medium-heavy rod with a moderate tip keeps trebles pinned; a faster rod will pull hooks. Tie a non-slip loop knot or a small snap so the bait swings freely; avoid heavy leader. General cranking practice, not a manufacturer recommendation.
+
+## Hardware and tuning
+
+Retailer copy lists high-quality VMC treble hooks. The blade pivots on a ring against metal cheeks, so check for wear, a bent blade or a bent line tie that will make it run off to one side. Tune by bending the tie slightly opposite the direction the bait pulls. The metal parts can chatter loudly or go quiet if the pivot is gummed with debris; rinse after use and check the ring. Treble hooks should be replaced when rusted; since blade-and-cheek contact is the design, do not file it smooth.
+
+## Compared with other models in this inventory
+
+Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for clean deflection, while the Jabber Jaw adds the bladed-jig thump and a metal lip that self-clears light weeds. Use the Scamp when fish are pressured or the water is clear and still, and the Jabber Jaw when you need vibration or have scattered weeds. Versus the Cliff Banger: the Jabber Jaw is a four-foot-and-shallower bait; the Cliff Banger is a deep crank.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]] | 1 | high |
+| [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]] | 1 | high |
+| [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-unconfirmed-black-blue-green-scales|Unconfirmed — black back, blue-green scaled sides, blue belly]] | 1 | medium |
+| [[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head|Unconfirmed — black head, blue barred sides, yellow gill patch]] | 2 | medium |
+| [[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad|Unconfirmed — dark olive back, holographic rainbow scales, clear belly]] | 2 | medium |
+| [[13-fishing-jabber-jaw-60-unconfirmed-brown-craw-orange-spots|Unconfirmed — red-brown craw back, gold sides, orange dots]] | 2 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://ebay.com/itm/335371126292
+> - https://www.fishandsave.com/products/13-fishing-jabber-jaw-60-2-3-8-5-8-oz-floating
+> - https://www.opticsplanet.com/13-fishing-jabber-jaw-deep-hybrid-squarebill-1-2oz-7-9lb.html
+> - https://www.tackledirect.com/13-fishing-jjc60-2-jabber-jaw-hybrid-squarebill-crankbait.html
+> - Color chart: https://www.opticsplanet.com/13-fishing-jabber-jaw-deep-hybrid-squarebill-1-2oz-7-9lb.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[13-fishing-magic-man-m65|13 Fishing Magic Man 65]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-13-fishing|13 Fishing brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

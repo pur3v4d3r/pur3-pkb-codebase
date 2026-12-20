@@ -1,0 +1,146 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/strike-king
+aliases:
+- Strike King Pro Model 6XD
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-5xd]]'
+- '[[strike-king-3xd]]'
+model_slug: strike-king-6xd
+brand: Strike King
+model: Pro Model 6XD
+size_label: 6XD
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 16
+total_quantity: 18
+length_in: 3
+weight_oz: 1
+depth_max_ft: 17
+---
+# Strike King Pro Model 6XD
+
+> [!abstract] Overview
+> The 6XD is the big deep diver in this set: 3 inches, 1 oz, listed at 17 ft+ by Tackle Warehouse, with a long clear bill and a long, sloping body. It is what you throw when the fish are on the deepest ledges of a reservoir and the bait must get down and stay there. Identity note: the 16 inventory items in this folder were identified by folder prior and size, with no legible stamp on any item; _SKP6456/_SKP6889 duplicate the paint of the 5XD item _SKP6890. In the photos, the 6XD items have a long, streamlined body and long bill compared with the rounder _SKP6890 frame; this is a weak visual cue, not a stamp.
+
+[**Inventory**:: 16 colorways, 18 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 3 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
+| weight_oz | 1 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
+| depth_max_ft | 17 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
+
+## How it works
+
+General practice for the largest XD-style crank: a slower, wider, heavier wobble than the 3XD/5XD, with a lot of vibration the fish feel through a lateral line even in off-color water. The bait has enough weight to reach depth on a long cast but also enough momentum to pull the rod tip down, which makes rod choice matter. Exact depth depends on line diameter and cast distance. Where it fails: casting in wind with light rods, sustained fishing on short rods, and when fish want a small bait. (General bass-fishing practice, not a Strike King claim.)
+
+## Conditions and forage
+
+Hot-summer and early-fall main-lake: 15-20 ft ledges, deep river bends, offshore shell and rock humps. Best in the 70-85F water band where shad are deep and bass follow. The big profile imitates adult shad, big bluegill, and big crawfish on rock. Water clarity is flexible, since the vibration works in stained water and the natural patterns in clear water: Sexy Shad, Citrus Shad, Powder Blue Back Char, and craw colors match the shad and crawfish forage. It fails in the shallows and when fish want finesse. (General bass-fishing practice, not a Strike King claim.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | summer, fall |
+| Cover | ledges, rock |
+| Forage | adult shad, big bluegill, big crawfish |
+| Target species | bass |
+| Water temp (F) | 70 to 85 |
+
+## Cover tactics
+
+Cast long over the deepest ledge, crank down, and drag the bait up the shelf so it hits the bottom contour. Look for the 15-20 ft transition from sand/mud to rock, brush on a drop, bridge pilings, and channel swing banks. Always keep contact with the bottom or the cover, then pause. Where it fails: in stumps and brush, where the exposed treble hangs; in standing timber, use a small-bill square-bill instead. (General bass-fishing practice, not a Strike King claim.)
+
+## Retrieves
+
+### Long-cast steady grind
+[**Retrieve-Long-cast-steady-grind**:: Long cast, rod tip pointed at the bait, reel steadily so the bill digs and the body rubs rock.]
+
+*When:* Deep ledge at 15-20 ft
+
+### Dive-and-hold
+[**Retrieve-Dive-and-hold**:: Crank down, stop, let it float up; hold the pause until the line goes slack and then take two turns.]
+
+*When:* Fish suspended over the ledge
+
+### Hard-bump and pause
+[**Retrieve-Hard-bump-and-pause**:: Crank until the bait hits, slow to a crawl, pause, and let the bait back up off the rock; most bites come on the pause.]
+
+*When:* Rock bottom, cold front fish
+
+## Gear and knots
+
+[**Line**:: 10-12 lb fluorocarbon for max depth]
+[**Rod**:: 7'6-8'6 glass or composite deep-crank rod]
+[**Reel ratio**:: 5.0:1-6.2:1 low-speed reel]
+[**Knot**:: free-swinging knots]
+
+General practice: 7'6-8'6 glass or composite deep-crank rod (long rods have more casting distance and bend to protect the hooks), 5.0:1-6.2:1 low-speed reel (pulling a 1 oz bait is work), 10-12 lb fluorocarbon for max depth; use free-swinging knots. Use a reel with at least a 5.x gear ratio and a smooth drag; the bait can generate heavy fish-fight loads on short lines. (General bass-fishing practice, not a Strike King claim.)
+
+## Hardware and tuning
+
+Tackle Warehouse lists the 6XD with the standard trebles and recommends the hook upgrade. The inventory items mostly show silver/black treble sets and one with bronze-tinted trebles, so factory or replaced hooks cannot be told apart from photos. Tuning by line-tie bend, as for any crank; check the bill for stress cracks on the deepest-diving baits, as it is the most-flexed part of this bait. (General bass-fishing practice, not a Strike King claim.)
+
+## Compared with other models in this inventory
+
+Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tackle Warehouse: the 6XD is the deepest and heaviest, the pick for 17 ft+ fish and for heavy vibration. It is also the hardest to fish all day. In this inventory it has the widest color spread after the 3XD, mostly natural shad, chrome, and craw patterns.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] | 1 | high |
+| [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 2 | high |
+| [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]] | 1 | low |
+| [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-chrome-holographic-blue-tint|Unconfirmed — chrome holographic blue tint]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Unconfirmed — dark green back silver yellow line]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Unconfirmed — gray back pearl white spot]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Unconfirmed — gray silver yellow line white belly]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Unconfirmed — lime green back yellow belly]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink chin]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Unconfirmed — realistic olive orange belly red eye]] | 2 | medium |
+| [[strike-king-6xd-unconfirmed-red-black-craw|Unconfirmed — red black craw]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-tan-orange-back-white-belly|Unconfirmed — tan orange back white belly]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/descpage-SK6XD.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-5xd|Strike King Pro Model 5XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-3xd|Strike King Pro Model 3XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

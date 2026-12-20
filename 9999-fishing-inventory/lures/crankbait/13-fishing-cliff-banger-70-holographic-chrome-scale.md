@@ -1,0 +1,103 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/13-fishing
+- fishing/color/chrome-flash
+- fishing/id/high
+aliases:
+- 13 Fishing Cliff Banger 70 - Disco Shad
+- 13 Fishing Cliff Banger Disco Shad
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-cliff-banger-70]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-chrome-flash]]'
+batch_id: batch_01
+item_slug: 13-fishing-cliff-banger-70-holographic-chrome-scale
+model_slug: 13-fishing-cliff-banger-70
+brand: 13 Fishing
+model: Cliff Banger
+size_label: '70'
+category: crankbait
+subcategory: deep-diver
+color: Disco Shad
+color_confirmed: true
+color_family: chrome-flash
+quantity: 2
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'red front treble: verify factory vs swap'
+- 'bill-stamp-differs-within-item: 6466/6467 lip 12FT, 6486/6487 lip 15FT'
+- 'verify 6466 and 6486 are same colorway (top holo tint differs: blue-grey vs rainbow)'
+- chart-matched by agent (session 4); user may re-verify
+image: 13-fishing-cliff-banger-70-holographic-chrome-scale-actual.webp
+---
+# 13 Fishing Cliff Banger 70 - Disco Shad
+
+![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Disco Shad</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - red front treble: verify factory vs swap
+> - bill-stamp-differs-within-item: 6466/6467 lip 12FT, 6486/6487 lip 15FT
+> - verify 6466 and 6486 are same colorway (top holo tint differs: blue-grey vs rainbow)
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Disco Shad]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-chrome-flash|Chrome / Flash]]]
+
+[**Appearance**:: silver-chrome body with holographic fine-scale foil, grey-blue back, gold eye; red front treble, black rear treble]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Two lures: tops _SKP6466 (lip 12FT) and _SKP6486 (lip 15FT); sides _SKP6467 and _SKP6487 both holographic chrome scale. Pairing 6486/6487 taken from consecutive ids. | Session 4 chart match 'Disco Shad': https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html ; Disco Shad swatch: full holographic scale chrome with clear hex pattern; crop _SKP6467 same.
+>
+> Source photos: _SKP6466, _SKP6467, _SKP6486, _SKP6487
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chrome / Flash at a glance
+> Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chrome-flash|Chrome / Flash]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]]
+

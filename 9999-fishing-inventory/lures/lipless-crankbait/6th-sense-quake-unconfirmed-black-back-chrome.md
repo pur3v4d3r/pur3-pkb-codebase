@@ -1,0 +1,100 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/lipless-crankbait/lipless
+- fishing/brand/6th-sense
+- fishing/color/black-blue
+- fishing/id/medium
+aliases:
+- 6th Sense Quake Lipless Crankbait - Unconfirmed - black back chrome
+- 6th Sense Quake Lipless Crankbait Unconfirmed - black back chrome
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[6th-sense-quake]]'
+link-related:
+- '[[moc-category-lipless-crankbait]]'
+- '[[moc-brand-6th-sense]]'
+- '[[moc-color-black-blue]]'
+batch_id: batch_01
+item_slug: 6th-sense-quake-unconfirmed-black-back-chrome
+model_slug: 6th-sense-quake
+brand: 6th Sense
+model: Quake Lipless Crankbait
+category: lipless-crankbait
+subcategory: lipless
+color: Unconfirmed - black back chrome
+color_confirmed: false
+color_family: black-blue
+quantity: 5
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: 6867 has paint chips on back/shoulder and belly flank; 6865 has a small worn patch behind head; others clean
+hook_mods: []
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
+- 6867 and 6865 paint chips
+- 'color candidates (session 4, unverified): Chrome Black-Back'
+image: 6th-sense-quake-unconfirmed-black-back-chrome-actual.webp
+---
+# 6th Sense Quake Lipless Crankbait - Unconfirmed - black back chrome
+
+![[6th-sense-quake-unconfirmed-black-back-chrome-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - Unconfirmed - black back chrome</span> - quantity **5**, identification confidence **medium**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
+> - 6867 and 6865 paint chips
+> - color candidates (session 4, unverified): Chrome Black-Back
+
+## Identification
+
+[**Colorway**:: Unconfirmed - black back chrome]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
+
+[**Appearance**:: Solid black/smoke back and head fading to clear chrome/silver sides and belly, holographic gold-rainbow eye, no spots or bars]
+
+[**Condition**:: 6867 has paint chips on back/shoulder and belly flank; 6865 has a small worn patch behind head; others clean]
+
+> [!methodology-and-sources]- Identification evidence
+> Lipless crankbait body (line-tie on back, two belly/tail treble hangers, molded gill plate) consistent with 6th Sense Quake; folder prior accepted. Five same-viewpoint side views, identical pattern. Tackle Warehouse Quake listings (https://www.tacklewarehouse.com/6th_Sense_Quake_Lipless_Crankbait/descpage-6SQ70.html) consulted via search but no swatch matched unmistakably, so colorway name left unconfirmed.
+>
+> Source photos: _SKP6843, _SKP6865, _SKP6866, _SKP6867, _SKP6870
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Black / Blue at a glance
+> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]
+- Brand: [[moc-brand-6th-sense|6th Sense]]
+- Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
+- Color family: [[moc-color-black-blue|Black / Blue]]
+- Other colorways of this model: [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]]
+

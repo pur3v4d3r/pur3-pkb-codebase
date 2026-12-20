@@ -1,0 +1,110 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/topwater/walking-bait
+- fishing/brand/heddon
+- fishing/color/bluegill-green
+- fishing/id/high
+aliases:
+- Heddon Zara Spook 4.5 - Baby Bass
+- Heddon Zara Spook Baby Bass
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[heddon-zara-spook]]'
+link-related:
+- '[[moc-category-topwater]]'
+- '[[moc-brand-heddon]]'
+- '[[moc-color-bluegill-green]]'
+batch_id: batch_01
+item_slug: heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly
+model_slug: heddon-zara-spook
+brand: Heddon
+model: Zara Spook
+size_label: '4.5'
+category: topwater
+subcategory: walking-bait
+color: Baby Bass
+color_confirmed: true
+color_family: bluegill-green
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods:
+- rear treble dressed with white feather/flash tail (verify factory vs swap)
+length_in: 4.5
+weight_oz: 0.75
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'feathered rear treble: verify factory vs aftermarket'
+- 'size class on mat grid ~9.5 cm body length (rough): possibly smaller than standard Zara Spook'
+- chart-matched by agent (session 4); user may re-verify
+- 'size: standard 4.5 in accepted by user (S5)'
+image: heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-actual.webp
+---
+# Heddon Zara Spook 4.5 - Baby Bass
+
+![[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Baby Bass</span> - quantity **1**, identification confidence **high**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
+
+> [!attention] Verification notes
+> - feathered rear treble: verify factory vs aftermarket
+> - size class on mat grid ~9.5 cm body length (rough): possibly smaller than standard Zara Spook
+> - chart-matched by agent (session 4); user may re-verify
+> - size: standard 4.5 in accepted by user (S5)
+
+## Identification
+
+[**Colorway**:: Baby Bass]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
+
+[**Appearance**:: Black head, olive-green back with black blotch pattern, white belly, gold eye; red front treble, rear treble dressed with white feather]
+
+[**Hook-Mods**:: rear treble dressed with white feather/flash tail (verify factory vs swap)]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Heddon script logo printed on side of every body; walking-bait cigar body, line tie at nose, belly and tail trebles match Zara Spook family. Size not determinable: rough body length ~9.5 cm measured on mat grid in full frame; Tackle Warehouse Zara Spook search (https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html) lists 11 colors incl. Bone, Clear, Baby Bass, Black Shiner, Nickel, Flash Bass, G-Finish Shad, but no unmistakable swatch match; color left unconfirmed. | Session 4 chart match 'Baby Bass': https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html ; SKP6399: black head, olive-green back with black blotches, white belly matches the Baby Bass swatch (viewed). Ruler: body ~10 cm -> Spook size.
+>
+> Source photos: _SKP6399
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 4.5 |
+| Weight (oz) | 0.75 |
+
+Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Bluegill / Green at a glance
+> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[heddon-zara-spook|Heddon Zara Spook 4.5]]
+- Brand: [[moc-brand-heddon|Heddon]]
+- Category: [[moc-category-topwater|Topwater Baits]]
+- Color family: [[moc-color-bluegill-green|Bluegill / Green]]
+- Other colorways of this model: [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
+

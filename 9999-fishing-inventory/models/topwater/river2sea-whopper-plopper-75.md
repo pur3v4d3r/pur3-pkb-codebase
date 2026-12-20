@@ -1,0 +1,131 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/topwater/plopper
+- fishing/brand/river2sea
+aliases:
+- River2Sea Whopper Plopper 75
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-topwater]]'
+link-related:
+- '[[moc-brand-river2sea]]'
+model_slug: river2sea-whopper-plopper-75
+brand: River2Sea
+model: Whopper Plopper 75
+size_label: '75'
+category: topwater
+subcategory: plopper
+colorways_in_inventory: 3
+total_quantity: 3
+length_in: 3
+weight_oz: 0.5
+---
+# River2Sea Whopper Plopper 75
+
+> [!abstract] Overview
+> The 75 is the small end of the Whopper Plopper range in this inventory: a bait just under 3 in long and a bit over half an ounce, with two #4 trebles. Reach for it when bass are keyed on small forage, when the 110 is getting looked at but not eaten, or on pressured water where a big plopper has become a known quantity. It gives you the Plopper footprint (wake, burble, commotion) without pushing a one-ounce bait. In this inventory the three 75s are Loon, Perch and I Know It, matched to the River2Sea swatches. Specs are retailer-sourced (Discount Tackle); the manufacturer page could not be loaded (HTTP 429), so nothing here is marked manufacturer.
+
+[**Inventory**:: 3 colorways, 3 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 3 | retailer | [source](https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure) |
+| weight_oz | 0.5 | retailer | [source](https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure) |
+| hook_size | #4 | retailer | [source](https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure) |
+| hook_type | black nickel treble | retailer | [source](https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure) |
+
+## How it works
+
+A floating (stamp reads '75F') articulated body whose molded rear tail rotates on a wire shaft. Cranking the reel spins the tail, which slaps the surface and throws a continuous gurgling plop (the retailer copy describes 'multi-octave plopping splashing noises' and a rotating tail that creates surface commotion). At the 75's light weight it comes up on the surface faster and at lower retrieve speed than the 110, so a slow crank plus a short rod-tip raise keeps it on top. Because the body is light it is sensitive to line angle and wind: a long cast into a crosswind pulls it sideways and can kill the prop rotation. A bent wire shaft kills the sound, so inspect it after a stump hit. General practice: the note is a finer, higher buzz than the 110's deeper bloop.
+
+## Conditions and forage
+
+General practice: best in clear to lightly stained water from about 65 F to the low 80s, at dawn, dusk or under heavy overcast, and from post-spawn through fall when bass chase smaller shad and bluegill fry. The small footprint matches finger-length forage far better than the 110. A slight wind ripple disguises the prop and lets bass commit; in flat calm bright sun the sound can be a liability, so slow down or switch to a walking bait. I Know It (white, blue-grey back, chartreuse tail stripe) suits shad schools and low light, Perch suits bluegill and perch beds near shallow grass, Loon suits dawn, dusk and stained water where silhouette beats flash.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | post-spawn, summer, fall |
+| Cover | shallow-grass, docks, open-water, points, flats |
+| Forage | small shad, bluegill fry, minnows |
+| Target species | largemouth bass, smallmouth bass, spotted bass |
+
+## Cover tactics
+
+Throw it across shallow flats, over submerged-grass tops, along dock lines and around points where bass pin shad. Over grass keep the rod high and reel steadily so the prop stays above the tips; bass blow up through the canopy. Around docks and laydowns use a low trajectory cast and land it 1-2 ft from the shade line. On points, fan cast and parallel the edge. It fails in heavy matted vegetation (the tail fouls), in rocky current seams where the light body washes away, and on dead calm bright days when the sound reads as fake.
+
+## Retrieves
+
+### Steady burn
+[**Retrieve-Steady-burn**:: Point the rod at the water and reel just fast enough to keep the tail turning and the bait on top. Add a one-second pause when a fish boils and misses.]
+
+*When:* Active bass over open flats and grass tops
+
+### Stop-and-go
+[**Retrieve-Stop-and-go**:: Three or four turns then a full pause until the rings fade; hits usually come on the first turn after the pause.]
+
+*When:* Fish following but not eating, or cooler water
+
+### Rod-tip twitch with slack
+[**Retrieve-Rod-tip-twitch-with-slack**:: Hold the reel and twitch the rod tip so the bait spits in place, then pick up slack; short sharp sounds for wary fish.]
+
+*When:* Tight against cover, wind-blown banks
+
+## Gear and knots
+
+[**Line**:: 15-20 lb braid or 12-15 lb mono]
+[**Rod**:: 6'10"-7'2" medium, moderate-fast]
+[**Reel ratio**:: 6.3:1-7.1:1]
+[**Knot**:: Loop knot or small snap; avoid a tight cinch to the line tie]
+
+General practice: a 6'10"-7'2" medium rod with a moderate-fast tip and a 6.3:1 to 7.1:1 reel throws the light body well. Braid at 15-20 lb with a short 12-15 lb fluorocarbon leader is common; straight mono also works because it floats and gives a little stretch. Tie with a loop knot or snap so the small bait can swing; a cinched knot can mute the tail rotation. Set the hook after the fish turns on the bait, not on the splash.
+
+## Hardware and tuning
+
+The retailer lists two #4 premium black nickel trebles. If the prop is slow to spin, check that the tail shaft is straight (bend it back with pliers) and that the hook is not fouling the tail on a drop. General practice: swapping to a slightly heavier #4 gives better hooking but can slow the tail; a drop of lubricant on the shaft fixes squeaks; replace hooks each season, and inspect the split ring after rock contact.
+
+## Compared with other models in this inventory
+
+Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and gets on top with less speed; the 90 is the everyday size with a longer cast and more bulk. Versus the 110: the 110 is a one-ounce 4 3/8 in bait with a bigger wake and lower tone for big fish and heavier cover; the 75 is the pressure-bait and small-forage answer. If you own all three, treat 75 for subtle, 90 for everyday, 110 for big water and big fish.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad|Unconfirmed - White body]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure
+> - Color chart: https://www.fishermanswarehouse.com/www/site/web/product/river2sea-whopper-plopper-110/127513
+> Researched 2026-12-20 (claude-session4-research-agent).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-river2sea|River2Sea brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-topwater|Topwater Baits]]**
+   - *Connection*: How this bait fits next to other topwater baits.
+
+3. **[[moc-color-black-blue|Black / Blue]]**
+   - *Connection*: Dominant color family among these colorways.
+
+4. **[[moc-color-perch-firetiger|Perch / Fire Tiger]]**
+   - *Connection*: Dominant color family among these colorways.
+

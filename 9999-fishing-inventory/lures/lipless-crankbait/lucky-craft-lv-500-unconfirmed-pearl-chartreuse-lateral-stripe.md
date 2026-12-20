@@ -1,0 +1,110 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/lipless-crankbait/lipless
+- fishing/brand/lucky-craft
+- fishing/color/shad-natural
+- fishing/id/medium
+aliases:
+- Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe
+- Lucky Craft LV-500 Max Unconfirmed - pearl white, chartreuse lateral stripe
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[lucky-craft-lv-500]]'
+link-related:
+- '[[moc-category-lipless-crankbait]]'
+- '[[moc-brand-lucky-craft]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe
+model_slug: lucky-craft-lv-500
+brand: Lucky Craft
+model: LV-500 Max
+size_label: '500'
+category: lipless-crankbait
+subcategory: lipless
+color: Unconfirmed - pearl white, chartreuse lateral stripe
+color_confirmed: false
+color_family: shad-natural
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 3
+weight_oz: 0.75
+depth_max_ft: 15
+buoyancy: sinking
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'red front treble: verify factory vs swap'
+- 'color candidates (session 4, unverified): Chartreuse Shad'
+image: lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.webp
+---
+# Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe
+
+![[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe</span> - quantity **1**, identification confidence **medium**. Model note: [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - red front treble: verify factory vs swap
+> - color candidates (session 4, unverified): Chartreuse Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed - pearl white, chartreuse lateral stripe]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: Pearl white/pale gray body with violet-tinted back, thin chartreuse-yellow lateral stripe, black spot behind gill, black eye; red front treble, silver rear.]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Body shape and hook layout match LV-500 siblings; no stamp visible; no swatch matched unmistakably.
+>
+> Source photos: _SKP6837
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 3 |
+| Weight (oz) | 0.75 |
+| Max depth (ft) | 15 |
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]
+- Brand: [[moc-brand-lucky-craft|Lucky Craft]]
+- Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]], [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]]
+

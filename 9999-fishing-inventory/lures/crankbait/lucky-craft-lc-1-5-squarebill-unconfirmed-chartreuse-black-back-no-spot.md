@@ -1,0 +1,112 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/lucky-craft
+- fishing/color/chartreuse-bright
+- fishing/id/low
+aliases:
+- Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — chartreuse black back no spot
+- Lucky Craft LC 1.5 Silent Squarebill Unconfirmed — chartreuse black back no spot
+status: seedling
+certainty: speculative
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[lucky-craft-lc-1-5-squarebill]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-lucky-craft]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot
+model_slug: lucky-craft-lc-1-5-squarebill
+brand: Lucky Craft
+model: LC 1.5 Silent Squarebill
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+color: Unconfirmed — chartreuse black back no spot
+color_confirmed: false
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.4
+weight_oz: 0.5
+depth_min_ft: 3
+depth_max_ft: 4
+buoyancy: floating
+id_confidence: low
+conf_rank: 0
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)'
+- possible-same-colorway as _SKP6767 (this one lacks gill spot)
+image: lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot-actual.webp
+---
+# Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — chartreuse black back no spot
+
+![[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — chartreuse black back no spot</span> - quantity **1**, identification confidence **low**. Model note: [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is low.
+> - color-name-unconfirmed
+> - model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)
+> - possible-same-colorway as _SKP6767 (this one lacks gill spot)
+
+## Identification
+
+[**Colorway**:: Unconfirmed — chartreuse black back no spot]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Chartreuse-yellow head and sides, black back with scale pattern, no gill spot, black eye]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Side view _SKP6774.
+>
+> Source photos: _SKP6774
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.4 |
+| Weight (oz) | 0.5 |
+| Min depth (ft) | 3 |
+| Max depth (ft) | 4 |
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]
+- Brand: [[moc-brand-lucky-craft|Lucky Craft]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill]]
+

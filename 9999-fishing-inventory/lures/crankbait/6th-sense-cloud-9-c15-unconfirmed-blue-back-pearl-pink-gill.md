@@ -1,0 +1,110 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/6th-sense
+- fishing/color/shad-natural
+- fishing/id/low
+aliases:
+- 6th Sense Cloud 9 C15 - Unconfirmed — blue back pearl pink gill
+- 6th Sense Cloud 9 C15 Unconfirmed — blue back pearl pink gill
+status: seedling
+certainty: speculative
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[6th-sense-cloud-9-c15]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-6th-sense]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: 6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill
+model_slug: 6th-sense-cloud-9-c15
+brand: 6th Sense
+model: Cloud 9 C15
+size_label: C15
+category: crankbait
+subcategory: deep-diver
+color: Unconfirmed — blue back pearl pink gill
+color_confirmed: false
+color_family: shad-natural
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.99
+weight_oz: 1.0
+depth_min_ft: 13
+depth_max_ft: 17
+id_confidence: low
+conf_rank: 0
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'model-size C10-vs-C15 unresolved: long bill clipped at frame edge'
+- 'color candidates (session 4, unverified): Chartreuse Sungill, 4K Shad'
+image: 6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill-actual.webp
+---
+# 6th Sense Cloud 9 C15 - Unconfirmed — blue back pearl pink gill
+
+![[6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>6th Sense Cloud 9 C15 - Unconfirmed — blue back pearl pink gill</span> - quantity **1**, identification confidence **low**. Model note: [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is low.
+> - color-name-unconfirmed
+> - model-size C10-vs-C15 unresolved: long bill clipped at frame edge
+> - color candidates (session 4, unverified): Chartreuse Sungill, 4K Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed — blue back pearl pink gill]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: Dark blue/violet back, pearl white sides, chartreuse lower belly, pink/peach gill blush, gold-green eye]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Side view only. Bill tip clipped by frame (~270+ px at 1600 px = longer than C10 siblings ~210 px). Size class inferred by bill length only. Brand 6th Sense; model from folder prior and body shape/bill. Color not verified against a swatch: retailer name lists only, no matching swatch confirmed.
+>
+> Source photos: _SKP6498
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.99 |
+| Weight (oz) | 1.0 |
+| Min depth (ft) | 13 |
+| Max depth (ft) | 17 |
+
+Sources and basis for each spec are on [[6th-sense-cloud-9-c15|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]]
+- Brand: [[moc-brand-6th-sense|6th Sense]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[6th-sense-cloud-9-c15-unconfirmed-green-back-orange-perch|Unconfirmed — green back orange perch]]
+

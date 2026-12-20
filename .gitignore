@@ -139,3 +139,13 @@ id_rsa.pub
 
 # Fixer/checker test outputs
 99-scripts/test-output/
+
+# ==============================================================================
+# FISHING INVENTORY PIPELINE — images stay local (repo is public; ~4.5 GiB pack)
+# Added 2026-12-20 — see D:\01-projects\fishing-inventory\pipeline\DECISIONS.md (D2)
+# ==============================================================================
+*.nef
+*.NEF
+9999-fishing-inventory/_attachments/
+9999-fishing-inventory/_private/
+9999-fishing-inventory/**/*.webp

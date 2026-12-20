@@ -1,0 +1,107 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/topwater/plopper
+- fishing/brand/river2sea
+- fishing/color/shad-natural
+- fishing/id/medium
+aliases:
+- River2Sea Whopper Plopper 75 - Unconfirmed - White body
+- River2Sea Whopper Plopper 75 Unconfirmed - White body
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[river2sea-whopper-plopper-75]]'
+link-related:
+- '[[moc-category-topwater]]'
+- '[[moc-brand-river2sea]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad
+model_slug: river2sea-whopper-plopper-75
+brand: River2Sea
+model: Whopper Plopper 75
+size_label: '75'
+category: topwater
+subcategory: plopper
+color: Unconfirmed - White body
+color_confirmed: false
+color_family: shad-natural
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: 'clean, no visible wear; hooks: silver trebles'
+hook_mods: []
+length_in: 3
+weight_oz: 0.5
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'color candidates (session 4, unverified): I Know It'
+image: river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad-actual.webp
+---
+# River2Sea Whopper Plopper 75 - Unconfirmed - White body
+
+![[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>River2Sea Whopper Plopper 75 - Unconfirmed - White body</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]. Category: [[moc-category-topwater|Topwater Baits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - color candidates (session 4, unverified): I Know It
+
+## Identification
+
+[**Colorway**:: Unconfirmed - White body]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: White body, blue-grey scaled back, chartreuse lateral stripe, black gill spot, pink nose, chartreuse-edged prop; top-view stamp WHOPPER PLOPPER 75F]
+
+[**Condition**:: clean, no visible wear; hooks: silver trebles]
+
+> [!methodology-and-sources]- Identification evidence
+> Top 6905 stamp 75F; side 6906 same prop colors; ~7 cm on grid. Colors searched via retailer listings only (no swatch match; candidates unverified): https://www.omniafishing.com/p/river2sea-whopper-plopper-110
+>
+> Source photos: _SKP6905, _SKP6906
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 3 |
+| Weight (oz) | 0.5 |
+
+Sources and basis for each spec are on [[river2sea-whopper-plopper-75|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]].
+
+> [!example]- Alternate photo views
+> ![[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]
+- Brand: [[moc-brand-river2sea|River2Sea]]
+- Category: [[moc-category-topwater|Topwater Baits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body]], [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars]]
+

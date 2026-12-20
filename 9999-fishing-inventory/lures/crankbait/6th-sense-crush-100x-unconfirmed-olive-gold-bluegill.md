@@ -1,0 +1,115 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/6th-sense
+- fishing/color/bluegill-green
+- fishing/id/medium
+aliases:
+- 6th Sense Crush 100X Squarebill - Unconfirmed — olive gold bluegill
+- 6th Sense Crush 100X Squarebill Unconfirmed — olive gold bluegill
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[6th-sense-crush-100x]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-6th-sense]]'
+- '[[moc-color-bluegill-green]]'
+batch_id: batch_01
+item_slug: 6th-sense-crush-100x-unconfirmed-olive-gold-bluegill
+model_slug: 6th-sense-crush-100x
+brand: 6th Sense
+model: Crush 100X Squarebill
+size_label: 100X
+category: crankbait
+subcategory: squarebill
+color: Unconfirmed — olive gold bluegill
+color_confirmed: false
+color_family: bluegill-green
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: white thread/fiber on rear treble
+hook_mods: []
+length_in: 2.68
+weight_oz: 0.625
+depth_min_ft: 2
+depth_max_ft: 5
+sound_profile: faint-rattle
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'rear treble fiber: verify'
+- 'color candidates (session 4, unverified): Spring Bluegill, Bluegill Fire'
+image: 6th-sense-crush-100x-unconfirmed-olive-gold-bluegill-actual.webp
+---
+# 6th Sense Crush 100X Squarebill - Unconfirmed — olive gold bluegill
+
+![[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - Unconfirmed — olive gold bluegill</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - rear treble fiber: verify
+> - color candidates (session 4, unverified): Spring Bluegill, Bluegill Fire
+
+## Identification
+
+[**Colorway**:: Unconfirmed — olive gold bluegill]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
+
+[**Appearance**:: Olive-green back with bars, gold/orange honeycomb sides, black gill spot, white thread on rear treble]
+
+[**Condition**:: white thread/fiber on rear treble]
+
+> [!methodology-and-sources]- Identification evidence
+> Brand 6th Sense; model from folder prior and body shape/bill. Color not verified against a swatch: retailer name lists only, no matching swatch confirmed.
+>
+> Source photos: _SKP6735, _SKP6736
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.68 |
+| Weight (oz) | 0.625 |
+| Min depth (ft) | 2 |
+| Max depth (ft) | 5 |
+| Sound | faint-rattle |
+
+Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Bluegill / Green at a glance
+> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
+
+> [!example]- Alternate photo views
+> ![[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]
+- Brand: [[moc-brand-6th-sense|6th Sense]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-bluegill-green|Bluegill / Green]]
+- Other colorways of this model: [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]], [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]], [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]], [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad]]
+

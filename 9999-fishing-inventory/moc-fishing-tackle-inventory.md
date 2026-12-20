@@ -1,0 +1,65 @@
+---
+type: moc
+tags:
+- moc
+- fishing
+- fishing/inventory
+aliases:
+- Fishing Tackle Inventory
+- Tackle Inventory MOC
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+---
+# Fishing Tackle Inventory & Tactical Field Guide
+
+> [!abstract] Batch 01 - hard baits
+> 45 models, 397 colorways, 457 physical lures (identification: 82 high, 294 medium, 21 low). Each lure has an item note with a photo; each model has a tactics note.
+
+[**Batch-01-Scope**:: hard baits only (crankbaits, lipless crankbaits, jerkbaits, topwater); soft baits are deferred to Batch 02]
+
+## Categories
+
+- [[moc-category-crankbait|Crankbaits]]
+- [[moc-category-jerkbait|Jerkbaits]]
+- [[moc-category-lipless-crankbait|Lipless Crankbaits]]
+- [[moc-category-topwater|Topwater Baits]]
+
+## Brands
+
+- [[moc-brand-13-fishing|13 Fishing]]
+- [[moc-brand-6th-sense|6th Sense]]
+- [[moc-brand-bill-lewis|Bill Lewis]]
+- [[moc-brand-heddon|Heddon]]
+- [[moc-brand-livetarget|LiveTarget]]
+- [[moc-brand-lucky-craft|Lucky Craft]]
+- [[moc-brand-megabass|Megabass]]
+- [[moc-brand-mirrolure|MirrOlure]]
+- [[moc-brand-rapala|Rapala]]
+- [[moc-brand-rebel|Rebel]]
+- [[moc-brand-river2sea|River2Sea]]
+- [[moc-brand-strike-king|Strike King]]
+- [[moc-brand-tactical-bassin|Tactical Bassin]]
+
+## Color families
+
+- [[moc-color-black-blue|Black / Blue]]
+- [[moc-color-bluegill-green|Bluegill / Green]]
+- [[moc-color-bone-white|Bone / White]]
+- [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- [[moc-color-chrome-flash|Chrome / Flash]]
+- [[moc-color-craw-red|Craw / Red]]
+- [[moc-color-custom-specialty|Custom / Specialty]]
+- [[moc-color-perch-firetiger|Perch / Fire Tiger]]
+- [[moc-color-shad-natural|Shad / Natural]]
+- [[moc-color-translucent-ghost|Translucent / Ghost]]
+
+## Dashboards
+
+- [[dashboard-inventory|Inventory]]
+- [[dashboard-needs-review|Needs review]]
+- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)
+
+> [!important] Portability
+> This folder is self-contained. See [[PORTABLE]] for copying it to another device.

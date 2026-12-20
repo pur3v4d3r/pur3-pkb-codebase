@@ -1,0 +1,98 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/topwater/walking-bait
+- fishing/brand/mirrolure
+- fishing/color/chartreuse-bright
+- fishing/id/low
+aliases:
+- MirrOlure Top Dog - Unconfirmed - chartreuse back/belly, silver shiner side with scale print
+- MirrOlure Top Dog Unconfirmed - chartreuse back/belly, silver shiner side with scale print
+status: seedling
+certainty: speculative
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[mirr-o-lure-top-dog]]'
+link-related:
+- '[[moc-category-topwater]]'
+- '[[moc-brand-mirrolure]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner
+model_slug: mirr-o-lure-top-dog
+brand: MirrOlure
+model: Top Dog
+category: topwater
+subcategory: walking-bait
+color: Unconfirmed - chartreuse back/belly, silver shiner side with scale print
+color_confirmed: false
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: minor rust-colored speck on belly; otherwise clean
+hook_mods: []
+id_confidence: low
+conf_rank: 0
+needs_human_review: true
+review_reasons:
+- 'model not confirmed: no stamp visible; Top Dog-style walking bait by shape only'
+- color-name-unconfirmed
+- 'color candidates (session 4, unverified): Chartreuse/Gold Scales'
+image: mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner-actual.webp
+---
+# MirrOlure Top Dog - Unconfirmed - chartreuse back/belly, silver shiner side with scale print
+
+![[mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>MirrOlure Top Dog - Unconfirmed - chartreuse back/belly, silver shiner side with scale print</span> - quantity **1**, identification confidence **low**. Model note: [[mirr-o-lure-top-dog|MirrOlure Top Dog]]. Category: [[moc-category-topwater|Topwater Baits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is low.
+> - model not confirmed: no stamp visible; Top Dog-style walking bait by shape only
+> - color-name-unconfirmed
+> - color candidates (session 4, unverified): Chartreuse/Gold Scales
+
+## Identification
+
+[**Colorway**:: Unconfirmed - chartreuse back/belly, silver shiner side with scale print]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Chartreuse back and belly, silver scaled flank panel with dark scale outline, black eye with yellow-green ring, orange nose tint; black/nickel trebles]
+
+[**Condition**:: minor rust-colored speck on belly; otherwise clean]
+
+> [!methodology-and-sources]- Identification evidence
+> Slim walking-bait shape matches folder prior; no stamp readable in _SKP6416.
+>
+> Source photos: _SKP6416
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[mirr-o-lure-top-dog|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[mirr-o-lure-top-dog|MirrOlure Top Dog]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[mirr-o-lure-top-dog|MirrOlure Top Dog]]
+- Brand: [[moc-brand-mirrolure|MirrOlure]]
+- Category: [[moc-category-topwater|Topwater Baits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[mirr-o-lure-top-dog-unconfirmed-pearl-white|Unconfirmed - pearl white, black eye]]
+

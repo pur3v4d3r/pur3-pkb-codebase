@@ -1,0 +1,527 @@
+#!/usr/bin/env python3
+"""
+08_generate_notes.py - Fishing inventory pipeline, Stage 8 (Session 6): JSON records -> Obsidian notes.
+
+Reads  data/models/*.json, data/items/*.json   (pipeline workdir)
+Writes 9999-fishing-inventory/
+         moc-fishing-tackle-inventory.md
+         mocs/   moc-category-*, moc-brand-*, moc-color-*
+         dashboards/  inventory, needs-review, inventory-value
+         models/<category>/<model_slug>.md
+         lures/<category>/<item_slug>.md
+         _private/purchases.json   (gitignored sidecar; existing values preserved)
+
+Rules: filename-only image embeds, links stay inside the folder, protected USER-NOTES block and
+user-owned frontmatter (quantity, inventory_status, storage_location, confidence_bait,
+condition_notes) are read back from an existing note before regeneration. Idempotent.
+ASCII-only prints.
+"""
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+
+import yaml
+
+WORK = Path(r"D:\01-projects\fishing-inventory\pipeline\data")
+VAULT = Path(r"D:\10_pur3v4d3r's-vault\9999-fishing-inventory")
+ATT = VAULT / "_attachments" / "lures"
+TODAY = "2026-12-20"
+UN_START, UN_END = "<!-- USER-NOTES-START -->", "<!-- USER-NOTES-END -->"
+USER_OWNED = ["quantity", "inventory_status", "storage_location", "confidence_bait", "condition_notes"]
+
+CAT_LABEL = {"crankbait": "Crankbaits", "lipless-crankbait": "Lipless Crankbaits",
+             "jerkbait": "Jerkbaits", "topwater": "Topwater Baits"}
+FAM_LABEL = {"shad-natural": "Shad / Natural", "chartreuse-bright": "Chartreuse / Bright",
+             "craw-red": "Craw / Red", "bluegill-green": "Bluegill / Green", "black-blue": "Black / Blue",
+             "bone-white": "Bone / White", "chrome-flash": "Chrome / Flash",
+             "perch-firetiger": "Perch / Fire Tiger", "translucent-ghost": "Translucent / Ghost",
+             "custom-specialty": "Custom / Specialty"}
+FAM_GUIDE = {
+    "shad-natural": ("clear to lightly stained water, overcast to bright sun",
+                     "Shad-pattern baits (silver or pearl sides, gray or olive back) imitate the most common open-water forage. They are the default when fish are feeding on baitfish, and they stay believable in clear water where louder colors spook fish. Go lighter and more translucent as the water clears."),
+    "chartreuse-bright": ("stained to muddy water, low light, wind-roughened surface",
+                          "Chartreuse and other high-visibility colors cut through stain and low light and trigger reaction strikes. They also work as a contrast pick on a bright day over green water. Reach for them when natural colors are not getting bit or when visibility is under about two feet."),
+    "craw-red": ("stained water, pre-spawn and early summer, rock and clay banks",
+                 "Red, orange and brown craw patterns imitate crawfish, which bass target heavily in spring and around rock. Bounce these off chunk rock, riprap and gravel. Red also gives a subtle aggression trigger when the bait is deflected off cover."),
+    "bluegill-green": ("clear to stained water around docks, grass and spawning flats",
+                       "Green-sunfish and bluegill patterns (olive back, orange or yellow belly, dark gill spot) are a match-the-hatch choice around shallow cover, docks and bedding areas, especially when bass are keying on bluegill in late spring and summer."),
+    "black-blue": ("muddy, stained or dark water; low light, night, and heavy cover",
+                   "Dark patterns throw a strong silhouette in stained water and low light. Black and blue is a standard choice in muddy water and for night or heavy-cover fishing where silhouette matters more than detail."),
+    "bone-white": ("clear water, bright conditions, topwater and jerkbait presentations",
+                   "Bone, white and pearl read as a baitfish belly flash from below, which is why they are classic topwater and jerkbait colors. They are best in clear to lightly stained water and when bass are looking up."),
+    "chrome-flash": ("bright sun, clear to lightly stained water, wind-ruffled surface",
+                     "Chrome and holographic finishes maximize flash. Strong sun and ripples break up the light and make the bait flicker like a fleeing shad. Tone it down in very clear, calm, or low-light conditions where flash can spook fish."),
+    "perch-firetiger": ("stained water and spring pre-spawn; shallow cover where perch and sunfish live",
+                        "Perch and fire tiger patterns add contrasting bars and a bright orange or chartreuse belly. They imitate perch and small sunfish and work as an attention-getting contrast color in stained water."),
+    "translucent-ghost": ("very clear water, high pressure, finicky or post-front fish",
+                          "Ghost and translucent finishes are the stealth option. They show little more than a faint outline, which suits ultra-clear water, heavily pressured fish, and bluebird days when bass are cautious."),
+    "custom-specialty": ("situational; use as a change-up",
+                         "Custom, specialty and one-off finishes do not fit a single forage pattern. Treat them as change-ups when fish have seen the standard colors, and judge them by their dominant back and belly colors rather than the pattern name."),
+}
+
+
+def jdump_yaml(d):
+    return yaml.safe_dump(d, sort_keys=False, allow_unicode=True, width=1000, default_flow_style=False)
+
+
+def wl(slug, label=None):
+    return f"[[{slug}|{label}]]" if label else f"[[{slug}]]"
+
+
+def sval(spec, key):
+    v = spec.get(key)
+    return v["value"] if v else None
+
+
+def model_title(m):
+    t = f"{m['brand']} {m['model']}"
+    sz = m.get("size_label")
+    if sz and str(sz).lower() not in m["model"].lower():
+        t += f" {sz}"
+    return t
+
+
+def read_existing(path):
+    """(user-owned frontmatter dict, user-notes inner text or None)"""
+    if not path.exists():
+        return {}, None
+    t = path.read_text(encoding="utf8")
+    own = {}
+    mfm = re.match(r"^---\n(.*?)\n---\n", t, re.S)
+    if mfm:
+        try:
+            fm = yaml.safe_load(mfm.group(1)) or {}
+            own = {k: fm[k] for k in USER_OWNED if fm.get(k) is not None}
+            if fm.get("created"):
+                own["_created"] = str(fm["created"])
+        except yaml.YAMLError:
+            own = {"_bad": True}
+    mu = re.search(re.escape(UN_START) + r"\n?(.*?)\n?" + re.escape(UN_END), t, re.S)
+    return own, (mu.group(1) if mu else None)
+
+
+def write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf8", newline="\n")
+
+
+def fm_block(d):
+    return "---\n" + jdump_yaml(d) + "---\n"
+
+
+def clean(v):
+    """Make a value safe inside a single-line Dataview inline field."""
+    return re.sub(r"\s*\n\s*", " ", str(v)).replace("]", ")")
+
+
+def span(color, txt):
+    return f"<span style='color: {color};'>{txt}</span>"
+
+
+def main():
+    models = {}
+    for f in sorted((WORK / "models").glob("*.json")):
+        m = json.loads(f.read_text(encoding="utf8"))
+        models[m["model_slug"]] = m
+    items = [json.loads(f.read_text(encoding="utf8")) for f in sorted((WORK / "items").glob("*.json"))]
+    by_model = defaultdict(list)
+    for i in items:
+        by_model[i["model_slug"]].append(i)
+    missing = [i["item_slug"] for i in items if i["model_slug"] not in models]
+    assert not missing, missing
+
+    brand_slug = lambda b: re.sub(r"[^a-z0-9]+", "-", b.lower()).strip("-")
+    moc_cat = lambda c: f"moc-category-{c}"
+    moc_brand = lambda b: f"moc-brand-{brand_slug(b)}"
+    moc_color = lambda f: f"moc-color-{f}"
+    ROOT_MOC = "moc-fishing-tackle-inventory"
+
+    warnings = []
+    n_item = n_model = 0
+    eff_qty = {i["item_slug"]: i["quantity"] for i in items}
+    alias_count = defaultdict(int)
+    for i in items:
+        m_ = models[i["model_slug"]]
+        for a in {f"{model_title(m_)} - {i['color']}", f"{m_['brand']} {m_['model']} {i['color']}"}:
+            alias_count[a.lower()] += 1
+    for m_ in models.values():
+        for a in {model_title(m_), f"{m_['brand']} {m_['model']}"}:
+            alias_count[a.lower()] += 1
+    uniq = lambda al: [a for a in al if alias_count[a.lower()] == 1]
+
+    # ------------------------------------------------------------------ item notes
+    for i in items:
+        m = models[i["model_slug"]]
+        cat = m["category"]
+        path = VAULT / "lures" / cat / f"{i['item_slug']}.md"
+        own, usernotes = read_existing(path)
+        if own.get("_bad"):
+            warnings.append(f"skipped (unparseable frontmatter, fix it by hand): {path.name}")
+            continue
+        sp = m["specs"]
+        title = f"{model_title(m)} - {i['color']}"
+        imgs = i.get("images", {})
+        actual = imgs.get("actual")
+        if actual and not (ATT / actual).exists():
+            warnings.append(f"missing image {actual}")
+            actual = None
+        alts = [a for a in imgs.get("actual_alt_views", []) if (ATT / a).exists()]
+        conf = i["id_confidence"]
+        fm = {
+            "type": "fishing-lure",
+            "tags": ["fishing/lure", f"fishing/{cat}/{m.get('subcategory', 'other')}",
+                     f"fishing/brand/{brand_slug(m['brand'])}", f"fishing/color/{i['color_family']}",
+                     f"fishing/id/{conf}"],
+            "aliases": uniq(dict.fromkeys([title, f"{m['brand']} {m['model']} {i['color']}"])) or [i["item_slug"]],
+            "status": "seedling",
+            "certainty": {"high": "established", "medium": "provisional", "low": "speculative"}[conf],
+            "created": own.get("_created", TODAY), "modified": TODAY,
+            "link-up": f"[[{i['model_slug']}]]",
+            "link-related": [f"[[{moc_cat(cat)}]]", f"[[{moc_brand(m['brand'])}]]", f"[[{moc_color(i['color_family'])}]]"],
+            "batch_id": i["batch_id"],
+            "item_slug": i["item_slug"],
+            "model_slug": i["model_slug"],
+            "brand": m["brand"], "model": m["model"], "size_label": m.get("size_label"),
+            "category": cat, "subcategory": m.get("subcategory"),
+            "color": i["color"], "color_confirmed": i["color_confirmed"], "color_family": i["color_family"],
+            "quantity": own.get("quantity", i["quantity"]),
+            "inventory_status": own.get("inventory_status", i["inventory_status"]),
+            "storage_location": own.get("storage_location", ""),
+            "confidence_bait": own.get("confidence_bait", False),
+            "condition_notes": own.get("condition_notes", i.get("condition_notes", "")),
+            "hook_mods": i.get("hook_mods", []),
+            "length_in": sval(sp, "length_in"), "weight_oz": sval(sp, "weight_oz"),
+            "depth_min_ft": sval(sp, "depth_min_ft"), "depth_max_ft": sval(sp, "depth_max_ft"),
+            "buoyancy": sval(sp, "buoyancy"), "sound_profile": sval(sp, "sound_profile"),
+            "id_confidence": conf, "conf_rank": {"low": 0, "medium": 1, "high": 2}[conf], "needs_human_review": i["needs_human_review"],
+            "review_reasons": i.get("review_reasons", []),
+            "image": actual,
+        }
+        fm = {k: v for k, v in fm.items() if v is not None}
+        fm.setdefault("quantity", i["quantity"])
+        fm.setdefault("condition_notes", "")
+        eff_qty[i["item_slug"]] = fm["quantity"]
+        b = []
+        b.append(f"# {title}\n")
+        if actual:
+            b.append(f"![[{actual}]]\n")
+        b.append(f"> [!abstract] Overview\n> {span('#FFC700', title)} - quantity **{fm['quantity']}**, "
+                 f"identification confidence **{conf}**. Model note: {wl(i['model_slug'], model_title(m))}. "
+                 f"Category: {wl(moc_cat(cat), CAT_LABEL[cat])}.\n")
+        if i["needs_human_review"]:
+            rs = "\n".join(f"> - {r}" for r in i.get("review_reasons", [])) or "> - (no reasons recorded)"
+            b.append(f"> [!warning] {span('#FF00DC', 'Needs human review')}\n"
+                     f"> Colorway {'name is confirmed' if i['color_confirmed'] else 'name is NOT confirmed'}; "
+                     f"identification is {conf}.\n{rs}\n")
+        elif i.get("review_reasons"):
+            rs = "\n".join(f"> - {r}" for r in i["review_reasons"])
+            b.append(f"> [!attention] Verification notes\n{rs}\n")
+        b.append("## Identification\n")
+        b.append(f"[**Colorway**:: {i['color']}]\n")
+        b.append(f"[**Colorway-Confirmed**:: {'yes' if i['color_confirmed'] else 'no (descriptive placeholder)'}]\n")
+        b.append(f"[**Color-Family**:: {wl(moc_color(i['color_family']), FAM_LABEL[i['color_family']])}]\n")
+        b.append(f"[**Appearance**:: {clean(i['color_description'])}]\n")
+        if i.get("hook_mods"):
+            b.append(f"[**Hook-Mods**:: {clean('; '.join(i['hook_mods']))}]\n")
+        if fm.get("condition_notes"):
+            b.append(f"[**Condition**:: {clean(fm['condition_notes'])}]\n")
+        b.append("> [!methodology-and-sources]- Identification evidence\n> "
+                 + i["provenance"]["identification_evidence"].replace("\n", "\n> ") + "\n>\n"
+                 f"> Source photos: {', '.join(i['provenance']['source_photos'])}\n")
+        b.append("## Model specs (inherited)\n")
+        rows = []
+        for k, lab in [("length_in", "Length (in)"), ("weight_oz", "Weight (oz)"), ("depth_min_ft", "Min depth (ft)"),
+                       ("depth_max_ft", "Max depth (ft)"), ("buoyancy", "Buoyancy"), ("sound_profile", "Sound")]:
+            if k in fm:
+                rows.append(f"| {lab} | {fm[k]} |")
+        if rows:
+            b.append("| Spec | Value |\n|---|---|\n" + "\n".join(rows) + f"\n\nSources and basis for each spec are on {wl(i['model_slug'], 'the model note')}.\n")
+        else:
+            b.append(f"No length, weight or depth is confirmed for this model yet. Any other cited specs are on {wl(i['model_slug'], 'the model note')}.\n")
+        fam_cond, fam_txt = FAM_GUIDE[i["color_family"]]
+        b.append("## Using this color\n")
+        b.append(f"> [!helpful-tip] {FAM_LABEL[i['color_family']]} at a glance\n> Best in: {fam_cond}. Full notes: {wl(moc_color(i['color_family']))}. "
+                 f"Retrieve, cover and gear tactics for this bait are on {wl(i['model_slug'], model_title(m))}.\n")
+        if alts:
+            b.append("> [!example]- Alternate photo views\n" + "\n".join(f"> ![[{a}]]" for a in alts) + "\n")
+        b.append("## My notes\n")
+        b.append(f"{UN_START}\n{usernotes if usernotes is not None else ''}\n{UN_END}\n")
+        sibs = [x for x in by_model[i["model_slug"]] if x["item_slug"] != i["item_slug"]][:4]
+        b.append("## Related\n")
+        b.append(f"- Model: {wl(i['model_slug'], model_title(m))}\n- Brand: {wl(moc_brand(m['brand']), m['brand'])}\n"
+                 f"- Category: {wl(moc_cat(cat), CAT_LABEL[cat])}\n- Color family: {wl(moc_color(i['color_family']), FAM_LABEL[i['color_family']])}")
+        if sibs:
+            b.append("- Other colorways of this model: " + ", ".join(wl(s["item_slug"], s["color"]) for s in sibs))
+        b.append("")
+        write(path, fm_block(fm) + "\n".join(b) + "\n")
+        n_item += 1
+
+    # ------------------------------------------------------------------ model notes
+    for slug, m in sorted(models.items()):
+        cat = m["category"]
+        path = VAULT / "models" / cat / f"{slug}.md"
+        own, usernotes = read_existing(path)
+        if own.get("_bad"):
+            warnings.append(f"skipped (unparseable frontmatter, fix it by hand): {path.name}")
+            continue
+        its = by_model.get(slug, [])
+        qty = sum(eff_qty[x["item_slug"]] for x in its)
+        title = model_title(m)
+        body = m["body"]
+        tac = m.get("tactics", {})
+        sp = m["specs"]
+        rel = [r for r in m.get("related_models", []) if r in models]
+        fm = {
+            "type": "fishing-lure-model",
+            "tags": ["fishing/lure-model", f"fishing/{cat}/{m.get('subcategory', 'other')}",
+                     f"fishing/brand/{brand_slug(m['brand'])}"],
+            "aliases": uniq(dict.fromkeys([title, f"{m['brand']} {m['model']}"])) or [slug],
+            "status": "seedling", "certainty": "provisional", "created": own.get("_created", TODAY), "modified": TODAY,
+            "link-up": f"[[{moc_cat(cat)}]]",
+            "link-related": [f"[[{moc_brand(m['brand'])}]]"] + [f"[[{r}]]" for r in rel],
+            "model_slug": slug, "brand": m["brand"], "model": m["model"], "size_label": m.get("size_label"),
+            "category": cat, "subcategory": m.get("subcategory"),
+            "colorways_in_inventory": len(its), "total_quantity": qty,
+        }
+        for k in ("length_in", "weight_oz", "depth_min_ft", "depth_max_ft", "buoyancy", "sound_profile", "msrp_usd"):
+            if sval(sp, k) is not None:
+                fm[k] = sval(sp, k)
+        fm = {k: v for k, v in fm.items() if v is not None}
+        b = [f"# {title}\n"]
+        b.append(f"> [!abstract] Overview\n> {body['overview']}\n")
+        b.append(f"[**Inventory**:: {len(its)} colorways, {qty} lures]\n")
+        b.append("## Specs\n")
+        if sp:
+            rows = []
+            for k, v in sp.items():
+                src = v.get("source_url")
+                srcs = f"[source]({src})" if src else ""
+                rows.append(f"| {k} | {v['value']} | {v['basis']} | {srcs} |")
+            b.append("| Spec | Value | Basis | Source |\n|---|---|---|---|\n" + "\n".join(rows) + "\n")
+        else:
+            b.append("> [!warning] No specs confirmed\n> No manufacturer or retailer spec could be cited for this model, so none are listed. Do not infer them.\n")
+        b.append("## How it works\n")
+        b.append(body["action_mechanics"] + "\n")
+        b.append("## Conditions and forage\n")
+        b.append(body["conditions_and_forage"] + "\n")
+        if tac:
+            rows = []
+            for k, lab in [("water_clarity", "Water clarity"), ("season", "Season"), ("cover", "Cover"),
+                           ("forage", "Forage"), ("target_species", "Target species")]:
+                if tac.get(k):
+                    rows.append(f"| {lab} | {', '.join(tac[k])} |")
+            if "water_temp_min_f" in tac or "water_temp_max_f" in tac:
+                rows.append(f"| Water temp (F) | {tac.get('water_temp_min_f', '?')} to {tac.get('water_temp_max_f', '?')} |")
+            if rows:
+                b.append("| Tactic profile | |\n|---|---|\n" + "\n".join(rows) + "\n")
+        b.append("## Cover tactics\n")
+        b.append(body["cover_tactics"] + "\n")
+        b.append("## Retrieves\n")
+        for rv in body.get("retrieve_variations", []):
+            b.append(f"### {rv['name']}\n[**Retrieve-{re.sub(r'[^A-Za-z0-9]+', '-', rv['name']).strip('-')}**:: {clean(rv['how'])}]\n\n*When:* {rv['when']}\n")
+        b.append("## Gear and knots\n")
+        g = []
+        for k, lab in [("line_rec", "Line"), ("rod_rec", "Rod"), ("reel_ratio_rec", "Reel ratio"), ("knot_rec", "Knot")]:
+            if tac.get(k):
+                g.append(f"[**{lab}**:: {tac[k]}]")
+        if g:
+            b.append("\n".join(g) + "\n")
+        b.append(body["gear_and_knots"] + "\n")
+        b.append("## Hardware and tuning\n")
+        b.append(body["hardware_and_tuning"] + "\n")
+        if body.get("comparisons"):
+            b.append("## Compared with other models in this inventory\n")
+            b.append(body["comparisons"] + "\n")
+        b.append("## Colorways in inventory\n")
+        if its:
+            b.append("| Colorway | Qty | Confidence |\n|---|---|---|")
+            for x in sorted(its, key=lambda z: z["color"].lower()):
+                b.append(f"| {wl(x['item_slug'], x['color'])} | {eff_qty[x['item_slug']]} | {x['id_confidence']} |")
+            b.append("")
+        else:
+            b.append("No colorways recorded.\n")
+        prov = m.get("provenance", {})
+        if prov.get("spec_sources") or prov.get("official_color_chart_url"):
+            lines = [f"- {u}" for u in prov.get("spec_sources", [])]
+            if prov.get("official_color_chart_url"):
+                lines.append(f"- Color chart: {prov['official_color_chart_url']}")
+            b.append("> [!methodology-and-sources]- Sources\n" + "\n".join("> " + l for l in lines) +
+                     f"\n> Researched {prov.get('researched_at', '')} ({prov.get('researched_by', '')}).\n")
+        b.append("## My notes\n")
+        b.append(f"{UN_START}\n{usernotes if usernotes is not None else ''}\n{UN_END}\n")
+        b.append("---\n\n# Related Topics for PKB Expansion\n")
+        topics = []
+        for r in rel[:2]:
+            topics.append((wl(r, model_title(models[r])), "Sibling model in this inventory; compare action, depth and size."))
+        topics.append((wl(moc_brand(m["brand"]), m["brand"] + " brand map"), "Every model and colorway from this maker in the inventory."))
+        topics.append((wl(moc_cat(cat), CAT_LABEL[cat]), "How this bait fits next to other " + CAT_LABEL[cat].lower() + "."))
+        fams = sorted({x["color_family"] for x in its}, key=lambda f: (-sum(1 for x in its if x["color_family"] == f), f))
+        for f in fams:
+            if len(topics) >= 4:
+                break
+            topics.append((wl(moc_color(f), FAM_LABEL[f]), "Dominant color family among these colorways."))
+        for n_, (t_, why) in enumerate(topics[:4], 1):
+            b.append(f"{n_}. **{t_}**\n   - *Connection*: {why}\n")
+        write(path, fm_block(fm) + "\n".join(b) + "\n")
+        n_model += 1
+
+    # ------------------------------------------------------------------ MOCs
+    def item_line(x):
+        flag = " (review)" if x["needs_human_review"] else ""
+        return f"- {wl(x['item_slug'], x['color'])} x{eff_qty[x['item_slug']]} - {x['id_confidence']}{flag}"
+
+    def moc_fm(title, tags, up):
+        return fm_block({"type": "moc", "tags": ["moc", "fishing"] + tags, "aliases": [title], "status": "seedling",
+                         "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{up}]]"})
+
+    def models_section(slugs):
+        out = []
+        for s in sorted(slugs, key=lambda z: model_title(models[z]).lower()):
+            its = sorted(by_model.get(s, []), key=lambda z: z["color"].lower())
+            out.append(f"## {wl(s, model_title(models[s]))}\n\n{len(its)} colorways, {sum(eff_qty[x['item_slug']] for x in its)} lures.\n")
+            out.extend(item_line(x) for x in its)
+            out.append("")
+        return "\n".join(out)
+
+    cats = sorted({m["category"] for m in models.values()})
+    brands = sorted({m["brand"] for m in models.values()})
+    fams = sorted({i["color_family"] for i in items})
+    for c in cats:
+        ms = [s for s, m in models.items() if m["category"] == c]
+        its_n = sum(len(by_model[s]) for s in ms)
+        txt = moc_fm(f"MOC - {CAT_LABEL[c]}", [f"fishing/{c}"], ROOT_MOC)
+        txt += f"# MOC - {CAT_LABEL[c]}\n\n> [!abstract] Overview\n> {len(ms)} models, {its_n} colorways, {sum(eff_qty[x['item_slug']] for s in ms for x in by_model[s])} lures. Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}.\n\n"
+        txt += models_section(ms)
+        write(VAULT / "mocs" / f"{moc_cat(c)}.md", txt)
+    for br in brands:
+        ms = [s for s, m in models.items() if m["brand"] == br]
+        txt = moc_fm(f"MOC - {br}", [f"fishing/brand/{brand_slug(br)}"], ROOT_MOC)
+        txt += f"# MOC - {br}\n\n> [!abstract] Overview\n> {len(ms)} models, {sum(len(by_model[s]) for s in ms)} colorways, {sum(eff_qty[x['item_slug']] for s in ms for x in by_model[s])} lures. Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}.\n\n"
+        txt += models_section(ms)
+        write(VAULT / "mocs" / f"{moc_brand(br)}.md", txt)
+    for f in fams:
+        its = [i for i in items if i["color_family"] == f]
+        cond, guide = FAM_GUIDE[f]
+        txt = moc_fm(f"MOC - {FAM_LABEL[f]}", [f"fishing/color/{f}"], ROOT_MOC)
+        txt += f"# MOC - {FAM_LABEL[f]}\n\n> [!abstract] Overview\n> {len(its)} colorways, {sum(eff_qty[x['item_slug']] for x in its)} lures. Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}.\n\n"
+        txt += f"> [!helpful-tip] When to throw it\n> {cond}.\n\n## Guidance\n\n[**Color-Guidance**:: {guide}]\n\n*General color-selection guidance, not specific to any one model.*\n\n## Colorways\n\n"
+        grp = defaultdict(list)
+        for x in its:
+            grp[x["model_slug"]].append(x)
+        for s in sorted(grp, key=lambda z: model_title(models[z]).lower()):
+            txt += f"### {wl(s, model_title(models[s]))}\n\n" + "\n".join(item_line(x) for x in sorted(grp[s], key=lambda z: z["color"].lower())) + "\n\n"
+        write(VAULT / "mocs" / f"{moc_color(f)}.md", txt)
+
+    # root MOC
+    nq = sum(eff_qty[i["item_slug"]] for i in items)
+    hi = sum(1 for i in items if i["id_confidence"] == "high")
+    md = sum(1 for i in items if i["id_confidence"] == "medium")
+    lo = sum(1 for i in items if i["id_confidence"] == "low")
+    root = fm_block({"type": "moc", "tags": ["moc", "fishing", "fishing/inventory"], "aliases": ["Fishing Tackle Inventory", "Tackle Inventory MOC"],
+                     "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY})
+    root += "# Fishing Tackle Inventory & Tactical Field Guide\n\n"
+    root += (f"> [!abstract] Batch 01 - hard baits\n> {len(models)} models, {len(items)} colorways, {nq} physical lures "
+             f"(identification: {hi} high, {md} medium, {lo} low). Each lure has an item note with a photo; each model has a tactics note.\n\n")
+    root += "[**Batch-01-Scope**:: hard baits only (crankbaits, lipless crankbaits, jerkbaits, topwater); soft baits are deferred to Batch 02]\n\n"
+    root += "## Categories\n\n" + "\n".join(f"- {wl(moc_cat(c), CAT_LABEL[c])}" for c in cats) + "\n\n"
+    root += "## Brands\n\n" + "\n".join(f"- {wl(moc_brand(b), b)}" for b in brands) + "\n\n"
+    root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n\n"
+    root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
+    write(VAULT / f"{ROOT_MOC}.md", root)
+
+    # ------------------------------------------------------------------ dashboards
+    def dash_fm(title):
+        return fm_block({"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": [title], "status": "seedling",
+                         "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
+    write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
+
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]] and [[dashboard-inventory-value|Inventory value]].
+
+## Totals by category
+
+```dataview
+TABLE WITHOUT ID category AS Category, length(rows) AS Colorways, sum(rows.quantity) AS Lures
+FROM #fishing/lure
+GROUP BY category
+```
+
+## Totals by brand
+
+```dataview
+TABLE WITHOUT ID brand AS Brand, length(rows) AS Colorways, sum(rows.quantity) AS Lures
+FROM #fishing/lure
+GROUP BY brand
+SORT sum(rows.quantity) DESC
+```
+
+## By identification confidence
+
+```dataview
+TABLE WITHOUT ID id_confidence AS Confidence, length(rows) AS Colorways
+FROM #fishing/lure
+GROUP BY id_confidence
+```
+
+## Needs hooks, tuning or restock
+
+```dataview
+TABLE brand, model, color, inventory_status
+FROM #fishing/lure
+WHERE inventory_status != "in-box"
+SORT brand ASC
+```
+""")
+    write(VAULT / "dashboards" / "dashboard-needs-review.md", dash_fm("Fishing Needs Review") + f"""# Needs human review
+
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-inventory|Inventory]] and [[dashboard-inventory-value|Inventory value]]. Low-confidence items first.
+
+```dataview
+TABLE brand, model, color, id_confidence, review_reasons
+FROM #fishing/lure
+WHERE needs_human_review = true
+SORT conf_rank ASC, brand ASC
+```
+""")
+    write(VAULT / "dashboards" / "dashboard-inventory-value.md", dash_fm("Fishing Inventory Value") + f"""# Inventory value
+
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-inventory|Inventory]] and [[dashboard-needs-review|Needs review]].
+
+> [!warning] Private data
+> Prices live in `_private/purchases.json` (gitignored; the repo is public). Fill in `price_usd` per item slug, then this dashboard totals them.
+
+```dataviewjs
+const dir = dv.current().file.folder.replace(/\\/?dashboards$/, "");
+const base = dir ? dir + "/" : "";
+let sidecar = {{}};
+try {{ sidecar = JSON.parse(await app.vault.adapter.read(base + "_private/purchases.json")); }}
+catch (e) {{ dv.paragraph("Could not read " + base + "_private/purchases.json"); }}
+const pages = dv.pages("#fishing/lure");
+let total = 0, priced = 0;
+const rows = [];
+for (const p of pages) {{
+  const rec = sidecar[p.item_slug];
+  const unit = rec && typeof rec.price_usd === "number" ? rec.price_usd : null;
+  if (unit !== null) {{ total += unit * p.quantity; priced += 1; rows.push([p.file.link, p.quantity, unit, unit * p.quantity]); }}
+}}
+dv.paragraph("Priced items: " + priced + " of " + pages.length + ". Total value: $" + total.toFixed(2));
+dv.table(["Lure", "Qty", "Unit $", "Line $"], rows.sort((a, b) => b[3] - a[3]));
+```
+""")
+
+    # ------------------------------------------------------------------ private sidecar
+    side = VAULT / "_private" / "purchases.json"
+    cur = json.loads(side.read_text(encoding="utf8")) if side.exists() else {}
+    for i in items:
+        cur.setdefault(i["item_slug"], {"price_usd": None, "date": None, "retailer": None})
+    side.parent.mkdir(parents=True, exist_ok=True)
+    side.write_text(json.dumps(cur, indent=1, ensure_ascii=False), encoding="utf8")
+
+    print(f"items {n_item} models {n_model} mocs {len(cats) + len(brands) + len(fams) + 1} warnings {len(warnings)}")
+    for w in warnings[:20]:
+        print("WARN", w)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,104 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/13-fishing
+- fishing/color/black-blue
+- fishing/id/medium
+aliases:
+- 13 Fishing Cliff Banger 70 - Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat
+- 13 Fishing Cliff Banger Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-cliff-banger-70]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-black-blue]]'
+batch_id: batch_01
+item_slug: 13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear
+model_slug: 13-fishing-cliff-banger-70
+brand: 13 Fishing
+model: Cliff Banger
+size_label: '70'
+category: crankbait
+subcategory: deep-diver
+color: Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat
+color_confirmed: false
+color_family: black-blue
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'red front treble: verify factory vs swap'
+- verify 6480/6481 are one lure (top looks green-black; side purple)
+- 'color candidates (session 4, unverified): Gizzard of Oz, Regurgitated Shad'
+image: 13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual.webp
+---
+# 13 Fishing Cliff Banger 70 - Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat
+
+![[13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - red front treble: verify factory vs swap
+> - verify 6480/6481 are one lure (top looks green-black; side purple)
+> - color candidates (session 4, unverified): Gizzard of Oz, Regurgitated Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
+
+[**Appearance**:: glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat; lip stamped 15FT; red front treble, black rear treble]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Top _SKP6480 (print 'CLIFF BANGER 70', lip 15FT); side _SKP6481 (purple back, clear belly). Pairing based on consecutive ids and sheen.
+>
+> Source photos: _SKP6480, _SKP6481
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Black / Blue at a glance
+> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-black-blue|Black / Blue]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]]
+

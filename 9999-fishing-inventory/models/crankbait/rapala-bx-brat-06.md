@@ -1,0 +1,133 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/rapala
+aliases:
+- Rapala BX Brat 06
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-rapala]]'
+model_slug: rapala-bx-brat-06
+brand: Rapala
+model: BX Brat 06
+size_label: '06'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 1
+total_quantity: 2
+length_in: 2
+weight_oz: 0.375
+depth_max_ft: 6
+buoyancy: floating
+msrp_usd: 12.99
+---
+# Rapala BX Brat 06
+
+> [!abstract] Overview
+> The BX Brat 06 is Rapala's balsa-core, copolymer-armored squarebill: 2 in body, 3/8 oz, rated to 6 ft by the manufacturer. It is the answer when you want a compact squarebill that bangs off wood and rock and keeps a wide erratic wobble. The balsa core gives a buoyant lively action and the copolymer shell survives repeated cover contact. In this inventory it is one lure: a black-back chrome-sided finish matched to the BXB06 Silver swatch (clear bill, red-throat pearl belly).
+
+[**Inventory**:: 1 colorways, 2 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| weight_oz | 0.375 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| depth_max_ft | 6 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| buoyancy | floating | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| hook_size | #6 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| hook_count | 2 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| hook_type | VMC black nickel round bend treble | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+| msrp_usd | 12.99 | manufacturer | [source](https://www.rapala.com/us_en/bx-brat) |
+
+## How it works
+
+Rapala describes a balsa inner core with an armor coating of rugged copolymer, a modified flat side and a V-cut belly producing hard flash, wild tracking and kick-outs. General practice: the wide square bill digs shallow, so on a steady retrieve it reaches the upper end of its 6 ft rating but stays in the top 3-4 ft with a quick pace. At 3/8 oz it rises quickly on a pause, so stop-and-go feels natural. The wobble is tight and wide at slow speed and frantic when burned, and it deflects off wood and rock with a sudden sideways dart rather than a dead stop. Because balsa is buoyant, the bait backs out of snags well if you pause.
+
+## Conditions and forage
+
+General practice: use it in roughly 55-80 F water when bass are on shad and bluegill or hunting crawfish in transition areas. The silver black-back pattern mimics shad and is best in clear to lightly stained water under bright sky; in stained water the larger-profile chartreuse or craw colors usually outperform. It is a pre-spawn and fall staple because bass are shallow and aggressive and the compact size fits a variety of forage. Below about 50 F slow down and bounce it off rock.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | pre-spawn, spawn, post-spawn, fall |
+| Cover | wood, laydowns, stumps, rock, riprap, chunk-rock, docks |
+| Forage | shad, bluegill, crawfish |
+| Target species | largemouth bass, spotted bass, smallmouth bass |
+
+## Cover tactics
+
+Cast to riprap, dock pilings, laydowns, stumps and chunk rock and make contact; the key is deflection. Crank until the bill hits the cover, then pause a heartbeat to let it float up, then resume. In shallow wood use a medium retrieve at 2-4 ft. On rock use a slow roll that bumps and kicks. It fails in dense grass (the bill loads), in water deeper than about 6 ft, and when bass want a very slow finesse presentation.
+
+## Retrieves
+
+### Slow roll
+[**Retrieve-Slow-roll**:: Reel very slowly so the bill just ticks cover; fish hit on the pause.]
+
+*When:* Cold water or sluggish bass
+
+### Deflect and pause
+[**Retrieve-Deflect-and-pause**:: Crank until contact, stop for 1-2 seconds, then resume; most strikes come as the bait floats up.]
+
+*When:* Wood and rock cover
+
+### Burn and stop
+[**Retrieve-Burn-and-stop**:: Cast long, crank fast to kick the bill off structure, then stop to let it surge up.]
+
+*When:* Aggressive bass, windy points
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon]
+[**Rod**:: 6'6"-7'0" medium, fast with parabolic bend (glass or composite)]
+[**Reel ratio**:: 6.3:1-7.1:1]
+[**Knot**:: Non-slip loop knot, or Palomar to snap]
+
+General practice: a 6'6"-7'0" medium fast rod with a parabolic bend (glass or composite) keeps hooks pinned on short-striking bass. 12-15 lb fluorocarbon gives a bit of stretch; avoid straight braid unless using a fluorocarbon leader. Use a non-slip loop knot so the head can swing, or tie to a small snap. A 6.3:1-7.1:1 reel gives control for slow rolls.
+
+## Hardware and tuning
+
+Stock hooks are two No. 6 VMC black nickel round bend trebles (manufacturer). General practice: tune by bending the line tie opposite the lean, in tiny increments; keep the bill free of weeds; if it runs shallow or flips, check the lip alignment. Swapping to a #5 premium treble helps on bigger fish but changes the action slightly. Do not file down the clear bill.
+
+## Compared with other models in this inventory
+
+Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a squarebill with a hard-hitting kick-out while the OG Slim is a flat-sided, slimmer-bodied crank with a tighter wobble. The BX Brat is for cover contact, the OG Slim for open rock and wood edges where you want a quieter, tighter action.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[rapala-bx-brat-06-chrome-black-back-red-belly|Silver]] | 2 | high |
+
+> [!methodology-and-sources]- Sources
+> - https://www.rapala.com/us_en/bx-brat
+> - Color chart: https://landbigfish.com/Rapala/Rapala-BX-Brat
+> Researched 2026-12-20 (claude-session4-research-agent).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-rapala|Rapala brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+
+3. **[[moc-color-chrome-flash|Chrome / Flash]]**
+   - *Connection*: Dominant color family among these colorways.
+

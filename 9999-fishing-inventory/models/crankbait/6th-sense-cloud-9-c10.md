@@ -1,0 +1,142 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/6th-sense
+aliases:
+- 6th Sense Cloud 9 C10
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-6th-sense]]'
+- '[[6th-sense-cloud-9-c15]]'
+- '[[6th-sense-curve-55]]'
+- '[[6th-sense-crush-100x]]'
+model_slug: 6th-sense-cloud-9-c10
+brand: 6th Sense
+model: Cloud 9 C10
+size_label: C10
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 9
+total_quantity: 9
+length_in: 2.64
+weight_oz: 0.625
+depth_min_ft: 8
+depth_max_ft: 12
+---
+# 6th Sense Cloud 9 C10
+
+> [!abstract] Overview
+> The C10 is the middle diver in the five-model Cloud 9 line: 67mm, 5/8 oz, rated 8-12 ft by the manufacturer, with #2 black nickel trebles. It is what you tie on when the fish have left the 4-8 ft shelf (C6 territory) but are not yet on the 15-ft-plus ledges that call for a C15 or C20. The nine colorways in this inventory (chartreuse and blue-back patterns, pearl holographic shads, a perch, a bluegill, a purple-back chartreuse) cover most clarity situations. Their official color names are unconfirmed; see the chart verification file.
+
+[**Inventory**:: 9 colorways, 9 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.64 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| weight_oz | 0.625 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| depth_min_ft | 8 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| depth_max_ft | 12 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| hook_size | #2 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+
+## How it works
+
+The C10 is a short, fat, clear-billed body whose long lip does the work: it gets down quickly and stays down, so the action is a moderately wide, steady wobble instead of a tight shimmy. When the bill hits bottom or rock it stalls, the body kicks up and sideways, then resumes running. That stall-and-recover moment is the trigger, so the bait's value is the number of contacts you can arrange per cast. 6th Sense markets the series on consistent action and extra bottom contact. At 5/8 oz it casts well on a baitcaster yet is light enough to feel the bill through the rod tip, so you notice when weeds or a hung hook have fouled the action.
+
+## Conditions and forage
+
+Reach for the C10 when bass are on mid-depth structure: secondary points, channel swings, shell and gravel flats at 8-12 ft, and the first drop off a bank. It shines in late pre-spawn and post-spawn when fish stage on the first deep structure off spawning flats, and in fall when shad push into creek mouths. In cold water slow the retrieve to a crawl; in summer burn it past brush piles where baitfish stack. Forage match is shad first, then bluegill, and with the perch and orange patterns, perch or craw. (General practice, not sourced to 6th Sense.) It fails when fish are suspended high over deep water, because an 8-12 ft diver runs under them, and when the bite is in 2-4 ft, where it is too deep and will foul.
+
+| Tactic profile | |
+|---|---|
+| Season | pre-spawn, post-spawn, summer, fall |
+| Cover | points, flats, rock, chunk-rock, riprap, wood |
+| Forage | shad, bluegill, perch, craw |
+| Target species | bass |
+
+## Cover tactics
+
+The C10 is a structure bait first and a cover bait second. Cast beyond a hard-bottom point or hump and bring the bait over it so it reaches full depth just before the high spot, then let it ride up and over, banging rock or shell. Around standing timber and brush piles the clear bill ticks limbs and deflects at an angle; keep the rod tip low, reel steadily to feel contact, then pause to float it up and off if it hangs. Chunk rock and riprap at the right depth are where it earns its keep: the bill hits first and shields the trebles. Avoid heavy submerged grass; where grass tops out at 8 ft the C10 will pick it up constantly.
+
+## Retrieves
+
+### Steady deep crank
+[**Retrieve-Steady-deep-crank**:: Long cast, rod low, medium reel speed until full depth, then hold speed constant so the bait wobbles evenly and bumps whatever it crosses.]
+
+*When:* Mid-depth points and flats with baitfish, bass active
+
+### Stop-and-go deflection
+[**Retrieve-Stop-and-go-deflection**:: Crank into cover, stop reeling the instant you feel contact, let the buoyant body rise a few inches, then resume. Most bites come on the restart.]
+
+*When:* Hard cover (rock, shell, wood) with pressured or neutral fish
+
+### Dragging contact
+[**Retrieve-Dragging-contact**:: Slow the reel nearly to a crawl with a long rod, keeping the bill on the bottom and pausing on contact. The long bill acts as a guard, so hang-ups are fewer than you expect.]
+
+*When:* Cold front, cold water, fish tight to bottom
+
+## Gear and knots
+
+[**Line**:: 10-14 lb fluorocarbon]
+[**Rod**:: 7' to 7'6" medium-heavy crankbait rod in glass or composite]
+[**Reel ratio**:: 5.x:1 to 6.x:1 baitcaster]
+[**Knot**:: Loop knot (Non-Slip or Rapala loop); small round snap if a snap is used]
+
+General practice, not manufacturer guidance: a 7' to 7'6" medium-heavy crankbait rod in glass or composite (the parabolic bend keeps trebles pinned and absorbs head shakes), a 5.x:1 to 6.x:1 baitcaster for steady cranking, and 10-14 lb fluorocarbon. Lighter line gets the C10 to or past its 12-ft rating; heavier line holds it shallower. A loop knot (Non-Slip or Rapala loop) lets the nose swing free and keeps the wobble open; if you use a snap, make it a small round one.
+
+## Hardware and tuning
+
+Manufacturer spec: #2 black nickel trebles. Out of the pack the bait should run straight; pull it through water beside the boat and if it veers, nudge the line tie a hair the opposite way with pliers. A heavier treble can slow the roll and deaden the action on a body this light, so stay at #2. Swap split rings for stronger ones if you replace hooks; keep hooks sharp, since bottom contact dulls points quickly.
+
+## Compared with other models in this inventory
+
+The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 13-17 ft) runs deeper and heavier; the C10 sits where most day-to-day crankbait fishing happens. Versus the Crush squarebills in this inventory it is a structure tool rather than a cover tool; versus the Curve 55 (5-9 ft) it is deeper, bigger-billed and wobbles wider and more rhythmically.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad]] | 1 | high |
+| [[6th-sense-cloud-9-c10-purple-back-chartreuse|Jaint Juice]] | 1 | high |
+| [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-orange-gold-perch-green-head|Unconfirmed — orange gold perch green head]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-gold-eye|Unconfirmed — pearl holo shad gold eye]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-red-eye|Unconfirmed — pearl holo shad red eye]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://6thsensefishing.com/products/cloud-series
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[6th-sense-curve-55|6th Sense Curve 55]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-6th-sense|6th Sense brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

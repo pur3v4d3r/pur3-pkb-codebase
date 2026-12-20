@@ -1,0 +1,138 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/tactical-bassin
+aliases:
+- Tactical Bassin DD Crank 75
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-tactical-bassin]]'
+model_slug: tactical-bassin-dd-crank-75
+brand: Tactical Bassin
+model: DD Crank 75
+size_label: '75'
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 2
+total_quantity: 2
+length_in: 3
+weight_oz: 0.75
+depth_max_ft: 18
+buoyancy: floating
+---
+# Tactical Bassin DD Crank 75
+
+> [!abstract] Overview
+> The Tactical Bassin DD Crank 75, sold by River2Sea, is a deep-diving crankbait: Tackle Warehouse lists it at 3 in, 3/4 oz, floating, 0-18 ft, with an R2S Short Shank #2 hook. The 18 ft figure is the retailer's listing; a buyer review on the same page says a 150 ft cast on 10 lb line reached about 15 ft, so treat it as a ceiling, not a guarantee. The three item photos (two translucent barred, one olive with black bars) have the long clear lip typical of the model and a ruler-measured body consistent with 3 in.
+
+[**Inventory**:: 2 colorways, 2 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 3 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+| weight_oz | 0.75 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+| depth_max_ft | 18 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+| buoyancy | floating | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+| hook_size | R2S Short Shank #2 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+
+## How it works
+
+A long, low-angle bill drives the bait down quickly on a long cast, and the retailer says a head shape and a weight-transfer system help casting distance and dive. The wide, shallow-bodied profile makes a broad wobble. General practice: the weight transfer rolls rearward on the cast and forward on the retrieve for a tighter wobble; the long lip makes the bait pop up quickly when it stops.
+
+## Conditions and forage
+
+Fish it when bass are on offshore structure in summer and early fall, 10-18 ft deep, around ledges, points and river channels, where fish feed on shad and bluegill (Omnia suggests depths of 13+ ft). Translucent and bar patterns shine in clear water. It is weaker when fish are shallow and in heavy vegetation where it will foul.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear |
+| Season | summer, fall |
+| Cover | ledges, points, rock |
+| Forage | shad, bluegill |
+| Target species | bass |
+
+## Cover tactics
+
+Cast long and crank down to contact the bottom on ledges, rock piles, hard-bottom points and channel swings. Deflecting off rocks triggers strikes. On a retrieve parallel to the contour, the bait stays in the strike zone longer. Hang-ups are common in wood and heavy rock; a retriever helps.
+
+## Retrieves
+
+### Deep crank
+[**Retrieve-Deep-crank**:: Long cast, crank hard for the first 10 turns to reach depth, then medium speed.]
+
+*When:* Ledge or point fishing at 12-18 ft
+
+### Stop and float
+[**Retrieve-Stop-and-float**:: Stop the reel; the floating bait rises, then crank again.]
+
+*When:* Fish following or lethargic
+
+### Bottom bump
+[**Retrieve-Bottom-bump**:: Keep the lip in contact; pause after contact.]
+
+*When:* Rock and gravel
+
+### Burn and pause
+[**Retrieve-Burn-and-pause**:: Fast retrieve then a pause.]
+
+*When:* Active fish
+
+## Gear and knots
+
+[**Line**:: 10-12 lb fluorocarbon (thinner line dives deeper)]
+[**Rod**:: 7'6"-8' deep-crank rod with a parabolic action]
+[**Reel ratio**:: low-geared (5.x:1) high-capacity reel]
+[**Knot**:: loop knot or a good crankbait snap]
+
+General practice, not manufacturer guidance: a 7'6"-8' deep-crank rod with a parabolic action, a low-geared (5.x:1) high-capacity reel, and 10-12 lb fluorocarbon (thinner line dives deeper). Use a loop knot or a good crankbait snap. Long casts and a reel with a long drag stroke let you work this bait deep.
+
+## Hardware and tuning
+
+Retailer lists an R2S Short Shank #2 hook; inventory photos show a red front treble and a black rear treble. Tune by bending the line tie if the bait tracks off-center. Replace hooks with the same size and weight to preserve the balance.
+
+## Compared with other models in this inventory
+
+Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger. Versus a 6th Sense Cloud 9 C10 or C15: those are larger deep-diving cranks from other brands; this DD 75 is a 3 in, 3/4 oz option.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars|Unconfirmed — translucent grey body, dark perch bars, purple sheen]] | 1 | medium |
+| [[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars|Unconfirmed — translucent olive-green body, black bars]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html
+> - Color chart: https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-tactical-bassin|Tactical Bassin brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+
+3. **[[moc-color-bluegill-green|Bluegill / Green]]**
+   - *Connection*: Dominant color family among these colorways.
+
+4. **[[moc-color-translucent-ghost|Translucent / Ghost]]**
+   - *Connection*: Dominant color family among these colorways.
+

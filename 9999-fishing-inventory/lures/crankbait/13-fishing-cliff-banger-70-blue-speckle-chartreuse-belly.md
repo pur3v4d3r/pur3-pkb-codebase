@@ -1,0 +1,101 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/13-fishing
+- fishing/color/chartreuse-bright
+- fishing/id/high
+aliases:
+- 13 Fishing Cliff Banger 70 - Chicken of the Sea
+- 13 Fishing Cliff Banger Chicken of the Sea
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-cliff-banger-70]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: 13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly
+model_slug: 13-fishing-cliff-banger-70
+brand: 13 Fishing
+model: Cliff Banger
+size_label: '70'
+category: crankbait
+subcategory: deep-diver
+color: Chicken of the Sea
+color_confirmed: true
+color_family: chartreuse-bright
+quantity: 2
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'red front treble: verify factory vs swap'
+- 'bill-stamp-differs-within-item: 6462/6463 lip 12FT, 6478/6479 lip 15FT; split by bill rating if desired'
+- chart-matched by agent (session 4); user may re-verify
+image: 13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual.webp
+---
+# 13 Fishing Cliff Banger 70 - Chicken of the Sea
+
+![[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Chicken of the Sea</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - red front treble: verify factory vs swap
+> - bill-stamp-differs-within-item: 6462/6463 lip 12FT, 6478/6479 lip 15FT; split by bill rating if desired
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Chicken of the Sea]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: light blue back with black speckle spatter, pearl-white gill plate, chartreuse-white belly, black eye and black spot; red front treble, black rear treble]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Two lures, same pattern, same-view repeats compared in full frames (_SKP6463 vs _SKP6479 sides match). Top views _SKP6462 (lip 12FT) and _SKP6478 (lip 15FT) show body print 'CLIFF BANGER 70' region. Bill stamp differs between the two lures (12FT vs 15FT) while colorway matches. | Session 4 chart match 'Chicken of the Sea': https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html ; Chicken of the Sea swatch: blue back with black speckle over chartreuse belly; crop _SKP6463 same.
+>
+> Source photos: _SKP6462, _SKP6463, _SKP6478, _SKP6479
+
+## Model specs (inherited)
+
+No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill]]
+

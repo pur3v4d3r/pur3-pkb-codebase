@@ -1,0 +1,104 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/13-fishing
+- fishing/color/craw-red
+- fishing/id/high
+aliases:
+- 13 Fishing Scamp 60 - Mudbug Punch
+- 13 Fishing Scamp Mudbug Punch
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-scamp-60]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-craw-red]]'
+batch_id: batch_01
+item_slug: 13-fishing-scamp-60-red-crawfish-black-ribs
+model_slug: 13-fishing-scamp-60
+brand: 13 Fishing
+model: Scamp
+size_label: '60'
+category: crankbait
+subcategory: squarebill
+color: Mudbug Punch
+color_confirmed: true
+color_family: craw-red
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.375
+weight_oz: 0.5
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- chart-matched by agent (session 4); user may re-verify
+image: 13-fishing-scamp-60-red-crawfish-black-ribs-actual.webp
+---
+# 13 Fishing Scamp 60 - Mudbug Punch
+
+![[13-fishing-scamp-60-red-crawfish-black-ribs-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Scamp 60 - Mudbug Punch</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Mudbug Punch]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
+
+[**Appearance**:: bright red-orange back and sides with black crackle ribbing, black back stripe, black eye; black hooks]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Body print 'SCAMP 60' on top view _SKP6673; side _SKP6674. | Session 4 chart match 'Mudbug Punch': https://www.sportsmans.com/fishing-gear-supplies/lures-bait/hard-baits/13-fishing-scamp-square-bill-crankbait/p/p200506 ; Mudbug Punch swatch (Scamp, sportsmans): red-orange body with black rib crackle; crop _SKP6674 same.
+>
+> Source photos: _SKP6673, _SKP6674
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.375 |
+| Weight (oz) | 0.5 |
+
+Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Craw / Red at a glance
+> Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-scamp-60|13 Fishing Scamp 60]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-craw-red|Craw / Red]]
+- Other colorways of this model: [[13-fishing-scamp-60-unconfirmed-black-back-blue-bars|Unconfirmed — black-green back, blue sides with dark vertical bars, black eye]], [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]], [[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost|Unconfirmed — dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]], [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]]
+

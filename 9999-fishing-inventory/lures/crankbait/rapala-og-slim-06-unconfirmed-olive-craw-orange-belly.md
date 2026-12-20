@@ -1,0 +1,113 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/flat-side
+- fishing/brand/rapala
+- fishing/color/craw-red
+- fishing/id/medium
+aliases:
+- Rapala OG Slim 06 (Ott's Garage Slim) - Unconfirmed — olive craw orange belly
+- Rapala OG Slim 06 (Ott's Garage Slim) Unconfirmed — olive craw orange belly
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[rapala-og-slim-06]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-rapala]]'
+- '[[moc-color-craw-red]]'
+batch_id: batch_01
+item_slug: rapala-og-slim-06-unconfirmed-olive-craw-orange-belly
+model_slug: rapala-og-slim-06
+brand: Rapala
+model: OG Slim 06 (Ott's Garage Slim)
+size_label: '06'
+category: crankbait
+subcategory: flat-side
+color: Unconfirmed — olive craw orange belly
+color_confirmed: false
+color_family: craw-red
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.75
+weight_oz: 0.5
+depth_max_ft: 6
+buoyancy: floating
+sound_profile: silent
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- 'possible-same-lure: _SKP6873 (belly view, stamp) grouped with _SKP6874 by adjacency and cream craw belly; verify'
+- 'S5 spot-check: Session 4 high match (Rootbeer Crawdad) reverted - side-by-side with chart swatch did not match; possible-same-lure grouping also unresolved'
+image: rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual.webp
+---
+# Rapala OG Slim 06 (Ott's Garage Slim) - Unconfirmed — olive craw orange belly
+
+![[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Rapala OG Slim 06 (Ott's Garage Slim) - Unconfirmed — olive craw orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - possible-same-lure: _SKP6873 (belly view, stamp) grouped with _SKP6874 by adjacency and cream craw belly; verify
+> - S5 spot-check: Session 4 high match (Rootbeer Crawdad) reverted - side-by-side with chart swatch did not match; possible-same-lure grouping also unresolved
+
+## Identification
+
+[**Colorway**:: Unconfirmed — olive craw orange belly]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
+
+[**Appearance**:: Olive/gold back, silver-white glitter belly with black crawfish-segment line art, yellow eye with black eyebrow lines, orange lower edge]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Belly/top print 'Ott's Garage Slim 06' legible in _SKP6873 (size 06). _SKP6874 side view matches belly pattern. | Session 4 chart match 'Rootbeer Crawdad': https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html ; Viewed Tackle Warehouse OGS6 colour image. Olive back, silver-white glitter belly with black craw lines, orange lower edge, yellow eye (viewed both _SKP6873/_SKP6874); matches Rootbeer Crawdad.
+>
+> Source photos: _SKP6873, _SKP6874
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.75 |
+| Weight (oz) | 0.5 |
+| Max depth (ft) | 6 |
+| Buoyancy | floating |
+| Sound | silent |
+
+Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Craw / Red at a glance
+> Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
+
+> [!example]- Alternate photo views
+> ![[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]
+- Brand: [[moc-brand-rapala|Rapala]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-craw-red|Craw / Red]]
+- Other colorways of this model: [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]], [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]]
+

@@ -1,0 +1,108 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/13-fishing
+- fishing/color/black-blue
+- fishing/id/high
+aliases:
+- 13 Fishing Jabber Jaw 60 - Old Gregg
+- 13 Fishing Jabber Jaw Old Gregg
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[13-fishing-jabber-jaw-60]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-13-fishing]]'
+- '[[moc-color-black-blue]]'
+batch_id: batch_01
+item_slug: 13-fishing-jabber-jaw-60-solid-metallic-blue-black-back
+model_slug: 13-fishing-jabber-jaw-60
+brand: 13 Fishing
+model: Jabber Jaw
+size_label: '60'
+category: crankbait
+subcategory: squarebill
+color: Old Gregg
+color_confirmed: true
+color_family: black-blue
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: tiny light mark on belly near rear hanger; otherwise clean
+hook_mods: []
+length_in: 2.375
+weight_oz: 0.625
+depth_max_ft: 4
+buoyancy: floating
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- chart-matched by agent (session 4); user may re-verify
+image: 13-fishing-jabber-jaw-60-solid-metallic-blue-black-back-actual.webp
+---
+# 13 Fishing Jabber Jaw 60 - Old Gregg
+
+![[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - Old Gregg</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Old Gregg]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
+
+[**Appearance**:: Black back with black mottled bars over metallic blue sides and belly, blue eye socket; black trebles. Differs from the black/green-scale lure _SKP6682 (brighter solid blue sides).]
+
+[**Condition**:: tiny light mark on belly near rear hanger; otherwise clean]
+
+> [!methodology-and-sources]- Identification evidence
+> Top-view body print 'JABBER JAW 60' with 13 Fishing logo and black rectangular bill visible in top frames (e.g. _SKP6677, _SKP6683, _SKP6697); silver metal lip with split ring in side frames. Size 60 from print. Photos are top+side pairs shot consecutively. Pairs: _SKP6683/_SKP6684. | Session 4 chart match 'Old Gregg': https://www.opticsplanet.com/13-fishing-jabber-jaw-deep-hybrid-squarebill-1-2oz-7-9lb.html ; Old Gregg swatch: black back with blue metallic sides and belly; crop _SKP6684 same.
+>
+> Source photos: _SKP6683, _SKP6684
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.375 |
+| Weight (oz) | 0.625 |
+| Max depth (ft) | 4 |
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Black / Blue at a glance
+> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
+
+> [!example]- Alternate photo views
+> ![[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back-actual-alt1.webp]]
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]
+- Brand: [[moc-brand-13-fishing|13 Fishing]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-black-blue|Black / Blue]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]], [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]]
+

@@ -1,0 +1,131 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/strike-king
+aliases:
+- Strike King Pro Model 5XD
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-3xd]]'
+- '[[strike-king-6xd]]'
+model_slug: strike-king-5xd
+brand: Strike King
+model: Pro Model 5XD
+size_label: 5XD
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 1
+total_quantity: 1
+length_in: 2.5
+weight_oz: 0.625
+depth_max_ft: 15
+---
+# Strike King Pro Model 5XD
+
+> [!abstract] Overview
+> The 5XD is the middle of Strike King's XD deep-diving series: Tackle Warehouse lists it at 2.5 inches, 5/8 oz, running about 15 ft. It is the working ledge crank: heavy enough to cast on a spinning-width crankbait rod, deep enough for most summer ledges. IDENTITY WARNING: the single item filed here (_SKP6890, a blue-back/chartreuse/orange-throat) has no legible stamp and is identical in paint to items filed under 6XD (_SKP6456, _SKP6889). My weak shape observation: in the photo it has a rounder, shorter-billed profile than the 6889 frame but this is a weak visual cue and not conclusive and I have kept the folder prior (5XD). Confirm by checking the bill/body for a printed '5XD' or measuring length against the 2.5 in spec.
+
+[**Inventory**:: 1 colorways, 1 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.5 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK5XD.html) |
+| weight_oz | 0.625 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK5XD.html) |
+| depth_max_ft | 15 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK5XD.html) |
+
+## How it works
+
+General practice for mid-size XD cranks: a broad, medium-frequency wobble that deflects well off hard cover and still runs true at faster speed. The 5/8 oz body has enough mass to throw into wind and to keep the bait tracking when it hits rock. It reaches the 12-15 ft zone mainly through bill angle; with the line tie in the stock position the bait dives steeply and quickly. Where it fails: fish holding above 8-10 ft, where it must be fished with a long cast to make depth and tends to crash into the bottom, and very weedy lakes where the bill fouls. (General bass-fishing practice, not a Strike King claim.)
+
+## Conditions and forage
+
+Summer and early-fall ledge fishing, 12-15 ft, water temps 65-85F, with fish relating to shad schools, crawfish on chunk rock, or bluegill on deeper brush. The inventory piece is a Powder Blue Back Char-style paint (matches the retailer's color of that name at the 5XD page), a chartreuse-and-blue pattern that works in stained water and low light, and as a baitfish/bluegill-spawning-area flash color in clearer water. It fails in cold (under 50F), where a lipless or jig is better, and when fish are in the top 6 ft. (General bass-fishing practice, not a Strike King claim.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | summer, fall |
+| Cover | ledges, points, rock, chunk-rock |
+| Forage | shad schools, crawfish, bluegill |
+| Target species | bass |
+| Water temp (F) | 65 to 85 |
+
+## Cover tactics
+
+Fish it on the first deep break: the edge of a main-lake point at 10-14 ft, ledges with scattered rock, channel swing banks, and offshore humps. Cast across, not up the break, so the bait stays in the depth zone longer. Deflection is the whole game: bounce off rock or stumps, then pause. Where it fails: heavy brush, thick hydrilla, and snaggy wood, where the exposed bill and treble hooks will hang; use it over clean rock and sand-gravel bottoms. (General bass-fishing practice, not a Strike King claim.)
+
+## Retrieves
+
+### Fast crank to depth, then slow
+[**Retrieve-Fast-crank-to-depth-then-slow**:: Crank hard for the first 6-8 turns to dive, then slow so the bait grinds bottom.]
+
+*When:* Making depth on a long cast
+
+### Bounce-and-pause
+[**Retrieve-Bounce-and-pause**:: Let the bill hit a rock, stop, let the bait float up an inch or two, then resume.]
+
+*When:* Rocky ledges with neutral fish
+
+### Burn-and-kill
+[**Retrieve-Burn-and-kill**:: Burn the bait for several turns, then kill it for a one-count so it hangs and backs up.]
+
+*When:* Schooling shad, active fish at depth
+
+## Gear and knots
+
+[**Line**:: 10-14 lb fluorocarbon (10 lb for maximum depth, 12-14 lb around rock)]
+[**Rod**:: 7'6-8' glass or composite crankbait rod]
+[**Reel ratio**:: 5.3:1-6.4:1]
+[**Knot**:: free-swinging knot such as a Palomar or non-slip loop knot]
+
+General practice: 7'6-8' glass or composite crankbait rod, 5.3:1-6.4:1 reel, 10-14 lb fluorocarbon (10 lb for maximum depth, 12-14 lb around rock). Use a free-swinging knot such as a Palomar or non-slip loop knot. (General bass-fishing practice, not a Strike King claim.)
+
+## Hardware and tuning
+
+The retailer page recommends upgrading the stock trebles. The inventory item carries a red front treble and a black rear treble (mixed), so at least one hook was replaced; treat the hooks as a condition note, not a factory spec. Tune by bending the line tie in tiny increments toward the side the bait runs away from, testing at boat-side speed each time. Check split rings; deep cranks absorb a lot of rock contact. (General bass-fishing practice, not a Strike King claim.)
+
+## Compared with other models in this inventory
+
+Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackle Warehouse: the 5XD is the pick when the 3XD will not reach and the 6XD is too much bait to cast all day. In-hand, body shape is the only available discriminator and it is subtle; stamps and length measurement are the only reliable ways to separate it from a 6XD.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/descpage-SK5XD.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-3xd|Strike King Pro Model 3XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-6xd|Strike King Pro Model 6XD]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

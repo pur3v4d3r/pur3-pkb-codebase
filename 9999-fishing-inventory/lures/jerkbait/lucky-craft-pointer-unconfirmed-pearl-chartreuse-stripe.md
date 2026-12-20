@@ -1,0 +1,107 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/jerkbait/suspending-jerkbait
+- fishing/brand/lucky-craft
+- fishing/color/shad-natural
+- fishing/id/medium
+aliases:
+- Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+- Lucky Craft Pointer (SP / Deep Diver) Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[lucky-craft-pointer]]'
+link-related:
+- '[[moc-category-jerkbait]]'
+- '[[moc-brand-lucky-craft]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe
+model_slug: lucky-craft-pointer
+brand: Lucky Craft
+model: Pointer (SP / Deep Diver)
+category: jerkbait
+subcategory: suspending-jerkbait
+color: Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+color_confirmed: false
+color_family: shad-natural
+quantity: 2
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: no visible wear noted
+hook_mods: []
+length_in: 4
+weight_oz: 0.625
+buoyancy: suspending
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged'
+- 'color candidates (session 4, unverified): Chartreuse Shad'
+image: lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-actual.webp
+---
+# Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+
+![[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe</span> - quantity **2**, identification confidence **medium**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged
+> - color candidates (session 4, unverified): Chartreuse Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed - pearl white body with chartreuse-yellow lateral stripe]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: Pearl white/gray body, chartreuse-yellow lateral stripe from gill to tail, black eye with yellow ring, gray spot behind gill, clear bill; black nickel trebles]
+
+[**Condition**:: no visible wear noted]
+
+> [!methodology-and-sources]- Identification evidence
+> Pointer-style minnow body. 6363 has a long deep-diver style bill, 6387 a shorter bill. Same colorway pattern. Chartreuse Shad is a Lucky Craft Pointer 100SP colorway per retailer text listings (tackledirect/omnia), but no swatch was viewable, so not confirmed. Body length on mat grid roughly 9-10 cm class (consistent with Pointer 100) but not reliable enough for slug.
+>
+> Source photos: _SKP6363, _SKP6387
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 4 |
+| Weight (oz) | 0.625 |
+| Buoyancy | suspending |
+
+Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]
+- Brand: [[moc-brand-lucky-craft|Lucky Craft]]
+- Category: [[moc-category-jerkbait|Jerkbaits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
+

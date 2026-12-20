@@ -1,0 +1,134 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/deep-diver
+- fishing/brand/6th-sense
+aliases:
+- 6th Sense Cloud 9 C15
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-6th-sense]]'
+- '[[6th-sense-cloud-9-c10]]'
+model_slug: 6th-sense-cloud-9-c15
+brand: 6th Sense
+model: Cloud 9 C15
+size_label: C15
+category: crankbait
+subcategory: deep-diver
+colorways_in_inventory: 2
+total_quantity: 2
+length_in: 2.99
+weight_oz: 1.0
+depth_min_ft: 13
+depth_max_ft: 17
+---
+# 6th Sense Cloud 9 C15
+
+> [!abstract] Overview
+> The C15 is the offshore tool of the Cloud 9 family in this inventory: 76mm, a full 1 oz, rated 13-17 ft, with #1 black nickel trebles. You have two examples, a blue-back pearl with a pink gill blush and a green-back orange perch (the latter photographed from above as well as the side); official color names are unconfirmed. This bait is for ledges, deeper points and channel breaks, the water where the C10 stops touching bottom. Pick it up when you know where the fish are and need to reach them.
+
+[**Inventory**:: 2 colorways, 2 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.99 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| weight_oz | 1.0 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| depth_min_ft | 13 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| depth_max_ft | 17 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| hook_size | #1 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+
+## How it works
+
+At an ounce the C15 behaves differently from the lighter C-series baits. The mass gives it momentum, so the wobble is wider and slower and the recovery after a bottom hit is a heavier kick you feel in the rod. The long bill sets running depth, and the 1 oz body gets down with less line out, so you load the rod and feel the bill's vibration clearly. The weight also casts far, which matters when you need to reach past a ledge and bring the bait up the slope. The flip side is that any weed or debris on the hooks kills the action, so check after each snag.
+
+## Conditions and forage
+
+Summer and early fall are prime: bass hold on offshore ledges and brush piles at 14-18 ft, feeding on shad that cruise the drop. It also works pre-spawn on deep points in clear reservoirs, and in winter when fish sit heavy on bottom at 15 ft or more and you drag it slowly. Forage is shad first; the orange-barred perch pattern imitates bluegill or perch along rock bluffs. It fails when fish suspend above 12 ft or when wind and current keep you from holding depth. (General practice, not sourced to 6th Sense.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear |
+| Season | pre-spawn, summer, fall, winter |
+| Cover | ledges, points, rock, stumps, bluff-walls |
+| Forage | shad, bluegill, perch |
+| Target species | bass |
+
+## Cover tactics
+
+Deep structure is the cover: ledge edges, rock piles, hump tops, channel-bend brush, stump rows at 15 ft. The best cast tracks along the structure so the bait stays at depth for the whole retrieve instead of crossing it; use electronics to find the edge and cast parallel. When the bill touches, pause and let the bait rise a foot, since fish often hit as it floats up. Over shell and gravel, a medium speed that keeps the bill ticking prevents it burying.
+
+## Retrieves
+
+### Ledge crawl
+[**Retrieve-Ledge-crawl**:: Crank fast to reach depth, then slow to a drag along the ledge with the bill on bottom; pause when you feel brush or rock.]
+
+*When:* Fish on deep ledge, bright sky or post-front
+
+### Burn and pause
+[**Retrieve-Burn-and-pause**:: Reel hard for 5-10 turns, stop a beat, resume. The pause lets the weight settle and the bait rises on the restart.]
+
+*When:* Summer fish chasing shad on points
+
+### Sweep and slack
+[**Retrieve-Sweep-and-slack**:: Sweep the rod to the side to move the bait, then reel up the slack. Deflection strikes are common as the pace changes.]
+
+*When:* Heavier cover at 14 ft and deeper
+
+## Gear and knots
+
+[**Line**:: 12-15 lb fluorocarbon or lighter]
+[**Rod**:: 7'6" to 8' heavy crankbait rod in glass or composite]
+[**Reel ratio**:: 5.x:1 big-capacity baitcaster]
+[**Knot**:: Loop knot at the nose]
+
+General practice, not manufacturer guidance: a 7'6" to 8' heavy crankbait rod in glass or composite with a big-capacity 5.x:1 baitcaster that can handle a 1 oz load, and 12-15 lb fluorocarbon or lighter to chase depth. Light line approaches 17 ft; heavy line caps it nearer 13. Loop knot at the nose.
+
+## Hardware and tuning
+
+Manufacturer spec: #1 black nickel trebles, which are stout and rarely need upgrading; sharpen after rocky contact. The line tie sets the track, so if the bait rolls or veers, bend it back with pliers. If you replace hooks, replace split rings with equally strong ones, since the heavy body stresses cheap rings.
+
+## Compared with other models in this inventory
+
+The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 oz, 16-22 ft) and C25 (95mm, 1.9 oz, 23-27 ft) go deeper. The C15 is the first in the line that needs a stout rod because of the weight, and next to the lipped squarebills in this inventory it is not a cover bait at all but a bottom-contact structure crank.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill|Unconfirmed — blue back pearl pink gill]] | 1 | low |
+| [[6th-sense-cloud-9-c15-unconfirmed-green-back-orange-perch|Unconfirmed — green back orange perch]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://6thsensefishing.com/products/cloud-series
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[moc-brand-6th-sense|6th Sense brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+3. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+
+4. **[[moc-color-perch-firetiger|Perch / Fire Tiger]]**
+   - *Connection*: Dominant color family among these colorways.
+

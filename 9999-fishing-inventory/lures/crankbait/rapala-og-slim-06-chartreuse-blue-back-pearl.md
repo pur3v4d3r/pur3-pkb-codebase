@@ -1,0 +1,109 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/flat-side
+- fishing/brand/rapala
+- fishing/color/chartreuse-bright
+- fishing/id/high
+aliases:
+- Rapala OG Slim 06 (Ott's Garage Slim) - Citrus Shad
+- Rapala OG Slim 06 (Ott's Garage Slim) Citrus Shad
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[rapala-og-slim-06]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-rapala]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: rapala-og-slim-06-chartreuse-blue-back-pearl
+model_slug: rapala-og-slim-06
+brand: Rapala
+model: OG Slim 06 (Ott's Garage Slim)
+size_label: '06'
+category: crankbait
+subcategory: flat-side
+color: Citrus Shad
+color_confirmed: true
+color_family: chartreuse-bright
+quantity: 2
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.75
+weight_oz: 0.5
+depth_max_ft: 6
+buoyancy: floating
+sound_profile: silent
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'possible-same-colorway: _SKP6880 back leans green, _SKP6881 more blue with orange throat; likely lighting but verify'
+- chart-matched by agent (session 4); user may re-verify
+image: rapala-og-slim-06-chartreuse-blue-back-pearl-actual.webp
+---
+# Rapala OG Slim 06 (Ott's Garage Slim) - Citrus Shad
+
+![[rapala-og-slim-06-chartreuse-blue-back-pearl-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Rapala OG Slim 06 (Ott's Garage Slim) - Citrus Shad</span> - quantity **2**, identification confidence **high**. Model note: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - possible-same-colorway: _SKP6880 back leans green, _SKP6881 more blue with orange throat; likely lighting but verify
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Citrus Shad]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Aqua-blue to green back with scale print, pearl white sides, chartreuse-yellow belly edge (orange throat blush on one), black gill spot, ring eye]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Two same-viewpoint side views _SKP6880, _SKP6881; shape matches OG Slim; size 06 carried from stamped lure (identical body). | Session 4 chart match 'Citrus Shad': https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html ; Viewed Tackle Warehouse OGS6 colour image. Aqua-green scaled back, pearl-white sides, chartreuse belly edge, black gill spot; matches Citrus Shad.
+>
+> Source photos: _SKP6880, _SKP6881
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.75 |
+| Weight (oz) | 0.5 |
+| Max depth (ft) | 6 |
+| Buoyancy | floating |
+| Sound | silent |
+
+Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]
+- Brand: [[moc-brand-rapala|Rapala]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]], [[rapala-og-slim-06-purple-back-chartreuse-pearl|Big Shad]]
+

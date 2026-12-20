@@ -1,0 +1,106 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+- fishing/color/chartreuse-bright
+- fishing/id/medium
+aliases:
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Lime-chartreuse body
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Unconfirmed — Lime-chartreuse body
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-kvd-1-5-deep-squarebill]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled
+model_slug: strike-king-kvd-1-5-deep-squarebill
+brand: Strike King
+model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+color: Unconfirmed — Lime-chartreuse body
+color_confirmed: false
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 3.375
+weight_oz: 0.4375
+depth_max_ft: 10
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'color candidates: Chartreuse Blue Black Splatter | Citrus Shad'
+image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled-actual.webp
+---
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Lime-chartreuse body
+
+![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Lime-chartreuse body</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - color candidates: Chartreuse Blue Black Splatter | Citrus Shad
+
+## Identification
+
+[**Colorway**:: Unconfirmed — Lime-chartreuse body]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Lime-chartreuse body, green-lime back, fine black speckling, dark eye, white/clear lower belly]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Long clear bill, squarebill-profile 1.5-class body; folder prior KVD 1.5 deep diver. Catalog name per Tackle Warehouse listing: 'Strike King KVD 1.5 Deep Diver Squarebill' (https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html). Color not matched to a chart swatch with certainty. Single side view _SKP6603.
+>
+> Source photos: _SKP6603
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 3.375 |
+| Weight (oz) | 0.4375 |
+| Max depth (ft) | 10 |
+
+Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+

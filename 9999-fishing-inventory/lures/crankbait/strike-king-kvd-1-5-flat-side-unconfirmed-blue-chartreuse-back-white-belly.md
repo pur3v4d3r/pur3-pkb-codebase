@@ -1,0 +1,110 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/flat-side
+- fishing/brand/strike-king
+- fishing/color/chartreuse-bright
+- fishing/id/medium
+aliases:
+- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — blue/chartreuse scaled back, white belly, orange throat
+- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — blue/chartreuse scaled back, white belly, orange throat
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-kvd-1-5-flat-side]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly
+model_slug: strike-king-kvd-1-5-flat-side
+brand: Strike King
+model: KVD 1.5 HC Flat Side Crankbait
+size_label: '1.5'
+category: crankbait
+subcategory: flat-side
+color: Unconfirmed — blue/chartreuse scaled back, white belly, orange throat
+color_confirmed: false
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: light scuff/scratch marks on side
+hook_mods: []
+length_in: 2.25
+weight_oz: 0.375
+depth_min_ft: 8
+depth_max_ft: 10
+sound_profile: silent
+id_confidence: medium
+conf_rank: 1
+needs_human_review: true
+review_reasons:
+- color-name-unconfirmed
+- 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
+image: strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly-actual.webp
+---
+# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — blue/chartreuse scaled back, white belly, orange throat
+
+![[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — blue/chartreuse scaled back, white belly, orange throat</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!warning] <span style='color: #FF00DC;'>Needs human review</span>
+> Colorway name is NOT confirmed; identification is medium.
+> - color-name-unconfirmed
+> - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
+
+## Identification
+
+[**Colorway**:: Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]
+
+[**Colorway-Confirmed**:: no (descriptive placeholder)]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Blue-to-chartreuse scaled back, white belly, black spot, orange gill/throat flash]
+
+[**Condition**:: light scuff/scratch marks on side]
+
+> [!methodology-and-sources]- Identification evidence
+> Deep-bodied, flat-sided diving crankbait with long clear coffin bill and two black-nickel trebles; fits KVD 1.5 Flat Side by body and bill. No legible model stamp, so flat-side vs KVD 1.5 Deep not separable from photos alone. Photos: _SKP6564.
+>
+> Source photos: _SKP6564
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.25 |
+| Weight (oz) | 0.375 |
+| Min depth (ft) | 8 |
+| Max depth (ft) | 10 |
+| Sound | silent |
+
+Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]], [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]]
+

@@ -1,0 +1,107 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+- fishing/color/shad-natural
+- fishing/id/high
+aliases:
+- Strike King KVD 1.5 HC Squarebill (Silent) - Sexy Shad
+- Strike King KVD 1.5 HC Squarebill (Silent) Sexy Shad
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-kvd-1-5-squarebill]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-shad-natural]]'
+batch_id: batch_01
+item_slug: strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe
+model_slug: strike-king-kvd-1-5-squarebill
+brand: Strike King
+model: KVD 1.5 HC Squarebill (Silent)
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+color: Sexy Shad
+color_confirmed: true
+color_family: shad-natural
+quantity: 3
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear (from contact sheet/crop review)
+hook_mods: []
+length_in: 2.25
+weight_oz: 0.375
+depth_min_ft: 3
+depth_max_ft: 6
+sound_profile: silent
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- chart-matched by agent (session 4); user may re-verify
+image: strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe-actual.webp
+---
+# Strike King KVD 1.5 HC Squarebill (Silent) - Sexy Shad
+
+![[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Sexy Shad</span> - quantity **3**, identification confidence **high**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Sexy Shad]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
+
+[**Appearance**:: Blue-grey back with dark scale pattern, yellow lateral stripe, white pearl belly, orange throat accent, black gill spot]
+
+[**Condition**:: clean, no visible wear (from contact sheet/crop review)]
+
+> [!methodology-and-sources]- Identification evidence
+> Folder prior KVD 1.5 Squarebill; body shape, short squarebill lip and line-tie consistent. Color not verified on a manufacturer chart. Three same-viewpoint shots = three lures. | Session 4 chart match 'Sexy Shad': https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html ; Blue-gray scaled back, yellow lateral stripe, white belly, black spot match Sexy Shad swatch (Sexy Blue Back Herring lacks the spot).
+>
+> Source photos: _SKP6538, _SKP6590, _SKP6591
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.25 |
+| Weight (oz) | 0.375 |
+| Min depth (ft) | 3 |
+| Max depth (ft) | 6 |
+| Sound | silent |
+
+Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Shad / Natural at a glance
+> Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-shad-natural|Shad / Natural]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]]
+

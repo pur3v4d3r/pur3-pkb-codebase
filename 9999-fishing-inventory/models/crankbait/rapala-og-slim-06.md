@@ -1,0 +1,145 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/flat-side
+- fishing/brand/rapala
+aliases:
+- Rapala OG Slim 06 (Ott's Garage Slim)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-rapala]]'
+model_slug: rapala-og-slim-06
+brand: Rapala
+model: OG Slim 06 (Ott's Garage Slim)
+size_label: '06'
+category: crankbait
+subcategory: flat-side
+colorways_in_inventory: 9
+total_quantity: 10
+length_in: 2.75
+weight_oz: 0.5
+depth_max_ft: 6
+buoyancy: floating
+sound_profile: silent
+---
+# Rapala OG Slim 06 (Ott's Garage Slim)
+
+> [!abstract] Overview
+> The OG Slim 06 is the Ott's Garage Slim from Rapala's OG Series, designed with Ott DeFoe: a flat-sided balsa crankbait about 2 3/4 in long and a half ounce, silent, with a thin circuit-board lip. Pick it when a fat crank is too much, when bass are tight to structure, and when you want a bait that feels everything and runs true. US retailers rate it to 6 ft while Rapala UK lists 2.4-3.3 m, so treat depth as an unresolved conflict. In this inventory it is the deepest color set (9 items), spanning shad (Big Shad, Citrus Shad, Green Gizzard Shad, Silver) and craw (Chartreuse Rootbeer, Rootbeer, Red, Dark Brown) colors, with one olive-back pearl yellow-fin pattern that matches no current chart color.
+
+[**Inventory**:: 9 colorways, 10 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.75 | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| weight_oz | 0.5 | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| depth_max_ft | 6 | retailer | [source](https://sportco.com/crankbaits-jerkbaits/rapala-og-slim-6/) |
+| buoyancy | floating | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| sound_profile | silent | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| hook_size | #3 | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| hook_count | 2 | manufacturer | [source](https://www.rapala.co.uk/uk_en/ott-s-garage-slim) |
+| hook_type | VMC black nickel 1X strong hybrid treble | retailer | [source](https://sportco.com/crankbaits-jerkbaits/rapala-og-slim-6/) |
+
+## How it works
+
+Manufacturer copy: balsa, flat-sided, medium wobble with tight side-to-side action, thin lightweight circuit-board lip for sensitive feel of bottom structure, silent and non-rattling. General practice: the stiff light lip transmits vibration and contact to the rod tip but deflects off cover quickly. The slim body moves less water than a wide crank, giving a quiet subtle thump bass in clear water tolerate. The balsa floats up on a pause, which is excellent for stop-and-go and backing out of rock crevices. All attraction is wobble and flash. The slim profile tracks true at higher speeds, so it can be burned for reaction strikes.
+
+## Conditions and forage
+
+General practice: ideal in clear to lightly stained water between about 50 and 80 F around rock, chunk rock, bluffs and wood. The slim silhouette is a close match to 2-3 in shad and, in craw colors, to crawfish. Shad patterns work best in clear water, overcast, and when bass chase baitfish; craw colors work at pre-spawn and when crawdads move off rock in spring and fall. Because it is slim and quiet it excels on pressured water where louder baits are overused, and it is weak in muddy water where subtle vibration is lost.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | pre-spawn, post-spawn, summer, fall |
+| Cover | rock, chunk-rock, riprap, wood, stumps, points, ledges |
+| Forage | shad, crawfish, bluegill |
+| Target species | largemouth bass, smallmouth bass, spotted bass |
+
+## Cover tactics
+
+Cast to points, rock transitions, riprap, bridge pilings, docks and wood and grind it into contact. A medium retrieve gets it to the middle of its rated range; raise the rod tip for shallower passes. When it hits rock, stop reeling for a count of two and let it float up or crawl. On bluff walls run it parallel to the wall with the rod tip low. It performs poorly in heavy weed cover (the bill grabs) and in water deeper than its rating.
+
+## Retrieves
+
+### Steady medium
+[**Retrieve-Steady-medium**:: Cast, crank to depth, then hold a steady pace so the bill touches bottom or cover occasionally.]
+
+*When:* Search mode on points and rock
+
+### Stop-and-float
+[**Retrieve-Stop-and-float**:: Crank to contact, pause until the bait floats up two or three feet, then resume; strikes often come as it rises.]
+
+*When:* Following fish or cooler water
+
+### Burn and rip
+[**Retrieve-Burn-and-rip**:: Crank fast for 4-5 turns, snap the rod tip, then pause; the bait darts erratically when sped up.]
+
+*When:* Aggressive fish, wind-blown banks
+
+## Gear and knots
+
+[**Line**:: 10-14 lb fluorocarbon]
+[**Rod**:: 7'0" medium, moderate-fast (glass/composite)]
+[**Reel ratio**:: 6.3:1-7.1:1]
+[**Knot**:: Loop knot or Palomar with small snap]
+
+General practice: a 7'0" medium moderate-fast glass or composite crankbait rod absorbs lunges and keeps trebles pinned on a light 2 3/4 in body. 10-14 lb fluorocarbon runs the rated depth and has enough stretch to prevent pulled hooks. Use a loop knot or small snap so the bait swings freely. A 6.3:1-7.1:1 reel keeps pace control easy for contact-and-pause retrieves.
+
+## Hardware and tuning
+
+Two No. 3 trebles per Rapala UK; US retailers list VMC black nickel 1X strong hybrid trebles. General practice: tune by gently bending the line tie opposite the lean; the circuit-board lip is not adjustable, so do not bend it. Replace trebles with sharp hybrids after a few seasons and sharpen points after every rock contact; the slim body tolerates only a slightly larger hook, so test action before committing.
+
+## Compared with other models in this inventory
+
+Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobble and quiet profile, ideal for clear water and finesse crank fishing; the BX Brat is a squarebill with a wider kick and sturdier shell for cover. They are rated similarly (about 6 ft by US sources), so choose on cover density and water clarity.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[rapala-og-slim-06-purple-back-chartreuse-pearl|Big Shad]] | 1 | high |
+| [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]] | 2 | high |
+| [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]] | 1 | high |
+| [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-silver-black-back-red-throat|Silver]] | 1 | high |
+| [[rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin|Unconfirmed — olive back pearl yellow fin]] | 1 | medium |
+| [[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly|Unconfirmed — olive craw orange belly]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.rapala.co.uk/uk_en/ott-s-garage-slim
+> - https://sportco.com/crankbaits-jerkbaits/rapala-og-slim-6/
+> - Color chart: https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html
+> Researched 2026-12-20 (claude-session4-research-agent).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-rapala|Rapala brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+
+3. **[[moc-color-craw-red|Craw / Red]]**
+   - *Connection*: Dominant color family among these colorways.
+
+4. **[[moc-color-chartreuse-bright|Chartreuse / Bright]]**
+   - *Connection*: Dominant color family among these colorways.
+

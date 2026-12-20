@@ -1,0 +1,150 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+aliases:
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-kvd-1-5-flat-side]]'
+- '[[strike-king-kvd-1-5-squarebill]]'
+model_slug: strike-king-kvd-1-5-deep-squarebill
+brand: Strike King
+model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 20
+total_quantity: 20
+length_in: 3.375
+weight_oz: 0.4375
+depth_max_ft: 10
+---
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
+
+> [!abstract] Overview
+> Catalog caution: Tackle Warehouse lists this as the 'Strike King KVD 1.5 Deep Diver Squarebill Crankbaits', but its own spec row reads 3-3/8 inch, 7/16 ounce and 10 feet, with no model-size label, and other retailers describe it as 'KVD Squarebill 1.5 7/16 oz Deep Silent, dives to 9 ft'. I could not tie these baits to packaging, so the name, the 3-3/8 inch length and the exact depth are retailer-sourced and unverified; the photographed baits are clear-billed with a long lip. Only the retailer values are cited.
+
+[**Inventory**:: 20 colorways, 20 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 3.375 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html) |
+| weight_oz | 0.4375 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html) |
+| depth_max_ft | 10 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html) |
+
+## How it works
+
+The extended squarebill lip drives the bait toward 10 feet (TW) while keeping a squarebill's deflection and wobble; retailer reviews report a tight wobble that deflects off cover, though a few reviewers say it gets squirrelly if reeled too fast and does not reach 10 ft. Treat the depth as a ceiling, not a promise. General practice: heavier line and fast reeling will cut depth by a foot or two.
+
+## Conditions and forage
+
+Use it when bass sit just off the shallow zone: 6-9 foot grass edges, wood, and rocky transitions, especially in spring and fall when they stage. It matches shad, bluegill, and craw forage like the other KVD models; pick colors by clarity. It is a clear to stained water bait; in dirty water a rattling bait is a better choice.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | fall |
+| Cover | grass-edges, submerged-grass, wood, stumps, rock |
+| Forage | shad, bluegill, craw |
+| Target species | bass |
+
+## Cover tactics
+
+TW pitches it at submerged grass and wood, the places where a squarebill's deflection helps and a standard deep crank would hang. Fish it across the top of 5-8 foot grass edges, or over submerged brush and stumps, cranking down so it touches as it passes. It will not reach 12+ foot structure, and in thick weed beds the long lip fouls.
+
+## Retrieves
+
+### Dig-and-deflect
+[**Retrieve-Dig-and-deflect**:: Cast long, crank down, and let the lip hit cover; pause on contact.]
+
+*When:* Fish on 6-9 ft wood or grass edges
+
+### Stop-and-go
+[**Retrieve-Stop-and-go**:: Stop for one to two seconds after contact so it rises.]
+
+*When:* Pressured fish or cold water
+
+### Slow roll
+[**Retrieve-Slow-roll**:: Low reel speed and a low rod tip keep it deep and slow.]
+
+*When:* Fish tight to bottom
+
+## Gear and knots
+
+[**Line**:: 10-12 lb fluorocarbon]
+[**Rod**:: 7'6" medium-heavy cranking rod]
+[**Reel ratio**:: 6.4:1 or lower]
+[**Knot**:: loop knot]
+
+A 7'6" medium-heavy cranking rod, 6.4:1 or lower reel, and 10-12 lb fluorocarbon (general practice). A thinner line increases depth and a loop knot keeps the wobble free.
+
+## Hardware and tuning
+
+Several baits in the inventory have red or black-nickel trebles, a feathered rear treble, or a long split ring on the rear; those mods add drag and can shorten depth. Reviewers on the retailer pages report inconsistent running; test each bait and tune the line-tie in small increments.
+
+## Compared with other models in this inventory
+
+Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against the Flat Side (8-10 ft) it has a larger body and longer overall length according to retailer listings.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Unconfirmed — Dark brick-red back and sides with black rib barring]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Unconfirmed — Dark olive/black back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Unconfirmed — Olive-gold bluegill/green-sunfish pattern with dark back and scale/barring detail]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pearl sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-orange-yellow-honeycomb|Unconfirmed — Orange-amber back fading to yellow belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-pearl-white-olive-back-speckle|Unconfirmed — Pearl/off-white sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-pearl-white|Unconfirmed — Solid pearl white body with faint iridescent blue/lilac sheen]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body with honeycomb scale pattern]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-olive-back-black-spot|Unconfirmed — White/pearl sides and belly]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html
+> - Color chart: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

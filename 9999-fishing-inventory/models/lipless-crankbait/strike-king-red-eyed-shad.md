@@ -1,0 +1,150 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/lipless-crankbait/lipless
+- fishing/brand/strike-king
+aliases:
+- Strike King Red Eyed Shad
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-lipless-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+model_slug: strike-king-red-eyed-shad
+brand: Strike King
+model: Red Eyed Shad
+category: lipless-crankbait
+subcategory: lipless
+colorways_in_inventory: 21
+total_quantity: 21
+buoyancy: sinking
+---
+# Strike King Red Eyed Shad
+
+> [!abstract] Overview
+> The Red Eyed Shad (Tackle Warehouse lists it as 'Red Eye Shad') is Strike King's sinking lipless crankbait with 3D red eyes, free-floating rattles, and VMC vanadium cone-cut trebles. It is sold in four sizes: 2 in 1/4 oz, 2.25 in 3/8 oz, 2.5 in 1/2 oz, and 3 in 3/4 oz (all sinking). Tackle Warehouse also says pro staff have had success letting it fall. IDENTITY CAVEATS: (1) The 28 items in this folder mix at least two things: items with no stamp (the standard Red Eyed Shad) and items stamped '2-TAP' on the body (_SKP6819, 6820, 6821, 6822, 6823, 6824, 6799), which appear to be the Red Eyed Shad Tungsten 2-Tap variant. I could not verify the 2-Tap specs from a fetchable source, so no 2-Tap spec is cited. (2) _SKP6835 is a visibly smaller, slimmer chrome/blue-back lipless that could be a different size of this bait or a different lipless (for example, a Bitsy Shad); the model is uncertain. (3) Individual sizes are not measurable from the crops (several have no mat grid), so length and weight are not asserted.
+
+[**Inventory**:: 21 colorways, 21 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| buoyancy | sinking | retailer | [source](https://www.tacklewarehouse.com/descpage-SKRES.html) |
+| hook_type | VMC vanadium cone-cut treble | retailer | [source](https://www.tacklewarehouse.com/descpage-SKRES.html) |
+
+## How it works
+
+General lipless practice: the bait has no lip; the line tie is on the back and the body shape creates a tight, high-frequency vibration from the moment it moves. It sinks, so the bait can be fished at any depth by counting down. The rattles are free-floating, so they hit on the fall and on the pause as well as during the retrieve. The tight shimmy is most apparent at medium retrieve speed and the bait will roll over if cranked too fast. Where it fails: in heavy weed mats (it fouls and the hooks collect grass, though it can be ripped free), and very cold water where fish ignore fast, loud baits. (General bass-fishing practice, not a Strike King claim.)
+
+## Conditions and forage
+
+Wide use: pre-spawn through fall, 45-85F, in stained to clear water. The sinking, loud profile covers water. Match forage: shad patterns (Sexy Shad, Chrome, Gizzard) over open flats, craw patterns (red, orange, brown) in spring around rock, and bluegill patterns in summer. The inventory has all three groups: chrome/black-back (_SKP6803, 6804, 6819), craws (6810, 6813, 6814, 6815), and bluegill prints (6809, 6824). It fails in dead calm gin-clear water with high pressure, where a quieter bait works better, and in muddy water where color matters less than rattle. (General bass-fishing practice, not a Strike King claim.)
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear, stained |
+| Season | pre-spawn, summer, fall |
+| Cover | submerged-grass, grass-edges, flats, riprap, points |
+| Forage | shad, crawfish, bluegill |
+| Target species | bass |
+| Water temp (F) | 45 to 85 |
+
+## Cover tactics
+
+Fish it over the tops of submerged grass, along grass edges, over flats, along riprap and shorelines in spring, and off the edges of points. Lipless baits are a search bait that can be made to fish shallow (rip and tick) or deep (count down and yo-yo). Fouling on grass is the downside; rip the bait to free it, since the strike often comes then. Where it fails: heavy matted vegetation, brush, and timber, where the exposed trebles hang. (General bass-fishing practice, not a Strike King claim.)
+
+## Retrieves
+
+### Steady retrieve
+[**Retrieve-Steady-retrieve**:: Cast, count it down to the depth you want, then reel steadily.]
+
+*When:* Open flats, shad schools
+
+### Rip and pause
+[**Retrieve-Rip-and-pause**:: Rip the bait free of grass with a sharp upward sweep, then let it fall on a semi-slack line; most strikes come on the fall.]
+
+*When:* Grass tops
+
+### Yo-yo
+[**Retrieve-Yo-yo**:: Let it sink, lift the rod to 10-11 o'clock, drop it back, and keep contact with the line as it falls.]
+
+*When:* Cold water or deeper fish
+
+### Free fall
+[**Retrieve-Free-fall**:: Cast, let it fall on a slack line to depth, and watch the line for a tick.]
+
+*When:* Suspended fish; Tackle Warehouse notes the pro staff use it this way
+
+## Gear and knots
+
+[**Line**:: 12-17 lb fluorocarbon or 15-20 lb braid with a fluorocarbon leader]
+[**Rod**:: 7' medium or medium-heavy rod with moderate action]
+[**Reel ratio**:: 6.x:1 or 7.x:1]
+[**Knot**:: snap or loop knot for a full swing]
+
+General practice: 7' medium or medium-heavy rod with moderate action (a parabolic rod keeps the small treble hooks pinned), 6.x:1 or 7.x:1 reel, 12-17 lb fluorocarbon or 15-20 lb braid with a fluorocarbon leader; use a snap or loop knot for a full swing. (General bass-fishing practice, not a Strike King claim.)
+
+## Hardware and tuning
+
+Tackle Warehouse lists VMC vanadium cone-cut trebles and recommends upgrading. Photos show black trebles, with some having a red-tinted or silver treble, so replacement hooks may be present. The bait has no lip; to tune it, bend the line tie slightly if it rolls over to one side. A bait that does not vibrate properly may have a bent line tie or a damaged eye; the 3D eyes are glued on. Check hooks for dulling on rock.
+
+## Compared with other models in this inventory
+
+Within this inventory, the Red Eyed Shad is the only lipless; the others in this batch (3XD/5XD/6XD, Hybrid Hunter) are lipped crankbaits. Use the lipless for covering open water quickly and for grass tops, and the lipped baits for deflecting cover at set depths.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots|Bleeding Chrome Black Back]] | 1 | high |
+| [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]] | 1 | high |
+| [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back]] | 1 | high |
+| [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw]] | 1 | high |
+| [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-blue-head-gold-body|Unconfirmed - blue head gold body]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-bluegill-green-scaled-yellow-belly|Unconfirmed - bluegill green scaled yellow belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-chrome-blue-back-textured|Unconfirmed - chrome blue back textured]] | 1 | low |
+| [[strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-stripe|Unconfirmed - clear body black back chartreuse stripe]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-dark-red-craw-black-bars|Unconfirmed - dark red craw black bars]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-gold-black-back-orange-nose|Unconfirmed - gold black back orange nose]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-olive-smoke-translucent-green|Unconfirmed - olive smoke translucent green]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-orange-copper-black-back-yellow-marks|Unconfirmed - orange copper black back yellow marks]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-pearl-blue-sheen-sexy-shad-style|Unconfirmed - pearl blue sheen sexy shad style]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-pearl-white-black-purple-back-scales|Unconfirmed - pearl white black purple back scales]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-purple-back-red-body-yellow-belly|Unconfirmed - purple back red body yellow belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-red-black-crackle-top-view|Unconfirmed - red black crackle top view]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-red-black-fleck-craw|Unconfirmed - red black fleck craw]] | 1 | medium |
+| [[strike-king-red-eyed-shad-unconfirmed-white-purple-back-red-gill-gold-spot|Unconfirmed - white purple back red gill gold spot]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/descpage-SKRES.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+2. **[[moc-category-lipless-crankbait|Lipless Crankbaits]]**
+   - *Connection*: How this bait fits next to other lipless crankbaits.
+
+3. **[[moc-color-craw-red|Craw / Red]]**
+   - *Connection*: Dominant color family among these colorways.
+
+4. **[[moc-color-chrome-flash|Chrome / Flash]]**
+   - *Connection*: Dominant color family among these colorways.
+

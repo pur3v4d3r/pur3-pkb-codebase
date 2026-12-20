@@ -1,0 +1,138 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/topwater/walking-bait
+- fishing/brand/heddon
+aliases:
+- Heddon Zara Puppy 3
+- Heddon Zara Puppy
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-topwater]]'
+link-related:
+- '[[moc-brand-heddon]]'
+- '[[heddon-zara-spook]]'
+- '[[heddon-chug-n-spook]]'
+model_slug: heddon-zara-puppy
+brand: Heddon
+model: Zara Puppy
+size_label: '3'
+category: topwater
+subcategory: walking-bait
+colorways_in_inventory: 2
+total_quantity: 2
+length_in: 3
+weight_oz: 0.25
+---
+# Heddon Zara Puppy 3
+
+> [!abstract] Overview
+> The Zara Puppy is the 3 in, 1/4 oz scale-down of the Zara Spook, with two treble hooks (Tackle Warehouse lists it at 3 in, 1/4 oz, topwater, two trebles). It is made for the day the full-size Spook gets refused: clear water, pressured fish, spinning tackle, smallmouth and spotted bass, and small baitfish. The four items in this inventory carry a body stamp 'HEDDON / ZARA PUPPY' or 'Zara Puppy' script, and visibly smaller hooks and bodies in proportion than the Spook crops, which is why they are grouped under the Puppy rather than the Spook.
+
+[**Inventory**:: 2 colorways, 2 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 3 | retailer | [source](https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html) |
+| weight_oz | 0.25 | retailer | [source](https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html) |
+| hook_count | 2 | retailer | [source](https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html) |
+
+## How it works
+
+The Puppy has the same lip-free, tail-weighted, pencil shape as the Spook, scaled down. The line tie sits at the nose; when you twitch and give slack, the nose pivots and the tail slides the opposite way, so the bait zig-zags across the surface. At 1/4 oz it is lighter and quicker than the Spook: the swings are shorter (about 8-12 in), the cadence is faster, and the bait is easier to stop and restart. Light weight means shorter casts into wind, and a loop knot or small snap makes a noticeable difference in how wide it walks.
+
+## Conditions and forage
+
+The Puppy shines when bass are keyed on small forage: juvenile shad, minnows, and small bluegill. It is a first choice on bright, flat-calm mornings in clear lakes, on river smallmouth, on shallow spawning flats after the spawn, and anywhere that fish have been seeing 5 in topwaters all season. Water temperature in the 60s-80s F is best. In rough water or a heavy chop its light weight and low profile can be hard for fish to see or for you to feel, so go to the bigger Spook. General practice: use natural patterns (baby bass, black shiner, shad prints) in clear water and bone or white on cloudy days.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | clear |
+| Season | post-spawn |
+| Cover | points, submerged-grass, flats, docks |
+| Forage | juvenile shad, minnows, small bluegill |
+| Target species | bass, smallmouth, spotted bass |
+| Water temp (F) | 60 to ? |
+
+## Cover tactics
+
+Walk it across shallow points, over submerged grass and pea gravel flats, along shaded banks and under overhanging limbs, and in the pockets between docks. The small size lets you thread tight pockets where a Spook would be too intrusive. Throw past a visible target, walk the bait to it, and pause when the bait is within a couple of feet. Avoid heavy vegetation since the exposed trebles will foul quickly.
+
+## Retrieves
+
+### Finesse walk
+[**Retrieve-Finesse-walk**:: Light twitches on slack line, short swings; pause 3-4 seconds every few steps.]
+
+*When:* Clear, calm water, pressured fish
+
+### Cadence walk
+[**Retrieve-Cadence-walk**:: Fast, rhythmic twitches that skate the bait; keep it moving so it stays on the surface.]
+
+*When:* Schooling shad or minnows
+
+### Stop-and-go
+[**Retrieve-Stop-and-go**:: Walk, stop, let rings dissipate, walk again; the pause often triggers the strike.]
+
+*When:* Fish following but not committing
+
+### Shallow skitter
+[**Retrieve-Shallow-skitter**:: Short sharp twitches that make a small splash; let it sit beside cover.]
+
+*When:* Spawn flats, wood in 1-3 ft
+
+## Gear and knots
+
+[**Line**:: 8-12 lb mono, or 10-15 lb braid with a 12-15 lb fluorocarbon or mono leader of about 2-3 ft]
+[**Rod**:: 6'6" to 7' medium-power spinning or light baitcasting rod with a fast tip]
+[**Reel ratio**:: 5.x-6.x:1 spinning reel]
+[**Knot**:: Small loop knot or #2-#4 split ring at the nose]
+
+General practice, not manufacturer guidance: a 6'6" to 7' medium-power spinning or light baitcasting rod with a fast tip, 8-12 lb mono, or 10-15 lb braid with a 12-15 lb fluorocarbon or mono leader of about 2-3 ft. A small loop knot or a #2-#4 split ring at the nose keeps the walk loose. A 5.x-6.x:1 spinning reel is fine; line management is more important than reel speed. Set the hook on weight.
+
+## Hardware and tuning
+
+Two treble hooks are specified by the retailer; hook sizes are not listed on the page cited, so check the packaging. The inventory crops show black trebles; some factory Puppies come with feathered rear trebles. Replace with a treble the same weight if you change hooks. If the Puppy only walks one way, check the eye for bending, and tie a looser knot. A too-heavy rear treble sinks the tail and kills the walk.
+
+## Compared with other models in this inventory
+
+Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning gear, makes a smaller wake and swing, and gets more strikes from smaller or finicky fish; the Spook is a casting-gear bait with more water displacement. Versus the Chug'N Spook Jr.: the Jr. has a cupped face that pops and chugs; the Puppy just glides.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[heddon-zara-puppy-black-back-chrome-scale|Black Shiner]] | 1 | high |
+| [[heddon-zara-puppy-unconfirmed-white-shad-print|Unconfirmed - pearl white with dark shad scale print, yellow eye]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html
+> - Color chart: https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[heddon-zara-spook|Heddon Zara Spook 4.5]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[heddon-chug-n-spook|Heddon Chug'N Spook]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-heddon|Heddon brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-topwater|Topwater Baits]]**
+   - *Connection*: How this bait fits next to other topwater baits.
+

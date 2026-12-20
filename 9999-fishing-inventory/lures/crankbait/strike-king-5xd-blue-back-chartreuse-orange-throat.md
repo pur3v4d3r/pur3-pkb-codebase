@@ -1,0 +1,109 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/strike-king
+- fishing/color/chartreuse-bright
+- fishing/id/high
+aliases:
+- Strike King Pro Model 5XD - Powder Blue Back Char
+- Strike King Pro Model 5XD Powder Blue Back Char
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[strike-king-5xd]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-strike-king]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: strike-king-5xd-blue-back-chartreuse-orange-throat
+model_slug: strike-king-5xd
+brand: Strike King
+model: Pro Model 5XD
+size_label: 5XD
+category: crankbait
+subcategory: deep-diver
+color: Powder Blue Back Char
+color_confirmed: true
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods:
+- red front treble (verify factory vs swap)
+length_in: 2.5
+weight_oz: 0.625
+depth_max_ft: 15
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- 'model 5XD vs 6XD unresolved: no scale in frame (no mat), no printed text; same colorway and body shape as 6XD _SKP6456/_SKP6889'
+- 'hook color: verify factory vs swap'
+- chart-matched by agent (session 4); user may re-verify
+image: strike-king-5xd-blue-back-chartreuse-orange-throat-actual.webp
+---
+# Strike King Pro Model 5XD - Powder Blue Back Char
+
+![[strike-king-5xd-blue-back-chartreuse-orange-throat-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>Strike King Pro Model 5XD - Powder Blue Back Char</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-5xd|Strike King Pro Model 5XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - model 5XD vs 6XD unresolved: no scale in frame (no mat), no printed text; same colorway and body shape as 6XD _SKP6456/_SKP6889
+> - hook color: verify factory vs swap
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Powder Blue Back Char]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Pale blue scaled back, chartreuse-yellow sides/belly, orange throat, black gill spot; red front treble, black rear treble]
+
+[**Hook-Mods**:: red front treble (verify factory vs swap)]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Folder prior Strike King 5XD. Single frame, no mat grid, no printed text. Body shape and colorway are identical to 6XD _SKP6456/_SKP6889; 5XD vs 6XD cannot be separated by eye. Keeping folder prior. | Session 4 chart match 'Powder Blue Back Char': https://www.tacklewarehouse.com/descpage-SK5XD.html ; Blue scaled back, chartreuse body, black spot, orange chin match 5XD swatch. Color confident; model (5XD vs 6XD) unresolved.
+>
+> Source photos: _SKP6890
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.5 |
+| Weight (oz) | 0.625 |
+| Max depth (ft) | 15 |
+
+Sources and basis for each spec are on [[strike-king-5xd|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-5xd|Strike King Pro Model 5XD]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[strike-king-5xd|Strike King Pro Model 5XD]]
+- Brand: [[moc-brand-strike-king|Strike King]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+

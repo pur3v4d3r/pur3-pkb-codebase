@@ -1,0 +1,136 @@
+---
+type: fishing-lure-model
+tags:
+- fishing/lure-model
+- fishing/crankbait/squarebill
+- fishing/brand/strike-king
+aliases:
+- Strike King KVD 1.5 Hard Knock Squarebill
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-category-crankbait]]'
+link-related:
+- '[[moc-brand-strike-king]]'
+- '[[strike-king-kvd-1-5-squarebill]]'
+- '[[strike-king-kvd-2-5-squarebill]]'
+model_slug: strike-king-kvd-1-5-hard-knock-squarebill
+brand: Strike King
+model: KVD 1.5 Hard Knock Squarebill
+size_label: '1.5'
+category: crankbait
+subcategory: squarebill
+colorways_in_inventory: 7
+total_quantity: 7
+length_in: 2.75
+weight_oz: 0.375
+depth_min_ft: 3
+depth_max_ft: 5
+---
+# Strike King KVD 1.5 Hard Knock Squarebill
+
+> [!abstract] Overview
+> The Hard Knock is the rattling version of the KVD 1.5 squarebill. Tackle Warehouse describes it as using the same proven size and shape as the original, with a Hard Knock rattle system; its spec row reads 2-3/4 inches, 3/8 ounce, 3-5 feet. That 2-3/4 inch figure is larger than the 2-1/4 inch listed for the silent 1.5, so I treat the length as a retailer listing that I could not cross-check against the body or packaging. The seven items here are almost all top-view photographs of baits with the HARD KNOCK stamp, so color matching is poor.
+
+[**Inventory**:: 7 colorways, 7 lures]
+
+## Specs
+
+| Spec | Value | Basis | Source |
+|---|---|---|---|
+| length_in | 2.75 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html) |
+| weight_oz | 0.375 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html) |
+| depth_min_ft | 3 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html) |
+| depth_max_ft | 5 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html) |
+
+## How it works
+
+The rattle system lets the bait knock as it deflects, adding a sound signature the silent HC models lack. The body shape and squarebill lip are the same family, so the wandering, searching action carries over, while the knocker adds noise on every contact. General practice: that noise carries farther and is useful in stained water, but may put off heavily pressured fish.
+
+## Conditions and forage
+
+Use it where the silent 1.5 would be too quiet: stained or muddy water, windy days, low light, and fish that need help finding the bait. In stained water, bright chartreuse and red craw patterns make sense. In ultra-clear water or on pressured lakes, step back to the silent version.
+
+| Tactic profile | |
+|---|---|
+| Water clarity | stained, muddy |
+| Cover | rock, stumps, laydowns, shallow-grass, docks |
+| Target species | bass |
+
+## Cover tactics
+
+Same shallow targets as the 1.5: rock, stumps, laydowns, sparse grass, and docks, at 3-5 feet. The rattle is most useful around isolated cover, where a bass may not otherwise notice the bait, and least useful in already noisy places like boat traffic or heavy current.
+
+## Retrieves
+
+### Crank-and-deflect
+[**Retrieve-Crank-and-deflect**:: Reel steadily so the bait contacts cover; the knocker clacks on contact.]
+
+*When:* Stained water around rock or wood
+
+### Pause and tick
+[**Retrieve-Pause-and-tick**:: Stop the bait for a second after a deflection so the rattle settles, then resume (general practice).]
+
+*When:* Fish following
+
+### Fast shallow cover run
+[**Retrieve-Fast-shallow-cover-run**:: Speed up to maximize noise and vibration.]
+
+*When:* Aggressive spring fish
+
+## Gear and knots
+
+[**Line**:: 10-12 lb fluorocarbon]
+[**Rod**:: 7' medium-power cranking rod]
+[**Knot**:: loop knot]
+
+A 7' medium-power cranking rod with 10-12 lb fluorocarbon, general practice, not manufacturer spec. A loop knot keeps the bait free to roll; a standard knot is acceptable on small baits.
+
+## Hardware and tuning
+
+The rattle is internal, so there is nothing to tune; verify that it still clacks, because a stuck or filled rattle chamber makes the bait silent. Standard hook and ring maintenance applies. Tune the line-tie as with any squarebill.
+
+## Compared with other models in this inventory
+
+Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longer 2-3/4 inch body and slightly shallower 3-5 ft depth. Choose it for stained or windy water; choose the silent 1.5 for clear or pressured water.
+
+## Colorways in inventory
+
+| Colorway | Qty | Confidence |
+|---|---|---|
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Unconfirmed — red back with heavy black speckle craw print, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]] | 1 | medium |
+
+> [!methodology-and-sources]- Sources
+> - https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html
+> - Color chart: https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html
+> Researched 2026-12-20 (research-agent-session-4).
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+2. **[[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]**
+   - *Connection*: Sibling model in this inventory; compare action, depth and size.
+
+3. **[[moc-brand-strike-king|Strike King brand map]]**
+   - *Connection*: Every model and colorway from this maker in the inventory.
+
+4. **[[moc-category-crankbait|Crankbaits]]**
+   - *Connection*: How this bait fits next to other crankbaits.
+

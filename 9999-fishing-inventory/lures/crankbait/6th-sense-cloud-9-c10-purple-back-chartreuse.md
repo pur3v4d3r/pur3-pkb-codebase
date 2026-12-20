@@ -1,0 +1,105 @@
+---
+type: fishing-lure
+tags:
+- fishing/lure
+- fishing/crankbait/deep-diver
+- fishing/brand/6th-sense
+- fishing/color/chartreuse-bright
+- fishing/id/high
+aliases:
+- 6th Sense Cloud 9 C10 - Jaint Juice
+- 6th Sense Cloud 9 C10 Jaint Juice
+status: seedling
+certainty: established
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[6th-sense-cloud-9-c10]]'
+link-related:
+- '[[moc-category-crankbait]]'
+- '[[moc-brand-6th-sense]]'
+- '[[moc-color-chartreuse-bright]]'
+batch_id: batch_01
+item_slug: 6th-sense-cloud-9-c10-purple-back-chartreuse
+model_slug: 6th-sense-cloud-9-c10
+brand: 6th Sense
+model: Cloud 9 C10
+size_label: C10
+category: crankbait
+subcategory: deep-diver
+color: Jaint Juice
+color_confirmed: true
+color_family: chartreuse-bright
+quantity: 1
+inventory_status: in-box
+storage_location: ''
+confidence_bait: false
+condition_notes: clean, no visible wear
+hook_mods: []
+length_in: 2.64
+weight_oz: 0.625
+depth_min_ft: 8
+depth_max_ft: 12
+id_confidence: high
+conf_rank: 2
+needs_human_review: false
+review_reasons:
+- chart-matched by agent (session 4); user may re-verify
+image: 6th-sense-cloud-9-c10-purple-back-chartreuse-actual.webp
+---
+# 6th Sense Cloud 9 C10 - Jaint Juice
+
+![[6th-sense-cloud-9-c10-purple-back-chartreuse-actual.webp]]
+
+> [!abstract] Overview
+> <span style='color: #FFC700;'>6th Sense Cloud 9 C10 - Jaint Juice</span> - quantity **1**, identification confidence **high**. Model note: [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]]. Category: [[moc-category-crankbait|Crankbaits]].
+
+> [!attention] Verification notes
+> - chart-matched by agent (session 4); user may re-verify
+
+## Identification
+
+[**Colorway**:: Jaint Juice]
+
+[**Colorway-Confirmed**:: yes]
+
+[**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
+
+[**Appearance**:: Purple/gray-lavender back, chartreuse sides, white belly, black scale patch behind gill]
+
+[**Condition**:: clean, no visible wear]
+
+> [!methodology-and-sources]- Identification evidence
+> Side view only. Brand 6th Sense; model from folder prior and body shape/bill. Color not verified against a swatch: retailer name lists only, no matching swatch confirmed. | Session 4 chart match 'Jaint Juice': https://6thsensefishing.com/products/cloud-series ; Swatch viewed zoomed: purple-gray back, chartreuse sides, black gill patch; crop matches.
+>
+> Source photos: _SKP6491
+
+## Model specs (inherited)
+
+| Spec | Value |
+|---|---|
+| Length (in) | 2.64 |
+| Weight (oz) | 0.625 |
+| Min depth (ft) | 8 |
+| Max depth (ft) | 12 |
+
+Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
+
+## Using this color
+
+> [!helpful-tip] Chartreuse / Bright at a glance
+> Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
+
+## My notes
+
+<!-- USER-NOTES-START -->
+
+<!-- USER-NOTES-END -->
+
+## Related
+
+- Model: [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]]
+- Brand: [[moc-brand-6th-sense|6th Sense]]
+- Category: [[moc-category-crankbait|Crankbaits]]
+- Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
+- Other colorways of this model: [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad]], [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides]], [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars]], [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail]]
+
