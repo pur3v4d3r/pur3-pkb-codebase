@@ -55,6 +55,14 @@ modified: '2026-12-20'
 - [[moc-color-shad-natural|Shad / Natural]]
 - [[moc-color-translucent-ghost|Translucent / Ghost]]
 
+## Field guides
+
+- [[guide-conditions-matrix|Conditions matrix]]
+- [[guide-depth-coverage|Depth coverage]]
+- [[guide-color-coverage|Color coverage]]
+- [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[glossary-fishing-terms|Glossary]]
+
 ## Dashboards
 
 - [[dashboard-inventory|Inventory]]

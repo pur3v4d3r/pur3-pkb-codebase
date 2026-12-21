@@ -438,6 +438,136 @@ def main():
             txt += f"### {wl(s, model_title(models[s]))}\n\n" + "\n".join(item_line(x) for x in sorted(grp[s], key=lambda z: z["color"].lower())) + "\n\n"
         write(VAULT / "mocs" / f"{moc_color(f)}.md", txt)
 
+    # ------------------------------------------------------------------ field guides (deterministic, no LLM)
+    GUIDES = [("guide-conditions-matrix", "Conditions matrix"), ("guide-depth-coverage", "Depth coverage"),
+              ("guide-color-coverage", "Color coverage"), ("guide-sound-and-buoyancy", "Sound and buoyancy"),
+              ("glossary-fishing-terms", "Glossary")]
+
+    def mqty(s):
+        return sum(eff_qty[x["item_slug"]] for x in by_model.get(s, []))
+
+    def guide_fm(title, extra_tags):
+        return fm_block({"type": "fishing-guide", "tags": ["fishing", "fishing/guide"] + extra_tags, "aliases": [title],
+                         "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY,
+                         "link-up": f"[[{ROOT_MOC}]]"})
+
+    def see_also(me):
+        return "## See also\n\n" + "\n".join(f"- {wl(g, t)}" for g, t in GUIDES if g != me) + f"\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+
+    def mlink(s):
+        return f"{wl(s, model_title(models[s]))} x{mqty(s)}"
+
+    (VAULT / "guides").mkdir(exist_ok=True)
+    SEASONS = ["pre-spawn", "spawn", "post-spawn", "summer", "fall", "winter"]
+    CLAR = ["clear", "stained", "muddy", "tannic"]
+    # 1 conditions matrix
+    g = guide_fm("Conditions matrix", ["fishing/planning"]) + "# Conditions matrix: what in my box fits the day\n\n"
+    g += ("> [!abstract] How to read this\n> Built from each model's recorded tactics profile (season and water clarity). "
+          "Pick the season, then the clarity; the list shows models I own and how many lures of each. "
+          "A model appears wherever its profile lists both. Models with no recorded tactics are not shown.\n\n")
+    for se in SEASONS:
+        g += f"## {se.title()}\n\n"
+        any_ = False
+        for cl in CLAR:
+            ms = [s for s, m in models.items() if se in (m.get("tactics") or {}).get("season", [])
+                  and cl in (m.get("tactics") or {}).get("water_clarity", [])]
+            if ms:
+                any_ = True
+                g += f"**{cl.title()} water** ({sum(mqty(s) for s in ms)} lures): " + ", ".join(
+                    mlink(s) for s in sorted(ms, key=lambda z: model_title(models[z]).lower())) + "\n\n"
+        if not any_:
+            g += "No model in this inventory lists this season.\n\n"
+    thin = [(se, cl) for se in SEASONS for cl in CLAR[:3]
+            if sum(mqty(s) for s, m in models.items() if se in (m.get("tactics") or {}).get("season", [])
+                   and cl in (m.get("tactics") or {}).get("water_clarity", [])) < 10]
+    g += "## Thin spots\n\n"
+    g += ("Season and clarity combinations where fewer than 10 lures fit: " + ", ".join(f"{a} / {b}" for a, b in thin) + ".\n\n") if thin else "None below 10 lures.\n\n"
+    g += "> [!info] Caveat\n> Tactics profiles come from the per-model research notes; they describe typical use, not a guarantee for any single day.\n\n"
+    write(VAULT / "guides" / "guide-conditions-matrix.md", g + see_also("guide-conditions-matrix"))
+
+    # 2 depth coverage
+    with_d = [(s, sval(m["specs"], "depth_min_ft"), sval(m["specs"], "depth_max_ft")) for s, m in models.items()
+              if sval(m["specs"], "depth_max_ft") is not None]
+    no_d = [s for s, m in models.items() if sval(m["specs"], "depth_max_ft") is None]
+    bands = [("Surface to 3 ft", 0, 3), ("4 to 8 ft", 4, 8), ("9 to 14 ft", 9, 14), ("15 ft and deeper", 15, 999)]
+    g = guide_fm("Depth coverage", ["fishing/planning"]) + "# Depth coverage: where my box can reach\n\n"
+    g += (f"> [!abstract] Overview\n> {len(with_d)} of {len(models)} models have a cited maximum depth; the other {len(no_d)} are listed at the bottom "
+          "so the gap is visible. Bands count a model by its maximum depth.\n\n")
+    g += "| Band | Models | Lures |\n|---|---|---|\n"
+    for lab, lo_, hi_ in bands:
+        ms = [s for s, _, mx in with_d if lo_ <= mx <= hi_]
+        g += f"| {lab} | {len(ms)} | {sum(mqty(s) for s in ms)} |\n"
+    g += "\n## Models with a cited depth\n\n| Model | Min ft | Max ft | Lures |\n|---|---|---|---|\n"
+    for s, mn, mx in sorted(with_d, key=lambda r: (r[2], model_title(models[r[0]]).lower())):
+        g += f"| {wl(s, model_title(models[s]))} | {mn if mn is not None else '?'} | {mx} | {mqty(s)} |\n"
+    g += "\n## No cited depth\n\n" + ", ".join(wl(s, model_title(models[s])) for s in sorted(no_d, key=lambda z: model_title(models[z]).lower())) + "\n\n"
+    g += "> [!helpful-tip] Filling the gap\n> Depth figures are only listed when a retailer or maker page states them. Add one to the model note's JSON source if you find it on the package.\n\n"
+    write(VAULT / "guides" / "guide-depth-coverage.md", g + see_also("guide-depth-coverage"))
+
+    # 3 color coverage
+    cats_ = sorted({m["category"] for m in models.values()})
+    cnt = defaultdict(int)
+    for x in items:
+        cnt[(x["color_family"], models[x["model_slug"]]["category"])] += eff_qty[x["item_slug"]]
+    g = guide_fm("Color coverage", ["fishing/planning"]) + "# Color coverage: families by bait type\n\n"
+    g += "> [!abstract] Overview\n> Lure counts (by quantity) per color family and category. Zeros are gaps in the box, not errors.\n\n"
+    g += "| Family | " + " | ".join(CAT_LABEL[c] for c in cats_) + " | Total |\n|---|" + "---|" * (len(cats_) + 1) + "\n"
+    for f_ in sorted(fams, key=lambda z: -sum(cnt[(z, c)] for c in cats_)):
+        row = [cnt[(f_, c)] for c in cats_]
+        g += f"| {wl(moc_color(f_), FAM_LABEL[f_])} | " + " | ".join(str(v) for v in row) + f" | {sum(row)} |\n"
+    empty = [f"{FAM_LABEL[f_]} / {CAT_LABEL[c]}" for f_ in fams for c in cats_ if cnt[(f_, c)] == 0]
+    g += "\n## Empty cells\n\n" + (", ".join(empty) + ".\n\n" if empty else "None.\n\n")
+    g += f"> [!info] Note\n> Families come from the colorway descriptions; {sum(1 for x in items if not x.get('color_confirmed'))} colorway names are still unconfirmed, so a family reflects the visible finish, not an official name.\n\n"
+    write(VAULT / "guides" / "guide-color-coverage.md", g + see_also("guide-color-coverage"))
+
+    # 4 sound and buoyancy
+    sb = [(s, sval(m["specs"], "buoyancy"), sval(m["specs"], "sound_profile")) for s, m in models.items()]
+    g = guide_fm("Sound and buoyancy", ["fishing/planning"]) + "# Sound and buoyancy\n\n"
+    g += (f"> [!abstract] Overview\n> Buoyancy is cited for {sum(1 for r in sb if r[1])} models and sound profile for {sum(1 for r in sb if r[2])} of {len(models)}. "
+          "Only cited values are shown; the rest are unknown, not assumed.\n\n")
+    for lab, idx in (("Buoyancy", 1), ("Sound profile", 2)):
+        g += f"## {lab}\n\n"
+        groups = defaultdict(list)
+        for r in sb:
+            groups[r[idx] or "not cited"].append(r[0])
+        for k in sorted(groups, key=lambda z: (z == "not cited", str(z))):
+            g += f"**{k}** ({len(groups[k])} models, {sum(mqty(s) for s in groups[k])} lures): " + ", ".join(
+                wl(s, model_title(models[s])) for s in sorted(groups[k], key=lambda z: model_title(models[z]).lower())) + "\n\n"
+    write(VAULT / "guides" / "guide-sound-and-buoyancy.md", g + see_also("guide-sound-and-buoyancy"))
+
+    # 5 glossary (hand-written, generic definitions; no lure-specific claims)
+    TERMS = [
+        ("Bill", "The lip on the front of a crankbait or jerkbait. Its size and angle set how deep and how wide the bait runs."),
+        ("Squarebill", "A shallow crankbait with a short, wide, square-edged bill that deflects off wood and rock."),
+        ("Deep diver", "A crankbait with a long bill built to reach deeper water than a squarebill."),
+        ("Lipless crankbait", "A sinking, flat-sided bait with no bill; it is cast and ripped or slow-rolled and vibrates through the water."),
+        ("Jerkbait", "A slim minnow-shaped bait worked with sharp pulls and pauses; it may float, suspend or sink."),
+        ("Suspending", "A bait that hovers at its running depth when you stop reeling instead of floating up or sinking."),
+        ("Topwater", "Any bait fished on the surface, such as poppers, chuggers and walking baits."),
+        ("Walking bait", "A surface bait worked with a rhythmic twitch so it swings left and right, often called walking the dog."),
+        ("Chugger", "A surface bait with a cupped face that pushes water and makes a popping or chugging sound."),
+        ("Deflection", "The moment a crankbait hits cover and bounces off; many strikes come right after it."),
+        ("Cadence", "The rhythm of reel turns, twitches and pauses in a retrieve."),
+        ("Treble hook", "A hook with three points, standard on hard baits."),
+        ("Split ring", "The small steel ring joining a hook or line tie to the body of the bait."),
+        ("Line tie", "The eyelet where the line attaches; bending it slightly corrects a bait that runs to one side."),
+        ("Loop knot", "A non-slip knot that leaves a loop at the lure, letting the bait move more freely than a tight knot."),
+        ("Fluorocarbon", "A sinking, low-stretch line often used for crankbaits."),
+        ("Forage", "The prey fish and crawfish that bass feed on, such as shad and bluegill."),
+        ("Match the hatch", "Choosing a color and size that resembles the forage present in the water."),
+        ("Pre-spawn", "The period before spawning when bass move toward shallower spawning areas."),
+        ("Post-spawn", "The period after spawning when bass recover and often hold near cover and deeper edges."),
+        ("Water clarity", "How far you can see into the water; commonly grouped as clear, stained and muddy."),
+        ("Weight transfer", "A moving internal weight that shifts to the rear on the cast for distance and forward on the retrieve."),
+        ("Rattle", "Loose beads or a ball inside the body that make noise during the retrieve."),
+    ]
+    g = guide_fm("Glossary of fishing terms", ["fishing/reference"]) + "# Glossary of fishing terms\n\n"
+    g += ("> [!abstract] Scope\n> Generic definitions for terms used in the model and item notes. They describe the technique or gear in general, "
+          "not any one lure.\n\n")
+    g += "".join(f"[**{t}**:: {d}]\n\n" for t, d in sorted(TERMS))
+    g += "## Where these show up\n\n" + "\n".join(f"- {wl(moc_cat(c), CAT_LABEL[c])}" for c in cats_) + "\n\n"
+    write(VAULT / "guides" / "glossary-fishing-terms.md", g + see_also("glossary-fishing-terms"))
+
     # root MOC
     nq = sum(eff_qty[i["item_slug"]] for i in items)
     hi = sum(1 for i in items if i["id_confidence"] == "high")
@@ -452,6 +582,7 @@ def main():
     root += "## Categories\n\n" + "\n".join(f"- {wl(moc_cat(c), CAT_LABEL[c])}" for c in cats) + "\n\n"
     root += "## Brands\n\n" + "\n".join(f"- {wl(moc_brand(b), b)}" for b in brands) + "\n\n"
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
+    root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
