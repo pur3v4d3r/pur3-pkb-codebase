@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake-actual.webp
+display_title: Chartreuse-yellow body with green back and fine [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Chartreuse-yellow body with green back and fine black flake speckling
 

@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Yellow Head Clear | Flash Bass'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-yellow-head-clear-smoke-body-actual.webp
+display_title: yellow head clear smoke body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - yellow head clear smoke body
 

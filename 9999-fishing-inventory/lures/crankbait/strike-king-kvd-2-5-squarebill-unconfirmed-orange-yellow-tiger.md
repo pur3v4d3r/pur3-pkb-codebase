@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Green Pump Craw, Brown Org Belly Craw'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-orange-yellow-tiger-actual.webp
+display_title: Yellow-orange body with black tiger-stripe ribs [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Yellow-orange body with black tiger-stripe ribs and scale pattern
 

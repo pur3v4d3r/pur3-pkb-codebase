@@ -45,6 +45,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-3xd-blue-back-gold-brown-belly-actual.webp
+display_title: Blue Gill [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Blue Gill
 

@@ -48,6 +48,11 @@ review_reasons:
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 - 'color candidates (session 4, unverified): Sexy Shad, Natural Shad'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot-actual.webp
+display_title: gray-black back, pearl sides, black spot and gil [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — gray-black back, pearl sides, black spot and gill slash
 

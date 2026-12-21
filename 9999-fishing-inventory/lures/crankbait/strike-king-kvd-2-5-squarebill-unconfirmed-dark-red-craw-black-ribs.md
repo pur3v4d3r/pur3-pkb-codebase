@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Delta Red, Chili Craw'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs-actual.webp
+display_title: Deep burgundy-red back and sides with heavy blac [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Deep burgundy-red back and sides with heavy black rib bars
 
@@ -98,8 +103,6 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The heavy black rib bars stand out against wood and riprap in stained or muddy water. This finish works near bluff-walls, docks, and rock points where bass hold tight to structure. The dark profile remains visible even when clarity drops significantly.
-
-**Forage it imitates.** *(general practice)* Deep burgundy-red sides mimic the shell of a crawfish hiding near grass-edges or points. The orange-red belly adds a flash that resembles larger shad moving through clear water. Bass often key on this contrast when foraging along hard structure.
 
 **When to pick another color.** *(general practice)* If the black eye and dark back become too subtle in extremely murky conditions, switch to a brighter option. This finish relies on contrast with wood or rock; if visibility is near zero, a high-visibility lure may trigger more strikes.
 

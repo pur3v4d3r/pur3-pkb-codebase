@@ -51,7 +51,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 | [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] | ? | 15 | 8 |
 | [[strike-king-5xd|Strike King Pro Model 5XD]] | ? | 15 | 1 |
 | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] | 13 | 17 | 2 |
-| [[strike-king-6xd|Strike King Pro Model 6XD]] | ? | 17 | 18 |
+| [[strike-king-6xd|Strike King Pro Model 6XD]] | 17 | 17 | 18 |
 | [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | ? | 18 | 2 |
 
 ## No cited depth
@@ -67,5 +67,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
 - [[guide-pick-a-bait|Pick a bait]]
+- [[guide-north-florida-water-types|North Florida water types]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

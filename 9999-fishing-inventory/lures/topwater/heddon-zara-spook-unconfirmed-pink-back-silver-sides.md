@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Pink Shiner | Silver Pink'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-pink-back-silver-sides-actual.webp
+display_title: pink back silver sides [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - pink back silver sides
 

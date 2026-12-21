@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -42,6 +43,11 @@ review_reasons:
 - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
 - 'color candidates (session 4, unverified): 4K Shad, Shad Hammer'
 image: 6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail-actual.webp
+display_title: pearl shad gold back blue tail [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Unconfirmed - pearl shad gold back blue tail
 
@@ -75,7 +81,11 @@ image: 6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 

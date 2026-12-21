@@ -45,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots-actual.webp
+display_title: Pearl Chart Belly [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Pearl Chart Belly
 

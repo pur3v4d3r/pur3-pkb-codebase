@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Citrus Shad'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-white-sea-green-back-actual.webp
+display_title: white pearl body [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — white pearl body
 

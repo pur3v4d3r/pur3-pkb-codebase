@@ -27,7 +27,12 @@ length_in: 2.68
 weight_oz: 0.625
 depth_min_ft: 2
 depth_max_ft: 5
+buoyancy: floating
 sound_profile: faint-rattle
+depth_mode: fixed-dive
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 6th Sense Crush 100X Squarebill
 
@@ -46,6 +51,7 @@ sound_profile: faint-rattle
 | depth_max_ft | 5 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
 | hook_size | #2 | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
 | sound_profile | faint-rattle | manufacturer | [source](https://6thsensefishing.com/products/crush-series) |
+| buoyancy | floating | retailer | [source](https://www.tacklewarehouse.com/6th_Sense_Crush_Squarebill_100X_Crankbait/descpage-6SC100X.html) |
 
 ## How it works
 
@@ -106,9 +112,25 @@ Manufacturer spec: #2 trebles and a faint rattle chamber (do not expect a loud k
 | Cited depth | 2 to 5 ft |
 | Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Buoyancy | floating; 8 other crankbaits share it |
 | Sound | faint-rattle; 0 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 
@@ -167,6 +189,7 @@ The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are 
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/crush-series
+> - https://www.tacklewarehouse.com/6th_Sense_Crush_Squarebill_100X_Crankbait/descpage-6SC100X.html
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

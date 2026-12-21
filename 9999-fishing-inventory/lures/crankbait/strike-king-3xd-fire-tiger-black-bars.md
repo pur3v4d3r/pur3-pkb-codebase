@@ -46,6 +46,11 @@ review_reasons:
 - 'hook colors vary across the 4 lures (red vs black vs silver front treble): verify factory vs swap'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-3xd-fire-tiger-black-bars-actual.webp
+display_title: Firetiger [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Firetiger
 

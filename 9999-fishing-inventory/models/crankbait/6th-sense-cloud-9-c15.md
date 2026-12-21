@@ -26,6 +26,11 @@ length_in: 2.99
 weight_oz: 1.0
 depth_min_ft: 13
 depth_max_ft: 17
+sound_profile: rattle
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 6th Sense Cloud 9 C15
 
@@ -44,6 +49,7 @@ depth_max_ft: 17
 | depth_max_ft | 17 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
 | hook_size | #1 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
 | hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| sound_profile | rattle | retailer | [source](https://www.tacklewarehouse.com/6th_Sense_Cloud_9_Series_C15_Crankbaits/descpage-6SC15.html) |
 
 ## How it works
 
@@ -103,8 +109,24 @@ Manufacturer spec: #1 black nickel trebles, which are stout and rarely need upgr
 | Cited depth | 13 to 17 ft |
 | Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[strike-king-5xd|Strike King Pro Model 5XD]], [[strike-king-6xd|Strike King Pro Model 6XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
+| Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
+- dives 17 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 
@@ -147,6 +169,7 @@ The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/cloud-series
+> - https://www.tacklewarehouse.com/6th_Sense_Cloud_9_Series_C15_Crankbaits/descpage-6SC15.html
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

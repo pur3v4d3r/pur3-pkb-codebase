@@ -47,6 +47,11 @@ review_reasons:
 - 'possible-same-colorway: _SKP6509'
 - 'color candidates (session 4, unverified): Sexy Shad, Summer Sexy Shad'
 image: strike-king-3xd-unconfirmed-black-back-chrome-yellow-line-actual.webp
+display_title: black back chrome yellow line [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — black back chrome yellow line
 

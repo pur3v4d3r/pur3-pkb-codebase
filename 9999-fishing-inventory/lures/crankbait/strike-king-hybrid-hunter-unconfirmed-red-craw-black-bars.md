@@ -39,6 +39,7 @@ length_in: 3.5
 weight_oz: 1
 depth_min_ft: 3
 depth_max_ft: 5
+sound_profile: multi-rattle-high
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -46,6 +47,11 @@ review_reasons:
 - size-class by grid only (full)
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars-actual.webp
+display_title: Delta Red [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Hybrid Hunter 3.5 - Delta Red
 
@@ -89,6 +95,7 @@ image: strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars-actual.webp
 | Weight (oz) | 1 |
 | Min depth (ft) | 3 |
 | Max depth (ft) | 5 |
+| Sound | multi-rattle-high |
 
 Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model note]].
 
@@ -101,8 +108,6 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The orange belly glows in stained water, making the lure visible when clarity drops. Solid red bodies with black rib barring stand out against dark laydowns or riprap. This finish works well near docks and grass edges where bass hold during pre-spawn or summer months.
-
-**Forage it imitates.** *(general practice)* Black craw bars on a red body mimic the shell of a crawfish. The orange belly suggests the underside of a bluegill or big shad. Bass often target these prey items around rock structures and laydowns, making this color profile effective for triggering strikes.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold red body with black rib barring may appear too unnatural. In such cases, switch to a more subtle finish. The orange belly can also look suspicious in very bright, shallow conditions.
 

@@ -26,6 +26,10 @@ weight_oz: 0.375
 depth_max_ft: 6
 buoyancy: floating
 msrp_usd: 12.99
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Rapala BX Brat 06
 
@@ -105,9 +109,23 @@ Stock hooks are two No. 6 VMC black nickel round bend trebles (manufacturer). Ge
 | Cited depth | ? to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] |
-| Buoyancy | floating; 6 other crankbaits share it |
+| Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

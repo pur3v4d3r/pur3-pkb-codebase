@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - verify 6382 and 6386 are same colorway
 image: lucky-craft-pointer-unconfirmed-olive-perch-orange-throat-actual.webp
+display_title: olive perch bars, pearl belly, orange throat [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - olive perch bars, pearl belly, orange throat
 

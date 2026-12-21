@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Powder Blue Back Char, Citrus Shad'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-blue-back-chartreuse-scales-actual.webp
+display_title: blue back and sides with chartreuse-green wash o [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — blue back and sides with chartreuse-green wash on shoulder
 

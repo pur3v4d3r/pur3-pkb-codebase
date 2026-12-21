@@ -45,6 +45,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6380,_SKP6381'
 - top view only
 image: lucky-craft-pointer-unconfirmed-chartreuse-back-top-view-actual.webp
+display_title: bright chartreuse back (top view only) [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - bright chartreuse back (top view only)
 

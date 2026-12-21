@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Natural Shad | Green Gizzard Shad'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-pearl-white-olive-back-speckle-actual.webp
+display_title: Pearl/off-white sides [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Pearl/off-white sides
 

@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'hook color: verify factory vs swap'
 image: strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill-actual.webp
+display_title: chartreuse yellow red gill [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — chartreuse yellow red gill
 

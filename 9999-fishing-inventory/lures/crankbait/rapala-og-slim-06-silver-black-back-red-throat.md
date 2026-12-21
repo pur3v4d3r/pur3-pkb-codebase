@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: rapala-og-slim-06-silver-black-back-red-throat-actual.webp
+display_title: Silver [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Silver
 

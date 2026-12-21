@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'possible-same-colorway: _SKP6529'
 image: strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly-actual.webp
+display_title: gray back purple tail yellow belly [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — gray back purple tail yellow belly
 

@@ -62,6 +62,7 @@ modified: '2026-12-20'
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
 - [[guide-pick-a-bait|Pick a bait]]
+- [[guide-north-florida-water-types|North Florida water types]]
 - [[glossary-fishing-terms|Glossary]]
 
 ## Dashboards

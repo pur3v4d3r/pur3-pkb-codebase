@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Frog | Leopard Frog'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches-actual.webp
+display_title: frog green yellow black blotches [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - frog green yellow black blotches
 

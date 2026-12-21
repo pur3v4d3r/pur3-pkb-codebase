@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-1-5-squarebill-unconfirmed-gold-black-back-actual.webp
+display_title: gold metallic body with black back and black gil [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — gold metallic body with black back and black gill patch
 

@@ -148,6 +148,9 @@ def main():
         m = json.loads(f.read_text(encoding="utf8"))
         models[m["model_slug"]] = m
     items = [json.loads(f.read_text(encoding="utf8")) for f in sorted((WORK / "items").glob("*.json"))]
+    _dp = WORK / "derived"
+    DER_M = json.loads((_dp / "models.json").read_text(encoding="utf8")) if (_dp / "models.json").exists() else {}
+    DER_I = json.loads((_dp / "items.json").read_text(encoding="utf8")) if (_dp / "items.json").exists() else {}
     by_model = defaultdict(list)
     for i in items:
         by_model[i["model_slug"]].append(i)
@@ -222,6 +225,16 @@ def main():
             "review_reasons": i.get("review_reasons", []),
             "image": actual,
         }
+        _di = DER_I.get(i["item_slug"])
+        if _di:
+            _rf = _di["regional_fit_nefl"]["labels"]
+            fm["display_title"] = _di["display_title"]
+            fm["regional_fit_tannic"] = _rf["tannic"]
+            fm["regional_fit_stained"] = _rf["stained"]
+            fm["regional_fit_clear"] = _rf["clear"]
+            _dmv = DER_M.get(i["model_slug"])
+            if _dmv:
+                fm["depth_mode"] = _dmv["depth_mode"]
         fm = {k: v for k, v in fm.items() if v is not None}
         fm.setdefault("quantity", i["quantity"])
         fm.setdefault("condition_notes", "")
@@ -350,6 +363,11 @@ def main():
         for k in ("length_in", "weight_oz", "depth_min_ft", "depth_max_ft", "buoyancy", "sound_profile", "msrp_usd"):
             if sval(sp, k) is not None:
                 fm[k] = sval(sp, k)
+        _dm = DER_M.get(slug)
+        if _dm:
+            fm["depth_mode"] = _dm["depth_mode"]
+            for _w, _l in _dm["regional_fit_nefl"]["labels"].items():
+                fm["regional_fit_" + _w] = _l
         fm = {k: v for k, v in fm.items() if v is not None}
         b = [f"# {title}\n"]
         b.append(f"> [!abstract] Overview\n> {body['overview']}\n")
@@ -394,6 +412,14 @@ def main():
         b.append("## Hardware and tuning\n")
         b.append(body["hardware_and_tuning"] + "\n")
         b.extend(role_section(slug, m))
+        if _dm:
+            _lb = _dm["regional_fit_nefl"]["labels"]
+            _rs = "".join(f"- {r}\n" for r in _dm["regional_fit_nefl"]["reasons"]) or "- no strong traits either way\n"
+            b.append("## Regional fit: North Florida\n")
+            b.append(f"[**Depth-Mode**:: {_dm['depth_mode']} ({_dm['depth_mode_basis']})]\n")
+            b.append("| Water type | Fit |\n|---|---|\n" + "\n".join(f"| {w} | {l} |" for w, l in _lb.items()) + "\n")
+            b.append("*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see "
+                     + wl("guide-north-florida-water-types", "North Florida water types") + ". Adjust after you fish it.*\n\n" + _rs)
         if body.get("comparisons"):
             b.append("## Compared with other models in this inventory\n")
             b.append(body["comparisons"] + "\n")
@@ -482,6 +508,7 @@ def main():
     GUIDES = [("guide-conditions-matrix", "Conditions matrix"), ("guide-depth-coverage", "Depth coverage"),
               ("guide-color-coverage", "Color coverage"), ("guide-sound-and-buoyancy", "Sound and buoyancy"),
               ("guide-pick-a-bait", "Pick a bait"),
+              ("guide-north-florida-water-types", "North Florida water types"),
               ("glossary-fishing-terms", "Glossary")]
 
     def mqty(s):
@@ -597,6 +624,38 @@ def main():
         if nd:
             g += "**Depth not cited**\n\n- " + ", ".join(mlink(s) for s in sorted(nd, key=lambda z: model_title(models[z]).lower())) + "\n\n"
     write(VAULT / "guides" / "guide-pick-a-bait.md", g + see_also("guide-pick-a-bait"))
+
+
+    # 7 north florida water types (rubric explainer + what in my box fits; general practice, rule-derived)
+    if DER_M:
+        g = guide_fm("North Florida water types", ["fishing/planning", "fishing/region/north-florida"]) + "# North Florida water types and how my box rates\n\n"
+        g += ("> [!abstract] What this is\n> A rule-based rating of each model and color family for three water types common in North Florida. "
+              "It is general practice, not a measurement: ratings come from each bait's cited traits (sound, depth, category) and its color family. "
+              "Adjust after fishing and edit the rule table in `19_derive_fields.py`.\n\n")
+        g += ("## The three water types\n\n"
+              "- **Tannic**: tea- or coffee-colored water stained by tannins from leaves and cypress; common in blackwater rivers and cypress lakes. "
+              "Light penetrates little, so sound, profile and contrast matter more than subtle finish.\n"
+              "- **Stained**: green-to-brown water with some visibility, typical of many lakes and river reaches.\n"
+              "- **Clear**: good visibility; natural finishes and subtle action tend to matter more.\n\n")
+        g += "## Color family rating (strong / good / situational / weak)\n\n| Color family | Tannic | Stained | Clear |\n|---|---|---|---|\n"
+        seen_f = {}
+        for i_ in items:
+            seen_f.setdefault(i_["color_family"], DER_I[i_["item_slug"]]["color_rating"])
+        LB = {3: "strong", 2: "good", 1: "situational", 0: "weak"}
+        for f_ in sorted(seen_f):
+            r_ = seen_f[f_]
+            g += f"| {wl(moc_color(f_), FAM_LABEL[f_])} | {LB[r_['tannic']]} | {LB[r_['stained']]} | {LB[r_['clear']]} |\n"
+        g += "\n"
+        for w_ in ("tannic", "stained", "clear"):
+            top = sorted([s_ for s_ in models if DER_M[s_]["regional_fit_nefl"]["scores"][w_] >= 3],
+                         key=lambda z: model_title(models[z]).lower())
+            g += f"## Models rated strong for {w_} water\n\n"
+            g += (", ".join(mlink(s_) for s_ in top) if top else "None reach the top rating under the current rules.") + "\n\n"
+        g += ("## Depth modes\n\n"
+              "- **surface**: topwater, fished on top.\n- **fixed-dive**: bill sets a running depth; the depth cited is the manufacturer or retailer figure.\n"
+              "- **variable-countdown**: lipless baits; depth is controlled by how long you let it sink.\n"
+              "- **suspending-fixed**: suspending jerkbaits that hold a set depth.\n- **unknown**: no cited depth yet.\n")
+        write(VAULT / "guides" / "guide-north-florida-water-types.md", g + see_also("guide-north-florida-water-types"))
 
     # 5 glossary (hand-written, generic definitions; no lure-specific claims)
     TERMS = [

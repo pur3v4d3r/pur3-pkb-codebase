@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - Scamp 60 print not legible on 6661; size from folder prior
 image: 13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye-actual.webp
+display_title: clear/ghost smoky shad, grey-brown back, silver [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye
 

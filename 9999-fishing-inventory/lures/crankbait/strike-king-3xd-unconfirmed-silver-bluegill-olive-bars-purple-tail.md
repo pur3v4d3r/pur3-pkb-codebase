@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'possible-same-colorway: _SKP6515'
 image: strike-king-3xd-unconfirmed-silver-bluegill-olive-bars-purple-tail-actual.webp
+display_title: silver bluegill olive bars purple tail [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — silver bluegill olive bars purple tail
 

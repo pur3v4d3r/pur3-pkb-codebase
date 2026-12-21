@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'dressed rear treble: verify factory vs swap'
 image: megabass-pop-x-unconfirmed-translucent-amber-cicada-actual.webp
+display_title: translucent amber/yellow body, brown head, light [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Megabass Pop-X 2.5 - Unconfirmed - translucent amber/yellow body, brown head, light mark on back
 

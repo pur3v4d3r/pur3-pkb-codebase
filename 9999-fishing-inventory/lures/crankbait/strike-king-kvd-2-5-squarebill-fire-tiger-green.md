@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-2-5-squarebill-fire-tiger-green-actual.webp
+display_title: Firetiger [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Firetiger
 

@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): I Know It'
 image: river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad-actual.webp
+display_title: White body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 75 - Unconfirmed - White body
 

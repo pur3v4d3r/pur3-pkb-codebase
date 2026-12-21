@@ -40,6 +40,7 @@ weight_oz: 0.5
 depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
+sound_profile: silent
 id_confidence: low
 conf_rank: 0
 needs_human_review: true
@@ -48,6 +49,11 @@ review_reasons:
 - 'model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)'
 - possible-same-colorway as _SKP6767 (this one lacks gill spot)
 image: lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot-actual.webp
+display_title: chartreuse black back no spot [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — chartreuse black back no spot
 
@@ -88,6 +94,7 @@ image: lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot-a
 | Min depth (ft) | 3 |
 | Max depth (ft) | 4 |
 | Buoyancy | floating |
+| Sound | silent |
 
 Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model note]].
 

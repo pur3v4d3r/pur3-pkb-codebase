@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: 6867 has paint chips on back/shoulder and belly flank; 6865 has a small worn patch behind head; others clean
 hook_mods: []
+buoyancy: sinking
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - 6867 and 6865 paint chips
 - 'color candidates (session 4, unverified): Chrome Black-Back'
 image: 6th-sense-quake-unconfirmed-black-back-chrome-actual.webp
+display_title: black back chrome [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Unconfirmed - black back chrome
 
@@ -77,7 +83,11 @@ image: 6th-sense-quake-unconfirmed-black-back-chrome-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 

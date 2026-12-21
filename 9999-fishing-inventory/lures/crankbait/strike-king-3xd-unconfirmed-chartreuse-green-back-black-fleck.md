@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-colorway: _SKP6525 (darker green back, silver front treble)'
 - 'hook color: verify factory vs swap'
 image: strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck-actual.webp
+display_title: chartreuse green back black fleck [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — chartreuse green back black fleck
 

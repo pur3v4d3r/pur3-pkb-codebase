@@ -47,6 +47,11 @@ review_reasons:
 - 'size: standard 4.5 in accepted by user (S5)'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-spook-unconfirmed-bone-white-red-gill-line-actual.webp
+display_title: Bone [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Bone
 

@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Chartreuse Belly Craw | Brown Org Belly Craw'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw-actual.webp
+display_title: Chartreuse yellow body with brown/orange tiger-b [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back
 

@@ -27,6 +27,10 @@ colorways_in_inventory: 7
 total_quantity: 7
 length_in: 2.375
 weight_oz: 0.5
+depth_mode: unknown
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 13 Fishing Scamp 60
 
@@ -105,6 +109,20 @@ Retailers disagree on the stock hooks (black nickel trebles vs Mustad Triple Gri
 | Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: unknown (no cited depth)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- no strong traits either way
 
 ## Compared with other models in this inventory
 

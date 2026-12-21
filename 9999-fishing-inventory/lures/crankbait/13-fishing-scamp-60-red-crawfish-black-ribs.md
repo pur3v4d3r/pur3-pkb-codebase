@@ -43,6 +43,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-scamp-60-red-crawfish-black-ribs-actual.webp
+display_title: Mudbug Punch [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Mudbug Punch
 

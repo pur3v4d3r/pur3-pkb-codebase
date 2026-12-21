@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Golden Shiner | Orange Belly Gold'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-gold-orange-yellow-actual.webp
+display_title: Gold-yellow body with orange-copper scaled back [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Gold-yellow body with orange-copper scaled back
 

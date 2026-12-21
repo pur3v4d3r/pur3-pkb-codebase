@@ -43,6 +43,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail-actual.webp
+display_title: chrome perch with yellow tail tip [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - chrome perch with yellow tail tip
 

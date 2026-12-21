@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Perch'
 image: river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin-actual.webp
+display_title: Olive-gold back with black bars [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 75 - Unconfirmed - Olive-gold back with black bars
 

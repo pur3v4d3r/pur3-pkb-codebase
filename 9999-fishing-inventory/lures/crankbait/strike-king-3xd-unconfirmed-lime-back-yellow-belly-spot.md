@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'hook color: verify factory vs swap'
 image: strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot-actual.webp
+display_title: lime back yellow belly spot [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — lime back yellow belly spot
 

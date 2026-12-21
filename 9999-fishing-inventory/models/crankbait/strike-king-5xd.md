@@ -26,6 +26,10 @@ total_quantity: 1
 length_in: 2.5
 weight_oz: 0.625
 depth_max_ft: 15
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King Pro Model 5XD
 
@@ -103,6 +107,20 @@ The retailer page recommends upgrading the stock trebles. The inventory item car
 | Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- dives 15 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 

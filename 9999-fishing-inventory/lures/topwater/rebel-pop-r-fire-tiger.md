@@ -45,6 +45,11 @@ review_reasons:
 - 'color-name-unverified: ''Fire Tiger'' matched by pattern only, swatch not compared against chart (orchestrator downgrade from high)'
 - chart-matched by agent (session 4); user may re-verify
 image: rebel-pop-r-fire-tiger-actual.webp
+display_title: Fire Tiger [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Rebel Pop-R (P60) 2.5 - Fire Tiger
 

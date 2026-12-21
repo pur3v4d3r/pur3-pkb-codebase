@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Old Gregg, Rusty Bream'
 image: 13-fishing-scamp-60-unconfirmed-black-back-blue-bars-actual.webp
+display_title: black-green back, blue sides with dark vertical [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — black-green back, blue sides with dark vertical bars, black eye
 

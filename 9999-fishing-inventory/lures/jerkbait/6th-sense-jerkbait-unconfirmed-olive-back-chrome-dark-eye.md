@@ -43,6 +43,11 @@ review_reasons:
 - possible-same-colorway-as-red-eye-item
 - 'color candidates (session 4, unverified): Shad Hammer, Shad Scales, Threadfin Shad'
 image: 6th-sense-jerkbait-unconfirmed-olive-back-chrome-dark-eye-actual.webp
+display_title: olive back, chrome-white sides, dark eye [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: fixed-dive
 ---
 # 6th Sense Jerkbait (unidentified; Provoke 106 family candidate) - Unconfirmed - olive back, chrome-white sides, dark eye
 

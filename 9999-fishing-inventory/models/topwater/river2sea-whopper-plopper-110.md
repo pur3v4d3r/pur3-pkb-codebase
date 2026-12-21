@@ -23,6 +23,10 @@ colorways_in_inventory: 7
 total_quantity: 7
 length_in: 4.375
 weight_oz: 1
+depth_mode: surface
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # River2Sea Whopper Plopper 110
 
@@ -97,6 +101,20 @@ Retail text lists two #2 trebles (another source says #4; verify on your own bai
 | Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: surface (category rule: topwater runs at the surface)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- surface strike silhouette and noise work in dark water
 
 ## Compared with other models in this inventory
 

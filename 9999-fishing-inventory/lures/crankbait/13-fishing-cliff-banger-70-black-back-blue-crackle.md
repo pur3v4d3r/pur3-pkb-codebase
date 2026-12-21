@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -42,6 +43,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-cliff-banger-70-black-back-blue-crackle-actual.webp
+display_title: Old Gregg [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Old Gregg
 
@@ -73,7 +79,11 @@ image: 13-fishing-cliff-banger-70-black-back-blue-crackle-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

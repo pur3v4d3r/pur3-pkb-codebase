@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Delta Red, Sam Rayburn Red Craw'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly-actual.webp
+display_title: red-brown/black back with black rib marks [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — red-brown/black back with black rib marks
 
@@ -98,8 +103,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** *(general practice)* The orange belly reflects light well in stained or muddy water, making the lure visible when clarity drops. This finish works near rock, riprap, and docks during pre-spawn, summer, or fall. The squarebill design allows it to deflect off stumps and laydowns without snagging.
-
-**Forage it imitates.** *(general practice)* Black rib marks on the red-brown back mimic the segmented shell of crawfish. The orange underside suggests a bluegill or shad caught in shallow grass or flats. Bass often target these prey items near structure like riprap and docks.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear, the dark back might appear too bulky. Switch to a more natural shad pattern if bass are rejecting the crawfish profile. The orange belly can look unnatural in very bright, shallow conditions without cover.
 

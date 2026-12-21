@@ -45,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-3xd-unconfirmed-black-gold-orange-scale-actual.webp
+display_title: black gold orange scale [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — black gold orange scale
 
@@ -94,8 +99,6 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black scaled back provides a dark silhouette against stained water, while the gold amber sides catch light in clear conditions. This finish works well near points and ledges where bass hold during fall. The orange red eye adds contrast that triggers strikes from ambush predators hiding near chunk rock or stumps.
-
-**Forage it imitates.** Gold amber sides fading to an orange belly mimic the reflective flash of bluegill and perch. The black gill spot reinforces this baitfish profile. In clearer water, the silver nickel hooks add subtle flash that resembles shad scales. This color pattern effectively targets forage species commonly found near grass edges.
 
 **When to pick another color.** *(general practice)* If the orange belly appears too bright in heavily stained water, switch to a darker finish. The black scaled back may not provide enough contrast if visibility is extremely low. Consider a more natural shad pattern when targeting wary fish in clear water where the gold amber sides might look unnatural.
 

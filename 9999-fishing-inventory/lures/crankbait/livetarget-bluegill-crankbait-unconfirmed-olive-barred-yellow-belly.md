@@ -44,6 +44,11 @@ review_reasons:
 - top view _SKP6884 and side _SKP6885 assumed same lure (laterally compressed body)
 - 'color candidates (session 4, unverified): Natural Matte, Metallic Gloss'
 image: livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly-actual.webp
+display_title: olive barred back, yellow belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # LiveTarget Bluegill Crankbait - Unconfirmed — olive barred back, yellow belly
 

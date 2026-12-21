@@ -48,6 +48,11 @@ review_reasons:
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 - 'color candidates (session 4, unverified): Black Back/Chart'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot-actual.webp
+display_title: chartreuse with red gill slash, black spot [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — chartreuse with red gill slash, black spot
 

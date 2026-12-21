@@ -21,6 +21,11 @@ subcategory: lipless
 colorways_in_inventory: 2
 total_quantity: 2
 buoyancy: sinking
+sound_profile: rattle
+depth_mode: variable-countdown
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Bill Lewis Rat-L-Trap
 
@@ -34,6 +39,7 @@ buoyancy: sinking
 | Spec | Value | Basis | Source |
 |---|---|---|---|
 | buoyancy | sinking | retailer | [source](https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html) |
+| sound_profile | rattle | retailer | [source](https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html) |
 
 ## How it works
 
@@ -102,9 +108,24 @@ Retailer says premium trebles and a rattle; the sizes of the hooks are not docum
 |---|---|
 | Owned | 2 colorways, 2 lures |
 | Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
-| Buoyancy | sinking; 3 other lipless crankbaits share it |
+| Buoyancy | sinking; 4 other lipless crankbaits share it |
+| Sound | rattle; 3 other lipless crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: variable-countdown (category rule: lipless baits have no lip; depth set by count-down and retrieve)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
 
 ## Compared with other models in this inventory
 

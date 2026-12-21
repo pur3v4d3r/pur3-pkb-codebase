@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'hook color: verify factory vs swap'
 image: strike-king-3xd-unconfirmed-yellow-orange-black-fleck-actual.webp
+display_title: yellow orange black fleck [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — yellow orange black fleck
 

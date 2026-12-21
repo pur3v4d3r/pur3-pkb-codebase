@@ -45,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-3xd-unconfirmed-black-blue-bars-red-eye-actual.webp
+display_title: black blue bars red eye [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — black blue bars red eye
 

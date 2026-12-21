@@ -40,6 +40,7 @@ weight_oz: 0.5
 depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
+sound_profile: single-knocker
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'possible-same-lure: _SKP6742 (top) and _SKP6743 (side) grouped as one lure by consecutive-id + gold colorway; confirm'
 image: lucky-craft-lc-1-5-drs-unconfirmed-gold-black-hologram-actual.webp
+display_title: gold black hologram [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Lucky Craft LC 1.5 DRS - Unconfirmed — gold black hologram
 
@@ -86,6 +92,7 @@ image: lucky-craft-lc-1-5-drs-unconfirmed-gold-black-hologram-actual.webp
 | Min depth (ft) | 3 |
 | Max depth (ft) | 4 |
 | Buoyancy | floating |
+| Sound | single-knocker |
 
 Sources and basis for each spec are on [[lucky-craft-lc-1-5-drs|the model note]].
 

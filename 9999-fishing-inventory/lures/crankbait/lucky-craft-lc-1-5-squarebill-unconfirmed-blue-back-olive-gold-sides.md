@@ -40,6 +40,7 @@ weight_oz: 0.5
 depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
+sound_profile: silent
 id_confidence: low
 conf_rank: 0
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)'
 image: lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides-actual.webp
+display_title: blue back olive gold sides [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — blue back olive gold sides
 
@@ -86,6 +92,7 @@ image: lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides-actu
 | Min depth (ft) | 3 |
 | Max depth (ft) | 4 |
 | Buoyancy | floating |
+| Sound | silent |
 
 Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model note]].
 

@@ -37,7 +37,7 @@ condition_notes: 'clean, no visible wear; hooks: silver trebles'
 hook_mods: []
 length_in: 3.5
 weight_oz: 0.5
-sound_profile: silent
+sound_profile: prop-noise
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Sooner, Chubby'
 image: river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail-actual.webp
+display_title: Chartreuse back fading to clear/silver sides [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 90 - Unconfirmed - Chartreuse back fading to clear/silver sides
 
@@ -81,7 +86,7 @@ image: river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail-
 |---|---|
 | Length (in) | 3.5 |
 | Weight (oz) | 0.5 |
-| Sound | silent |
+| Sound | prop-noise |
 
 Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model note]].
 

@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6369,_SKP6370 (top view hooks flipped up; body similar)'
 - 'color candidates (session 4, unverified): Mat Stain Shad, GP Stain Reaction, French Pearl OB'
 image: megabass-vision-110-unconfirmed-clear-pearl-white-red-eye-actual.webp
+display_title: clear pearl white, red eye [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Megabass Ito Vision 110 - Unconfirmed - clear pearl white, red eye
 

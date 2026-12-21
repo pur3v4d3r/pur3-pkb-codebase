@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Red Head Gold | Redhead Shad'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides-actual.webp
+display_title: red head chartreuse back silver sides [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - red head chartreuse back silver sides
 

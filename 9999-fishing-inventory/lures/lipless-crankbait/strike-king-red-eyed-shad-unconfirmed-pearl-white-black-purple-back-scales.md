@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - 'eye differs from standard red eye: verify model'
 - 'color candidates (session 4, unverified): Gizzard Shad'
 image: strike-king-red-eyed-shad-unconfirmed-pearl-white-black-purple-back-scales-actual.webp
+display_title: pearl white black purple back scales [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - Unconfirmed - pearl white black purple back scales
 
@@ -79,6 +85,7 @@ image: strike-king-red-eyed-shad-unconfirmed-pearl-white-black-purple-back-scale
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 

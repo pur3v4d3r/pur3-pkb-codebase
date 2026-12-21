@@ -49,6 +49,11 @@ review_reasons:
 - 'duplicates: same colorway, same viewpoint repeated = 2 separate lures'
 - 'color candidates (session 4, unverified): Chart Spring Craw, Fire Craw'
 image: strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back-actual.webp
+display_title: olive/yellow back, black tiger bars, orange bell [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — olive/yellow back, black tiger bars, orange belly and throat
 

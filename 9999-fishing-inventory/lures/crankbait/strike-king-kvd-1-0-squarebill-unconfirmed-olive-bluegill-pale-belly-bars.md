@@ -47,6 +47,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars-actual.webp
+display_title: Chart Perch [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Chart Perch
 

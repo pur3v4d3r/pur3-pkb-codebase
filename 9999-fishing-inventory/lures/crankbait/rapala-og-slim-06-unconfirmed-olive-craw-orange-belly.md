@@ -47,6 +47,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6873 (belly view, stamp) grouped with _SKP6874 by adjacency and cream craw belly; verify'
 - 'S5 spot-check: Session 4 high match (Rootbeer Crawdad) reverted - side-by-side with chart swatch did not match; possible-same-lure grouping also unresolved'
 image: rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual.webp
+display_title: olive craw orange belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Unconfirmed — olive craw orange belly
 
@@ -98,8 +103,6 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The olive and gold back blends into stained water near chunk rock or riprap. This finish works well in clear to stained conditions during pre-spawn, post-spawn, summer, or fall. Bass often hold near ledges, points, wood, or stumps where this lure can be worked effectively.
-
-**Forage it imitates.** Black crawfish-segment line art on the silver-white glitter belly suggests a bottom-dwelling crustacean. The orange lower edge and yellow eye with black eyebrows add contrast that mimics shad or bluegill. This combination targets forage found around rock structures.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, the subtle olive back may lack visibility. In such cases, a brighter or more contrasting finish might be better. The silver-white glitter belly helps in stained water but may not stand out enough in heavy silt.
 

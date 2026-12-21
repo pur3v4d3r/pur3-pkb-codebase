@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: gill-mark paint slightly worn; hooks appear aged
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - model from shape and folder only; no legible stamp
 - 'color candidates (session 4, unverified): Chrome Chartreuse'
 image: bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome-actual.webp
+display_title: chrome with chartreuse edge [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: variable-countdown
 ---
 # Bill Lewis Rat-L-Trap - Unconfirmed - chrome with chartreuse edge
 
@@ -79,6 +85,7 @@ image: bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome-actual.webp
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 

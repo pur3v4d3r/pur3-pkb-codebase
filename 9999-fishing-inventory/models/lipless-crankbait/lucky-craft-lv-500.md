@@ -25,6 +25,11 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 15
 buoyancy: sinking
+sound_profile: rattle
+depth_mode: variable-countdown
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Lucky Craft LV-500 Max
 
@@ -41,6 +46,7 @@ buoyancy: sinking
 | weight_oz | 0.75 | retailer | [source](https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html) |
 | depth_max_ft | 15 | retailer | [source](https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html) |
 | buoyancy | sinking | retailer | [source](https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html) |
+| sound_profile | rattle | retailer | [source](https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbait/descpage-LCLV500.html) |
 
 ## How it works
 
@@ -94,9 +100,24 @@ Items show a red front treble and silver rear; upgrade-treble options are sold b
 | Owned | 8 colorways, 8 lures |
 | Cited depth | ? to 15 ft |
 | Depth rank in category | 1 of 1 models with a cited depth (1 = deepest) |
-| Buoyancy | sinking; 3 other lipless crankbaits share it |
+| Buoyancy | sinking; 4 other lipless crankbaits share it |
+| Sound | rattle; 3 other lipless crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: variable-countdown (category rule: lipless baits have no lip; depth set by count-down and retrieve)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
 
 ## Compared with other models in this inventory
 
@@ -143,6 +164,7 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html
+> - https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbait/descpage-LCLV500.html
 > - Color chart: https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html
 > Researched 2026-12-20 (research-agent-session-4).
 

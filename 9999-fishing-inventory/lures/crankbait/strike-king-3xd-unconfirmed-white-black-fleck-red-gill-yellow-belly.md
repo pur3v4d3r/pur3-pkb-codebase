@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'hook color: verify factory vs swap'
 image: strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly-actual.webp
+display_title: white black fleck red gill yellow belly [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — white black fleck red gill yellow belly
 

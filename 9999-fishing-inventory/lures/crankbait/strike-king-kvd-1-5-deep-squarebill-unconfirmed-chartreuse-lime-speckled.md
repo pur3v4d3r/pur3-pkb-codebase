@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Chartreuse Blue Black Splatter | Citrus Shad'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled-actual.webp
+display_title: Lime-chartreuse body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Lime-chartreuse body
 

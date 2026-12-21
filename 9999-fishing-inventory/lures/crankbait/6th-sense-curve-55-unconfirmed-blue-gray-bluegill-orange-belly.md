@@ -45,6 +45,11 @@ review_reasons:
 - 'model-check: long clear bill resembles Cloud 9 series; verify Curve 55 identity'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: 6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly-actual.webp
+display_title: Bluegill Spawn [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Curve 55 - Bluegill Spawn
 

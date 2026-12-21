@@ -42,6 +42,11 @@ review_reasons:
 - 'model unknown: no model name on body, used 6th-sense-jerkbait'
 - 'color candidates (session 4, unverified): Shad Hammer, Shad Scales, Pro Blue Scales'
 image: 6th-sense-jerkbait-unconfirmed-black-olive-back-red-eye-actual.webp
+display_title: olive-black back, chrome-white sides, red eye [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: fixed-dive
 ---
 # 6th Sense Jerkbait (unidentified; Provoke 106 family candidate) - Unconfirmed - olive-black back, chrome-white sides, red eye
 

@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -42,6 +43,11 @@ review_reasons:
 - seven same-pattern lures; confirm each is physically distinct (6859 is a loose crop, size-class consistent with others)
 - chart-matched by agent (session 4); user may re-verify
 image: 6th-sense-quake-pearl-perch-bars-orange-belly-actual.webp
+display_title: 4K Bluegill [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - 4K Bluegill
 
@@ -74,7 +80,11 @@ image: 6th-sense-quake-pearl-perch-bars-orange-belly-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 

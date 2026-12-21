@@ -28,6 +28,10 @@ colorways_in_inventory: 3
 total_quantity: 3
 length_in: 2.5
 weight_oz: 0.5
+depth_mode: variable-countdown
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 13 Fishing Magic Man 65
 
@@ -107,6 +111,20 @@ Retailer copy says VMC trebles are pre-rigged on the Multi-Pitch version; this i
 | Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: variable-countdown (category rule: lipless baits have no lip; depth set by count-down and retrieve)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- no strong traits either way
 
 ## Compared with other models in this inventory
 

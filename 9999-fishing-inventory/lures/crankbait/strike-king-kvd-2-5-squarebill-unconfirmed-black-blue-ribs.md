@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-ribs-actual.webp
+display_title: Black body with pale blue rib bars on back [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Black body with pale blue rib bars on back
 

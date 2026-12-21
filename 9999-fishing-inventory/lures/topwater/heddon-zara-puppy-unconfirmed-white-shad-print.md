@@ -45,6 +45,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6427,_SKP6428 (opposite sides of one body; Heddon script vs Zara Puppy text)'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-puppy-unconfirmed-white-shad-print-actual.webp
+display_title: G-Finish Shad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Puppy 3 - G-Finish Shad
 

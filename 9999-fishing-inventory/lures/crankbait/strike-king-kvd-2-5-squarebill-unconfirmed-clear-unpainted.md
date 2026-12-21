@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'clear blank body: verify whether factory clear or user-customized'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-clear-unpainted-actual.webp
+display_title: Fully clear unpainted translucent body with visi [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Fully clear unpainted translucent body with visible internal rattle chambers
 
@@ -100,8 +105,6 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 **Best conditions.** The visible internal rattle chambers catch light in clear water, making the lure stand out without flash. This finish works well around wood and riprap where bass hold tight. The holographic eye adds a subtle focal point that triggers strikes in stained or muddy conditions too.
 
 **Forage it imitates.** A fully clear unpainted body mimics the translucency of larger shad drifting near bluff-walls. The lack of pigment allows the lure to blend with natural prey, while the holographic eye provides a realistic target for bass hunting along grass-edges and docks.
-
-**When to pick another color.** *(general practice)* If the water is extremely murky, the visible internal rattle chambers may not provide enough contrast. Switch to a more opaque finish when bass ignore the subtle holographic eye. In heavy cover like thick grass-edges, a darker body might draw better attention than this translucent ghost style.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

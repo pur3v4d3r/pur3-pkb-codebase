@@ -36,6 +36,7 @@ condition_notes: scratches on chrome
 hook_mods:
 - 'silver-nickel trebles, large rear split ring: verify factory vs swap'
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: low
 conf_rank: 0
 needs_human_review: true
@@ -44,6 +45,11 @@ review_reasons:
 - 'model uncertain: slimmer profile may be a different lipless (e.g. smaller Strike King or another brand)'
 - 'color candidates (session 4, unverified): Chrome Blue Back'
 image: strike-king-red-eyed-shad-unconfirmed-chrome-blue-back-textured-actual.webp
+display_title: chrome blue back textured [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - Unconfirmed - chrome blue back textured
 
@@ -82,6 +88,7 @@ image: strike-king-red-eyed-shad-unconfirmed-chrome-blue-back-textured-actual.we
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 

@@ -48,6 +48,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Sexy Shad, Chartreuse Sexy Shad, Summer Sexy Shad'
 image: strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly-actual.webp
+display_title: blue-gray back, chartreuse lateral line, white b [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — blue-gray back, chartreuse lateral line, white belly
 

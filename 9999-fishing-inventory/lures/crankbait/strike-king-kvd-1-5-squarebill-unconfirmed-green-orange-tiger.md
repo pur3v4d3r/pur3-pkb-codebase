@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger-actual.webp
+display_title: Green Pump Craw [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Green Pump Craw
 

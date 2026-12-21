@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: rapala-og-slim-06-brown-gold-craw-actual.webp
+display_title: Dark Brown Crawdad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Dark Brown Crawdad
 
@@ -100,8 +105,6 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black crawfish-segment line art stands out against rock and chunk-rock in clear or stained water. This finish works well during pre-spawn, post-spawn, summer, and fall when bass hunt near riprap, wood, stumps, points, and ledges.
-
-**Forage it imitates.** Brown and dark-red tones mimic crawfish hiding in structure. The metallic gold sides and orange-red lower edge suggest shad or bluegill moving through the water column near cover.
 
 **When to pick another color.** *(general practice)* If visibility drops significantly, the yellow eye and detailed segment art may not register. Switch to a higher-contrast finish when bass ignore subtle patterns in heavy stain or turbid conditions.
 

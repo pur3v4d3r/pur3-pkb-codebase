@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates (session 4, unverified): Nickel'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-chrome-nickel-plated-actual.webp
+display_title: chrome nickel plated [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - chrome nickel plated
 

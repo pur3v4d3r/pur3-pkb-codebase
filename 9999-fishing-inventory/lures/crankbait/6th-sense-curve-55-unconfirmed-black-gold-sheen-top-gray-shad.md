@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6530,_SKP6531 (top vs side pairing assumed)'
 - 'color candidates (session 4, unverified): 4K Shad'
 image: 6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad-actual.webp
+display_title: black gold sheen top gray shad [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Curve 55 - Unconfirmed — black gold sheen top gray shad
 

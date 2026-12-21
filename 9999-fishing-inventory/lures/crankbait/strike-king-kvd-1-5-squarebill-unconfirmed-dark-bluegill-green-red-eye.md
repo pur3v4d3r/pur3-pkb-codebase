@@ -45,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye-actual.webp
+display_title: Natural Bream [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Natural Bream
 

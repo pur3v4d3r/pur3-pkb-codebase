@@ -40,6 +40,7 @@ weight_oz: 0.5
 depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
+sound_profile: silent
 id_confidence: low
 conf_rank: 0
 needs_human_review: true
@@ -48,6 +49,11 @@ review_reasons:
 - 'model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)'
 - 'possible-same-colorway: _SKP6709 and _SKP6741 look alike; _SKP6709 appears ~10% larger in frame (perspective vs. different size; verify)'
 image: lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill-actual.webp
+display_title: chrome black back red gill [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — chrome black back red gill
 
@@ -88,6 +94,7 @@ image: lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill-actu
 | Min depth (ft) | 3 |
 | Max depth (ft) | 4 |
 | Buoyancy | floating |
+| Sound | silent |
 
 Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model note]].
 

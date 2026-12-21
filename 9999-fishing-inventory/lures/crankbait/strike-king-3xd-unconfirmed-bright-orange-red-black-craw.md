@@ -48,6 +48,11 @@ review_reasons:
 - 'hook color: verify factory vs swap'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-3xd-unconfirmed-bright-orange-red-black-craw-actual.webp
+display_title: Chili Craw [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Chili Craw
 
@@ -106,8 +111,6 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black mottled bars on the back break up the silhouette against chunk-rock and ledges. This pattern works in clear or stained water where bass hold near points, stumps, or grass-edges during fall. The high contrast helps fish locate the lure when visibility varies.
-
-**Forage it imitates.** *(general practice)* Bright orange-red body with an orange belly mimics the vibrant hues of bluegill, perch, or crawfish. The red front treble adds flash that resembles injured baitfish tails. Bass often key on these colors when foraging near rock structures or submerged timber.
 
 **When to pick another color.** *(general practice)* If the water turns extremely muddy, the red eye and orange tones may lack sufficient definition. In such cases, switch to a more solid, high-visibility profile. The current finish relies on contrast that fades in heavy silt, reducing strike triggers.
 

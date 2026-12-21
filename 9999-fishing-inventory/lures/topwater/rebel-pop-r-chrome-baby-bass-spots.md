@@ -45,6 +45,11 @@ review_reasons:
 - 'two lures inferred from same viewpoint repeated; compare if one is the same lure reshot: _SKP6419,_SKP6420'
 - chart-matched by agent (session 4); user may re-verify
 image: rebel-pop-r-chrome-baby-bass-spots-actual.webp
+display_title: Ole' Bass [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Rebel Pop-R (P60) 2.5 - Ole' Bass
 

@@ -47,6 +47,11 @@ review_reasons:
 - 'blade on front treble: verify aftermarket'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: 6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade-actual.webp
+display_title: Bluegill Spawn [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Curve 55 - Bluegill Spawn
 

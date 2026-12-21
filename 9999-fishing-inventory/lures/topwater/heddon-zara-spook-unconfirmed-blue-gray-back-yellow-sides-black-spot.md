@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: G-Finish Shad | Sexy Shad-style'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot-actual.webp
+display_title: blue gray back yellow sides black spot [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - blue gray back yellow sides black spot
 

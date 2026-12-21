@@ -42,6 +42,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-chug-n-spook-unconfirmed-cream-white-red-gill-actual.webp
+display_title: Bone-Orange Mouth [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Chug'N Spook - Bone-Orange Mouth
 

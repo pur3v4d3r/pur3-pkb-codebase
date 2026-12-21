@@ -44,6 +44,11 @@ review_reasons:
 - 'bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-actual.webp
+display_title: Chartreuse Shad [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Chartreuse Shad
 

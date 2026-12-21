@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Ghost Minnow, Chartreuse Shad'
 image: lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly-actual.webp
+display_title: translucent ghost back, chrome sides, chartreuse [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - translucent ghost back, chrome sides, chartreuse belly
 

@@ -47,6 +47,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-1-0-squarebill-unconfirmed-green-back-chartreuse-sides-orange-belly-actual.webp
+display_title: dark green back, chartreuse sides, orange belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — dark green back, chartreuse sides, orange belly
 

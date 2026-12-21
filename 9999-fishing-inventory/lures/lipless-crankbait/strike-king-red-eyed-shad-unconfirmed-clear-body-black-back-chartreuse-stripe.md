@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -42,6 +43,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Clear Sexy Shad'
 image: strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-stripe-actual.webp
+display_title: clear body black back chartreuse stripe [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - Unconfirmed - clear body black back chartreuse stripe
 
@@ -77,6 +83,7 @@ image: strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-st
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 

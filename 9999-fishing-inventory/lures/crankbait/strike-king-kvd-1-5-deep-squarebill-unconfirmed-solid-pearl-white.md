@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Pearl White | Bone'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-pearl-white-actual.webp
+display_title: Solid pearl white body with faint iridescent blu [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Solid pearl white body with faint iridescent blue/lilac sheen
 

@@ -43,6 +43,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: lucky-craft-pointer-unconfirmed-full-chrome-red-eye-actual.webp
+display_title: full chrome, black scale back, red eye [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - full chrome, black scale back, red eye
 

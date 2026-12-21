@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly-actual.webp
+display_title: blue back, chartreuse sides, yellow belly [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — blue back, chartreuse sides, yellow belly
 

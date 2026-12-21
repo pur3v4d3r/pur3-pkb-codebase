@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates (session 4, unverified): Bone'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye-actual.webp
+display_title: cream holographic scales red eye [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - cream holographic scales red eye
 

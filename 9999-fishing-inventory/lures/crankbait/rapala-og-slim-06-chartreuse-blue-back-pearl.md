@@ -47,6 +47,11 @@ review_reasons:
 - 'possible-same-colorway: _SKP6880 back leans green, _SKP6881 more blue with orange throat; likely lighting but verify'
 - chart-matched by agent (session 4); user may re-verify
 image: rapala-og-slim-06-chartreuse-blue-back-pearl-actual.webp
+display_title: Citrus Shad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Citrus Shad
 

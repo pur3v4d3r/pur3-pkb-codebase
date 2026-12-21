@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Yellow Coachdog-style head | Chartreuse Shad'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-yellow-head-white-body-actual.webp
+display_title: yellow head white body [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - yellow head white body
 

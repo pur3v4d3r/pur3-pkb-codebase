@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: G-Finish Shad | Natural Perch'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-gray-back-yellow-sides-blue-tail-holo-actual.webp
+display_title: gray back yellow sides blue tail holo [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - gray back yellow sides blue tail holo
 

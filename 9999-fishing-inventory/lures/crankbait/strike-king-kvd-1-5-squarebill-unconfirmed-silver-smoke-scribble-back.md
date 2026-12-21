@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-1-5-squarebill-unconfirmed-silver-smoke-scribble-back-actual.webp
+display_title: silver-grey translucent body with dark scribble/ [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — silver-grey translucent body with dark scribble/marble back pattern
 

@@ -49,6 +49,11 @@ review_reasons:
 - 'duplicates: same colorway, same viewpoint repeated = 2 separate lures'
 - 'color candidates (session 4, unverified): Delta Red, Phantom Watermelon Red Craw, Chili Craw'
 image: strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly-actual.webp
+display_title: dark red craw back with black bars, orange belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — dark red craw back with black bars, orange belly
 
@@ -103,8 +108,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** *(general practice)* The dark red back with black rib bars cuts through stained water effectively. This finish works well around stumps and docks where bass hold in post-spawn periods. The clear bill allows for precise deflection off wood without spooking fish in shallow grass or near riprap structures.
-
-**Forage it imitates.** *(general practice)* Black rib bars against a dark red body mimic the shell patterns of crawfish. The orange belly adds contrast that resembles young shad or small bluegill when viewed from below. These visual cues trigger strikes from bass hunting near flats and submerged wood during fall.
 
 **When to pick another color.** *(general practice)* If the water becomes extremely murky, the red/black eye may not stand out enough. In such cases, switch to a brighter finish. The orange belly helps in stained conditions but might fade in heavy silt, requiring a more visible profile for bass to locate the lure.
 

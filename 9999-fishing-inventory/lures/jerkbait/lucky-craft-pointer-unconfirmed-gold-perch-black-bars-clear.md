@@ -43,6 +43,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: lucky-craft-pointer-unconfirmed-gold-perch-black-bars-clear-actual.webp
+display_title: translucent gold perch with black bars [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - translucent gold perch with black bars
 

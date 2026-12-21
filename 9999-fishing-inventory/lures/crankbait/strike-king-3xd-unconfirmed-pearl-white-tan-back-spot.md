@@ -48,6 +48,11 @@ review_reasons:
 - 'hook color: verify factory vs swap'
 - 'color candidates (session 4, unverified): TN Shad 2.0'
 image: strike-king-3xd-unconfirmed-pearl-white-tan-back-spot-actual.webp
+display_title: pearl white tan back spot [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — pearl white tan back spot
 

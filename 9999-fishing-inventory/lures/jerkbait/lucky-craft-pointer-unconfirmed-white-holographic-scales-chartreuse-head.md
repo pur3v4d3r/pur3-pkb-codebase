@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Ghost Minnow'
 image: lucky-craft-pointer-unconfirmed-white-holographic-scales-chartreuse-head-actual.webp
+display_title: pearl white, holographic scale dots, chartreuse [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white, holographic scale dots, chartreuse head tint
 

@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -42,6 +43,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Delta Red, Chili Craw'
 image: strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly-actual.webp
+display_title: bright red craw orange belly [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - Unconfirmed - bright red craw orange belly
 
@@ -77,6 +83,7 @@ image: strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly-actual
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 
@@ -89,8 +96,6 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The bright red head stands out in stained water where visibility drops. Run this lipless crankbait along riprap or grass edges during pre-spawn and summer months. The black craw bars add definition against submerged vegetation, triggering strikes from bass holding near points.
-
-**Forage it imitates.** Black craw bars on a red back mimic injured crawfish hiding in cover. The orange belly suggests the underside of shad or bluegill. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish near flats and rocky structures.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear, the intense red head may look unnatural. Switch to a more natural finish when bass are wary. The bold contrast works best in stained conditions or fall, but subtle hues often perform better in high-visibility scenarios.
 

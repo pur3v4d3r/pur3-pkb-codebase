@@ -43,6 +43,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: 13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost-actual.webp
+display_title: dark brown back, pearl/clear sides with lavender [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye
 

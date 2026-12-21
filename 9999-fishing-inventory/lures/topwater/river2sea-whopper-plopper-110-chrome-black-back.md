@@ -43,6 +43,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: river2sea-whopper-plopper-110-chrome-black-back-actual.webp
+display_title: Chrome Black [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 110 - Chrome Black
 

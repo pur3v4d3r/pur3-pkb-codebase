@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Natural Bream, Yellow Perch'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-realistic-green-perch-print-actual.webp
+display_title: 'Realistic printed finish: olive-green perch scal [unconfirmed]'
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Realistic printed finish: olive-green perch scale pattern with dark vertical bars
 

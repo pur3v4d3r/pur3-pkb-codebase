@@ -47,6 +47,11 @@ review_reasons:
 - 'hook color: verify factory vs swap'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-3xd-unconfirmed-dark-red-black-tiger-craw-actual.webp
+display_title: Delta Red [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Delta Red
 
@@ -104,8 +109,6 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** *(general practice)* The black tiger bars cut through stained water while the dark red body holds visibility in clear lakes. Run this finish along chunk-rock ledges and stump lines where bass hold during fall. The orange-red belly adds a subtle flash that triggers strikes near grass edges without spooking wary fish.
-
-**Forage it imitates.** *(general practice)* Dark red mottling mimics the shell of crawfish hiding in rock crevices. The orange-red belly suggests injured shad or bluegill drifting near points. Bass often mistake this pattern for perch when they school along drop-offs, making it a versatile choice for targeting multiple prey types.
 
 **When to pick another color.** *(general practice)* If the water turns extremely muddy, the dark red body may vanish too quickly. Switch away from this finish when bass ignore the black tiger bars in heavy cover. A brighter hue works better if fish are not reacting to the subtle orange-red belly flash near stumps.
 

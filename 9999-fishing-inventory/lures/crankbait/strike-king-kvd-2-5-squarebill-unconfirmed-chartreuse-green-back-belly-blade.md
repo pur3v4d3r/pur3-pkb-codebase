@@ -49,6 +49,11 @@ review_reasons:
 - 'bladed treble: verify aftermarket swap vs factory'
 - 'color candidates: Bluegill | Green Craw'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-green-back-belly-blade-actual.webp
+display_title: Dark green mottled back over chartreuse-yellow s [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Dark green mottled back over chartreuse-yellow sides and belly
 

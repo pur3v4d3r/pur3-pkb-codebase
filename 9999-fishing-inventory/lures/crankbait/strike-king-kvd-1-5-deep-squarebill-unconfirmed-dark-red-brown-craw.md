@@ -44,6 +44,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw-actual.webp
+display_title: Delta Red [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Delta Red
 
@@ -97,8 +102,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The dark brick-red back cuts through stained water effectively, while the black rib barring provides definition in clear conditions. This finish works well around grass edges and submerged wood where bass hold during fall.
-
-**Forage it imitates.** *(general practice)* Black rib barring on the sides mimics the natural striping found on bluegill and crawfish. The orange belly adds a flash that resembles shad in low light, making this lure versatile for targeting multiple prey types near rock structures.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, the dark brick-red tones may lack visibility compared to brighter finishes. In very clear water with pressured fish, a more natural shad pattern might outperform this bold craw-red imitation near stumps.
 

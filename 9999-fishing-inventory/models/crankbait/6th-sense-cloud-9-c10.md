@@ -28,6 +28,11 @@ length_in: 2.64
 weight_oz: 0.625
 depth_min_ft: 8
 depth_max_ft: 12
+sound_profile: rattle
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 6th Sense Cloud 9 C10
 
@@ -46,6 +51,7 @@ depth_max_ft: 12
 | depth_max_ft | 12 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
 | hook_size | #2 | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
 | hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/cloud-series) |
+| sound_profile | rattle | retailer | [source](https://www.tacklewarehouse.com/6th_Sense_Cloud_9_Series_C10_Crankbaits/descpage-6SC10.html) |
 
 ## How it works
 
@@ -104,8 +110,24 @@ Manufacturer spec: #2 black nickel trebles. Out of the pack the bait should run 
 | Cited depth | 8 to 12 ft |
 | Depth rank in category | 5 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+| Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
+- dives 12 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 
@@ -155,6 +177,7 @@ The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/cloud-series
+> - https://www.tacklewarehouse.com/6th_Sense_Cloud_9_Series_C10_Crankbaits/descpage-6SC10.html
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

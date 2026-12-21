@@ -39,12 +39,18 @@ length_in: 2.75
 weight_oz: 0.375
 depth_min_ft: 3
 depth_max_ft: 5
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual.webp
+display_title: Chili Craw [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Hard Knock Squarebill - Chili Craw
 
@@ -87,6 +93,7 @@ image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-sp
 | Weight (oz) | 0.375 |
 | Min depth (ft) | 3 |
 | Max depth (ft) | 5 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebill|the model note]].
 

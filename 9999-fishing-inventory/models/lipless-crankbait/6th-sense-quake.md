@@ -20,6 +20,11 @@ category: lipless-crankbait
 subcategory: lipless
 colorways_in_inventory: 12
 total_quantity: 30
+buoyancy: sinking
+depth_mode: variable-countdown
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 6th Sense Quake Lipless Crankbait
 
@@ -33,6 +38,7 @@ total_quantity: 30
 | Spec | Value | Basis | Source |
 |---|---|---|---|
 | hook_type | black nickel treble | manufacturer | [source](https://6thsensefishing.com/products/quake-series-new-final) |
+| buoyancy | sinking | retailer | [source](https://www.tacklewarehouse.com/6th_Sense_Quake_Lipless_Crankbait/descpage-6SQ70.html) |
 
 ## How it works
 
@@ -95,8 +101,23 @@ Manufacturer: black nickel trebles, 3D eyes, detailed gill plates and durable ha
 |---|---|
 | Owned | 12 colorways, 30 lures |
 | Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
+| Buoyancy | sinking; 4 other lipless crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: variable-countdown (category rule: lipless baits have no lip; depth set by count-down and retrieve)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
 
 ## Compared with other models in this inventory
 
@@ -151,6 +172,7 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/quake-series-new-final
+> - https://www.tacklewarehouse.com/6th_Sense_Quake_Lipless_Crankbait/descpage-6SQ70.html
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

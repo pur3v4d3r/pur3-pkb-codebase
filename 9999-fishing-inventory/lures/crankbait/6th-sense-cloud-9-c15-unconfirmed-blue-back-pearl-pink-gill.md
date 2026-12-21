@@ -39,6 +39,7 @@ length_in: 2.99
 weight_oz: 1.0
 depth_min_ft: 13
 depth_max_ft: 17
+sound_profile: rattle
 id_confidence: low
 conf_rank: 0
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - 'model-size C10-vs-C15 unresolved: long bill clipped at frame edge'
 - 'color candidates (session 4, unverified): Chartreuse Sungill, 4K Shad'
 image: 6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill-actual.webp
+display_title: blue back pearl pink gill [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Cloud 9 C15 - Unconfirmed — blue back pearl pink gill
 
@@ -86,6 +92,7 @@ image: 6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill-actual.webp
 | Weight (oz) | 1.0 |
 | Min depth (ft) | 13 |
 | Max depth (ft) | 17 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[6th-sense-cloud-9-c15|the model note]].
 

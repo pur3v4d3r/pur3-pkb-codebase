@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Powder, Bone'
 image: river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white-actual.webp
+display_title: Pearlescent cream-white body with faint pale-yel [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 110 - Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint
 

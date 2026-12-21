@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -44,6 +45,11 @@ review_reasons:
 - verify 6480/6481 are one lure (top looks green-black; side purple)
 - 'color candidates (session 4, unverified): Gizzard of Oz, Regurgitated Shad'
 image: 13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual.webp
+display_title: glossy black back with green/purple sheen, purpl [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Unconfirmed — glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat
 
@@ -78,7 +84,11 @@ image: 13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual.web
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

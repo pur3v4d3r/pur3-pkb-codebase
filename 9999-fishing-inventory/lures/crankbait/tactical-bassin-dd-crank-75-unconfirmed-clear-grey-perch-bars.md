@@ -40,6 +40,7 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 18
 buoyancy: floating
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -48,6 +49,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - 'color candidates (session 4, unverified): Golden Ghost Minnow, Natural Gill, Ghost Minnow'
 image: tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars-actual.webp
+display_title: translucent grey body, dark perch bars, purple s [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Tactical Bassin DD Crank 75 - Unconfirmed — translucent grey body, dark perch bars, purple sheen
 
@@ -89,6 +95,7 @@ image: tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars-actual.webp
 | Weight (oz) | 0.75 |
 | Max depth (ft) | 18 |
 | Buoyancy | floating |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model note]].
 

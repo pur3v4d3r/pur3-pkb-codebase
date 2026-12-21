@@ -23,6 +23,10 @@ colorways_in_inventory: 3
 total_quantity: 3
 length_in: 3
 weight_oz: 0.5
+depth_mode: surface
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # River2Sea Whopper Plopper 75
 
@@ -98,6 +102,20 @@ The retailer lists two #4 premium black nickel trebles. If the prop is slow to s
 | Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: surface (category rule: topwater runs at the surface)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- surface strike silhouette and noise work in dark water
 
 ## Compared with other models in this inventory
 

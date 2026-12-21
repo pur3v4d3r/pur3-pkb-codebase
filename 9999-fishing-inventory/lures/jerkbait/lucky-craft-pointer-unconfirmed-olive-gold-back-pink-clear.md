@@ -43,6 +43,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear-actual.webp
+display_title: olive-gold back, pink-silver translucent sides [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - olive-gold back, pink-silver translucent sides
 

@@ -321,7 +321,7 @@ def main() -> int:
                 _d = json.loads(_f.read_text(encoding="utf-8"))
             except Exception:
                 continue
-            if _d.get("depth") or (_d.get("provenance") or {}).get("color_match"):
+            if _d.get("depth") or _d.get("similar") or (_d.get("images") or {}).get("official") or (_d.get("provenance") or {}).get("color_match"):
                 carry[_d["item_slug"]] = _d
     if ITEMS.exists():
         shutil.rmtree(ITEMS)
@@ -343,6 +343,11 @@ def main() -> int:
         if old:
             if old.get("depth"):
                 merged["depth"] = old["depth"]
+            if old.get("similar"):
+                merged["similar"] = old["similar"]
+            for _k in ("official", "official_source_url", "official_verified"):
+                if (old.get("images") or {}).get(_k) not in (None, False):
+                    merged.setdefault("images", {})[_k] = old["images"][_k]
             if (old.get("provenance") or {}).get("color_match"):
                 for k in ("color", "color_confirmed", "review_reasons", "color_description"):
                     merged[k] = old[k]

@@ -49,6 +49,11 @@ review_reasons:
 - lead said bladed REAR hook; photo shows blade on FRONT treble
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly-actual.webp
+display_title: Neon Bluegill [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Neon Bluegill
 

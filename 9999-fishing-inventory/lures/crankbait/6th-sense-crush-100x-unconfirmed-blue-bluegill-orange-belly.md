@@ -39,6 +39,7 @@ length_in: 2.68
 weight_oz: 0.625
 depth_min_ft: 2
 depth_max_ft: 5
+buoyancy: floating
 sound_profile: faint-rattle
 id_confidence: medium
 conf_rank: 1
@@ -48,6 +49,11 @@ review_reasons:
 - 'possible-same-lure check advised: 6721 top back reads black vs 6722 blue back'
 - 'color candidates (session 4, unverified): Bluegill Spawn'
 image: 6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly-actual.webp
+display_title: blue bluegill orange belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Crush 100X Squarebill - Unconfirmed — blue bluegill orange belly
 
@@ -87,6 +93,7 @@ image: 6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly-actual.webp
 | Weight (oz) | 0.625 |
 | Min depth (ft) | 2 |
 | Max depth (ft) | 5 |
+| Buoyancy | floating |
 | Sound | faint-rattle |
 
 Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].

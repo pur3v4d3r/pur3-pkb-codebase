@@ -44,6 +44,11 @@ review_reasons:
 - compare with unconfirmed-pearl-cream-white in person (possible same colorway)
 - chart-matched by agent (session 4); user may re-verify
 image: river2sea-whopper-plopper-110-solid-white-actual.webp
+display_title: Powder [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 110 - Powder
 

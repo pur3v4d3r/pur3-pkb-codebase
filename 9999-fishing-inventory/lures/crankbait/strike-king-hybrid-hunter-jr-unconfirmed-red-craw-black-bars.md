@@ -39,6 +39,7 @@ length_in: 3
 weight_oz: 0.5
 depth_min_ft: 2
 depth_max_ft: 4
+sound_profile: multi-rattle-high
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -46,6 +47,11 @@ review_reasons:
 - size-class by grid only (Jr)
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars-actual.webp
+display_title: Delta Red [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Hybrid Hunter Jr. 3 - Delta Red
 
@@ -89,6 +95,7 @@ image: strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars-actual.webp
 | Weight (oz) | 0.5 |
 | Min depth (ft) | 2 |
 | Max depth (ft) | 4 |
+| Sound | multi-rattle-high |
 
 Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model note]].
 
@@ -101,8 +108,6 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The orange belly reflects light effectively in stained water, while the solid red body stands out against dark wood or rock. This finish works well near laydowns and docks where bass hold.
-
-**Forage it imitates.** Black rib barring mimics the segmented legs of crawfish, appealing to bass hunting around grass edges. The dark red fin adds contrast that resembles injured juvenile bluegill or shad near flats.
 
 **When to pick another color.** *(general practice)* If water clarity is extremely high, the bold red body may appear unnatural. Switch to a more translucent finish when bass are wary of bright contrasts near open flats or clear rock structures.
 

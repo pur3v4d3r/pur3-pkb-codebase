@@ -79,5 +79,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-north-florida-water-types|North Florida water types]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

@@ -39,6 +39,7 @@ length_in: 2.68
 weight_oz: 0.625
 depth_min_ft: 2
 depth_max_ft: 5
+buoyancy: floating
 sound_profile: faint-rattle
 id_confidence: high
 conf_rank: 2
@@ -46,6 +47,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: 6th-sense-crush-100x-black-back-chartreuse-actual.webp
+display_title: Chartreuse Black-Back [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # 6th Sense Crush 100X Squarebill - Chartreuse Black-Back
 
@@ -82,6 +88,7 @@ image: 6th-sense-crush-100x-black-back-chartreuse-actual.webp
 | Weight (oz) | 0.625 |
 | Min depth (ft) | 2 |
 | Max depth (ft) | 5 |
+| Buoyancy | floating |
 | Sound | faint-rattle |
 
 Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].

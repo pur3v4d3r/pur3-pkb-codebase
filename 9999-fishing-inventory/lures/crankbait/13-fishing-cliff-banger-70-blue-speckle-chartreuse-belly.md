@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -43,6 +44,11 @@ review_reasons:
 - 'bill-stamp-differs-within-item: 6462/6463 lip 12FT, 6478/6479 lip 15FT; split by bill rating if desired'
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual.webp
+display_title: Chicken of the Sea [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Chicken of the Sea
 
@@ -75,7 +81,11 @@ image: 13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

@@ -45,6 +45,11 @@ review_reasons:
 - 'size: standard 4.5 in accepted by user (S5)'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-spook-unconfirmed-black-back-chrome-sides-actual.webp
+display_title: Black Shiner [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Black Shiner
 

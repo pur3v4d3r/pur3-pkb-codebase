@@ -37,6 +37,7 @@ condition_notes: clean, no visible wear
 hook_mods: []
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
 id_confidence: high
 conf_rank: 2
@@ -44,6 +45,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-6xd-blue-back-white-chartreuse-belly-actual.webp
+display_title: Citrus Shad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 6XD - Citrus Shad
 
@@ -83,6 +89,7 @@ image: strike-king-6xd-blue-back-white-chartreuse-belly-actual.webp
 |---|---|
 | Length (in) | 3 |
 | Weight (oz) | 1 |
+| Min depth (ft) | 17 |
 | Max depth (ft) | 17 |
 
 Sources and basis for each spec are on [[strike-king-6xd|the model note]].

@@ -45,6 +45,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual.webp
+display_title: Dream Gill [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 13 Fishing Jabber Jaw 60 - Dream Gill
 

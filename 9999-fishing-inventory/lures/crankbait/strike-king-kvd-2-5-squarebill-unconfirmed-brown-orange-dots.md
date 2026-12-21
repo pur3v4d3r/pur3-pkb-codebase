@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Chocolate Craw | Brown Craw'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-brown-orange-dots-actual.webp
+display_title: Dark brown/chocolate body with copper-orange spo [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Dark brown/chocolate body with copper-orange spots on sides
 
@@ -98,8 +103,6 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The copper-orange spots on the sides stand out in stained or muddy water, making this finish effective near wood and riprap. The dark brown body blends with bluff-walls and docks, allowing bass to approach without suspicion in low-visibility scenarios.
-
-**Forage it imitates.** Copper-orange spots mimic the shell of crawfish hiding among rocks. The olive-brown belly and dark chocolate body resemble larger shad resting near grass-edges or points, providing a realistic profile that triggers strikes from predatory bass.
 
 **When to pick another color.** *(general practice)* The black eye and heavy brown tones may appear too dark in clear water. Switch to lighter finishes when visibility is high, as the copper-orange spots might not provide enough contrast against bright backgrounds or open water columns.
 

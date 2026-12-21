@@ -47,6 +47,11 @@ review_reasons:
 - 'possible-different-hardware: _SKP6643 has small blade on front hook (aftermarket?), _SKP6644 plain'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl-actual.webp
+display_title: Sexy Shad [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Sexy Shad
 

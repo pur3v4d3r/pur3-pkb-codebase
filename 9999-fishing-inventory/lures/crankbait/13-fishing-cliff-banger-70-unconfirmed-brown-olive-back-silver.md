@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - 'color candidates (session 4, unverified): Epic Shad, Regurgitated Shad'
 image: 13-fishing-cliff-banger-70-unconfirmed-brown-olive-back-silver-actual.webp
+display_title: dark brown/olive back, silver-white sides with f [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Unconfirmed — dark brown/olive back, silver-white sides with faint lavender tint, white belly, grey-purple gill plate
 
@@ -76,7 +82,11 @@ image: 13-fishing-cliff-banger-70-unconfirmed-brown-olive-back-silver-actual.web
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

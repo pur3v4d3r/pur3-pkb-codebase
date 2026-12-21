@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Loon'
 image: river2sea-whopper-plopper-75-black-white-scale-actual.webp
+display_title: Gloss black body [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 75 - Unconfirmed - Gloss black body
 

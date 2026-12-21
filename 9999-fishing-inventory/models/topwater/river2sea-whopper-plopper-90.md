@@ -23,7 +23,11 @@ colorways_in_inventory: 9
 total_quantity: 9
 length_in: 3.5
 weight_oz: 0.5
-sound_profile: silent
+sound_profile: prop-noise
+depth_mode: surface
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # River2Sea Whopper Plopper 90
 
@@ -42,7 +46,7 @@ sound_profile: silent
 | hook_count | 2 | retailer | [source](https://landbigfish.com/River2Sea/Whopper-Plopper-90) |
 | hook_type | long shank X-strong treble (black nickel) | retailer | [source](https://landbigfish.com/River2Sea/Whopper-Plopper-90) |
 | action | top water | retailer | [source](https://landbigfish.com/River2Sea/Whopper-Plopper-90) |
-| sound_profile | silent | retailer | [source](https://landbigfish.com/River2Sea/Whopper-Plopper-90) |
+| sound_profile | prop-noise | retailer | [source](https://landbigfish.com/River2Sea/Whopper-Plopper-90) |
 
 ## How it works
 
@@ -100,9 +104,23 @@ Retailers list two #4 long-shank X-strong black nickel trebles; another retailer
 |---|---|
 | Owned | 9 colorways, 9 lures |
 | Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
-| Sound | silent; 0 other topwater baits share it |
+| Sound | prop-noise; 0 other topwater baits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: surface (category rule: topwater runs at the surface)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- surface strike silhouette and noise work in dark water
 
 ## Compared with other models in this inventory
 

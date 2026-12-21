@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Rusty Bream, Old Gregg'
 image: 13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head-actual.webp
+display_title: black head, blue barred sides, yellow gill patch [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # 13 Fishing Jabber Jaw 60 - Unconfirmed — black head, blue barred sides, yellow gill patch
 

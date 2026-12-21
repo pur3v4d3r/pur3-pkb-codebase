@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin-actual.webp
+display_title: olive back pearl yellow fin [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Unconfirmed — olive back pearl yellow fin
 

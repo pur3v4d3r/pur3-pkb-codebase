@@ -25,6 +25,11 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 18
 buoyancy: floating
+sound_profile: rattle
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Tactical Bassin DD Crank 75
 
@@ -42,6 +47,7 @@ buoyancy: floating
 | depth_max_ft | 18 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
 | buoyancy | floating | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
 | hook_size | R2S Short Shank #2 | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
+| sound_profile | rattle | retailer | [source](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html) |
 
 ## How it works
 
@@ -106,9 +112,25 @@ Retailer lists an R2S Short Shank #2 hook; inventory photos show a red front tre
 | Cited depth | ? to 18 ft |
 | Depth rank in category | 1 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
-| Buoyancy | floating; 6 other crankbaits share it |
+| Buoyancy | floating; 8 other crankbaits share it |
+| Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
+- dives 18 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 

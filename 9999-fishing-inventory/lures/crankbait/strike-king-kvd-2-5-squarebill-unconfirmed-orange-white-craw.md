@@ -46,6 +46,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw-actual.webp
+display_title: Orange back with black scale-pattern marks and r [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Orange back with black scale-pattern marks and ribs
 

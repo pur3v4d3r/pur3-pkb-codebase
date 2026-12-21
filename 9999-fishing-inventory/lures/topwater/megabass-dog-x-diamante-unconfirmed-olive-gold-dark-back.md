@@ -38,6 +38,7 @@ hook_mods:
 - 'red front treble: verify factory vs swap'
 length_in: 4.75
 weight_oz: 0.75
+buoyancy: floating
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - folder name 'dinamite' is a typo for Diamante
 - 'color candidates (session 4, unverified): Pagani Raigyo, GG Wild Gill'
 image: megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back-actual.webp
+display_title: black/olive back, gold-olive holographic sides [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Megabass Dog-X Diamante 4-3/4 - Unconfirmed - black/olive back, gold-olive holographic sides, white belly
 
@@ -87,6 +93,7 @@ image: megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back-actual.webp
 |---|---|
 | Length (in) | 4.75 |
 | Weight (oz) | 0.75 |
+| Buoyancy | floating |
 
 Sources and basis for each spec are on [[megabass-dog-x-diamante|the model note]].
 

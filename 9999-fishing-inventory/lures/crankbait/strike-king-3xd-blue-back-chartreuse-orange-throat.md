@@ -47,6 +47,11 @@ review_reasons:
 - 'hook color: verify factory vs swap'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-3xd-blue-back-chartreuse-orange-throat-actual.webp
+display_title: Powder Blue Back Char [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Powder Blue Back Char
 

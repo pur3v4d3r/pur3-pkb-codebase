@@ -21,6 +21,11 @@ subcategory: lipless
 colorways_in_inventory: 7
 total_quantity: 7
 buoyancy: sinking
+sound_profile: rattle
+depth_mode: variable-countdown
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King Red Eyed Shad 2-TAP
 
@@ -35,6 +40,7 @@ buoyancy: sinking
 |---|---|---|---|
 | buoyancy | sinking | retailer | [source](https://www.tacklewarehouse.com/descpage-SKRES.html) |
 | hook_type | VMC vanadium cone-cut treble | retailer | [source](https://www.tacklewarehouse.com/descpage-SKRES.html) |
+| sound_profile | rattle | retailer | [source](https://www.landbigfish.com/StrikeKing/Strike-King-Red-Eye-Shad-Tungsten-2-Tap) |
 
 ## How it works
 
@@ -98,9 +104,24 @@ Tackle Warehouse lists VMC vanadium cone-cut trebles and recommends upgrading. P
 |---|---|
 | Owned | 7 colorways, 7 lures |
 | Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
-| Buoyancy | sinking; 3 other lipless crankbaits share it |
+| Buoyancy | sinking; 4 other lipless crankbaits share it |
+| Sound | rattle; 3 other lipless crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: variable-countdown (category rule: lipless baits have no lip; depth set by count-down and retrieve)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- rattle/sound helps in low visibility
 
 ## Compared with other models in this inventory
 
@@ -146,6 +167,7 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SKRES.html
+> - https://www.landbigfish.com/StrikeKing/Strike-King-Red-Eye-Shad-Tungsten-2-Tap
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

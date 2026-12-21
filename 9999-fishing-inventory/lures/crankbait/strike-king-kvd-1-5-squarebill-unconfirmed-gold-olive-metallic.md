@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - loose crop; identified from full frame
 image: strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic-actual.webp
+display_title: metallic gold-olive body [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — metallic gold-olive body
 

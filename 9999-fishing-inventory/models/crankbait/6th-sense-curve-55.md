@@ -27,6 +27,10 @@ length_in: 2.5
 weight_oz: 0.375
 depth_min_ft: 5
 depth_max_ft: 9
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 6th Sense Curve 55
 
@@ -107,6 +111,20 @@ Manufacturer spec: #4 short-shank black nickel trebles. Tune by bending the line
 | Similar depth | [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- no strong traits either way
 
 ## Compared with other models in this inventory
 

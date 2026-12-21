@@ -50,6 +50,11 @@ review_reasons:
 - possible-same-colorway as _SKP6561 (dark red black bars) but not matched; kept separate
 - 'bill shape wider than other bills in folder: verify model'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-top-view-only-actual.webp
+display_title: dark red/black back (top view only) [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — dark red/black back (top view only)
 

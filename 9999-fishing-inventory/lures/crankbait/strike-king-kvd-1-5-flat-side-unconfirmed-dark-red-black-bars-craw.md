@@ -47,6 +47,11 @@ review_reasons:
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw-actual.webp
+display_title: Delta Red [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Delta Red
 

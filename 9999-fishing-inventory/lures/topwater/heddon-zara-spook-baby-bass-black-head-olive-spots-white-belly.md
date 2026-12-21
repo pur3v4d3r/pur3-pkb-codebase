@@ -47,6 +47,11 @@ review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-actual.webp
+display_title: Baby Bass [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Baby Bass
 

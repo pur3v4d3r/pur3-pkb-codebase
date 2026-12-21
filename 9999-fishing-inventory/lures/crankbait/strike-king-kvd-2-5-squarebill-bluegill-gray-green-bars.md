@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars-actual.webp
+display_title: Neon Bluegill [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Neon Bluegill
 

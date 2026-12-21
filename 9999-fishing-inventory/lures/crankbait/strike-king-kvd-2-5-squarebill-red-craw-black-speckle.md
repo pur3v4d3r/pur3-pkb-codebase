@@ -47,6 +47,11 @@ review_reasons:
 - 'possible-different-colorways: _SKP6620 darker red vs _SKP6621 brighter orange-red (may be lighting)'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-2-5-squarebill-red-craw-black-speckle-actual.webp
+display_title: Chili Craw [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Chili Craw
 

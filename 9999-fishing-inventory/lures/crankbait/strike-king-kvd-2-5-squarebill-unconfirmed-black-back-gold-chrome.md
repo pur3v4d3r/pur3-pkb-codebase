@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Gold Shad | Gold Black Back'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-black-back-gold-chrome-actual.webp
+display_title: Black back with scale pattern [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Black back with scale pattern
 

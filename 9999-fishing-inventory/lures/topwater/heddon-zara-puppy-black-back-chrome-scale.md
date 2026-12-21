@@ -44,6 +44,11 @@ review_reasons:
 - model slug heddon-zara-puppy invented (not in O1/O6)
 - chart-matched by agent (session 4); user may re-verify
 image: heddon-zara-puppy-black-back-chrome-scale-actual.webp
+display_title: Black Shiner [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Heddon Zara Puppy 3 - Black Shiner
 

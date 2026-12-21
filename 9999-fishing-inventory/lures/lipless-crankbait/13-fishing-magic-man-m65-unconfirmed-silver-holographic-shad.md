@@ -45,6 +45,11 @@ review_reasons:
 - side view only; stamp not visible
 - 'color candidates (session 4, unverified): Disco Shad'
 image: 13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad-actual.webp
+display_title: silver holographic [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 13 Fishing Magic Man 65 - Unconfirmed - silver holographic
 

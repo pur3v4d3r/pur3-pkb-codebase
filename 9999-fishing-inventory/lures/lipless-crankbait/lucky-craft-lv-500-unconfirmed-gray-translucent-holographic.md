@@ -40,6 +40,7 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 15
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'red front treble: verify factory vs swap'
 image: lucky-craft-lv-500-unconfirmed-gray-translucent-holographic-actual.webp
+display_title: gray translucent holographic [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Lucky Craft LV-500 Max - Unconfirmed - gray translucent holographic
 
@@ -87,6 +93,7 @@ image: lucky-craft-lv-500-unconfirmed-gray-translucent-holographic-actual.webp
 | Weight (oz) | 0.75 |
 | Max depth (ft) | 15 |
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 

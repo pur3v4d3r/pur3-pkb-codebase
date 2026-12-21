@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -41,6 +42,11 @@ review_reasons:
 - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
 - chart-matched by agent (session 4); user may re-verify
 image: 6th-sense-quake-blue-back-chrome-orange-belly-actual.webp
+display_title: Shad Surge [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Shad Surge
 
@@ -72,7 +78,11 @@ image: 6th-sense-quake-blue-back-chrome-orange-belly-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 

@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6371,_SKP6372 (top view amber/olive vs side view blue-barred; bars and olive head are consistent)'
 - 'color candidates (session 4, unverified): Killer Kawaguchi, Kohoku Reaction'
 image: megabass-vision-110-unconfirmed-olive-back-blue-bars-silver-actual.webp
+display_title: olive head, translucent blue/black barred back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Megabass Ito Vision 110 - Unconfirmed - olive head, translucent blue/black barred back, silver sides
 

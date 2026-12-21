@@ -39,12 +39,18 @@ length_in: 2.64
 weight_oz: 0.625
 depth_min_ft: 8
 depth_max_ft: 12
+sound_profile: rattle
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: 6th-sense-cloud-9-c10-purple-back-chartreuse-actual.webp
+display_title: Jaint Juice [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # 6th Sense Cloud 9 C10 - Jaint Juice
 
@@ -81,6 +87,7 @@ image: 6th-sense-cloud-9-c10-purple-back-chartreuse-actual.webp
 | Weight (oz) | 0.625 |
 | Min depth (ft) | 8 |
 | Max depth (ft) | 12 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 

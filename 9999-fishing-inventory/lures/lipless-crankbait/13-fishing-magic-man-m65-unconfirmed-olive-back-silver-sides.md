@@ -45,6 +45,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6826,_SKP6827 (top view back looks darker than side view)'
 - 'color candidates (session 4, unverified): Regurgitated Shad, Olive Crush'
 image: 13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides-actual.webp
+display_title: olive back, silver sides [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 13 Fishing Magic Man 65 - Unconfirmed - olive back, silver sides
 

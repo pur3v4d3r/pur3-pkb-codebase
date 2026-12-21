@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -42,6 +43,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Blue Gill'
 image: strike-king-red-eyed-shad-unconfirmed-blue-head-gold-body-actual.webp
+display_title: blue head gold body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - Unconfirmed - blue head gold body
 
@@ -77,6 +83,7 @@ image: strike-king-red-eyed-shad-unconfirmed-blue-head-gold-body-actual.webp
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 

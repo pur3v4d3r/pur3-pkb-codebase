@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -44,6 +45,11 @@ review_reasons:
 - 'verify 6466 and 6486 are same colorway (top holo tint differs: blue-grey vs rainbow)'
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-cliff-banger-70-holographic-chrome-scale-actual.webp
+display_title: Disco Shad [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Disco Shad
 
@@ -77,7 +83,11 @@ image: 13-fishing-cliff-banger-70-holographic-chrome-scale-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

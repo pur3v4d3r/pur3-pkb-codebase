@@ -46,6 +46,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6377,_SKP6387'
 - top view only, flank unknown
 image: lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only-actual.webp
+display_title: pale pearl-gray (seen from top only) [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pale pearl-gray (seen from top only)
 

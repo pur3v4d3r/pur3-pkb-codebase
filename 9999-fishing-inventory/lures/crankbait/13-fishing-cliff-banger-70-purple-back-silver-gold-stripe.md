@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -43,6 +44,11 @@ review_reasons:
 - similar to black-purple-back-clear (6480/6481); confirm distinct
 - chart-matched by agent (session 4); user may re-verify
 image: 13-fishing-cliff-banger-70-purple-back-silver-gold-stripe-actual.webp
+display_title: Purple Nurple [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Purple Nurple
 
@@ -75,7 +81,11 @@ image: 13-fishing-cliff-banger-70-purple-back-silver-gold-stripe-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

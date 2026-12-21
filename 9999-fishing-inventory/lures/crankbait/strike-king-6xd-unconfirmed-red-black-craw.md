@@ -37,6 +37,7 @@ condition_notes: clean, no visible wear
 hook_mods: []
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
 id_confidence: medium
 conf_rank: 1
@@ -44,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-6xd-unconfirmed-red-black-craw-actual.webp
+display_title: Chili Craw [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 6XD - Chili Craw
 
@@ -84,6 +90,7 @@ image: strike-king-6xd-unconfirmed-red-black-craw-actual.webp
 |---|---|
 | Length (in) | 3 |
 | Weight (oz) | 1 |
+| Min depth (ft) | 17 |
 | Max depth (ft) | 17 |
 
 Sources and basis for each spec are on [[strike-king-6xd|the model note]].
@@ -97,8 +104,6 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The bright red-orange body stands out in stained water where visibility drops. This finish works well near ledges and rock structures during summer or fall. The black mottled pattern on the back adds contrast against dark substrates, helping bass locate the lure when light penetration is limited.
-
-**Forage it imitates.** *(general practice)* Black bar patterns on the back mimic the shell markings of big crawfish. The red eye and orange hue suggest injured adult shad or large bluegill. These visual cues trigger strikes from bass hunting near rocky cover, as the color profile matches common prey found in those habitats.
 
 **When to pick another color.** *(general practice)* If water clarity improves significantly, the intense red-orange may appear too artificial. In very clear conditions, natural shad or bluegill imitations often perform better. The bold contrast of this finish is less effective when bass can see fine details and prefer subtle presentations.
 

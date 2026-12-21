@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6758,_SKP6759'
 - bill noticeably shorter/thinner than other KVD 1.5s; possible repaint or different model
 image: strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot-actual.webp
+display_title: chartreuse-yellow body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse-yellow body
 

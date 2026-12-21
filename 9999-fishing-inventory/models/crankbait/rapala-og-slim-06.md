@@ -26,6 +26,10 @@ weight_oz: 0.5
 depth_max_ft: 6
 buoyancy: floating
 sound_profile: silent
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim)
 
@@ -105,10 +109,25 @@ Two No. 3 trebles per Rapala UK; US retailers list VMC black nickel 1X strong hy
 | Cited depth | ? to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
-| Buoyancy | floating; 6 other crankbaits share it |
-| Sound | silent; 4 other crankbaits share it |
+| Buoyancy | floating; 8 other crankbaits share it |
+| Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- silent: less sound to draw fish in tannic water
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

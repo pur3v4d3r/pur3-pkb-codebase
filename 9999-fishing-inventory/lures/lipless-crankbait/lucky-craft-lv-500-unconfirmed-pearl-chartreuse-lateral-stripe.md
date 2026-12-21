@@ -39,6 +39,7 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 15
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -46,6 +47,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.webp
+display_title: Chartreuse Shad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Lucky Craft LV-500 Max - Chartreuse Shad
 
@@ -89,6 +95,7 @@ image: lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.web
 | Weight (oz) | 0.75 |
 | Max depth (ft) | 15 |
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 

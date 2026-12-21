@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6840,_SKP6841 (6840 is top view, 6841 side view; assumed same lure)'
 - 'color candidates (session 4, unverified): Royal Chrome, Chrome Threadfin'
 image: 6th-sense-quake-unconfirmed-blue-back-chrome-hex-scale-actual.webp
+display_title: blue back chrome hex scale [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Unconfirmed - blue back chrome hex scale
 
@@ -77,7 +83,11 @@ image: 6th-sense-quake-unconfirmed-blue-back-chrome-hex-scale-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 

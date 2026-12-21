@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Chart Shad'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe-actual.webp
+display_title: Pearl-white body with blue sheen [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Pearl-white body with blue sheen
 

@@ -39,6 +39,7 @@ length_in: 2.68
 weight_oz: 0.625
 depth_min_ft: 2
 depth_max_ft: 5
+buoyancy: floating
 sound_profile: faint-rattle
 id_confidence: medium
 conf_rank: 1
@@ -48,6 +49,11 @@ review_reasons:
 - 'color candidates: Crush 100X names seen at retailers (Tackle Warehouse https://www.tacklewarehouse.com/6th_Sense_Crush_Squarebill_100X_Crankbait/descpage-6SC100X.html; J&H https://www.jandh.com/products/6th-sense-crush-100x-crankbait.html): none matched'
 - 'rear treble has white fiber tuft: verify dressing vs debris'
 image: 6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad-actual.webp
+display_title: navy back yellow dot shad [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Crush 100X Squarebill - Unconfirmed — navy back yellow dot shad
 
@@ -87,6 +93,7 @@ image: 6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad-actual.webp
 | Weight (oz) | 0.625 |
 | Min depth (ft) | 2 |
 | Max depth (ft) | 5 |
+| Buoyancy | floating |
 | Sound | faint-rattle |
 
 Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].

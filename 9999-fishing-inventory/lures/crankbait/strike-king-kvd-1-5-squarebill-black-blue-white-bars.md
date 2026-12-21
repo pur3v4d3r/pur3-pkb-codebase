@@ -47,6 +47,11 @@ review_reasons:
 - body looks slightly different; verify model
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-1-5-squarebill-black-blue-white-bars-actual.webp
+display_title: Wicked [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Wicked
 

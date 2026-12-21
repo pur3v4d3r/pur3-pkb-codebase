@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl-actual.webp
+display_title: Tennessee Shad [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Tennessee Shad
 

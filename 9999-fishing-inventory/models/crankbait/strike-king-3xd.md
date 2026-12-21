@@ -27,6 +27,10 @@ length_in: 2
 weight_oz: 0.4375
 depth_min_ft: 10
 depth_max_ft: 12
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King Pro Model 3XD
 
@@ -105,6 +109,20 @@ Stock hooks on the retail listing are described only as upgradeable trebles; Tac
 | Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- dives 12 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 

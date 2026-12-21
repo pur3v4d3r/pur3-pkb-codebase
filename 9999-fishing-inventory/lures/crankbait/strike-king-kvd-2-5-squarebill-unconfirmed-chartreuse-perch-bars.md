@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Chart Perch'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-perch-bars-actual.webp
+display_title: Chartreuse-yellow body with green perch bars and [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Chartreuse-yellow body with green perch bars and scale pattern
 

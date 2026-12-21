@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Yellow Perch, Chart Perch'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot-actual.webp
+display_title: Yellow-olive back with dark vertical perch bars [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Yellow-olive back with dark vertical perch bars and scale pattern
 

@@ -20,6 +20,10 @@ category: jerkbait
 subcategory: suspending-jerkbait
 colorways_in_inventory: 2
 total_quantity: 2
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
 ---
 # 6th Sense Jerkbait (unidentified; Provoke 106 family candidate)
 
@@ -92,6 +96,21 @@ General practice; hooks not verified for this bait. Tune by bending the line tie
 | Cited depth | none, so it cannot be ranked against the other 3 jerkbaits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | strong |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- shallow diver: fits grass lines and wood
+- jerkbait: strongest in clear-to-lightly-stained water
 
 ## Compared with other models in this inventory
 

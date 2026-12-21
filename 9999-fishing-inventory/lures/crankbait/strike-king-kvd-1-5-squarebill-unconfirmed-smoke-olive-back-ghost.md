@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Sexy Ghost Minnow'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-smoke-olive-back-ghost-actual.webp
+display_title: olive-brown scaled back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — olive-brown scaled back
 
@@ -98,8 +103,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The olive-brown scaled back blends into stained water where visibility drops. This finish works well near rock and ripap structures listed in the model tactics. Bass often hold close to these hard bottoms during pre-spawn or summer months, making this color effective for targeting fish that rely on cover.
-
-**Forage it imitates.** Visible rattle chambers and a black spot suggest movement similar to shad or bluegill. The translucent pearl sides add flash that mimics baitfish in clear to muddy conditions. This combination appeals to bass looking for active prey near docks or shallow grass areas.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and fish are wary, a more natural finish might be better. The olive-brown scaled back can stand out too much in such conditions. Consider switching if bass ignore this lure despite proper presentation around stumps or laydowns.
 

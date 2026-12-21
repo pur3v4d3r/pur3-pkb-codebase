@@ -37,6 +37,7 @@ condition_notes: clean, no visible wear
 hook_mods: []
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
 id_confidence: medium
 conf_rank: 1
@@ -45,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Crystal Shad'
 image: strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line-actual.webp
+display_title: clear belly gray back yellow line [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 6XD - Unconfirmed — clear belly gray back yellow line
 
@@ -81,6 +87,7 @@ image: strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line-actual.webp
 |---|---|
 | Length (in) | 3 |
 | Weight (oz) | 1 |
+| Min depth (ft) | 17 |
 | Max depth (ft) | 17 |
 
 Sources and basis for each spec are on [[strike-king-6xd|the model note]].

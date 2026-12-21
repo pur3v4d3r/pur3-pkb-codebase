@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Green Gizzard Shad, Natural Shad'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot-actual.webp
+display_title: Gray/smoke back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Gray/smoke back
 

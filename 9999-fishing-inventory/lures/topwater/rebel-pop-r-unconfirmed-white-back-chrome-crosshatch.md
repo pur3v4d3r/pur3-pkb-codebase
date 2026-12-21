@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'top view only; could be the back of a chrome/black lure like _SKP6422: possible-same-lure: _SKP6421,_SKP6422'
 image: rebel-pop-r-unconfirmed-white-back-chrome-crosshatch-actual.webp
+display_title: pearl white back, chrome cross-hatch sides, red [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Rebel Pop-R (P60) 2.5 - Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth
 

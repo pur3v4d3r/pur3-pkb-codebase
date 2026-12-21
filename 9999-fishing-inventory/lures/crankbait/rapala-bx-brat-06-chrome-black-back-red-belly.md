@@ -47,6 +47,11 @@ review_reasons:
 - _SKP6745 (top) grouped with adjacent _SKP6746 (side); verify not _SKP6710
 - chart-matched by agent (session 4); user may re-verify
 image: rapala-bx-brat-06-chrome-black-back-red-belly-actual.webp
+display_title: Silver [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Rapala BX Brat 06 - Silver
 

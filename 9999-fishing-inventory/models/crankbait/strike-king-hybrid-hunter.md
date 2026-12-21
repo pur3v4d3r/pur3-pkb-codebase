@@ -27,6 +27,11 @@ length_in: 3.5
 weight_oz: 1
 depth_min_ft: 3
 depth_max_ft: 5
+sound_profile: multi-rattle-high
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King Hybrid Hunter 3.5
 
@@ -43,6 +48,7 @@ depth_max_ft: 5
 | weight_oz | 1 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html) |
 | depth_min_ft | 3 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html) |
 | depth_max_ft | 5 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html) |
+| sound_profile | multi-rattle-high | retailer | [source](https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html) |
 
 ## How it works
 
@@ -103,8 +109,23 @@ Tackle Warehouse recommends upgrading trebles on this bait. Inventory shows a re
 | Cited depth | 3 to 5 ft |
 | Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+| Sound | multi-rattle-high; 1 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

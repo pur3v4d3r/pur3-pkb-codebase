@@ -47,6 +47,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot-actual.webp
+display_title: Gizzard Shad [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Gizzard Shad
 

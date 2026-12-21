@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Lucky Charm, Black Back Shad, Olive Shad'
 image: 13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad-actual.webp
+display_title: dark olive back, holographic rainbow scales, cle [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 13 Fishing Jabber Jaw 60 - Unconfirmed — dark olive back, holographic rainbow scales, clear belly
 

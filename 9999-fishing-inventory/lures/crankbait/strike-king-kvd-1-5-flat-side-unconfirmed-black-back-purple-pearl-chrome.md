@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome-actual.webp
+display_title: black back, chrome/pearl sides with purple sheen [unconfirmed]
+regional_fit_tannic: weak
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — black back, chrome/pearl sides with purple sheen
 

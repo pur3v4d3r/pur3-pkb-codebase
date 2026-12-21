@@ -25,7 +25,12 @@ colorways_in_inventory: 16
 total_quantity: 18
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King Pro Model 6XD
 
@@ -41,6 +46,7 @@ depth_max_ft: 17
 | length_in | 3 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
 | weight_oz | 1 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
 | depth_max_ft | 17 | retailer | [source](https://www.tacklewarehouse.com/descpage-SK6XD.html) |
+| depth_min_ft | 17 | retailer | [source](https://www.tacklewarehouse.com/Strike_King_Pro_Model_6XD_Crankbaits/descpage-SK6XD.html) |
 
 ## How it works
 
@@ -98,11 +104,25 @@ Tackle Warehouse lists the 6XD with the standard trebles and recommends the hook
 | Fact | Value |
 |---|---|
 | Owned | 16 colorways, 18 lures |
-| Cited depth | ? to 17 ft |
+| Cited depth | 17 to 17 ft |
 | Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-5xd|Strike King Pro Model 5XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- dives 17 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 
@@ -155,6 +175,7 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK6XD.html
+> - https://www.tacklewarehouse.com/Strike_King_Pro_Model_6XD_Crankbaits/descpage-SK6XD.html
 > Researched 2026-12-20 (research-agent-session-4).
 
 ## My notes

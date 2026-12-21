@@ -23,6 +23,10 @@ total_quantity: 17
 length_in: 4
 weight_oz: 0.625
 buoyancy: suspending
+depth_mode: suspending-fixed
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
 ---
 # Lucky Craft Pointer (SP / Deep Diver)
 
@@ -95,6 +99,20 @@ Items show black nickel trebles and a clear plastic bill. Suspension varies with
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
+## Regional fit: North Florida
+
+[**Depth-Mode**:: suspending-fixed (sourced buoyancy suspending; jerkbait)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | strong |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- jerkbait: strongest in clear-to-lightly-stained water
+
 ## Compared with other models in this inventory
 
 Versus the squarebills in this set it is a finesse suspending search bait; versus the Pointer 100SP (standard) the deep-diver variant gets deeper but is less neutral.
@@ -103,8 +121,6 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 <!-- AI-DEPTH-START -->
 **Problem: Inconsistent Suspension.** Temperature shifts alter buoyancy, causing the lure to sink or float instead of hanging neutral. Apply weighted stick-on strips to fine-tune the balance until it suspends correctly in your water column. This adjustment ensures the bait remains motionless during pauses, which is critical for triggering strikes from hesitant bass.
-
-**Problem: Hook Snags on Cover.** *(general practice)* Black nickel trebles can catch on bluff walls or ledges. Ensure split rings are tight and hooks move freely without binding against the body. If snagging persists, consider trimming the bill slightly to reduce depth penetration near heavy structure, though this sacrifices some diving capability for better clearance around obstacles.
 
 **Problem: Line Twist Accumulation.** *(general practice)* The darting action creates significant line twist over time. Use an 8 to 12 lb fluorocarbon leader as recommended for general practice to reduce visibility and abrasion. If using braided main line, add a swivel above the lure to prevent twisting from reaching your reel, maintaining smooth retrieves through stained or clear water conditions.
 

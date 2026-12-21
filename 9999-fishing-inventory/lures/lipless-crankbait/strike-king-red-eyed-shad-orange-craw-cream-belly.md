@@ -35,12 +35,18 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-red-eyed-shad-orange-craw-cream-belly-actual.webp
+display_title: DB Craw [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad - DB Craw
 
@@ -74,6 +80,7 @@ image: strike-king-red-eyed-shad-orange-craw-cream-belly-actual.webp
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model note]].
 

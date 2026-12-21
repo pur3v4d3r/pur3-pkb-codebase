@@ -46,6 +46,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: rapala-og-slim-06-chartreuse-craw-orange-belly-actual.webp
+display_title: Chartreuse Rootbeer Crawdad [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Rapala OG Slim 06 (Ott's Garage Slim) - Chartreuse Rootbeer Crawdad
 

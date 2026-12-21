@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Red Craw / Chartreuse belly'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-red-back-chartreuse-belly-craw-actual.webp
+display_title: red back with black ribs [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — red back with black ribs
 
@@ -100,8 +105,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 **Best conditions.** The chartreuse-yellow belly glows in stained or muddy water, making the lure visible when clarity drops. Use this finish around rock, riprap, or docks during pre-spawn, summer, or fall. The red back with black ribs provides contrast against dark cover like stumps and laydowns.
 
 **Forage it imitates.** *(general practice)* Black ribs running down the sides mimic the segmented shell of a crawfish. The red back suggests a crayfish carapace, while the bright belly hints at shad or bluegill. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish near flats.
-
-**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold red back with black ribs may appear too unnatural. Switch to a more subtle finish when fish ignore high-contrast patterns. The chartreuse-yellow belly can look artificial in pristine conditions where natural shad hues work better.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Red Craw | Crawdad variant'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-red-back-chartreuse-belly-actual.webp
+display_title: Red back with black rib bars and dots [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Red back with black rib bars and dots
 

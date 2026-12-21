@@ -35,6 +35,7 @@ confidence_bait: false
 condition_notes: light surface marks on chrome
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - 'loose crop: inspected full frame'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe-actual.webp
+display_title: Chrome Black Back [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: variable-countdown
 ---
 # Bill Lewis Rat-L-Trap - Chrome Black Back
 
@@ -84,6 +90,7 @@ image: bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe-actual.we
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 

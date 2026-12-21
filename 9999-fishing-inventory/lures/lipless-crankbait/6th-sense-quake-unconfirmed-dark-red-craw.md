@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -42,6 +43,11 @@ review_reasons:
 - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
 - 'color candidates (session 4, unverified): Crackle Craw, Delta Craw'
 image: 6th-sense-quake-unconfirmed-dark-red-craw-actual.webp
+display_title: dark red craw [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Unconfirmed - dark red craw
 
@@ -75,7 +81,11 @@ image: 6th-sense-quake-unconfirmed-dark-red-craw-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 
@@ -88,8 +98,6 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 **Best conditions.** The purple-blue wash on the head stands out in stained water where visibility drops. This finish works well along grass edges and submerged vegetation during pre-spawn or post-spawn periods. The deep red body provides enough contrast for bass to track the vibration through slightly murky conditions.
 
 **Forage it imitates.** Faint gold-olive vertical bars on the sides mimic the lateral line of shad. The orange belly reflects light similarly to baitfish scales when retrieved near flats or points. These markings help the lure resemble small schooling fish rather than bottom-dwelling crawfish despite the red tones.
-
-**When to pick another color.** *(general practice)* If water is extremely clear, the deep red body may appear too dark and unnatural. Switch to a more translucent finish when bass are wary of bold contrasts. The burnt-orange tones can look suspicious in high-visibility conditions where subtle shad patterns perform better.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

@@ -21,6 +21,10 @@ subcategory: medium-diver
 colorways_in_inventory: 1
 total_quantity: 1
 buoyancy: floating
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # LiveTarget Bluegill Crankbait
 
@@ -92,9 +96,23 @@ The items carry black trebles. If the bait runs off-center, bend the line tie sl
 |---|---|
 | Owned | 1 colorways, 1 lures |
 | Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
-| Buoyancy | floating; 6 other crankbaits share it |
+| Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

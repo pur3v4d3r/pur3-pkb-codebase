@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6760,_SKP6761'
 - 6760 is top view and body looks narrower; verify model
 image: strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill-actual.webp
+display_title: chartreuse-yellow body speckled black on back an [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse-yellow body speckled black on back and tail
 

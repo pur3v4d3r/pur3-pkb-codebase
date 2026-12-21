@@ -47,6 +47,11 @@ review_reasons:
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs-actual.webp
+display_title: Chili Craw [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Chili Craw
 
@@ -103,8 +108,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The bright red-orange body stands out in stained water, while the clear bill helps it track straight over rock and wood. This finish works well on points and ledges where bass hold near grass edges.
-
-**Forage it imitates.** Black stippled rib print on the back mimics crawfish armor, appealing to bass hunting for craw. The red-orange hue can also suggest injured shad or bluegill in clearer water.
 
 **When to pick another color.** *(general practice)* If the black eye and red body seem too bold for very clear water, switch to a more natural shade. In heavy cover like thick grass, a darker profile might get fewer strikes than this bright finish.
 

@@ -39,6 +39,7 @@ length_in: 2.64
 weight_oz: 0.625
 depth_min_ft: 8
 depth_max_ft: 12
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - 'possible same colorway as 6495 (eye differs: gold vs red-orange)'
 - 'color candidates (session 4, unverified): Shad Scales'
 image: 6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-gold-eye-actual.webp
+display_title: pearl holo shad gold eye [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 6th Sense Cloud 9 C10 - Unconfirmed — pearl holo shad gold eye
 
@@ -86,6 +92,7 @@ image: 6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-gold-eye-actual.webp
 | Weight (oz) | 0.625 |
 | Min depth (ft) | 8 |
 | Max depth (ft) | 12 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 

@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Chart Shad, Gizzard Shad'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-ghost-gray-back-pearl-yellow-actual.webp
+display_title: Gray scaled back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Gray scaled back
 

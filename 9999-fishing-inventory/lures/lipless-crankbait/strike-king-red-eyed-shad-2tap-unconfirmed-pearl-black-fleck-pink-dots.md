@@ -35,12 +35,18 @@ confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-red-eyed-shad-2tap-unconfirmed-pearl-black-fleck-pink-dots-actual.webp
+display_title: pearl black fleck pink dots 2tap [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad 2-TAP - Unconfirmed - pearl black fleck pink dots 2tap
 
@@ -75,6 +81,7 @@ image: strike-king-red-eyed-shad-2tap-unconfirmed-pearl-black-fleck-pink-dots-ac
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the model note]].
 

@@ -43,6 +43,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - 'color candidates (session 4, unverified): Wounded Shad'
 image: heddon-chug-n-spook-unconfirmed-holographic-baitfish-actual.webp
+display_title: dark back, holographic silver/blue sides with bl [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Chug'N Spook - Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye
 

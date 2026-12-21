@@ -47,6 +47,11 @@ review_reasons:
 - Scamp 60 print only partly legible on 6669
 - 'color candidates (session 4, unverified): Disco Shad'
 image: 13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble-actual.webp
+display_title: silver-chrome with rainbow holographic foil, gol [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — silver-chrome with rainbow holographic foil, gold eye, black back
 

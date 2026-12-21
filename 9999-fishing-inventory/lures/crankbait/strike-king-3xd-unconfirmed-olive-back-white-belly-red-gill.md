@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - '6514 has red front treble, 6503 silver/black: hook color varies, verify factory vs swap'
 image: strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill-actual.webp
+display_title: olive back white belly red gill [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — olive back white belly red gill
 

@@ -28,6 +28,10 @@ depth_min_ft: 4
 depth_max_ft: 6
 buoyancy: suspending
 msrp_usd: 24.99
+depth_mode: suspending-fixed
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
 ---
 # Megabass Ito Vision 110
 
@@ -109,6 +113,20 @@ Factory hooks are light-wire Katsuage out-barb trebles per the Megabass page; th
 | Buoyancy | suspending; 2 other jerkbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: suspending-fixed (sourced buoyancy suspending; jerkbait)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | strong |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- jerkbait: strongest in clear-to-lightly-stained water
 
 ## Compared with other models in this inventory
 

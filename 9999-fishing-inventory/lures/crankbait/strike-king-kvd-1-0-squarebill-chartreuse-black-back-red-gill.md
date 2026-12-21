@@ -48,6 +48,11 @@ review_reasons:
 - 'duplicates: same colorway, same viewpoint repeated = 2 separate lures'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-actual.webp
+display_title: Black Back/Chart [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.0 HC Squarebill (Silent) - Black Back/Chart
 

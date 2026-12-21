@@ -34,6 +34,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: sinking
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -41,6 +42,11 @@ review_reasons:
 - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
 - chart-matched by agent (session 4); user may re-verify
 image: 6th-sense-quake-bright-orange-craw-black-bars-actual.webp
+display_title: Boiled Crawfish [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # 6th Sense Quake Lipless Crankbait - Boiled Crawfish
 
@@ -72,7 +78,11 @@ image: 6th-sense-quake-bright-orange-craw-black-bars-actual.webp
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[6th-sense-quake|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | sinking |
+
+Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 ## Using this color
 
@@ -83,8 +93,6 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The solid bright orange body stands out in stained water where visibility drops. Run this lure along grass edges and submerged grass during pre-spawn or summer months. The bold black vertical bars create a disruptive silhouette that triggers strikes from bass holding near points and ledges.
-
-**Forage it imitates.** Gold-olive flecks mixed with black dots along the sides mimic the iridescent scales of shad. While the orange hue is aggressive, the lateral markings suggest a fleeing baitfish. This finish works in clear water when bass are targeting schooling forage near flats.
 
 **When to pick another color.** *(general practice)* If the black eye and bright orange head seem too aggressive for cautious fish, switch to a more natural shade. In extremely clear water during winter, bass may ignore the bold contrast. Choose a subtle finish when targeting pressured fish that require less visual stimulation.
 

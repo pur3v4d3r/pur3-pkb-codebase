@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Stunner, Fantasy Shad'
 image: 13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad-actual.webp
+display_title: dark blue back and blue head, chrome-silver side [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye
 

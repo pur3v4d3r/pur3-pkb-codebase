@@ -48,6 +48,11 @@ review_reasons:
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
 - 'color candidates (session 4, unverified): Fire Craw'
 image: strike-king-kvd-1-5-flat-side-unconfirmed-orange-red-line-art-craw-actual.webp
+display_title: orange-red body with black line-art craw print [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — orange-red body with black line-art craw print
 

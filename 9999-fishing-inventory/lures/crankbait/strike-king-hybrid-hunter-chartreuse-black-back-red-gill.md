@@ -39,6 +39,7 @@ length_in: 3.5
 weight_oz: 1
 depth_min_ft: 3
 depth_max_ft: 5
+sound_profile: multi-rattle-high
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -46,6 +47,11 @@ review_reasons:
 - size-class by grid only (full)
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-hybrid-hunter-chartreuse-black-back-red-gill-actual.webp
+display_title: Chart Black Back [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Hybrid Hunter 3.5 - Chart Black Back
 
@@ -88,6 +94,7 @@ image: strike-king-hybrid-hunter-chartreuse-black-back-red-gill-actual.webp
 | Weight (oz) | 1 |
 | Min depth (ft) | 3 |
 | Max depth (ft) | 5 |
+| Sound | multi-rattle-high |
 
 Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model note]].
 

@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Sexy Shad | Blue Back Herring | Citrus Shad'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-back-tan-belly-actual.webp
+display_title: Black head/back fading to blue-gray scaled back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Black head/back fading to blue-gray scaled back
 

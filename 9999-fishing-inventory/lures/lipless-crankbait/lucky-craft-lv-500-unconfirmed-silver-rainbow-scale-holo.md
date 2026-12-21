@@ -39,6 +39,7 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 15
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - 'red front treble: verify factory vs swap'
 - 'color candidates (session 4, unverified): American Shad'
 image: lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo-actual.webp
+display_title: silver with rainbow holographic scales [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Lucky Craft LV-500 Max - Unconfirmed - silver with rainbow holographic scales
 
@@ -86,6 +92,7 @@ image: lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo-actual.webp
 | Weight (oz) | 0.75 |
 | Max depth (ft) | 15 |
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 

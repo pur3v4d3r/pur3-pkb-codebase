@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Blue Gill-ish | Ghost bar pattern'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-blue-white-black-bars-actual.webp
+display_title: Blue-gray/pearl body with bold black vertical ba [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Blue-gray/pearl body with bold black vertical bars on back and sides
 

@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates (session 4, unverified): Baby Bass'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-gold-olive-black-spots-baby-bass-style-actual.webp
+display_title: gold olive black spots baby bass style [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - gold olive black spots baby bass style
 

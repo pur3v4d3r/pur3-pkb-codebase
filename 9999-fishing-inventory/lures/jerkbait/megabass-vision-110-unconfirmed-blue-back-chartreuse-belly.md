@@ -48,6 +48,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6367,_SKP6368 (top back reads blue, side back reads black; chartreuse belly visible in both)'
 - 'color candidates (session 4, unverified): Elegy Bone, GP Chart Back'
 image: megabass-vision-110-unconfirmed-blue-back-chartreuse-belly-actual.webp
+display_title: blue/black back, holographic silver sides, chart [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: strong
+depth_mode: suspending-fixed
 ---
 # Megabass Ito Vision 110 - Unconfirmed - blue/black back, holographic silver sides, chartreuse belly
 

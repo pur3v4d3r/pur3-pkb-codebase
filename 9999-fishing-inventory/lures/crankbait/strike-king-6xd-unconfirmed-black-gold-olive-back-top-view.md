@@ -37,6 +37,7 @@ condition_notes: clean, no visible wear
 hook_mods: []
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
 id_confidence: low
 conf_rank: 0
@@ -46,6 +47,11 @@ review_reasons:
 - 'top-view-only: colorway/belly not visible'
 - 'possible-same-lure: _SKP6441,_SKP6446 (gold-olive back)'
 image: strike-king-6xd-unconfirmed-black-gold-olive-back-top-view-actual.webp
+display_title: black gold olive back top view [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 6XD - Unconfirmed — black gold olive back top view
 
@@ -83,6 +89,7 @@ image: strike-king-6xd-unconfirmed-black-gold-olive-back-top-view-actual.webp
 |---|---|
 | Length (in) | 3 |
 | Weight (oz) | 1 |
+| Min depth (ft) | 17 |
 | Max depth (ft) | 17 |
 
 Sources and basis for each spec are on [[strike-king-6xd|the model note]].

@@ -39,6 +39,7 @@ length_in: 2.75
 weight_oz: 0.375
 depth_min_ft: 3
 depth_max_ft: 5
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -46,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Delta Red, Brown Org Belly Craw'
 image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly-actual.webp
+display_title: dark red back with black bars, orange belly [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — dark red back with black bars, orange belly
 
@@ -84,6 +90,7 @@ image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars
 | Weight (oz) | 0.375 |
 | Min depth (ft) | 3 |
 | Max depth (ft) | 5 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebill|the model note]].
 

@@ -46,6 +46,11 @@ review_reasons:
 - 'candidate: Silver/Black (listed on Tackle Warehouse, swatch not verified)'
 - 'color candidates (session 4, unverified): Silver/Black, Silver/Blue'
 image: rebel-pop-r-unconfirmed-chrome-black-back-crosshatch-actual.webp
+display_title: black back, chrome cross-hatch sides, yellow eye [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Rebel Pop-R (P60) 2.5 - Unconfirmed - black back, chrome cross-hatch sides, yellow eye
 

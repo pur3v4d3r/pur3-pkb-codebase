@@ -26,7 +26,12 @@ colorways_in_inventory: 1
 total_quantity: 1
 length_in: 4.75
 weight_oz: 0.75
+buoyancy: floating
 msrp_usd: 21.99
+depth_mode: surface
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Megabass Dog-X Diamante 4-3/4
 
@@ -45,6 +50,7 @@ msrp_usd: 21.99
 | hook_size | #5 | retailer | [source](https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html) |
 | hook_type | Gamakatsu SP-MH treble | retailer | [source](https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html) |
 | msrp_usd | 21.99 | retailer | [source](https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html) |
+| buoyancy | floating | retailer | [source](https://www.tackledirect.com/megabass-dog-x-diamante-topwater-lures.html) |
 
 ## How it works
 
@@ -102,8 +108,23 @@ Factory hooks are three Gamakatsu SP-MH #5 trebles per retailer spec. Our sample
 |---|---|
 | Owned | 1 colorways, 1 lures |
 | Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+| Buoyancy | floating; 0 other topwater baits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: surface (category rule: topwater runs at the surface)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- surface strike silhouette and noise work in dark water
 
 ## Compared with other models in this inventory
 
@@ -143,6 +164,7 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html
+> - https://www.tackledirect.com/megabass-dog-x-diamante-topwater-lures.html
 > - Color chart: https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html
 > Researched 2026-12-20 (research-agent-session-4).
 

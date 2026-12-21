@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Gold Black | Gold Shiner'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-gold-holographic-black-back-orange-belly-actual.webp
+display_title: gold holographic black back orange belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - gold holographic black back orange belly
 

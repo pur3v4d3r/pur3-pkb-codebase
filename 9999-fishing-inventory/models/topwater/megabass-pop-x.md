@@ -27,6 +27,10 @@ total_quantity: 3
 length_in: 2.5
 weight_oz: 0.25
 msrp_usd: 19.99
+depth_mode: surface
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Megabass Pop-X 2.5
 
@@ -101,6 +105,20 @@ The samples carry a red front treble and a feathered rear treble, which are fact
 | Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: surface (category rule: topwater runs at the surface)]
+
+| Water type | Fit |
+|---|---|
+| tannic | strong |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- surface strike silhouette and noise work in dark water
 
 ## Compared with other models in this inventory
 

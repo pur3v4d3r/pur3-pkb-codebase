@@ -48,6 +48,11 @@ review_reasons:
 - 'color candidates (session 4, unverified): Clear'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill-actual.webp
+display_title: chartreuse edge clear silver foil red gill [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - chartreuse edge clear silver foil red gill
 

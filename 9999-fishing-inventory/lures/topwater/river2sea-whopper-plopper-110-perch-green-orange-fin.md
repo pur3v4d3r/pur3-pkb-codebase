@@ -43,6 +43,11 @@ needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: river2sea-whopper-plopper-110-perch-green-orange-fin-actual.webp
+display_title: Perch [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 110 - Perch
 

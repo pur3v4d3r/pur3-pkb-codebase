@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'dressed rear treble: verify factory vs swap'
 image: megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head-actual.webp
+display_title: black/blue back, gold holographic sides, chartre [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Megabass Pop-X 2.5 - Unconfirmed - black/blue back, gold holographic sides, chartreuse head
 

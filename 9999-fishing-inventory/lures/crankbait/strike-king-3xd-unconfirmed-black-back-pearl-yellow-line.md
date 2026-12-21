@@ -49,6 +49,11 @@ review_reasons:
 - 'hook color: verify factory vs swap'
 - 'color candidates (session 4, unverified): Sexy Shad, Summer Sexy Shad'
 image: strike-king-3xd-unconfirmed-black-back-pearl-yellow-line-actual.webp
+display_title: black back pearl yellow line [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — black back pearl yellow line
 

@@ -37,7 +37,7 @@ condition_notes: 'clean, no visible wear; hooks: silver trebles'
 hook_mods: []
 length_in: 3.5
 weight_oz: 0.5
-sound_profile: silent
+sound_profile: prop-noise
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Yoda, Munky Butt'
 image: river2sea-whopper-plopper-90-unconfirmed-matte-yellow-brown-olive-actual.webp
+display_title: Matte translucent yellow-amber belly with olive [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 90 - Unconfirmed - Matte translucent yellow-amber belly with olive-brown back a
 
@@ -81,7 +86,7 @@ image: river2sea-whopper-plopper-90-unconfirmed-matte-yellow-brown-olive-actual.
 |---|---|
 | Length (in) | 3.5 |
 | Weight (oz) | 0.5 |
-| Sound | silent |
+| Sound | prop-noise |
 
 Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model note]].
 

@@ -37,13 +37,18 @@ condition_notes: 'clean, no visible wear; hooks: silver trebles'
 hook_mods: []
 length_in: 3.5
 weight_oz: 0.5
-sound_profile: silent
+sound_profile: prop-noise
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
 review_reasons:
 - chart-matched by agent (session 4); user may re-verify
 image: river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale-actual.webp
+display_title: Blue Blood [confirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 90 - Blue Blood
 
@@ -78,7 +83,7 @@ image: river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale-actual.
 |---|---|
 | Length (in) | 3.5 |
 | Weight (oz) | 0.5 |
-| Sound | silent |
+| Sound | prop-noise |
 
 Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model note]].
 

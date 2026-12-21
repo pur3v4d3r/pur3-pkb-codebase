@@ -36,6 +36,7 @@ condition_notes: scuffs on chrome
 hook_mods:
 - 'stacked/doubled split rings on front treble, silver-nickel trebles: verify factory vs swap'
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Gold Black'
 image: strike-king-red-eyed-shad-2tap-unconfirmed-gold-chrome-black-back-holo-eye-actual.webp
+display_title: gold chrome black back holo eye 2tap [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad 2-TAP - Unconfirmed - gold chrome black back holo eye 2tap
 
@@ -80,6 +86,7 @@ image: strike-king-red-eyed-shad-2tap-unconfirmed-gold-chrome-black-back-holo-ey
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the model note]].
 

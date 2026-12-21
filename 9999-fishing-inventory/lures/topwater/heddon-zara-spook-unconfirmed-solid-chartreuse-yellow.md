@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Chartreuse | Yellow'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-solid-chartreuse-yellow-actual.webp
+display_title: solid chartreuse yellow [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - solid chartreuse yellow
 

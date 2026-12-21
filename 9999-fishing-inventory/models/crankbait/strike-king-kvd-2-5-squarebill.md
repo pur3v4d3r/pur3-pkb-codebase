@@ -28,6 +28,10 @@ weight_oz: 0.625
 depth_min_ft: 3
 depth_max_ft: 6
 sound_profile: silent
+depth_mode: fixed-dive
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent)
 
@@ -109,9 +113,24 @@ Heavier baits stress split rings and hook hangers more; check them after hits on
 | Cited depth | 3 to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
-| Sound | silent; 4 other crankbaits share it |
+| Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | situational |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- silent: less sound to draw fish in tannic water
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

@@ -30,6 +30,10 @@ length_in: 2.375
 weight_oz: 0.625
 depth_max_ft: 4
 buoyancy: floating
+depth_mode: fixed-dive
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 13 Fishing Jabber Jaw 60
 
@@ -112,9 +116,23 @@ Retailer copy lists high-quality VMC treble hooks. The blade pivots on a ring ag
 | Cited depth | ? to 4 ft |
 | Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
-| Buoyancy | floating; 6 other crankbaits share it |
+| Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- shallow diver: fits grass lines and wood
 
 ## Compared with other models in this inventory
 

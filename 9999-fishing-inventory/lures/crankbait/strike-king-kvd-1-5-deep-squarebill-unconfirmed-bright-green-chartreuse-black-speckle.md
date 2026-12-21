@@ -45,6 +45,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Chartreuse Black Back | Chart Perch'
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle-actual.webp
+display_title: Bright lime/green back fading to chartreuse yell [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly
 

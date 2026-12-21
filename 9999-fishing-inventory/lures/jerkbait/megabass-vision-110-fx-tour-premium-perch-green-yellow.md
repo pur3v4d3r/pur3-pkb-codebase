@@ -48,6 +48,11 @@ review_reasons:
 - 'model slug invented: Vision 110 FX Tour Premium not in O6 table'
 - chart-matched by agent (session 4); user may re-verify
 image: megabass-vision-110-fx-tour-premium-perch-green-yellow-actual.webp
+display_title: Pumpkinseed [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: suspending-fixed
 ---
 # Megabass Ito Vision 110 FX Tour Premium - Pumpkinseed
 

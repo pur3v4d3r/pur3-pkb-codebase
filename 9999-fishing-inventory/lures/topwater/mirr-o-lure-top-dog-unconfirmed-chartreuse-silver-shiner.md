@@ -42,6 +42,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Chartreuse/Gold Scales'
 image: mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner-actual.webp
+display_title: chartreuse back/belly, silver shiner side with s [unconfirmed]
+regional_fit_tannic: strong
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: surface
 ---
 # MirrOlure Top Dog - Unconfirmed - chartreuse back/belly, silver shiner side with scale print
 

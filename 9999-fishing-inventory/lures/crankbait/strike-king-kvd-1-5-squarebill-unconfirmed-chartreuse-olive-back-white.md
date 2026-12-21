@@ -48,6 +48,11 @@ review_reasons:
 - 4 same-viewpoint shots treated as 4 lures
 - 'color candidates (session 4, unverified): Chartreuse Sexy Shad, Chart Shad'
 image: strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white-actual.webp
+display_title: olive-chartreuse back with scale pattern [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — olive-chartreuse back with scale pattern
 

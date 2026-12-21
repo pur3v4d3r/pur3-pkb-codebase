@@ -48,6 +48,11 @@ review_reasons:
 - 'size 1.5 vs 60: confirm Scamp 1.5 is a distinct model'
 - 'color candidates (session 4, unverified): Olive Crush, Truffle Butter'
 image: 13-fishing-scamp-1-5-unconfirmed-olive-speckle-white-belly-actual.webp
+display_title: olive-yellow back with black speckle, white bell [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 13 Fishing Scamp 1.5 - Unconfirmed — olive-yellow back with black speckle, white belly, black spot and gold eye
 

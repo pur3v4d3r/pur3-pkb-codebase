@@ -40,6 +40,7 @@ length_in: 3
 weight_oz: 0.75
 depth_max_ft: 18
 buoyancy: floating
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -49,6 +50,11 @@ review_reasons:
 - model assumed DD Crank 75 from identical body/lip (no print visible)
 - 'color candidates (session 4, unverified): Green Pumpkin Craw, Natural Gill'
 image: tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars-actual.webp
+display_title: translucent olive-green body, black bars [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Tactical Bassin DD Crank 75 - Unconfirmed — translucent olive-green body, black bars
 
@@ -91,6 +97,7 @@ image: tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars-actual.w
 | Weight (oz) | 0.75 |
 | Max depth (ft) | 18 |
 | Buoyancy | floating |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model note]].
 

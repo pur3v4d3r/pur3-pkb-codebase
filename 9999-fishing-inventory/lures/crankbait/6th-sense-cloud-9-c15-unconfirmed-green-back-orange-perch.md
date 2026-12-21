@@ -39,6 +39,7 @@ length_in: 2.99
 weight_oz: 1.0
 depth_min_ft: 13
 depth_max_ft: 17
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -47,6 +48,11 @@ review_reasons:
 - 'C15 vs C10 size unconfirmed: bill (~230 px) marginally longer than C10 (~210 px)'
 - 'color candidates (session 4, unverified): Mud Gill'
 image: 6th-sense-cloud-9-c15-unconfirmed-green-back-orange-perch-actual.webp
+display_title: green back orange perch [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # 6th Sense Cloud 9 C15 - Unconfirmed — green back orange perch
 
@@ -86,6 +92,7 @@ image: 6th-sense-cloud-9-c15-unconfirmed-green-back-orange-perch-actual.webp
 | Weight (oz) | 1.0 |
 | Min depth (ft) | 13 |
 | Max depth (ft) | 17 |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[6th-sense-cloud-9-c15|the model note]].
 

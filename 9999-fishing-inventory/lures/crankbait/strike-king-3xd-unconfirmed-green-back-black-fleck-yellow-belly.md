@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'possible-same-colorway: _SKP6511 (lighter lime back, red front treble)'
 image: strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly-actual.webp
+display_title: green back black fleck yellow belly [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 3XD - Unconfirmed — green back black fleck yellow belly
 

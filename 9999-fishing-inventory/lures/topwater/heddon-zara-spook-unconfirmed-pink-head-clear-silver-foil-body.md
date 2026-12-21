@@ -45,6 +45,11 @@ review_reasons:
 - 'color candidates: Pink Head Clear | Clear Pink Head'
 - 'size: standard 4.5 in accepted by user (S5)'
 image: heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body-actual.webp
+display_title: pink head clear silver foil body [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Heddon Zara Spook 4.5 - Unconfirmed - pink head clear silver foil body
 

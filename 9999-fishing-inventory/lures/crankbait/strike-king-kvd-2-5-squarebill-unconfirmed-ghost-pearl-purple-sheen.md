@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Ghost Shad | Pearl Ayu'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-ghost-pearl-purple-sheen-actual.webp
+display_title: Translucent pearl/gray body with violet sheen an [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Translucent pearl/gray body with violet sheen and yellow wash near gill
 

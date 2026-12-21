@@ -37,6 +37,7 @@ condition_notes: clean, no visible wear
 hook_mods: []
 length_in: 3
 weight_oz: 1
+depth_min_ft: 17
 depth_max_ft: 17
 id_confidence: high
 conf_rank: 2
@@ -45,6 +46,11 @@ review_reasons:
 - '_SKP6889 filed in this folder with a later photo id (different shoot, mat at right edge): body about 7.4 cm on grid, matches 6XD size and colorway of _SKP6456; treated as a second 6XD lure, not a misfile. Compare _SKP6890 (5xd folder), same colorway but red front treble.'
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-6xd-blue-back-chartreuse-orange-throat-actual.webp
+display_title: Powder Blue Back Char [confirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King Pro Model 6XD - Powder Blue Back Char
 
@@ -85,6 +91,7 @@ image: strike-king-6xd-blue-back-chartreuse-orange-throat-actual.webp
 |---|---|
 | Length (in) | 3 |
 | Weight (oz) | 1 |
+| Min depth (ft) | 17 |
 | Max depth (ft) | 17 |
 
 Sources and basis for each spec are on [[strike-king-6xd|the model note]].

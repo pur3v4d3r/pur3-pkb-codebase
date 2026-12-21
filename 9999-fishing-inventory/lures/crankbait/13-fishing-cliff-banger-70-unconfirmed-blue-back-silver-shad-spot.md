@@ -35,6 +35,7 @@ storage_location: ''
 confidence_bait: false
 condition_notes: clean, no visible wear
 hook_mods: []
+buoyancy: floating
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -44,6 +45,11 @@ review_reasons:
 - similar to blue-back-pearl-shad (6458/6459); sides silver vs pearlescent lavender
 - 'color candidates (session 4, unverified): Natty Light, Stunner, Fantasy Shad'
 image: 13-fishing-cliff-banger-70-unconfirmed-blue-back-silver-shad-spot-actual.webp
+display_title: deep blue back and head, silver-white sides with [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: unknown
 ---
 # 13 Fishing Cliff Banger 70 - Unconfirmed — deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye
 
@@ -78,7 +84,11 @@ image: 13-fishing-cliff-banger-70-unconfirmed-blue-back-silver-shad-spot-actual.
 
 ## Model specs (inherited)
 
-No length, weight or depth is confirmed for this model yet. Any other cited specs are on [[13-fishing-cliff-banger-70|the model note]].
+| Spec | Value |
+|---|---|
+| Buoyancy | floating |
+
+Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model note]].
 
 ## Using this color
 

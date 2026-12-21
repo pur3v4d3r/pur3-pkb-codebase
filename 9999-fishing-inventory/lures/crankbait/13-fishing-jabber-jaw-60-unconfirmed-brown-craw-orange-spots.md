@@ -46,6 +46,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Fire and Ice Craw, Goldilocks, Diamond Craw'
 image: 13-fishing-jabber-jaw-60-unconfirmed-brown-craw-orange-spots-actual.webp
+display_title: red-brown craw back, gold sides, orange dots [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # 13 Fishing Jabber Jaw 60 - Unconfirmed — red-brown craw back, gold sides, orange dots
 

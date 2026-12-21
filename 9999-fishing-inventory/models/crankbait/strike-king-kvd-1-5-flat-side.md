@@ -28,6 +28,10 @@ weight_oz: 0.375
 depth_min_ft: 8
 depth_max_ft: 10
 sound_profile: silent
+depth_mode: fixed-dive
+regional_fit_tannic: weak
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # Strike King KVD 1.5 HC Flat Side Crankbait
 
@@ -103,9 +107,24 @@ Retailer reviews cited on the TW page mention eyes coming loose and so-so hooks;
 | Cited depth | 8 to 10 ft |
 | Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
 | Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] |
-| Sound | silent; 4 other crankbaits share it |
+| Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: fixed-dive (sourced max depth present)]
+
+| Water type | Fit |
+|---|---|
+| tannic | weak |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- silent: less sound to draw fish in tannic water
+- dives 10 ft: most North Florida tannic grass/river edges are shallower
 
 ## Compared with other models in this inventory
 

@@ -44,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Dream Gill'
 image: 13-fishing-scamp-60-unconfirmed-green-perch-orange-belly-actual.webp
+display_title: lime-green back with grey bars, white-pearl side [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: unknown
 ---
 # 13 Fishing Scamp 60 - Unconfirmed — lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye
 

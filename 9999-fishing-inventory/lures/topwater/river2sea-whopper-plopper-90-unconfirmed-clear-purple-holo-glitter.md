@@ -37,7 +37,7 @@ condition_notes: 'clean, no visible wear; hooks: silver trebles'
 hook_mods: []
 length_in: 3.5
 weight_oz: 0.5
-sound_profile: silent
+sound_profile: prop-noise
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -46,6 +46,11 @@ review_reasons:
 - 'possible-same-lure: _SKP6909,_SKP6910'
 - 'color candidates (session 4, unverified): Terminator, Crystal Minnow, Phantom Shad'
 image: river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter-actual.webp
+display_title: Clear body with purple iridescent sheen [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: surface
 ---
 # River2Sea Whopper Plopper 90 - Unconfirmed - Clear body with purple iridescent sheen
 
@@ -83,7 +88,7 @@ image: river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter-actual
 |---|---|
 | Length (in) | 3.5 |
 | Weight (oz) | 0.5 |
-| Sound | silent |
+| Sound | prop-noise |
 
 Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model note]].
 

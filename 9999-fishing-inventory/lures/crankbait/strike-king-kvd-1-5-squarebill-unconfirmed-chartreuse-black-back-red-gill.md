@@ -48,6 +48,11 @@ review_reasons:
 - 'color candidates: Chartreuse Black Back'
 - model reassigned from KVD 2.5 Wake Bait to KVD 1.5 Squarebill (user decision S5; folder misfiled)
 image: strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill-actual.webp
+display_title: chartreuse with black back, red gill slash [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: situational
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse with black back, red gill slash
 

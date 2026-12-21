@@ -26,6 +26,11 @@ category: crankbait
 subcategory: deep-diver
 colorways_in_inventory: 12
 total_quantity: 15
+buoyancy: floating
+depth_mode: unknown
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
 ---
 # 13 Fishing Cliff Banger 70
 
@@ -39,6 +44,7 @@ total_quantity: 15
 | Spec | Value | Basis | Source |
 |---|---|---|---|
 | hook_type | Mustad KVD Elite Triple Grip treble (line-wide retailer claim from the 8ft listing; size-70 packaging not seen) | retailer | [source](https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html) |
+| buoyancy | floating | retailer | [source](https://campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html) |
 
 ## How it works
 
@@ -101,8 +107,23 @@ The retailer line lists Mustad KVD Elite Triple Grip trebles; this inventory's b
 |---|---|
 | Owned | 12 colorways, 15 lures |
 | Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
+| Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
+## Regional fit: North Florida
+
+[**Depth-Mode**:: unknown (no cited depth)]
+
+| Water type | Fit |
+|---|---|
+| tannic | good |
+| stained | good |
+| clear | good |
+
+*Basis: general practice, rule-derived from this bait's traits (sound, depth, category); see [[guide-north-florida-water-types|North Florida water types]]. Adjust after you fish it.*
+
+- no strong traits either way
 
 ## Compared with other models in this inventory
 
@@ -153,6 +174,7 @@ Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are
 
 > [!methodology-and-sources]- Sources
 > - https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html
+> - https://campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html
 > - Color chart: https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html
 > Researched 2026-12-20 (research-agent-session-4).
 

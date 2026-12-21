@@ -39,6 +39,7 @@ length_in: 3
 weight_oz: 0.5
 depth_min_ft: 2
 depth_max_ft: 4
+sound_profile: multi-rattle-high
 id_confidence: high
 conf_rank: 2
 needs_human_review: false
@@ -46,6 +47,11 @@ review_reasons:
 - size-class by grid only (Jr)
 - chart-matched by agent (session 4); user may re-verify
 image: strike-king-hybrid-hunter-jr-clear-purple-back-ghost-actual.webp
+display_title: Ghost Purple [confirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King Hybrid Hunter Jr. 3 - Ghost Purple
 
@@ -88,6 +94,7 @@ image: strike-king-hybrid-hunter-jr-clear-purple-back-ghost-actual.webp
 | Weight (oz) | 0.5 |
 | Min depth (ft) | 2 |
 | Max depth (ft) | 4 |
+| Sound | multi-rattle-high |
 
 Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model note]].
 

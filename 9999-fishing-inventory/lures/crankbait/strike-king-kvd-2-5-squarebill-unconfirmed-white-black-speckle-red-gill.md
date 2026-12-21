@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Bone Shad | Citrus Shad'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-white-black-speckle-red-gill-actual.webp
+display_title: White body with fine black speckle on back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — White body with fine black speckle on back
 

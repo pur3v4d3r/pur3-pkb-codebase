@@ -41,6 +41,11 @@ review_reasons:
 - 'model not confirmed: no stamp visible; Top Dog-style walking bait by shape only'
 - color-name-unconfirmed
 image: mirr-o-lure-top-dog-unconfirmed-pearl-white-actual.webp
+display_title: pearl white, black eye [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # MirrOlure Top Dog - Unconfirmed - pearl white, black eye
 

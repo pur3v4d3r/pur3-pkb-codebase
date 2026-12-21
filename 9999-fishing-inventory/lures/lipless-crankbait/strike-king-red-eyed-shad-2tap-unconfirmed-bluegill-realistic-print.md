@@ -36,6 +36,7 @@ condition_notes: clean, no visible wear
 hook_mods:
 - 'silver-nickel trebles: verify factory vs swap'
 buoyancy: sinking
+sound_profile: rattle
 id_confidence: medium
 conf_rank: 1
 needs_human_review: true
@@ -43,6 +44,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates (session 4, unverified): Orange Bream, Natural Bream'
 image: strike-king-red-eyed-shad-2tap-unconfirmed-bluegill-realistic-print-actual.webp
+display_title: bluegill realistic print 2tap [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: variable-countdown
 ---
 # Strike King Red Eyed Shad 2-TAP - Unconfirmed - bluegill realistic print 2tap
 
@@ -80,6 +86,7 @@ image: strike-king-red-eyed-shad-2tap-unconfirmed-bluegill-realistic-print-actua
 | Spec | Value |
 |---|---|
 | Buoyancy | sinking |
+| Sound | rattle |
 
 Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the model note]].
 

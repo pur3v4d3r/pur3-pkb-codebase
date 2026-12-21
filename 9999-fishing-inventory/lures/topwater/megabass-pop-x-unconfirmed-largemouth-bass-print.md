@@ -47,6 +47,11 @@ review_reasons:
 - 'dressed rear treble: verify factory vs swap'
 - 'color candidates (session 4, unverified): GG Bass'
 image: megabass-pop-x-unconfirmed-largemouth-bass-print-actual.webp
+display_title: largemouth bass print, green/gold sides, black d [unconfirmed]
+regional_fit_tannic: good
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: surface
 ---
 # Megabass Pop-X 2.5 - Unconfirmed - largemouth bass print, green/gold sides, black dorsal
 

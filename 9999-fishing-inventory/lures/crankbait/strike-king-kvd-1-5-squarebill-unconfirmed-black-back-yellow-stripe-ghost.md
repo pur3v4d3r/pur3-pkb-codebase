@@ -45,6 +45,11 @@ needs_human_review: true
 review_reasons:
 - color-name-unconfirmed
 image: strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-ghost-actual.webp
+display_title: black back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: situational
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — black back
 
@@ -95,8 +100,6 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black back contrasts sharply against bright sunlight, making the lure visible in clear water. The yellow lateral stripe adds a flash that attracts attention near rocks and riprap. Use this finish when bass hold shallow flats or docks during pre-spawn periods.
-
-**Forage it imitates.** Translucent clear sides mimic the body of a shad, while the visible internal rattle chambers suggest movement. The yellow stripe hints at bluegill markings. This combination appeals to bass hunting near stumps or laydowns where forage congregates.
 
 **When to pick another color.** *(general practice)* If water turns muddy, the silver sides may lack sufficient contrast. The black back might disappear in heavy shade under docks. Switch to a brighter finish when visibility drops significantly or when targeting bass in deep summer cover.
 

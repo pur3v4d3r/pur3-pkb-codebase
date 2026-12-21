@@ -47,6 +47,11 @@ review_reasons:
 - color-name-unconfirmed
 - 'color candidates: Red Back Chrome | Chrome Sexy Shad variant'
 image: strike-king-kvd-2-5-squarebill-unconfirmed-chrome-red-back-shad-stripe-actual.webp
+display_title: Red-brown back [unconfirmed]
+regional_fit_tannic: situational
+regional_fit_stained: good
+regional_fit_clear: good
+depth_mode: fixed-dive
 ---
 # Strike King KVD 2.5 HC Squarebill (Silent) - Unconfirmed — Red-brown back
 
