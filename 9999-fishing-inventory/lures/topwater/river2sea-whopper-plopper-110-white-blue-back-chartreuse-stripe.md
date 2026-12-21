@@ -90,7 +90,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chartreuse lateral stripe cuts through stained or tannic water, making the lure visible when clarity drops. Bass often hold near docks or laydowns during pre-spawn and summer months. This finish works in clear to muddy conditions, especially around shallow grass or open-water flats where shad congregate.
 
-**Forage it imitates.** A pearl-white body with a blue-grey scaled back mimics the profile of gizzard shad and large shiners. The black gill spot and gold eye add realism, suggesting injured baitfish. This colorway closely resembles bluegill in shallow grass or near lily pads, triggering strikes from bass targeting natural forage.
+**Forage it imitates.** *(general practice)* A pearl-white body with a blue-grey scaled back mimics the profile of gizzard shad and large shiners. The black gill spot and gold eye add realism, suggesting injured baitfish. This colorway closely resembles bluegill in shallow grass or near lily pads, triggering strikes from bass targeting natural forage.
 
 **When to pick another color.** *(general practice)* If the chartreuse-tinged tail and prop fail to attract attention in heavily stained water, switch to a brighter or darker finish. In extremely muddy conditions, bass may ignore subtle shad-like patterns. Consider more aggressive colors when targeting bass in deep cover or during low-light periods.
 
@@ -98,6 +98,14 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
 

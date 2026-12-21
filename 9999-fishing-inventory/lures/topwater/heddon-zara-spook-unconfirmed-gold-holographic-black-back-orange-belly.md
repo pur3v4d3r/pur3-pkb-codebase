@@ -93,9 +93,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The gold holographic foil sides catch light even in muddy water, making this finish effective across clear to stained conditions. Use it on flats or near docks during post-spawn and summer periods when bass hunt actively along submerged grass or laydowns.
+**Best conditions.** *(general practice)* The gold holographic foil sides catch light even in muddy water, making this finish effective across clear to stained conditions. Use it on flats or near docks during post-spawn and summer periods when bass hunt actively along submerged grass or laydowns.
 
-**Forage it imitates.** Orange belly paired with black back mimics the profile of shad, herring, or bluegill. The prism scales add flash that triggers strikes from predatory bass hunting near lily pads, stumps, or points where these forage species congregate.
+**Forage it imitates.** *(general practice)* Orange belly paired with black back mimics the profile of shad, herring, or bluegill. The prism scales add flash that triggers strikes from predatory bass hunting near lily pads, stumps, or points where these forage species congregate.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly beyond muddy levels, the holographic eye and foil may not stand out enough. Consider switching to a more solid or high-contrast finish if bass ignore the subtle flash of the gold sides in extremely low visibility.
 
@@ -116,5 +116,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-custom-specialty|Custom / Specialty]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

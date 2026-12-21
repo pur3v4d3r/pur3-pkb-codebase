@@ -97,7 +97,7 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The olive-gray back blends into shadowed rock and chunk-rock cover. Run this deep-diver over points and riprap during pre-spawn or summer months. The faint vertical bars break up the silhouette against structured bottoms like wood or flats, making it effective when bass hold tight to cover.
 
-**Forage it imitates.** Pearl white sides and belly mimic shad or bluegill. The gold-yellow eye adds a lifelike focal point that triggers strikes from bass targeting perch or crawfish near rock structures. This natural finish works well when forage is schooling along flats or around wood cover.
+**Forage it imitates.** *(general practice)* Pearl white sides and belly mimic shad or bluegill. The gold-yellow eye adds a lifelike focal point that triggers strikes from bass targeting perch or crawfish near rock structures. This natural finish works well when forage is schooling along flats or around wood cover.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle olive-gray back may lack visibility. Switch to a brighter finish if bass ignore the faint vertical bars in stained conditions. The pearl white belly might not stand out enough in heavy cover or low-light scenarios.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink... (Strike King Pro Model 6XD)]]
 
 ## My notes
 

@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red-brown eye stands out against murky water, making this finish effective in muddy or stained conditions. The squarebill design allows it to deflect off wood and riprap without snagging. Use it near bluff-walls and docks where bass hold tight to structure.
+**Best conditions.** *(general practice)* The red-brown eye stands out against murky water, making this finish effective in muddy or stained conditions. The squarebill design allows it to deflect off wood and riprap without snagging. Use it near bluff-walls and docks where bass hold tight to structure.
 
-**Forage it imitates.** Black tiger-stripe ribs mimic the shell patterns of crawfish hiding in rock piles. The yellow-orange body resembles larger shad drifting near grass-edges. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish.
+**Forage it imitates.** *(general practice)* Black tiger-stripe ribs mimic the shell patterns of crawfish hiding in rock piles. The yellow-orange body resembles larger shad drifting near grass-edges. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish.
 
 **When to pick another color.** *(general practice)* If the water is crystal clear, the bright orange belly may appear unnatural. Switch to a more natural shade when bass are wary. The high-contrast scale pattern works best when visibility is reduced or fish are aggressive.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-gold-orange-yellow|Unconfirmed — Gold-yellow body with orange-co... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

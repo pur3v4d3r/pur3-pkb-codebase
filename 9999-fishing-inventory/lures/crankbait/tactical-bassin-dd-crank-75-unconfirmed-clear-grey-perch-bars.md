@@ -111,6 +111,12 @@ Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model n
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic (Lucky Craft LV-500 Max)]]
+
 > [!example]- Alternate photo views
 > ![[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars-actual-alt1.webp]]
 

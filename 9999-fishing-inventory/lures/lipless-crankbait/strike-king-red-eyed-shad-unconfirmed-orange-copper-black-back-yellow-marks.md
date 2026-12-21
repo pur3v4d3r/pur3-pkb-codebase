@@ -99,6 +99,13 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-dark-red-craw-black-bars|Unconfirmed - dark red craw black bars (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-gray-back-pearl-yellow|Unconfirmed — Gray scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-stripe|Unconfirmed - clear body black back chartreus... (Strike King Red Eyed Shad)]]
+- [[lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly|Unconfirmed - translucent ghost back, chrome... (Lucky Craft Pointer (SP / Deep Diver))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

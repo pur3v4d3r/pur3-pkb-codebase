@@ -96,6 +96,17 @@ General practice, not manufacturer guidance: a 7' to 7'6" medium-heavy crankbait
 
 Manufacturer spec: #2 black nickel trebles. Out of the pack the bait should run straight; pull it through water beside the boat and if it veers, nudge the line tie a hair the opposite way with pliers. A heavier treble can slow the roll and deaden the action on a body this light, so stay at #2. Swap split rings for stronger ones if you replace hooks; keep hooks sharp, since bottom contact dulls points quickly.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 9 colorways, 9 lures |
+| Cited depth | 8 to 12 ft |
+| Depth rank in category | 5 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 13-17 ft) runs deeper and heavier; the C10 sits where most day-to-day crankbait fishing happens. Versus the Crush squarebills in this inventory it is a structure tool rather than a cover tool; versus the Curve 55 (5-9 ft) it is deeper, bigger-billed and wobbles wider and more rhythmically.

@@ -53,6 +53,11 @@ image: strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-actual.webp
 
 ![[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.0 HC Squarebill (Silent) - Black Back/Chart</span> - quantity **2**, identification confidence **high**. Model note: [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -109,6 +114,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash,... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 

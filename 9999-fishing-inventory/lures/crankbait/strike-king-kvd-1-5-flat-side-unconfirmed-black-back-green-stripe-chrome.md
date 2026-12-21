@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-gold-chrome|Unconfirmed — Black back with scale pattern (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -104,6 +104,13 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter|Unconfirmed - Clear body with purple iridesce... (River2Sea Whopper Plopper 90)]]
+- [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple (Strike King Hybrid Hunter Jr. 3)]]
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail-actual-alt1.webp]]
 

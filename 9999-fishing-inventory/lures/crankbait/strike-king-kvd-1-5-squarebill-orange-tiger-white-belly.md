@@ -51,6 +51,11 @@ image: strike-king-kvd-1-5-squarebill-orange-tiger-white-belly-actual.webp
 
 ![[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - DB Craw</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -96,7 +101,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 <!-- AI-DEPTH-START -->
 **Best conditions.** The orange back with black tiger bars stands out against rock and riprap in clear to muddy water. This finish works well during pre-spawn, summer, and fall when bass hold near stumps, laydowns, shallow grass, flats, or docks.
 
-**Forage it imitates.** Black tiger bars on an orange body mimic crawfish shells, while the white belly suggests shad or bluegill. The clear bill adds subtle flash that helps trigger strikes from bass hunting near structure.
+**Forage it imitates.** *(general practice)* Black tiger bars on an orange body mimic crawfish shells, while the white belly suggests shad or bluegill. The clear bill adds subtle flash that helps trigger strikes from bass hunting near structure.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly beyond muddy conditions, the orange back may not stand out enough. Consider switching to a more visible finish when targeting fish in extremely low visibility or heavy cover.
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 

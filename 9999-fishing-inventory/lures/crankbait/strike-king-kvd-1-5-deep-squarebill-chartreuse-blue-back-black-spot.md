@@ -49,6 +49,11 @@ image: strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot-actua
 
 ![[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Powder Blue Back Char</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -101,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-purple-back-chartreuse|Jaint Juice (6th Sense Cloud 9 C10)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides (6th Sense Cloud 9 C10)]]
+- [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea (13 Fishing Cliff Banger 70)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -113,5 +126,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]]
 

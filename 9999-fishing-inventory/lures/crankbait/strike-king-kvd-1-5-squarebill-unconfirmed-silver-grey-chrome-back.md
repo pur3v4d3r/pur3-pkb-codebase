@@ -7,8 +7,7 @@ tags:
 - fishing/color/chrome-flash
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — grey back
-- Strike King KVD 1.5 HC Squarebill (Silent) Unconfirmed — grey back
+- strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: KVD 1.5 HC Squarebill (Silent)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — grey back
-color_confirmed: false
+color: Gizzard Shad
+color_confirmed: true
 color_family: chrome-flash
 quantity: 2
 inventory_status: in-box
@@ -44,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Gizzard Shad, Green Gizzard Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back-actual.webp
 ---
-# Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — grey back
+# Strike King KVD 1.5 HC Squarebill (Silent) - Gizzard Shad
 
 ![[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — grey back</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Gizzard Shad</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Gizzard Shad, Green Gizzard Shad
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — grey back]
+[**Colorway**:: Gizzard Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-chrome-flash|Chrome / Flash]]]
 
@@ -105,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
 
 ## My notes
 

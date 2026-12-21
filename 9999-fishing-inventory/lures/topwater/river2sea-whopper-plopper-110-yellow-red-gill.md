@@ -99,6 +99,12 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

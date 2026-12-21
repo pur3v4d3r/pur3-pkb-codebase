@@ -93,9 +93,9 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red eye stands out against murky water, making this finish effective in stained or tannic conditions. The chartreuse back provides enough contrast for bass to locate the lure even when visibility is reduced. Use it near docks or laydowns where shadows create natural ambush points.
+**Best conditions.** *(general practice)* The red eye stands out against murky water, making this finish effective in stained or tannic conditions. The chartreuse back provides enough contrast for bass to locate the lure even when visibility is reduced. Use it near docks or laydowns where shadows create natural ambush points.
 
-**Forage it imitates.** Clear silver sides mimic the reflective flank of shad or small perch. The light-blue translucent tail section adds a subtle flash that resembles fleeing baitfish. This combination suggests injured prey, triggering reaction strikes from bass holding near shallow grass or points.
+**Forage it imitates.** *(general practice)* Clear silver sides mimic the reflective flank of shad or small perch. The light-blue translucent tail section adds a subtle flash that resembles fleeing baitfish. This combination suggests injured prey, triggering reaction strikes from bass holding near shallow grass or points.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are pressured, switch to a more natural hue. The bright chartreuse back may appear too artificial in pristine conditions. Opt for subtle finishes when fish are wary or feeding on less conspicuous forage like crayfish.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides (6th Sense Cloud 9 C10)]]
+- [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 

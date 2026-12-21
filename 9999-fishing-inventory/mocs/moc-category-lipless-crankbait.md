@@ -46,19 +46,19 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
+- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
 - [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]] x1 - medium (review)
-- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Unconfirmed - chrome, black back, blue stripe]] x1 - medium (review)
 
 ## [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]
 
 8 colorways, 8 lures.
 
+- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly]] x1 - medium (review)
-- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Unconfirmed - pearl white, chartreuse lateral stripe]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic scales]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-yellow-white-orange-nose|Unconfirmed - yellow back, white sides, orange nose]] x1 - medium (review)
 

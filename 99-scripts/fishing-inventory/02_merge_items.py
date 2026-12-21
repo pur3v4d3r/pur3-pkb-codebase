@@ -313,6 +313,16 @@ def main() -> int:
         n_valid += 1
 
     # ---- 2. merge into data/items (rebuild)
+    # Phase-2 carry-over: enrichments live only in data/items, so snapshot them before the rebuild.
+    carry = {}
+    if ITEMS.exists():
+        for _f in ITEMS.glob("*.json"):
+            try:
+                _d = json.loads(_f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if _d.get("depth") or (_d.get("provenance") or {}).get("color_match"):
+                carry[_d["item_slug"]] = _d
     if ITEMS.exists():
         shutil.rmtree(ITEMS)
     ITEMS.mkdir(parents=True)
@@ -329,6 +339,14 @@ def main() -> int:
             ItemRecord.model_validate(merged)
         except ValidationError as e:
             errors.append({"file": f"merged:{slug}", "error": str(e.errors()[:3])})
+        old = carry.get(slug)
+        if old:
+            if old.get("depth"):
+                merged["depth"] = old["depth"]
+            if (old.get("provenance") or {}).get("color_match"):
+                for k in ("color", "color_confirmed", "review_reasons", "color_description"):
+                    merged[k] = old[k]
+                merged.setdefault("provenance", {})["color_match"] = old["provenance"]["color_match"]
         (ITEMS / f"{slug}.json").write_text(json.dumps(merged, indent=2, ensure_ascii=False), encoding="utf-8")
         merged_conf[merged["id_confidence"]] += 1
         total_qty += merged["quantity"]

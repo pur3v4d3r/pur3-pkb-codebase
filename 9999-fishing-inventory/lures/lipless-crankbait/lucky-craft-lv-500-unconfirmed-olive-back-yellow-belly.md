@@ -106,6 +106,14 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
+- [[river2sea-whopper-plopper-90-unconfirmed-green-back-black-bars-clear-belly|Unconfirmed - Olive-green back with black ver... (River2Sea Whopper Plopper 90)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The red eye stands out against the black body in stained water, drawing strikes near chunk-rock and ledges. This finish works well in fall when bass hold along grass-edges and stumps. The pale blue vertical bars add subtle flash that triggers reaction bites in clear to slightly murky conditions.
 
-**Forage it imitates.** Pale blue slashes on a dark background mimic the lateral lines of shad and perch. The red eye resembles the prominent eyes of bluegill, while the overall profile suggests a crawfish hiding in rock crevices. These visual cues match common forage found near points and rocky structures.
+**Forage it imitates.** *(general practice)* Pale blue slashes on a dark background mimic the lateral lines of shad and perch. The red eye resembles the prominent eyes of bluegill, while the overall profile suggests a crawfish hiding in rock crevices. These visual cues match common forage found near points and rocky structures.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly, the pale blue bars may lack contrast against the black body. In heavy cover like thick grass-edges, a brighter finish might be more visible. Consider switching if bass ignore the subtle flash of this finish in very murky conditions.
 
@@ -103,6 +103,13 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-ribs|Unconfirmed — Black body with pale blue rib b... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-black-green-ribs|Wicked Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

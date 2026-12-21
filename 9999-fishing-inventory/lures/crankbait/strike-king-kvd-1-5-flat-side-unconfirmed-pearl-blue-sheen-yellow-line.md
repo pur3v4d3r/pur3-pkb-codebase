@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — pearl white with blue sheen, yellow lateral line
-- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — pearl white with blue sheen, yellow lateral line
+- Strike King KVD 1.5 HC Flat Side Crankbait - Sexy Shad
+- Strike King KVD 1.5 HC Flat Side Crankbait Sexy Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Flat Side Crankbait
 size_label: '1.5'
 category: crankbait
 subcategory: flat-side
-color: Unconfirmed — pearl white with blue sheen, yellow lateral line
-color_confirmed: false
+color: Sexy Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
-- 'color candidates (session 4, unverified): Sexy Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line-actual.webp
 ---
-# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — pearl white with blue sheen, yellow lateral line
+# Strike King KVD 1.5 HC Flat Side Crankbait - Sexy Shad
 
 ![[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — pearl white with blue sheen, yellow lateral line</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Sexy Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
-> - color candidates (session 4, unverified): Sexy Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — pearl white with blue sheen, yellow lateral line]
+[**Colorway**:: Sexy Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -101,7 +104,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 <!-- AI-DEPTH-START -->
 **Best conditions.** The blue sheen on the pearl white body catches light effectively in clear water. This finish works well around points and ledges where bass hold near structure. The yellow lateral line adds visibility when fishing grass edges or rock piles, making it a versatile choice for stained conditions too.
 
-**Forage it imitates.** A pearl white body with a yellow lateral line mimics shad and bluegill. The black spot near the tail suggests injury or movement, attracting strikes from bass targeting crawfish. The yellow-ringed eye adds realism, helping the lure blend naturally among schools of baitfish in open water.
+**Forage it imitates.** *(general practice)* A pearl white body with a yellow lateral line mimics shad and bluegill. The black spot near the tail suggests injury or movement, attracting strikes from bass targeting crawfish. The yellow-ringed eye adds realism, helping the lure blend naturally among schools of baitfish in open water.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, this finish may lack contrast. The blue sheen and yellow lateral line work best in clear to slightly stained conditions. In heavy cover like thick grass or deep wood, a darker or more aggressive pattern might draw better attention from wary bass.
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-red-eyed-shad-unconfirmed-pearl-blue-sheen-sexy-shad-style|Unconfirmed - pearl blue sheen sexy shad style (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/viol... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

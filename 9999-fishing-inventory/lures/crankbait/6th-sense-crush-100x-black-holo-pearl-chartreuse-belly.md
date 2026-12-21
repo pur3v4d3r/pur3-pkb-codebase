@@ -101,7 +101,7 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black back blends into shadowed wood and laydowns, while the chartreuse belly line catches light in clear or stained water. This finish works near stumps, rock, riprap, and docks during pre-spawn, spawn, post-spawn, fall, and winter.
 
-**Forage it imitates.** Large holographic scale pearl-white sides mimic shad and bluegill. The red front treble adds a flash that can attract attention when bass are targeting crawfish near structure.
+**Forage it imitates.** *(general practice)* Large holographic scale pearl-white sides mimic shad and bluegill. The red front treble adds a flash that can attract attention when bass are targeting crawfish near structure.
 
 **When to pick another color.** *(general practice)* If the water is extremely muddy, the pearl-white sides may lack contrast. In such cases, a darker or more solid pattern might be more visible than this chrome-flash finish.
 
@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic si... (Megabass Ito Vision 110)]]
+- [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad (6th Sense Crush 100X Squarebill)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly-actual-alt1.webp]]

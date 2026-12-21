@@ -51,6 +51,11 @@ image: strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic-actual.webp
 
 ![[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Sam Rayburn Red Craw</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -104,6 +109,12 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-orange-copper-black-back-yellow-marks|Unconfirmed - orange copper black back yellow... (Strike King Red Eyed Shad)]]
 
 ## My notes
 

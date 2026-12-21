@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-copper-craw|Unconfirmed — Dark red-brown back fading to c... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[13-fishing-scamp-60-red-crawfish-black-ribs|Mudbug Punch (13 Fishing Scamp 60)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

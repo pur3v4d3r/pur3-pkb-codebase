@@ -109,6 +109,12 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars|Unconfirmed — translucent grey body, dark per... (Tactical Bassin DD Crank 75)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

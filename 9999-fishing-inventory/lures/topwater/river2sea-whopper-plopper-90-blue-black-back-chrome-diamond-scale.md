@@ -92,7 +92,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black back with blue diamond scale pattern stands out in clear to tannic water. Retrieve this lure near docks, laydowns, or shallow grass during post-spawn, summer, and fall periods. The high-contrast profile triggers strikes when bass are holding along points or flats.
 
-**Forage it imitates.** Clear silver chrome sides paired with a yellow-green fin mimic the flash of shad, bluegill, and small perch. The blue-chrome tail section adds movement that resembles injured baitfish. Bass often key on these specific prey items in grassy or lily-pad covered areas.
+**Forage it imitates.** *(general practice)* Clear silver chrome sides paired with a yellow-green fin mimic the flash of shad, bluegill, and small perch. The blue-chrome tail section adds movement that resembles injured baitfish. Bass often key on these specific prey items in grassy or lily-pad covered areas.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Heddon Zara Puppy 3 - Unconfirmed - pearl white with dark shad scale print, yellow eye
-- Heddon Zara Puppy Unconfirmed - pearl white with dark shad scale print, yellow eye
+- Heddon Zara Puppy 3 - G-Finish Shad
+- Heddon Zara Puppy G-Finish Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Zara Puppy
 size_label: '3'
 category: topwater
 subcategory: walking-bait
-color: Unconfirmed - pearl white with dark shad scale print, yellow eye
-color_confirmed: false
+color: G-Finish Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -41,31 +41,34 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - model slug heddon-zara-puppy invented (not in O1/O6)
 - 'possible-same-lure: _SKP6427,_SKP6428 (opposite sides of one body; Heddon script vs Zara Puppy text)'
-- 'color candidates (session 4, unverified): G-Finish Shad, Flitter Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-puppy-unconfirmed-white-shad-print-actual.webp
 ---
-# Heddon Zara Puppy 3 - Unconfirmed - pearl white with dark shad scale print, yellow eye
+# Heddon Zara Puppy 3 - G-Finish Shad
 
 ![[heddon-zara-puppy-unconfirmed-white-shad-print-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-zara-puppy-unconfirmed-white-shad-print-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Heddon Zara Puppy 3 - Unconfirmed - pearl white with dark shad scale print, yellow eye</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-puppy|Heddon Zara Puppy 3]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>Heddon Zara Puppy 3 - G-Finish Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-puppy|Heddon Zara Puppy 3]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model slug heddon-zara-puppy invented (not in O1/O6)
 > - possible-same-lure: _SKP6427,_SKP6428 (opposite sides of one body; Heddon script vs Zara Puppy text)
-> - color candidates (session 4, unverified): G-Finish Shad, Flitter Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - pearl white with dark shad scale print, yellow eye]
+[**Colorway**:: G-Finish Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 

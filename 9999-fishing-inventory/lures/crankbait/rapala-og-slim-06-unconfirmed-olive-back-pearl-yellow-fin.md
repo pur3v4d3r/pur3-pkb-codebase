@@ -106,6 +106,14 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear|Unconfirmed - olive-gold back, pink-silver tr... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars (6th Sense Cloud 9 C10)]]
+- [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides (13 Fishing Magic Man 65)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -102,6 +102,15 @@ General practice, not manufacturer guidance: a 6'6" to 7' medium-heavy, fast-act
 
 The standard Spook is fished with two treble hooks and the retailer chart cited here does not give a hook size, so check the packaging if size matters. Several items in the inventory have a feather-dressed rear treble, a factory option on some Heddon colorways that adds motion on pauses but increases the chance of fouling on the hook hanger. Tuning is minimal: if the bait only walks one direction, check the line tie for a bent eye and tie a loop knot. Replace dull trebles with a same-size sharp treble of the same weight (heavier hooks sink the tail and change the walk). Do not let a rear hook rest against the body when the bait is on the surface; if it does, bend it slightly or swap a lighter hook.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 23 colorways, 23 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller forage and pressured water, with a tighter walk; the Spook is a casting-gear bait with a bigger wake. Versus the Chug'N Spook: the Chug'N has a cupped face that pops and spits water; the Spook only glides, and is quieter. Versus the Super Spook: the Super is longer and has a deeper swing and a bigger body but needs a heavier rod; its stamps would distinguish it from this model.
@@ -135,15 +144,15 @@ Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller fo
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]] | 1 | high |
-| [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Bone]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]] | 1 | medium |
+| [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|Unconfirmed - blue head pink purple holo shad]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Unconfirmed - bone white red gill line]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Unconfirmed - clear ghost with feather]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye|Unconfirmed - cream holographic scales red eye]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches|Unconfirmed - frog green yellow black blotches]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-gold-holographic-black-back-orange-belly|Unconfirmed - gold holographic black back orange belly]] | 1 | medium |

@@ -99,9 +99,9 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The holographic gill flash cuts through stained water to mimic baitfish movement. This finish works well around wood and rock structures where bass hold during pre-spawn or fall periods. The chrome-gray sides provide enough contrast in clear water without appearing unnatural.
+**Best conditions.** *(general practice)* The holographic gill flash cuts through stained water to mimic baitfish movement. This finish works well around wood and rock structures where bass hold during pre-spawn or fall periods. The chrome-gray sides provide enough contrast in clear water without appearing unnatural.
 
-**Forage it imitates.** Black back and white fiber suggest a shad or bluegill silhouette from above. The holographic elements add life to the profile, appealing to bass targeting small schooling fish near docks or laydowns. It can also resemble crawfish when worked slowly over riprap.
+**Forage it imitates.** *(general practice)* Black back and white fiber suggest a shad or bluegill silhouette from above. The holographic elements add life to the profile, appealing to bass targeting small schooling fish near docks or laydowns. It can also resemble crawfish when worked slowly over riprap.
 
 **When to pick another color.** *(general practice)* If visibility drops significantly in winter, switch to a more solid profile. The chrome-gray sides may lack definition in heavy silt. In extremely clear water with pressured fish, a natural shad pattern without flash might be less suspicious.
 
@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
+- [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line (Strike King Pro Model 3XD)]]
+- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad-actual-alt1.webp]]

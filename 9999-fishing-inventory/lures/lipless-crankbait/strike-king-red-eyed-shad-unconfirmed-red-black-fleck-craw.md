@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-red-craw-black-speckle|Chili Craw (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

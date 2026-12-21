@@ -50,6 +50,11 @@ image: strike-king-6xd-blue-back-chartreuse-orange-throat-actual.webp
 
 ![[strike-king-6xd-blue-back-chartreuse-orange-throat-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-6xd-blue-back-chartreuse-orange-throat-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK6XD.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Pro Model 6XD - Powder Blue Back Char</span> - quantity **2**, identification confidence **high**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -102,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
+- [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

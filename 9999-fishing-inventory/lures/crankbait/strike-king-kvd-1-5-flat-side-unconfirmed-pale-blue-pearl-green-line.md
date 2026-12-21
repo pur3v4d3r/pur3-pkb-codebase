@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-blue-white-black-bars|Unconfirmed — Blue-gray/pearl body with bold... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-olive-back-pearl-white|Unconfirmed — olive back, pearl white sides,... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/viol... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

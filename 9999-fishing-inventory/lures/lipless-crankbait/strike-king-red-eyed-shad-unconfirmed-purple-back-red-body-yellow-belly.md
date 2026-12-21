@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-purple-back-yellow-belly|Unconfirmed — purple back and head (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-black-speckle-back-red-gill|Unconfirmed — white body (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

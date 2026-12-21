@@ -90,7 +90,7 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-gold back blends into stained water while the pink-silver translucent flanks catch light in clear zones. This finish works well on bluff walls and ledges during pre-spawn or fall. The dark gill spot adds definition when bass hold near points or open-water structure.
+**Best conditions.** *(general practice)* The olive-gold back blends into stained water while the pink-silver translucent flanks catch light in clear zones. This finish works well on bluff walls and ledges during pre-spawn or fall. The dark gill spot adds definition when bass hold near points or open-water structure.
 
 **Forage it imitates.** *(general practice)* Pink-silver translucent sides mimic the reflective quality of shad or small baitfish. The glitter flake enhances flash in low light, while the gold head and eye draw attention from a distance. This color profile suggests a natural prey item found in open water.
 
@@ -100,6 +100,14 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin|Unconfirmed — olive back pearl yellow fin (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides (13 Fishing Magic Man 65)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 

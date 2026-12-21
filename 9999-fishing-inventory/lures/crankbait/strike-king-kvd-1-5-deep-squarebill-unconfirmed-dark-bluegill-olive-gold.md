@@ -7,8 +7,7 @@ tags:
 - fishing/color/bluegill-green
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark olive/black back
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Unconfirmed — Dark olive/black back
+- strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — Dark olive/black back
-color_confirmed: false
+color: Natural Bream
+color_confirmed: true
 color_family: bluegill-green
 quantity: 1
 inventory_status: in-box
@@ -42,27 +41,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Natural Bream'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold-actual.webp
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark olive/black back
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Natural Bream
 
 ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark olive/black back</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Natural Bream</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Natural Bream
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — Dark olive/black back]
+[**Colorway**:: Natural Bream]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
 
@@ -104,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Chart Perch (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -116,5 +126,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

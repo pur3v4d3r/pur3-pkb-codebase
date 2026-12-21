@@ -102,6 +102,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad (13 Fishing Cliff Banger 70)]]
+- [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides (Heddon Zara Spook 4.5)]]
+- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -114,5 +122,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

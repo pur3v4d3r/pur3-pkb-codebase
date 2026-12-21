@@ -97,6 +97,15 @@ Aim for the first thing in the water: stumps, laydowns, dock corners and riprap.
 
 Retailers disagree on the stock hooks (black nickel trebles vs Mustad Triple Grip), so check each bait. The black hooks seen here are consistent with either. One bait has a red belly treble, which is an aftermarket or color swap. Tune by bending the line tie slightly opposite to the direction the bait pulls off; the bill is durable but check for stress cracks after heavy rock use. Replace rusted trebles and keep the split rings tight.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 7 colorways, 7 lures |
+| Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Jabber Jaw adds a metal blade and louder vibration. Versus the Scamp 1.5 in the inventory: likely the same bait; check the bill stamp (1-3FT) when sorting. Versus the Cliff Banger: the Scamp is the shallow bait; the Cliff Banger is for 12 to 15 feet.

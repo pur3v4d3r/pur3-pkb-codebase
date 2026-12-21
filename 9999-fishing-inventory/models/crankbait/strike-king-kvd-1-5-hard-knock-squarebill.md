@@ -91,6 +91,17 @@ A 7' medium-power cranking rod with 10-12 lb fluorocarbon, general practice, not
 
 The rattle is internal, so there is nothing to tune; verify that it still clacks, because a stuck or filled rattle chamber makes the bait silent. Standard hook and ring maintenance applies. Tune the line-tie as with any squarebill.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 7 colorways, 7 lures |
+| Cited depth | 3 to 5 ft |
+| Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longer 2-3/4 inch body and slightly shallower 3-5 ft depth. Choose it for stained or windy water; choose the silent 1.5 for clear or pressured water.
@@ -127,13 +138,13 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Chili Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Unconfirmed — red back with heavy black speckle craw print, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html

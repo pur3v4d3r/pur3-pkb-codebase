@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c15|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[rapala-og-slim-06-purple-back-chartreuse-pearl|Big Shad (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

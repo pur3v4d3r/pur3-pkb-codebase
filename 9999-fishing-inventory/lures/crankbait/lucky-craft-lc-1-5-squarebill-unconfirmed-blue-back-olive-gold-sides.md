@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

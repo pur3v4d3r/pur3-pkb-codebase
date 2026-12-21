@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
-- Lucky Craft Pointer (SP / Deep Diver) Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+- Lucky Craft Pointer (SP / Deep Diver) - Chartreuse Shad
+- Lucky Craft Pointer (SP / Deep Diver) Chartreuse Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -25,8 +25,8 @@ brand: Lucky Craft
 model: Pointer (SP / Deep Diver)
 category: jerkbait
 subcategory: suspending-jerkbait
-color: Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
-color_confirmed: false
+color: Chartreuse Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 2
 inventory_status: in-box
@@ -41,29 +41,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged'
-- 'color candidates (session 4, unverified): Chartreuse Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-actual.webp
 ---
-# Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe
+# Lucky Craft Pointer (SP / Deep Diver) - Chartreuse Shad
 
 ![[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Lucky_Craft_Pointer_Minnow/descpage-LCPT.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - Unconfirmed - pearl white body with chartreuse-yellow lateral stripe</span> - quantity **2**, identification confidence **medium**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
+> <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - Chartreuse Shad</span> - quantity **2**, identification confidence **medium**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged
-> - color candidates (session 4, unverified): Chartreuse Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - pearl white body with chartreuse-yellow lateral stripe]
+[**Colorway**:: Chartreuse Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -104,6 +107,14 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
+- [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
+- [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 

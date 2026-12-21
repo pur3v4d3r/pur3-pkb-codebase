@@ -96,6 +96,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver... (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides (Heddon Zara Spook 4.5)]]
+- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual-alt1.webp]]
 

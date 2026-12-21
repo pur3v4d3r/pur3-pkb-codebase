@@ -106,6 +106,12 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail|Unconfirmed - Clear/translucent body (River2Sea Whopper Plopper 90)]]
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter-actual-alt1.webp]]
 

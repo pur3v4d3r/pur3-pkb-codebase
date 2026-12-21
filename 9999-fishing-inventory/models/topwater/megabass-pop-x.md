@@ -93,6 +93,15 @@ A 1/4 oz popper casts best on a 6'6" to 7' medium-fast spinning or light baitcas
 
 The samples carry a red front treble and a feathered rear treble, which are factory or common dressing mods; I could not source the factory hook size. Replace dulled trebles with matching size and weight so the bait still sits level. If it noses down or rolls, check for a bent hook or a heavy rear dressing; trim the feather so the tail rides high.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 3 colorways, 3 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover and calm shallows; the Dog-X is a long-range walker for open-water and schooling fish. Against the Heddon Chug'n Spook and Rebel Pop-R in this inventory, the Pop-X is a smaller, more detailed, Japanese-finish bait with a lighter pop.
@@ -102,21 +111,21 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 <!-- AI-DEPTH-START -->
 **Problem: Nose-diving.** If the bait sinks instead of floating level, check for a bent hook or excessive weight on the rear treble. The existing notes suggest trimming any feather dressing to lighten the tail end. This adjustment helps the lure ride flat again, ensuring the cupped face catches water correctly during pauses.
 
-**Problem: Dull hooks.** Factory trebles may lose sharpness over time. Replace them with matching size and weight to maintain proper balance. Using heavier replacements can cause the lure to roll or nose down, ruining the natural pause that triggers strikes from largemouth bass in shallow cover.
+**Problem: Dull hooks.** *(general practice)* Factory trebles may lose sharpness over time. Replace them with matching size and weight to maintain proper balance. Using heavier replacements can cause the lure to roll or nose down, ruining the natural pause that triggers strikes from largemouth bass in shallow cover.
 
-**Problem: Inconsistent pop.** The small size creates a sharp, high-pitched sound. If the action feels erratic, vary your rod tip movement. Short snaps produce a subtle spit with minimal travel, while longer sweeps generate larger pops and more distance. Adjust based on water clarity and bass aggression.
+**Problem: Inconsistent pop.** *(general practice)* The small size creates a sharp, high-pitched sound. If the action feels erratic, vary your rod tip movement. Short snaps produce a subtle spit with minimal travel, while longer sweeps generate larger pops and more distance. Adjust based on water clarity and bass aggression.
 
 **FAQ: When to use this lure?** This popper works well during spawn, post-spawn, summer, and fall seasons. It is effective in clear or stained water near shallow grass, docks, points, flats, and laydowns. Bass often target bluegill, shad, or small baitfish in these areas, making the lure a versatile choice for topwater fishing.
 
 **FAQ: How to retrieve it?** Snap the rod tip to make the cupped face catch water, creating a chug or pop sound. Let the bait settle and pause naturally, as most strikes occur during this stillness. The small size offers a sharper sound than larger poppers, which can be advantageous in certain conditions.
 
-**spawn.** Target bass guarding nests on flats or near grass edges. Use short, sharp snaps to mimic a struggling bluegill without spooking fish in clear water. The high-pitched pop draws attention from a distance, while the pause allows wary bass to commit. Keep retrieves slow and erratic around laydowns.
+**spawn.** *(general practice)* Target bass guarding nests on flats or near grass edges. Use short, sharp snaps to mimic a struggling bluegill without spooking fish in clear water. The high-pitched pop draws attention from a distance, while the pause allows wary bass to commit. Keep retrieves slow and erratic around laydowns.
 
-**post-spawn.** Fish points and docks where bass ambush shad moving into deeper channels. Retrieve with longer sweeps to cover more water and create a louder commotion. The bait’s small profile works well in stained conditions, allowing you to fish closer to cover without immediate rejection.
+**post-spawn.** *(general practice)* Fish points and docks where bass ambush shad moving into deeper channels. Retrieve with longer sweeps to cover more water and create a louder commotion. The bait’s small profile works well in stained conditions, allowing you to fish closer to cover without immediate rejection.
 
-**summer.** Focus on shaded areas under docks or heavy grass edges during low-light periods. The subtle pop is less likely to spook pressured bass in clear water. Use a steady retrieve with occasional pauses to imitate small baitfish cruising along cover lines.
+**summer.** *(general practice)* Focus on shaded areas under docks or heavy grass edges during low-light periods. The subtle pop is less likely to spook pressured bass in clear water. Use a steady retrieve with occasional pauses to imitate small baitfish cruising along cover lines.
 
-**fall.** Target schools of shad moving toward deeper points. Use consistent, moderate retrieves to trigger reaction strikes from active bass. The high-pitched sound cuts through surface noise, drawing attention in both clear and stained water as fish feed aggressively.
+**fall.** *(general practice)* Target schools of shad moving toward deeper points. Use consistent, moderate retrieves to trigger reaction strikes from active bass. The high-pitched sound cuts through surface noise, drawing attention in both clear and stained water as fish feed aggressively.
 
 **When not to throw it.** *(general practice)* Avoid using this lure in heavy current or deep water where the pop cannot be effectively transmitted. It is less effective when bass are suspended in open water far from cover, as the small size lacks the displacement needed to draw strikes from distant fish.
 

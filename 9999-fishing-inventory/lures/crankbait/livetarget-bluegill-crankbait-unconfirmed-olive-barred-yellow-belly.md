@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[livetarget-bluegill-crankbait|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
+- [[river2sea-whopper-plopper-90-unconfirmed-green-back-black-bars-clear-belly|Unconfirmed - Olive-green back with black ver... (River2Sea Whopper Plopper 90)]]
+
 > [!example]- Alternate photo views
 > ![[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly-actual-alt1.webp]]
 

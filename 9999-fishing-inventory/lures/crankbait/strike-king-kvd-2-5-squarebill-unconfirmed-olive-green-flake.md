@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Chart Perch (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly (Lucky Craft LV-500 Max)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

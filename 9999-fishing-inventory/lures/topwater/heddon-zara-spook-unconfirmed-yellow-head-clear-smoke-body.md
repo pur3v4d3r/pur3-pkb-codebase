@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chartreuse-yellow head stands out against dark water, making this finish effective in stained or muddy conditions where bass need high contrast. The silver foil insert adds flash that attracts attention even when visibility is low.
 
-**Forage it imitates.** A clear body with a dark smoke back mimics the profile of shad or herring, while the red front treble hints at injury. This combination appeals to bass targeting small baitfish near submerged grass or laydowns.
+**Forage it imitates.** *(general practice)* A clear body with a dark smoke back mimics the profile of shad or herring, while the red front treble hints at injury. This combination appeals to bass targeting small baitfish near submerged grass or laydowns.
 
 **When to pick another color.** *(general practice)* In clear water, the translucent ghost appearance may lack definition compared to more natural finishes. If bass are ignoring the lure, switch to a solid-colored option that better matches local forage like bluegill or crayfish.
 
@@ -116,5 +116,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

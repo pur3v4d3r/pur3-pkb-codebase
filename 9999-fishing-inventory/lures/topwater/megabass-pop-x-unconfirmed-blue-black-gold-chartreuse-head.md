@@ -106,6 +106,14 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle (Lucky Craft LV-500 Max)]]
+- [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow (Heddon Zara Spook 4.5)]]
+- [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic... (Lucky Craft LV-500 Max)]]
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head-actual-alt1.webp]]
 

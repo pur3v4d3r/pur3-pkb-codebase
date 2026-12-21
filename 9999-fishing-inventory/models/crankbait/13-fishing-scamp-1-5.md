@@ -101,6 +101,17 @@ Same as other squarebills: 12 to 15 lb fluorocarbon on a 6'10 to 7'2 medium-heav
 
 Retailers list either black nickel trebles or Mustad Triple Grip trebles, so check the hooks on each bait. Tune by bending the line tie opposite to the direction the bait runs. Check for a bent bill, cracked paint at the bill edge and rust on the trebles.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | 1 to 3 ft |
+| Depth rank in category | 22 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a retailer) is the larger, deeper sibling not in this inventory. Versus the Jabber Jaw 60: this is the quiet plastic-lip squarebill; the Jabber Jaw is the louder bladed hybrid.
@@ -126,7 +137,7 @@ Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a
 
 **fall.** As water cools, bass target shad and crawfish near wood and docks. Retrieve steadily with occasional deflections off stumps and riprap. The erratic action mimics fleeing prey, triggering strikes in clear or stained water. Pauses enhance the bait's rise, appealing to less active fish during cooler temperatures.
 
-**When not to throw it.** Avoid using this lure in deep water beyond three feet, as its shallow-running design limits effectiveness. It is also unsuitable for open-water scenarios lacking cover, where bass rely on structure. In extremely clear water with pressured fish, the bright finish may spook them rather than attract strikes.
+**When not to throw it.** *(general practice)* Avoid using this lure in deep water beyond three feet, as its shallow-running design limits effectiveness. It is also unsuitable for open-water scenarios lacking cover, where bass rely on structure. In extremely clear water with pressured fish, the bright finish may spook them rather than attract strikes.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

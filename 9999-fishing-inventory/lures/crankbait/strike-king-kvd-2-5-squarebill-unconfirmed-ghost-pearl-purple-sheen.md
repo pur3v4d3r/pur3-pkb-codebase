@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The violet sheen on the translucent pearl body cuts through stained water effectively. This ghost finish works well near wood or riprap where bass hold tight. The subtle flash helps in clear water too, making it versatile for various clarity levels without spooking fish.
+**Best conditions.** *(general practice)* The violet sheen on the translucent pearl body cuts through stained water effectively. This ghost finish works well near wood or riprap where bass hold tight. The subtle flash helps in clear water too, making it versatile for various clarity levels without spooking fish.
 
-**Forage it imitates.** A yellow wash near the gill mimics the natural markings of larger shad. The overall gray tone suggests a crawfish silhouette when paused near rock or bluff walls. This combination appeals to bass looking for both baitfish and bottom-dwelling crustaceans.
+**Forage it imitates.** *(general practice)* A yellow wash near the gill mimics the natural markings of larger shad. The overall gray tone suggests a crawfish silhouette when paused near rock or bluff walls. This combination appeals to bass looking for both baitfish and bottom-dwelling crustaceans.
 
 **When to pick another color.** *(general practice)* If the water turns extremely muddy, the black eye might not stand out enough. In such cases, switch to a brighter hue. The current ghost finish relies on some light penetration, so heavy silt may require more contrast for visibility.
 
@@ -107,6 +107,12 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
 
 ## My notes
 

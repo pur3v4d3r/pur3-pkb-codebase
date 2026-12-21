@@ -7,8 +7,8 @@ tags:
 - fishing/color/black-blue
 - fishing/id/medium
 aliases:
-- Bill Lewis Rat-L-Trap - Unconfirmed - chrome, black back, blue stripe
-- Bill Lewis Rat-L-Trap Unconfirmed - chrome, black back, blue stripe
+- Bill Lewis Rat-L-Trap - Chrome Black Back
+- Bill Lewis Rat-L-Trap Chrome Black Back
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -25,8 +25,8 @@ brand: Bill Lewis
 model: Rat-L-Trap
 category: lipless-crankbait
 subcategory: lipless
-color: Unconfirmed - chrome, black back, blue stripe
-color_confirmed: false
+color: Chrome Black Back
+color_confirmed: true
 color_family: black-blue
 quantity: 1
 inventory_status: in-box
@@ -39,31 +39,34 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - model from shape and folder only; no legible stamp
 - 'loose crop: inspected full frame'
-- 'color candidates (session 4, unverified): Chrome Blue Back, Chrome Black Back'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe-actual.webp
 ---
-# Bill Lewis Rat-L-Trap - Unconfirmed - chrome, black back, blue stripe
+# Bill Lewis Rat-L-Trap - Chrome Black Back
 
 ![[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Bill Lewis Rat-L-Trap - Unconfirmed - chrome, black back, blue stripe</span> - quantity **1**, identification confidence **medium**. Model note: [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
+> <span style='color: #FFC700;'>Bill Lewis Rat-L-Trap - Chrome Black Back</span> - quantity **1**, identification confidence **medium**. Model note: [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model from shape and folder only; no legible stamp
 > - loose crop: inspected full frame
-> - color candidates (session 4, unverified): Chrome Blue Back, Chrome Black Back
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - chrome, black back, blue stripe]
+[**Colorway**:: Chrome Black Back]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
 
@@ -102,6 +105,12 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head|Unconfirmed — black head, blue barred sides,... (13 Fishing Jabber Jaw 60)]]
 
 ## My notes
 

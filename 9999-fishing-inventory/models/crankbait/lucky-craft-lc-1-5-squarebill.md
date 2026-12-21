@@ -92,6 +92,18 @@ General practice: 12-15 lb fluorocarbon on a 6'6-7' medium crankbait rod with a 
 
 Stock bait ships with a split-ring attached clear bill. If it runs off line, bend the line tie with pliers a hair in the opposite direction; tune with the bait in the water at boat speed. Sharpen or upgrade trebles after snag contact; the retailer sells an upgrade treble option.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 9 colorways, 10 lures |
+| Cited depth | 3 to 4 ft |
+| Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus the larger LC 2.5 and the bigger inventory squarebills (e.g. 1.5 class models from other brands) it is a finesse-size option: smaller profile, shallower reach, better in clear or pressured water.
@@ -126,13 +138,13 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|American Shad]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill]] | 2 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|Unconfirmed — dark back holo scale flash]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-olive-blue-back-bluegill|Unconfirmed — olive blue back bluegill]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-pearl-white-gold-head-hologram|Unconfirmed — pearl white gold head hologram]] | 1 | low |
 

@@ -96,6 +96,16 @@ General practice, not manufacturer guidance: a 7' medium-heavy, moderate-action 
 
 Retailer says premium trebles and a rattle; the sizes of the hooks are not documented here. The inventory items carry silver-nickel or black trebles. Tune the bait by bending the line tie slightly toward the side it runs toward if it rolls or pulls off to one side; use the line tie holes (the bait has more than one in some versions) to change the depth and speed. Check the belly and tail split rings for rust.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
+| Buoyancy | sinking; 3 other lipless crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is for slow retrieves above shallow grass. Versus a Hammer Trap or Super Natural Trap: those are other Bill Lewis lipless models. Versus other brands' lipless crankbaits: the Rat-L-Trap has a tight, high-frequency wobble.
@@ -130,8 +140,8 @@ Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] | 1 | medium |
 | [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]] | 1 | medium |
-| [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Unconfirmed - chrome, black back, blue stripe]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html

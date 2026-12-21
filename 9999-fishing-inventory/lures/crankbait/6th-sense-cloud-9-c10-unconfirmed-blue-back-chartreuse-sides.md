@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[6th-sense-cloud-9-c10-purple-back-chartreuse|Jaint Juice (6th Sense Cloud 9 C10)]]
+- [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea (13 Fishing Cliff Banger 70)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides-actual-alt1.webp]]
 

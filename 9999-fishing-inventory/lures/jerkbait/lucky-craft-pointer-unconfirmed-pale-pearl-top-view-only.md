@@ -96,7 +96,7 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The pale pearl white-gray back reflects light softly, making it effective in clear or stained water. Use this suspending jerkbait along bluff-walls, points, and ledges during pre-spawn, fall, or winter months when bass hold near structure.
+**Best conditions.** *(general practice)* The pale pearl white-gray back reflects light softly, making it effective in clear or stained water. Use this suspending jerkbait along bluff-walls, points, and ledges during pre-spawn, fall, or winter months when bass hold near structure.
 
 **Forage it imitates.** *(general practice)* A pale pearl white-gray back suggests a forage fish with minimal contrast. This bone-white profile mimics shad or baitfish that lack heavy markings, appealing to bass in open-water scenarios where subtle visibility is key.
 

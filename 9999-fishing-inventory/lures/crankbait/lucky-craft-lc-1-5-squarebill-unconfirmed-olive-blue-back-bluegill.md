@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly (Lucky Craft LV-500 Max)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vert... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

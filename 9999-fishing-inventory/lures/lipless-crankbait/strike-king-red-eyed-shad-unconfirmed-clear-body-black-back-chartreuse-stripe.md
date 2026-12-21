@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly|Unconfirmed - translucent ghost back, chrome... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line (Strike King Pro Model 6XD)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

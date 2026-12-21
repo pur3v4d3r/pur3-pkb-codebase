@@ -108,6 +108,12 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-blue-back-holo-white-yellow-throat|Unconfirmed — blue back holo white yellow throat (6th Sense Crush 100X Squarebill)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

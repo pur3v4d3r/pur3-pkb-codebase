@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — olive back with scale print, pearl white belly, black spot
-- Strike King KVD 1.0 HC Squarebill (Silent) Unconfirmed — olive back with scale print, pearl white belly, black spot
+- Strike King KVD 1.0 HC Squarebill (Silent) - Tennessee Shad
+- Strike King KVD 1.0 HC Squarebill (Silent) Tennessee Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.0 HC Squarebill (Silent)
 size_label: '1.0'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — olive back with scale print, pearl white belly, black spot
-color_confirmed: false
+color: Tennessee Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -45,27 +45,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Tennessee Shad, TN Shad 2.0'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot-actual.webp
 ---
-# Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — olive back with scale print, pearl white belly, black spot
+# Strike King KVD 1.0 HC Squarebill (Silent) - Tennessee Shad
 
 ![[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.0 HC Squarebill (Silent) - Unconfirmed — olive back with scale print, pearl white belly, black spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.0 HC Squarebill (Silent) - Tennessee Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Tennessee Shad, TN Shad 2.0
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — olive back with scale print, pearl white belly, black spot]
+[**Colorway**:: Tennessee Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -110,6 +113,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pear... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
 
 ## My notes
 

@@ -108,6 +108,13 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars (6th Sense Cloud 9 C10)]]
+- [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head (River2Sea Whopper Plopper 90)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

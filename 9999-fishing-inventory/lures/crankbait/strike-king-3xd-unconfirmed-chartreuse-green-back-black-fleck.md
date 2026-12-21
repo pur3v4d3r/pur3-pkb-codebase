@@ -111,6 +111,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
+- [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart (Strike King Pro Model 6XD)]]
+- [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea (13 Fishing Cliff Banger 70)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple (Strike King Hybrid Hunter Jr. 3)]]
+- [[megabass-vision-110-unconfirmed-clear-pearl-white-red-eye|Unconfirmed - clear pearl white, red eye (Megabass Ito Vision 110)]]
+- [[lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly|Unconfirmed - translucent ghost back, chrome... (Lucky Craft Pointer (SP / Deep Diver))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -86,6 +86,16 @@ General practice, not manufacturer guidance: a 6'6"-7' medium-power crankbait ro
 
 The items carry black trebles. If the bait runs off-center, bend the line tie slightly in the direction opposite to the drift. Replace dull hooks with the same size and weight.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter and deflects more; this round crank wobbles tighter and runs a different depth. Versus a Tactical DD crank: this is much shallower.
@@ -95,11 +105,11 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 <!-- AI-DEPTH-START -->
 **Problem: Off-center running.** If this floating medium-diver drifts left or right during a steady retrieve, adjust the line tie. Bend the knot slightly in the direction opposite to the drift. This simple tuning corrects the wobble path without altering the lip angle.
 
-**Problem: Dull hooks.** Black trebles lose sharpness after repeated strikes or snagging on wood and rock. Replace dull hooks with new ones of the same size and weight to maintain penetration power. Using mismatched weights can alter the buoyancy and diving depth of this floating bait.
+**Problem: Dull hooks.** *(general practice)* Black trebles lose sharpness after repeated strikes or snagging on wood and rock. Replace dull hooks with new ones of the same size and weight to maintain penetration power. Using mismatched weights can alter the buoyancy and diving depth of this floating bait.
 
 **Problem: Restricted action.** Tying directly to the line can dampen the tight wobble of this wide-bodied crankbait. Use a loop knot or a snap to allow free movement. This preserves the deflection off cover and ensures the realistic bluegill profile works effectively in clear or stained water.
 
-**FAQ: How deep does it run?** This is a medium-diver with a lip angled to reach its listed depth. It floats when paused, making it ideal for slow rolling near bottom structure like stumps and docks. Adjust your retrieve speed to keep it in the strike zone without burying it too deep.
+**FAQ: How deep does it run?** *(general practice)* This is a medium-diver with a lip angled to reach its listed depth. It floats when paused, making it ideal for slow rolling near bottom structure like stumps and docks. Adjust your retrieve speed to keep it in the strike zone without burying it too deep.
 
 **FAQ: What line should I use?** Ten to twelve pound fluorocarbon is recommended for this lure. It offers good abrasion resistance against rock and wood while maintaining sensitivity. Pair it with a medium-power rod and a six-point-something-to-one reel ratio for optimal control during stop-and-go retrieves.
 
@@ -111,7 +121,7 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 
 **summer.** In warmer months, fish deeper cover like laydowns and docks during low-light periods. A slow roll helps maintain contact with the bottom in clear or stained water. The medium-diving lip keeps the bait at an effective depth. Stop-and-go techniques can trigger reaction strikes from lethargic summer bass.
 
-**When not to throw it.** Avoid using this lure in water temperatures below sixty degrees or above eighty degrees, as bass activity may decline. Do not fish in heavy weed lines where the wide body might snag excessively. Skip this bait if targeting species other than bass, as the bluegill profile is specifically tuned for largemouth and smallmouth preferences.
+**When not to throw it.** *(general practice)* Avoid using this lure in water temperatures below sixty degrees or above eighty degrees, as bass activity may decline. Do not fish in heavy weed lines where the wide body might snag excessively. Skip this bait if targeting species other than bass, as the bluegill profile is specifically tuned for largemouth and smallmouth preferences.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

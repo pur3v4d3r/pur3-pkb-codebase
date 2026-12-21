@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
+- [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

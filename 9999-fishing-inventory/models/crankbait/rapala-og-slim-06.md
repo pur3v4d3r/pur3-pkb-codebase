@@ -97,6 +97,19 @@ General practice: a 7'0" medium moderate-fast glass or composite crankbait rod a
 
 Two No. 3 trebles per Rapala UK; US retailers list VMC black nickel 1X strong hybrid trebles. General practice: tune by gently bending the line tie opposite the lean; the circuit-board lip is not adjustable, so do not bend it. Replace trebles with sharp hybrids after a few seasons and sharpen points after every rock contact; the slim body tolerates only a slightly larger hook, so test action before committing.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 9 colorways, 10 lures |
+| Cited depth | ? to 6 ft |
+| Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+| Sound | silent; 4 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobble and quiet profile, ideal for clear water and finesse crank fishing; the BX Brat is a squarebill with a wider kick and sturdier shell for cover. They are rated similarly (about 6 ft by US sources), so choose on cover density and water clarity.
@@ -106,9 +119,9 @@ Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobb
 <!-- AI-DEPTH-START -->
 **Problem: Hook fouling.** *(general practice)* The slim profile allows trebles to wrap around the body during erratic strikes. Use a small snap at the line tie to create distance between the lure and knot, reducing tangles. If hooks still foul, trim the split ring slightly or switch to a smaller diameter ring to keep hardware tight against the belly.
 
-**Problem: Lip damage.** The thin circuit-board lip is sensitive but fragile. It deflects off cover quickly, yet repeated impacts with chunk rock or wood can crack it. Do not attempt to bend or adjust this lip for tuning. If the wobble becomes erratic or the lip chips, replace the entire lure rather than repairing the plastic.
+**Problem: Lip damage.** *(general practice)* The thin circuit-board lip is sensitive but fragile. It deflects off cover quickly, yet repeated impacts with chunk rock or wood can crack it. Do not attempt to bend or adjust this lip for tuning. If the wobble becomes erratic or the lip chips, replace the entire lure rather than repairing the plastic.
 
-**Problem: Line twist.** Steady retrieves with periodic pauses can accumulate line twist in fluorocarbon. Use a loop knot or Palomar with a small snap to allow the lure to swing freely. This reduces torque on the main line and prevents kinking, especially when burning the lure for reaction strikes near ledges.
+**Problem: Line twist.** *(general practice)* Steady retrieves with periodic pauses can accumulate line twist in fluorocarbon. Use a loop knot or Palomar with a small snap to allow the lure to swing freely. This reduces torque on the main line and prevents kinking, especially when burning the lure for reaction strikes near ledges.
 
 **FAQ: How do I tune the wobble?** Gently bend the line tie opposite the direction of the lean. The circuit-board lip is not adjustable, so never bend it. Test the action in a bucket before fishing. If the lure leans too far, correct the tie point incrementally to restore the medium side-to-side motion.
 

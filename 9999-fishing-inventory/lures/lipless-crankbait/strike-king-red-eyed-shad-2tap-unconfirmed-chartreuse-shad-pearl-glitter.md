@@ -88,7 +88,7 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The grey scaled back blends into murky water while the yellow-chartreuse stripe catches light in stained conditions. This finish works well on flats and riprap where bass hold near submerged grass edges during pre-spawn or summer months.
+**Best conditions.** *(general practice)* The grey scaled back blends into murky water while the yellow-chartreuse stripe catches light in stained conditions. This finish works well on flats and riprap where bass hold near submerged grass edges during pre-spawn or summer months.
 
 **Forage it imitates.** A pearl-white belly with blue glitter mimics shad, while the black spot behind the gill suggests a bluegill. The red eye adds realism for crawfish imitation in clear water where fish inspect prey closely before striking.
 
@@ -98,6 +98,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

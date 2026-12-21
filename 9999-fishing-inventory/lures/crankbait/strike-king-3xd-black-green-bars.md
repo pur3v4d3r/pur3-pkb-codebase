@@ -50,6 +50,11 @@ image: strike-king-3xd-black-green-bars-actual.webp
 
 ![[strike-king-3xd-black-green-bars-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-3xd-black-green-bars-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK3XD.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Pro Model 3XD - Wicked Firetiger</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 

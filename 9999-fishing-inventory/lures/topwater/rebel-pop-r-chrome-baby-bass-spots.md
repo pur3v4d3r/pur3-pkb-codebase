@@ -50,6 +50,11 @@ image: rebel-pop-r-chrome-baby-bass-spots-actual.webp
 
 ![[rebel-pop-r-chrome-baby-bass-spots-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[rebel-pop-r-chrome-baby-bass-spots-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rebel Pop-R (P60) 2.5 - Ole' Bass</span> - quantity **2**, identification confidence **high**. Model note: [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars (6th Sense Cloud 9 C10)]]
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -116,5 +129,5 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Unconfirmed - smooth silver body, black back with scale print, holographic eye]]
+- Other colorways of this model: [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]]
 

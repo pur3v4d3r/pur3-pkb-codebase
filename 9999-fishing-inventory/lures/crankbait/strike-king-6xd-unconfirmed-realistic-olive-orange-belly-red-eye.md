@@ -7,8 +7,8 @@ tags:
 - fishing/color/bluegill-green
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 6XD - Unconfirmed — realistic olive orange belly red eye
-- Strike King Pro Model 6XD Unconfirmed — realistic olive orange belly red eye
+- Strike King Pro Model 6XD - Natural Bream
+- Strike King Pro Model 6XD Natural Bream
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 6XD
 size_label: 6XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — realistic olive orange belly red eye
-color_confirmed: false
+color: Natural Bream
+color_confirmed: true
 color_family: bluegill-green
 quantity: 2
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Natural Bream'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye-actual.webp
 ---
-# Strike King Pro Model 6XD - Unconfirmed — realistic olive orange belly red eye
+# Strike King Pro Model 6XD - Natural Bream
 
 ![[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK6XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Unconfirmed — realistic olive orange belly red eye</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Natural Bream</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Natural Bream
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — realistic olive orange belly red eye]
+[**Colorway**:: Natural Bream]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Natural Bream (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

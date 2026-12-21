@@ -76,4 +76,5 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

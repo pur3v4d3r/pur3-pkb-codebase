@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 <!-- AI-DEPTH-START -->
 **Best conditions.** The gold eye catches light in stained water, making this finish visible when clarity drops. Run it along grass edges or near submerged wood where bass hold during fall. The chartreuse body stands out against dark cover, triggering strikes from hesitant fish.
 
-**Forage it imitates.** Brown and orange tiger bars on the back mimic crawfish shells hiding in rocks. The yellow body suggests a bluegill or shad with a bright flank. This combination appeals to bass looking for bottom-dwelling prey near stumps or rocky structures.
+**Forage it imitates.** *(general practice)* Brown and orange tiger bars on the back mimic crawfish shells hiding in rocks. The yellow body suggests a bluegill or shad with a bright flank. This combination appeals to bass looking for bottom-dwelling prey near stumps or rocky structures.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear, the chartreuse may look unnatural. Switch to a more subtle finish when bass are wary of bright hues. The tiger-barred pattern works best in stained conditions; use natural tones if visibility is high.
 
@@ -116,5 +116,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

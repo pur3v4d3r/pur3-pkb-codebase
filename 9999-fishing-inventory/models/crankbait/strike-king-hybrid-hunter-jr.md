@@ -94,6 +94,17 @@ General practice: 6'10-7'3 medium rod, 6.x:1 reel, 10-14 lb fluorocarbon, non-sl
 
 Tackle Warehouse recommends upgrading treble hooks. Photos show a mix of silver and black trebles with a red-tinted rear treble on the craw item. Tune with line-tie bends in small steps; check the L-bill alignment. (General bass-fishing practice, not a Strike King claim.)
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 4 colorways, 4 lures |
+| Cited depth | 2 to 4 ft |
+| Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the full-size Hybrid Hunter (3.5 in, 1 oz, 3-5 ft per Tackle Warehouse): the Jr. is half the weight and 1 ft shallower, quieter and easier to fish on lighter gear. Pick the Jr. for clear water and pressured fish; the full-size when you need distance, depth, and a bigger bite.
@@ -130,10 +141,10 @@ Versus the full-size Hybrid Hunter (3.5 in, 1 oz, 3-5 ft per Tackle Warehouse): 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]] | 1 | medium |
+| [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red]] | 1 | medium |
 | [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple]] | 1 | high |
-| [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Unconfirmed — dark blue back, chrome sides]] | 1 | medium |
-| [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Unconfirmed — holographic gold]] | 1 | medium |
-| [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]] | 1 | medium |
+| [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Jr_Crankbait/descpage-SKHHJR.html

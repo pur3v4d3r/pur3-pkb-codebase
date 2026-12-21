@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white be... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

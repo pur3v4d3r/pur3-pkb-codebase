@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yell... (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

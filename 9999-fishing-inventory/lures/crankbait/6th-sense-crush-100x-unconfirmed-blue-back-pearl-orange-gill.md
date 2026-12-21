@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-gray-back-yellow-sides-blue-tail-holo|Unconfirmed - gray back yellow sides blue tai... (Heddon Zara Spook 4.5)]]
+- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
+- [[6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill|Unconfirmed — blue back pearl pink gill (6th Sense Cloud 9 C15)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-blue-back-pearl-orange-gill-actual-alt1.webp]]
 

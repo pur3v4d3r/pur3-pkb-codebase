@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-green-perch-bars-red-treble|Unconfirmed — green perch bars red treble (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly (6th Sense Crush 100X Squarebill)]]
+- [[megabass-vision-110-fx-tour-premium-perch-green-yellow|Pumpkinseed (Megabass Ito Vision 110 FX Tour Premium)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-green-perch-actual-alt1.webp]]
 

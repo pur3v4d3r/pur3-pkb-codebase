@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic si... (Megabass Ito Vision 110)]]
+- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
+- [[13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad|Unconfirmed - silver holographic (13 Fishing Magic Man 65)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

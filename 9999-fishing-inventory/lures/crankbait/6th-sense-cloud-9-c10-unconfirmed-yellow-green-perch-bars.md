@@ -95,9 +95,9 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange pectoral dab stands out in stained water where bass rely on silhouette and flash. Cast this deep-diver along chunk-rock or riprap edges during pre-spawn or summer months. The yellow-green body mimics natural forage, triggering strikes from fish holding near points or wood cover.
+**Best conditions.** *(general practice)* The orange pectoral dab stands out in stained water where bass rely on silhouette and flash. Cast this deep-diver along chunk-rock or riprap edges during pre-spawn or summer months. The yellow-green body mimics natural forage, triggering strikes from fish holding near points or wood cover.
 
-**Forage it imitates.** Black perch bars on the back suggest a schooling baitfish like shad or bluegill. The pale belly and dark eye complete the profile of vulnerable prey. Bass often target these species near flats or rock structures, making this finish effective for targeting active feeders.
+**Forage it imitates.** *(general practice)* Black perch bars on the back suggest a schooling baitfish like shad or bluegill. The pale belly and dark eye complete the profile of vulnerable prey. Bass often target these species near flats or rock structures, making this finish effective for targeting active feeders.
 
 **When to pick another color.** *(general practice)* If water clarity is extremely high, the yellow-green body may appear too bold. Switch to a more natural shad pattern when bass are pressured or feeding selectively. The orange dab can look unnatural in clear conditions, so reserve this finish for stained or murky environments.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head (River2Sea Whopper Plopper 90)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-perch-bars|Unconfirmed — Chartreuse-yellow body with gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

@@ -35,12 +35,13 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 Bluegill / Green / Jerkbaits, Bone / White / Lipless Crankbaits, Craw / Red / Jerkbaits, Craw / Red / Topwater Baits.
 
 > [!info] Note
-> Families come from the colorway descriptions; 315 colorway names are still unconfirmed, so a family reflects the visible finish, not an official name.
+> Families come from the colorway descriptions; 256 colorway names are still unconfirmed, so a family reflects the visible finish, not an official name.
 
 ## See also
 
 - [[guide-conditions-matrix|Conditions matrix]]
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

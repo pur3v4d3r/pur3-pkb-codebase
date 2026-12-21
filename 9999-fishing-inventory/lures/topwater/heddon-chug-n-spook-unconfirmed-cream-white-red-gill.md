@@ -7,8 +7,8 @@ tags:
 - fishing/color/bone-white
 - fishing/id/medium
 aliases:
-- Heddon Chug'N Spook - Unconfirmed - cream white with red gill line, 3D eye
-- Heddon Chug'N Spook Unconfirmed - cream white with red gill line, 3D eye
+- Heddon Chug'N Spook - Bone-Orange Mouth
+- Heddon Chug'N Spook Bone-Orange Mouth
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -25,8 +25,8 @@ brand: Heddon
 model: Chug'N Spook
 category: topwater
 subcategory: chugger
-color: Unconfirmed - cream white with red gill line, 3D eye
-color_confirmed: false
+color: Bone-Orange Mouth
+color_confirmed: true
 color_family: bone-white
 quantity: 1
 inventory_status: in-box
@@ -39,29 +39,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'red front treble: verify factory vs swap'
-- 'color candidates (session 4, unverified): Bone, Bone-Orange Mouth'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-chug-n-spook-unconfirmed-cream-white-red-gill-actual.webp
 ---
-# Heddon Chug'N Spook - Unconfirmed - cream white with red gill line, 3D eye
+# Heddon Chug'N Spook - Bone-Orange Mouth
 
 ![[heddon-chug-n-spook-unconfirmed-cream-white-red-gill-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-chug-n-spook-unconfirmed-cream-white-red-gill-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Chugn_Spook_Walking_Bait/descpage-HCS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Heddon Chug'N Spook - Unconfirmed - cream white with red gill line, 3D eye</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-chug-n-spook|Heddon Chug'N Spook]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>Heddon Chug'N Spook - Bone-Orange Mouth</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-chug-n-spook|Heddon Chug'N Spook]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - red front treble: verify factory vs swap
-> - color candidates (session 4, unverified): Bone, Bone-Orange Mouth
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - cream white with red gill line, 3D eye]
+[**Colorway**:: Bone-Orange Mouth]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bone-white|Bone / White]]]
 
@@ -98,6 +101,12 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone (Rebel Pop-R (P60) 2.5)]]
 
 ## My notes
 

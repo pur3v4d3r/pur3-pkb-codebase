@@ -99,7 +99,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black scaled back absorbs light while the chrome sides flash. This finish works in clear or stained water near points, ledges, chunk-rock, rock, grass-edges, and stumps during fall.
 
-**Forage it imitates.** A yellow lateral line runs along silver-gray sides with a black spot. These markings mimic bluegill, shad, perch, and crawfish. The visual profile matches natural prey found in rocky or grassy structures.
+**Forage it imitates.** *(general practice)* A yellow lateral line runs along silver-gray sides with a black spot. These markings mimic bluegill, shad, perch, and crawfish. The visual profile matches natural prey found in rocky or grassy structures.
 
 **When to pick another color.** *(general practice)* If the black spot and chrome flash fail to trigger strikes, switch finishes. Bass may ignore this profile if water clarity changes drastically or if forage shifts away from bluegill, shad, perch, or crawfish patterns.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad (6th Sense Crush 100X Squarebill)]]
+- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
+- [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch... (Rebel Pop-R (P60) 2.5)]]
 
 ## My notes
 

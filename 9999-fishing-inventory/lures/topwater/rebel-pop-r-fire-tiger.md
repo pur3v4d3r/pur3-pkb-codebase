@@ -50,6 +50,11 @@ image: rebel-pop-r-fire-tiger-actual.webp
 
 ![[rebel-pop-r-fire-tiger-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[rebel-pop-r-fire-tiger-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rebel Pop-R (P60) 2.5 - Fire Tiger</span> - quantity **1**, identification confidence **high**. Model note: [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble|Unconfirmed — gray barred orange belly red tr... (6th Sense Crush 100X Squarebill)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -116,5 +129,5 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Unconfirmed - smooth silver body, black back with scale print, holographic eye]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]]
 

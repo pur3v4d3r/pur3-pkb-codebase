@@ -87,7 +87,7 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chrome plated sides reflect light effectively in clear water, while the black back provides a natural silhouette against submerged grass or riprap. This finish works well during pre-spawn and summer months when bass hold near flats or points.
 
-**Forage it imitates.** Red gill arc and red eye details mimic the appearance of shad or bluegill. The black spot and red tail tip add movement cues that resemble injured prey, making this lure effective for targeting bass feeding on small baitfish.
+**Forage it imitates.** *(general practice)* Red gill arc and red eye details mimic the appearance of shad or bluegill. The black spot and red tail tip add movement cues that resemble injured prey, making this lure effective for targeting bass feeding on small baitfish.
 
 **When to pick another color.** *(general practice)* In heavily stained water, the chrome flash may not stand out enough. Consider switching to a more solid or high-contrast finish if visibility is low. The red dot pattern and black back work best in clearer conditions where detail matters.
 

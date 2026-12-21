@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse-green wash on the shoulder catches light in stained or muddy water, making it visible when clarity drops. This finish works well around rock, riprap, and docks during pre-spawn, summer, or fall periods. The blue back blends with deeper shadows near stumps and laydowns.
+**Best conditions.** *(general practice)* The chartreuse-green wash on the shoulder catches light in stained or muddy water, making it visible when clarity drops. This finish works well around rock, riprap, and docks during pre-spawn, summer, or fall periods. The blue back blends with deeper shadows near stumps and laydowns.
 
-**Forage it imitates.** A black gill spot and green eye mimic the profile of shad or bluegill. The scale pattern adds texture that resembles natural prey movement. Bass often target these forage types near shallow grass and flats, especially when the lure is worked through cover.
+**Forage it imitates.** *(general practice)* A black gill spot and green eye mimic the profile of shad or bluegill. The scale pattern adds texture that resembles natural prey movement. Bass often target these forage types near shallow grass and flats, especially when the lure is worked through cover.
 
 **When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, the bright chartreuse wash may stand out too much. In such cases, a more subdued finish might be better. The blue sides can look unnatural if the background lacks similar tones, reducing effectiveness.
 

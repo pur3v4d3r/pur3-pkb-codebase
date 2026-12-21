@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange gill spot stands out against the yellow-olive back in stained water. This squarebill works well near wood or riprap where bass hold tight. The dark vertical bars mimic natural prey movement, triggering strikes even when visibility is low.
+**Best conditions.** *(general practice)* The orange gill spot stands out against the yellow-olive back in stained water. This squarebill works well near wood or riprap where bass hold tight. The dark vertical bars mimic natural prey movement, triggering strikes even when visibility is low.
 
-**Forage it imitates.** Dark vertical perch bars and scale patterns resemble larger shad or crawfish. The white belly contrasts with the black head, creating a realistic profile. Bass often target these shapes when foraging near bluff-walls or grass-edges.
+**Forage it imitates.** *(general practice)* Dark vertical perch bars and scale patterns resemble larger shad or crawfish. The white belly contrasts with the black head, creating a realistic profile. Bass often target these shapes when foraging near bluff-walls or grass-edges.
 
 **When to pick another color.** *(general practice)* If the water is extremely muddy, the yellow-olive back may not stand out enough. In such cases, switch to a brighter finish with more flash. The orange gill spot helps in stained conditions but might fade into darker backgrounds.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back|Unconfirmed — olive/yellow back, black tiger... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[lucky-craft-pointer-unconfirmed-olive-perch-orange-throat|Unconfirmed - olive perch bars, pearl belly,... (Lucky Craft Pointer (SP / Deep Diver))]]
 
 ## My notes
 

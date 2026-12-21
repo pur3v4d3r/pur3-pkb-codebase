@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-olive-back|Unconfirmed — Pearl-white body with olive-gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body wi... (River2Sea Whopper Plopper 110)]]
+- [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Pearl Chart Belly (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

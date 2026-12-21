@@ -99,7 +99,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chartreuse-yellow belly glows in stained or muddy water, making the lure visible when clarity drops. Use this finish around rock, riprap, or docks during pre-spawn, summer, or fall. The red back with black ribs provides contrast against dark cover like stumps and laydowns.
 
-**Forage it imitates.** Black ribs running down the sides mimic the segmented shell of a crawfish. The red back suggests a crayfish carapace, while the bright belly hints at shad or bluegill. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish near flats.
+**Forage it imitates.** *(general practice)* Black ribs running down the sides mimic the segmented shell of a crawfish. The red back suggests a crayfish carapace, while the bright belly hints at shad or bluegill. This combination targets bass feeding on bottom-dwelling crustaceans or schooling baitfish near flats.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold red back with black ribs may appear too unnatural. Switch to a more subtle finish when fish ignore high-contrast patterns. The chartreuse-yellow belly can look artificial in pristine conditions where natural shad hues work better.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-red-back-chartreuse-belly|Unconfirmed — Red back with black rib bars an... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly|Unconfirmed — red-brown/black back with black... (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

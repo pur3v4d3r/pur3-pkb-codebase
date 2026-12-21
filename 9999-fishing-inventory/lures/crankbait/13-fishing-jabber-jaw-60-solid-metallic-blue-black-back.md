@@ -94,7 +94,7 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 <!-- AI-DEPTH-START -->
 **Best conditions.** The black mottled bars over metallic blue sides stand out in stained or muddy water. This finish works well around wood, laydowns, and stumps during pre-spawn or fall. The dark back blends with shadows while the blue flash attracts attention in low visibility.
 
-**Forage it imitates.** Metallic blue sides and belly mimic shad, while black trebles suggest crawfish legs. The blue eye socket adds realism for bluegill imitation. This color profile targets multiple forage types effectively in clear to stained water conditions.
+**Forage it imitates.** *(general practice)* Metallic blue sides and belly mimic shad, while black trebles suggest crawfish legs. The blue eye socket adds realism for bluegill imitation. This color profile targets multiple forage types effectively in clear to stained water conditions.
 
 **When to pick another color.** If the water is extremely clear and bass are pressured, switch to a more natural finish. The bright solid blue sides differ from other black/green-scale options, making this less subtle in high-visibility scenarios where discretion matters.
 

@@ -106,6 +106,12 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back (Bill Lewis Rat-L-Trap)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head-actual-alt1.webp]]
 

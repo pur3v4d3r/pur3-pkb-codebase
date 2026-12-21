@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie (13 Fishing Jabber Jaw 60)]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot-actual-alt1.webp]]
 

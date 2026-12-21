@@ -57,11 +57,11 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]]
 
-- [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]] x1 - medium (review)
+- [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]] x1 - medium (review)
 
 ### [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]
 
-- [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]] x1 - medium (review)
+- [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]
 
@@ -70,28 +70,28 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
 
 - [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] x1 - high
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Delta Red]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Unconfirmed — Dark brick-red back and sides with black rib barring]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-orange-yellow-honeycomb|Unconfirmed — Orange-amber back fading to yellow belly]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]
 
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Chili Craw]] x1 - medium (review)
 - [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Unconfirmed — red back with heavy black speckle craw print, orange belly]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Unconfirmed — bright red body, black craw rib print]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Unconfirmed — dark red body, bold black bars]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Chili Craw]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-top-view-only|Unconfirmed — dark red/black back (top view only)]] x1 - low (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-orange-red-line-art-craw|Unconfirmed — orange-red body with black line-art craw print]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Chili Craw]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] x1 - high
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] x1 - high
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Unconfirmed — bright red-orange body with black rib/scribble marks]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — dark red back and sides with black rib bars]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-red-back-chartreuse-belly-craw|Unconfirmed — red back with black ribs]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly|Unconfirmed — red-brown/black back with black rib marks]] x1 - medium (review)
 
@@ -106,13 +106,13 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-3xd|Strike King Pro Model 3XD]]
 
+- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw]] x1 - medium (review)
+- [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Delta Red]] x1 - medium (review)
 - [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale]] x2 - medium (review)
-- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Unconfirmed — bright orange red black craw]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Unconfirmed — dark red black tiger craw]] x1 - medium (review)
 
 ### [[strike-king-6xd|Strike King Pro Model 6XD]]
 
-- [[strike-king-6xd-unconfirmed-red-black-craw|Unconfirmed — red black craw]] x1 - medium (review)
+- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw]] x1 - medium (review)
 
 ### [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]]
 

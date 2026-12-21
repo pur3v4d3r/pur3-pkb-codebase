@@ -90,9 +90,9 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The holographic sheen on the chrome flank catches light effectively in clear water. This finish works well around shallow grass and rock points during pre-spawn or summer months. The bright chartreuse edges provide contrast needed when bass are holding near flats.
+**Best conditions.** *(general practice)* The holographic sheen on the chrome flank catches light effectively in clear water. This finish works well around shallow grass and rock points during pre-spawn or summer months. The bright chartreuse edges provide contrast needed when bass are holding near flats.
 
-**Forage it imitates.** Bright chartreuse back and belly edges mimic the flash of shad or herring. The chrome pearl-silver body reflects light like small baitfish scales. This combination appeals to bass targeting schooling forage in stained or muddy water conditions.
+**Forage it imitates.** *(general practice)* Bright chartreuse back and belly edges mimic the flash of shad or herring. The chrome pearl-silver body reflects light like small baitfish scales. This combination appeals to bass targeting schooling forage in stained or muddy water conditions.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
@@ -111,5 +111,5 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 - Brand: [[moc-brand-bill-lewis|Bill Lewis]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Unconfirmed - chrome, black back, blue stripe]]
+- Other colorways of this model: [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]]
 

@@ -51,6 +51,11 @@ image: 6th-sense-curve-55-orange-craw-black-bars-actual.webp
 
 ![[6th-sense-curve-55-orange-craw-black-bars-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[6th-sense-curve-55-orange-craw-black-bars-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://6thsensefishing.com/products/curve).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Curve 55 - Boiled Crawfish</span> - quantity **1**, identification confidence **high**. Model note: [[6th-sense-curve-55|6th Sense Curve 55]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -105,6 +110,14 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -117,5 +130,5 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Unconfirmed — blue gray bluegill orange belly]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Unconfirmed — gray purple shad willow blade]]
+- Other colorways of this model: [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]]
 

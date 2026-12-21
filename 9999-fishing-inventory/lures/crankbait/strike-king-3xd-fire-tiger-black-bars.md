@@ -51,6 +51,11 @@ image: strike-king-3xd-fire-tiger-black-bars-actual.webp
 
 ![[strike-king-3xd-fire-tiger-black-bars-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-3xd-fire-tiger-black-bars-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK3XD.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Pro Model 3XD - Firetiger</span> - quantity **4**, identification confidence **high**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -94,9 +99,9 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The bright green back with black tiger bars cuts through stained water effectively. This finish works well on points and ledges during fall. Bass often hold near chunk-rock or stumps where this deep-diver can reach structure without snagging immediately.
+**Best conditions.** *(general practice)* The bright green back with black tiger bars cuts through stained water effectively. This finish works well on points and ledges during fall. Bass often hold near chunk-rock or stumps where this deep-diver can reach structure without snagging immediately.
 
-**Forage it imitates.** A yellow-chartreuse belly with an orange edge mimics the flash of bluegill or perch. The gold eye adds realism when targeting shad near grass-edges. This color profile suggests baitfish movement in clear to stained conditions.
+**Forage it imitates.** *(general practice)* A yellow-chartreuse belly with an orange edge mimics the flash of bluegill or perch. The gold eye adds realism when targeting shad near grass-edges. This color profile suggests baitfish movement in clear to stained conditions.
 
 **When to pick another color.** *(general practice)* If the water becomes extremely muddy, the black tiger bars may lose definition. Switch away from this perch-like finish if bass ignore the orange edge near rock piles. Darker solids often perform better when visibility drops significantly.
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[rebel-pop-r-fire-tiger|Fire Tiger (Rebel Pop-R (P60) 2.5)]]
+- [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars,... (13 Fishing Scamp 60)]]
 
 ## My notes
 

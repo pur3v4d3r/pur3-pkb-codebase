@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back|Unconfirmed - black/olive back, gold-olive ho... (Megabass Dog-X Diamante 4-3/4)]]
+- [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass (Heddon Zara Spook 4.5)]]
+- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-largemouth-bass-print-actual-alt1.webp]]
 

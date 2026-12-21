@@ -93,7 +93,7 @@ Sources and basis for each spec are on [[13-fishing-magic-man-m65|the model note
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The prismatic holographic scale flash cuts through stained or muddy water where light penetration is low. This chrome finish triggers strikes in open water or along ledges during pre-spawn and summer months. The gray-silver back helps the lure blend into deeper flats while the orange eye draws attention.
+**Best conditions.** *(general practice)* The prismatic holographic scale flash cuts through stained or muddy water where light penetration is low. This chrome finish triggers strikes in open water or along ledges during pre-spawn and summer months. The gray-silver back helps the lure blend into deeper flats while the orange eye draws attention.
 
 **Forage it imitates.** A fully silver body with gill-plate flash mimics shad or bluegill schooling near grass edges. The chrome reflection creates a realistic silhouette that bass target in clear water. This finish works well when fish are feeding on baitfish that reflect sunlight off their scales.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[13-fishing-magic-man-m65|the model note
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated (Heddon Zara Spook 4.5)]]
+- [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
+- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
 
 ## My notes
 

@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides (6th Sense Cloud 9 C10)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

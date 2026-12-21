@@ -108,6 +108,13 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
+
 > [!example]- Alternate photo views
 > ![[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual-alt1.webp]]
 

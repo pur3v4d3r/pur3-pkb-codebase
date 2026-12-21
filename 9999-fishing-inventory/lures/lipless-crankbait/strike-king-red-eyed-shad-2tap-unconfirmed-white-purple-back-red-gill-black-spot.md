@@ -102,6 +102,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-white-purple-back-red-gill-gold-spot|Unconfirmed - white purple back red gill gold... (Strike King Red Eyed Shad)]]
+- [[strike-king-red-eyed-shad-2tap-unconfirmed-chartreuse-shad-pearl-glitter|Unconfirmed - chartreuse shad pearl glitter (Strike King Red Eyed Shad 2-TAP)]]
+- [[13-fishing-cliff-banger-70-unconfirmed-blue-back-silver-shad-spot|Unconfirmed — deep blue back and head, silver... (13 Fishing Cliff Banger 70)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

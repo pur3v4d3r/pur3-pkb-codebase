@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[megabass-vision-110-fx-tour-premium|the
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark ver... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-crush-100x-unconfirmed-green-perch-bars-red-treble|Unconfirmed — green perch bars red treble (6th Sense Crush 100X Squarebill)]]
+- [[lucky-craft-pointer-unconfirmed-olive-perch-orange-throat|Unconfirmed - olive perch bars, pearl belly,... (Lucky Craft Pointer (SP / Deep Diver))]]
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-fx-tour-premium-perch-green-yellow-actual-alt1.webp]]
 

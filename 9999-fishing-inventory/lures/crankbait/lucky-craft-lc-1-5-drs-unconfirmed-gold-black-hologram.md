@@ -108,6 +108,12 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-drs|the model note]]
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot (Strike King Pro Model 6XD)]]
+
 > [!example]- Alternate photo views
 > ![[lucky-craft-lc-1-5-drs-unconfirmed-gold-black-hologram-actual-alt1.webp]]
 

@@ -93,7 +93,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The green-olive back blends with submerged grass edges in stained water. This finish works well around wood and stumps during fall. The honeycomb scale pattern adds subtle flash that attracts bass without spooking them in clearer sections.
+**Best conditions.** *(general practice)* The green-olive back blends with submerged grass edges in stained water. This finish works well around wood and stumps during fall. The honeycomb scale pattern adds subtle flash that attracts bass without spooking them in clearer sections.
 
 **Forage it imitates.** A red gill slash mimics the blood trail of injured bluegill. The solid yellow-chartreuse body resembles shad with a honeycomb pattern suggesting crawfish texture. Bass target these prey types near rock and grass cover.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back (Strike King Hybrid Hunter 3.5)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

@@ -94,9 +94,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red gill slash stands out in stained water, making this finish effective when visibility drops. Use it around rock and riprap where bass hold tight to structure. The white body provides enough contrast for fish to locate the lure even in murky conditions.
+**Best conditions.** *(general practice)* The red gill slash stands out in stained water, making this finish effective when visibility drops. Use it around rock and riprap where bass hold tight to structure. The white body provides enough contrast for fish to locate the lure even in murky conditions.
 
-**Forage it imitates.** Black speckles on the back mimic the natural patterning of shad and bluegill. The yellow belly edge adds a subtle flash that resembles baitfish scales. This combination suggests a healthy, fleeing prey item moving through shallow grass or near docks.
+**Forage it imitates.** *(general practice)* Black speckles on the back mimic the natural patterning of shad and bluegill. The yellow belly edge adds a subtle flash that resembles baitfish scales. This combination suggests a healthy, fleeing prey item moving through shallow grass or near docks.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural pattern. The blue eye and black spot may appear too bold in glassy conditions. Choose a subdued finish when fish ignore high-contrast presentations during bright daylight hours.
 
@@ -104,6 +104,13 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-purple-back-red-body-yellow-belly|Unconfirmed - purple back red body yellow belly (Strike King Red Eyed Shad)]]
+- [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

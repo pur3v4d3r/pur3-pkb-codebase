@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

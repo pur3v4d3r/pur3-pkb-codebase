@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner|Unconfirmed - chartreuse back/belly, silver s... (MirrOlure Top Dog)]]
+- [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back (6th Sense Crush 100X Squarebill)]]
+- [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea (13 Fishing Cliff Banger 70)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

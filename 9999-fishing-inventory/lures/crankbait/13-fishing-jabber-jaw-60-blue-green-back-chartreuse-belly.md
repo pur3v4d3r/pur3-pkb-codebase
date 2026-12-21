@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
+- [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
+- [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie (13 Fishing Jabber Jaw 60)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt1.webp]]
 

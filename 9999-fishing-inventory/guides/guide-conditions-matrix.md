@@ -87,5 +87,6 @@ Season and clarity combinations where fewer than 10 lures fit: winter / muddy.
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

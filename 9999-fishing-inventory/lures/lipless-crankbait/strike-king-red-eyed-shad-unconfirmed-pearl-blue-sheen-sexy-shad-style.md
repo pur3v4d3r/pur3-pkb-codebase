@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line|Sexy Shad (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/viol... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

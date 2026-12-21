@@ -106,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purp... (Strike King Pro Model 6XD)]]
+- [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

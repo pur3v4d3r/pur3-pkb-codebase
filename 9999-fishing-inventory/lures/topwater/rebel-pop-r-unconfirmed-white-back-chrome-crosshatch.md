@@ -94,9 +94,9 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The silver cross-hatched sides create erratic flashes that cut through stained water effectively. This finish works well near docks and laydowns where bass hold in shallow grass or open flats. The red mouth interior adds a subtle trigger point when the lure pauses, making it suitable for clear to moderately dirty conditions.
+**Best conditions.** *(general practice)* The silver cross-hatched sides create erratic flashes that cut through stained water effectively. This finish works well near docks and laydowns where bass hold in shallow grass or open flats. The red mouth interior adds a subtle trigger point when the lure pauses, making it suitable for clear to moderately dirty conditions.
 
-**Forage it imitates.** Pearl white back mimics the dorsal profile of shad or small baitfish viewed from above. The chrome sides suggest the reflective scales of bluegill, while the red mouth hints at injured prey or frog lips. This combination appeals to bass targeting surface disturbances near lily pads or stumps.
+**Forage it imitates.** *(general practice)* Pearl white back mimics the dorsal profile of shad or small baitfish viewed from above. The chrome sides suggest the reflective scales of bluegill, while the red mouth hints at injured prey or frog lips. This combination appeals to bass targeting surface disturbances near lily pads or stumps.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly, the white feather rear treble may lack sufficient contrast. In heavy cover like thick grass, a darker back might penetrate better than this pearl white top view. Consider switching if bass ignore the subtle flash of the cross-hatched sides in murky conditions.
 
@@ -104,6 +104,13 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch... (Rebel Pop-R (P60) 2.5)]]
+- [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver... (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -117,5 +124,5 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]]
 

@@ -96,6 +96,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
+- [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual-alt1.webp]]
 

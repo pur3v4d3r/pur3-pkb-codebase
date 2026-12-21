@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-yellow-tiger|Unconfirmed — Yellow-orange body with black t... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

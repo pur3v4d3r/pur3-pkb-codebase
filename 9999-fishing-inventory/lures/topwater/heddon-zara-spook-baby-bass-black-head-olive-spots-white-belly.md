@@ -52,6 +52,11 @@ image: heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-actual.web
 
 ![[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Baby Bass</span> - quantity **1**, identification confidence **high**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -108,6 +113,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches|Unconfirmed - frog green yellow black blotches (Heddon Zara Spook 4.5)]]
+- [[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back|Unconfirmed - black/olive back, gold-olive ho... (Megabass Dog-X Diamante 4-3/4)]]
+- [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly (Lucky Craft LV-500 Max)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -120,5 +133,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
+- Other colorways of this model: [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
 

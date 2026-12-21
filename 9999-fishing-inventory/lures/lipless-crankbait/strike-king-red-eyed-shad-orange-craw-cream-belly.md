@@ -96,6 +96,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-copper-craw|Unconfirmed — Dark red-brown back fading to c... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw|Unconfirmed — Orange back with black scale-pa... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

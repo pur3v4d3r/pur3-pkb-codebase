@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars (River2Sea Whopper Plopper 75)]]
+- [[lucky-craft-pointer-unconfirmed-olive-perch-orange-throat|Unconfirmed - olive perch bars, pearl belly,... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark ver... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

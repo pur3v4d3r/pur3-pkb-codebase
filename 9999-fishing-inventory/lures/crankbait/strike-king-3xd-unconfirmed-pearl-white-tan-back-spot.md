@@ -100,7 +100,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The tan and gold scaled back catches light well in stained water, while the pearl-white body stands out in clear conditions. This finish works near points, ledges, chunk rock, grass edges, and stumps during fall when bass hold structure.
+**Best conditions.** *(general practice)* The tan and gold scaled back catches light well in stained water, while the pearl-white body stands out in clear conditions. This finish works near points, ledges, chunk rock, grass edges, and stumps during fall when bass hold structure.
 
 **Forage it imitates.** The black gill spot and silver eye mimic bluegill or perch profiles. The overall shad-natural palette suggests baitfish like shad, while the darker back hints at crawfish movement along rocky bottoms.
 
@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
 
 ## My notes
 

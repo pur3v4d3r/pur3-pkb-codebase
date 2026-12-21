@@ -99,9 +99,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The yellow-chartreuse honeycomb scales reflect light effectively in stained or muddy water, making the lure visible when clarity drops. This finish works well around rocks and riprap during pre-spawn or summer months, where bass hold near structure. The dark gray back helps break up the outline against overhead shadows.
+**Best conditions.** *(general practice)* The yellow-chartreuse honeycomb scales reflect light effectively in stained or muddy water, making the lure visible when clarity drops. This finish works well around rocks and riprap during pre-spawn or summer months, where bass hold near structure. The dark gray back helps break up the outline against overhead shadows.
 
-**Forage it imitates.** The red gill slash and black spot mimic the markings of a bluegill or shad, triggering strikes from bass looking for familiar prey. The chartreuse body suggests a healthy, active forage item, while the lack of a tail fin creates a subtle, erratic action that appeals to cautious fish.
+**Forage it imitates.** *(general practice)* The red gill slash and black spot mimic the markings of a bluegill or shad, triggering strikes from bass looking for familiar prey. The chartreuse body suggests a healthy, active forage item, while the lack of a tail fin creates a subtle, erratic action that appeals to cautious fish.
 
 **When to pick another color.** *(general practice)* In clear water, the bright chartreuse may appear too artificial, so switch to more natural tones. If bass are ignoring the red gill slash and black markings, try a finish that better matches local shad or crawfish. The honeycomb pattern might stand out too much in heavily stained conditions.
 
@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back (Strike King Hybrid Hunter 3.5)]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body wi... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 

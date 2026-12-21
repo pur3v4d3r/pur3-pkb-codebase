@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — dark red body, bold black bars
-- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — dark red body, bold black bars
+- Strike King KVD 1.5 HC Flat Side Crankbait - Delta Red
+- Strike King KVD 1.5 HC Flat Side Crankbait Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Flat Side Crankbait
 size_label: '1.5'
 category: crankbait
 subcategory: flat-side
-color: Unconfirmed — dark red body, bold black bars
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
-- 'color candidates (session 4, unverified): Delta Red'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw-actual.webp
 ---
-# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — dark red body, bold black bars
+# Strike King KVD 1.5 HC Flat Side Crankbait - Delta Red
 
 ![[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — dark red body, bold black bars</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
-> - color candidates (session 4, unverified): Delta Red
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — dark red body, bold black bars]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -101,7 +104,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 <!-- AI-DEPTH-START -->
 **Best conditions.** The bold black bars over the back create strong contrast in stained water, helping bass locate the lure. This finish works well near points and ledges where fish hold. The deep red body stands out against rock or wood cover, making it effective when visibility is reduced but not zero.
 
-**Forage it imitates.** The red-orange belly and dark red body mimic the underside of a crawfish or injured bluegill. The black bars suggest the shell patterns of crustaceans hiding near grass edges. This color profile appeals to bass targeting bottom-dwelling prey in clear to stained water.
+**Forage it imitates.** *(general practice)* The red-orange belly and dark red body mimic the underside of a crawfish or injured bluegill. The black bars suggest the shell patterns of crustaceans hiding near grass edges. This color profile appeals to bass targeting bottom-dwelling prey in clear to stained water.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, the black eye and red tones may not provide enough flash. In very clear water with high pressure, a more natural shad pattern might be less suspicious. Switch if bass are ignoring the bold contrast of the bars and belly.
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — Deep burgundy-red back and side... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-unconfirmed-dark-red-craw-black-bars|Unconfirmed - dark red craw black bars (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 

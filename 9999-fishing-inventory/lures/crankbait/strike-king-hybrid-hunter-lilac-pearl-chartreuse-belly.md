@@ -52,6 +52,11 @@ image: strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly-actual.webp
 
 ![[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Hybrid Hunter 3.5 - Sweet Shad</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -96,7 +101,7 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The amber eye stands out against the lilac back in clear water near rock or riprap. This finish works well during pre-spawn and summer when bass hold near grass edges or docks. The split ring on the rear treble allows natural movement through laydowns without snagging.
+**Best conditions.** *(general practice)* The amber eye stands out against the lilac back in clear water near rock or riprap. This finish works well during pre-spawn and summer when bass hold near grass edges or docks. The split ring on the rear treble allows natural movement through laydowns without snagging.
 
 **Forage it imitates.** Yellow-chartreuse belly fading from pearl-white sides mimics big shad and bluegill. The black-gray fin adds contrast that resembles crawfish legs in stained water. Bass often key on this profile when forage is visible near structure.
 
@@ -106,6 +111,14 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light (13 Fishing Jabber Jaw 60)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
 
 ## My notes
 
@@ -119,5 +132,5 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back]], [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back]], [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]]
 

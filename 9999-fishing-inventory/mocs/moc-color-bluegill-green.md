@@ -52,7 +52,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[6th-sense-curve-55|6th Sense Curve 55]]
 
-- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Unconfirmed — blue gray bluegill orange belly]] x1 - medium (review)
+- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]] x1 - medium (review)
 
 ### [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]
 
@@ -92,13 +92,13 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Unconfirmed — olive back, pale cream belly, dark vertical bars]] x1 - medium (review)
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Chart Perch]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
 
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Natural Bream]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] x1 - high
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Unconfirmed — Dark olive/black back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Unconfirmed — Olive-gold bluegill/green-sunfish pattern with dark back and scale/barring detail]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
@@ -106,11 +106,11 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Natural Bream]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] x1 - high
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Unconfirmed — dark olive-green back with black barring]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Orange Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vertical bars]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Unconfirmed — olive-brown back with dark bars]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly|Unconfirmed — yellow-green back with dark barring]] x1 - medium (review)
 
 ### [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]
 
@@ -126,7 +126,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-6xd|Strike King Pro Model 6XD]]
 
-- [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Unconfirmed — realistic olive orange belly red eye]] x2 - medium (review)
+- [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Natural Bream]] x2 - medium (review)
 - [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] x1 - medium (review)
 
 ### [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]]

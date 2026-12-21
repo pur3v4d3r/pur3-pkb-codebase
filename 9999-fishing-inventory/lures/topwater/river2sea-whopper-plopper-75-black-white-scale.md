@@ -102,6 +102,14 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-75|the model 
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-90-black-white-scale|Loon (River2Sea Whopper Plopper 90)]]
+- [[river2sea-whopper-plopper-110-black-white-scale|Loon (River2Sea Whopper Plopper 110)]]
+- [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

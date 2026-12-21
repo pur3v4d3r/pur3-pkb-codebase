@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King Hybrid Hunter Jr. 3 - Unconfirmed — red with black craw bars
-- Strike King Hybrid Hunter Jr. Unconfirmed — red with black craw bars
+- Strike King Hybrid Hunter Jr. 3 - Delta Red
+- Strike King Hybrid Hunter Jr. Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Hybrid Hunter Jr.
 size_label: '3'
 category: crankbait
 subcategory: medium-diver
-color: Unconfirmed — red with black craw bars
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -43,29 +43,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - size-class by grid only (Jr)
-- 'color candidates (session 4, unverified): Delta Red, Fire Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars-actual.webp
 ---
-# Strike King Hybrid Hunter Jr. 3 - Unconfirmed — red with black craw bars
+# Strike King Hybrid Hunter Jr. 3 - Delta Red
 
 ![[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Jr_Crankbait/descpage-SKHHJR.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Hybrid Hunter Jr. 3 - Unconfirmed — red with black craw bars</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Hybrid Hunter Jr. 3 - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - size-class by grid only (Jr)
-> - color candidates (session 4, unverified): Delta Red, Fire Craw
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — red with black craw bars]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -108,6 +111,14 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red (Strike King Hybrid Hunter 3.5)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -120,5 +131,5 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple]], [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Unconfirmed — dark blue back, chrome sides]], [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Unconfirmed — holographic gold]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple]], [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]], [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]]
 

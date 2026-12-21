@@ -90,6 +90,15 @@ General practice: a 6'10"-7'2" medium rod with a moderate-fast tip and a 6.3:1 t
 
 The retailer lists two #4 premium black nickel trebles. If the prop is slow to spin, check that the tail shaft is straight (bend it back with pliers) and that the hook is not fouling the tail on a drop. General practice: swapping to a slightly heavier #4 gives better hooking but can slow the tail; a drop of lubricant on the shaft fixes squeaks; replace hooks each season, and inspect the split ring after rock contact.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 3 colorways, 3 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and gets on top with less speed; the 90 is the everyday size with a longer cast and more bulk. Versus the 110: the 110 is a one-ounce 4 3/8 in bait with a bigger wake and lower tone for big fish and heavier cover; the 75 is the pressure-bait and small-forage answer. If you own all three, treat 75 for subtle, 90 for everyday, 110 for big water and big fish.

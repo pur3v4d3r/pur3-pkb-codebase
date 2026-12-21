@@ -93,14 +93,22 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The black fleck speckle breaks up the outline against submerged grass and wood. This finish works in clear or stained water during fall. Cast near rock, stumps, or grass edges where bass hold structure. The squarebill head deflects off cover without snagging.
+**Best conditions.** *(general practice)* The black fleck speckle breaks up the outline against submerged grass and wood. This finish works in clear or stained water during fall. Cast near rock, stumps, or grass edges where bass hold structure. The squarebill head deflects off cover without snagging.
 
-**Forage it imitates.** Bright lime green back fading to chartreuse yellow sides mimics shad and bluegill. The black eye adds a realistic focal point. Bass often mistake this high-visibility pattern for injured baitfish or craws hiding near structure.
+**Forage it imitates.** *(general practice)* Bright lime green back fading to chartreuse yellow sides mimics shad and bluegill. The black eye adds a realistic focal point. Bass often mistake this high-visibility pattern for injured baitfish or craws hiding near structure.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white be... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad (Strike King Pro Model 6XD)]]
 
 ## My notes
 
@@ -114,5 +122,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

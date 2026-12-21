@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red gill slash with black spot stands out against chunk-rock and ledges in stained water. This high-contrast marking helps bass locate the lure near stumps and grass-edges during fall. The gold eye adds a final flash that triggers strikes when visibility is reduced but not zero.
+**Best conditions.** *(general practice)* The red gill slash with black spot stands out against chunk-rock and ledges in stained water. This high-contrast marking helps bass locate the lure near stumps and grass-edges during fall. The gold eye adds a final flash that triggers strikes when visibility is reduced but not zero.
 
 **Forage it imitates.** Olive/gray-green scaled back with blue-gray tail tint mimics the profile of bluegill and perch. The white belly with faint olive vertical bars suggests shad or crawfish depending on retrieval speed. These natural patterns blend well in clear water where fish are selective.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-90-unconfirmed-green-back-black-bars-clear-belly|Unconfirmed - Olive-green back with black ver... (River2Sea Whopper Plopper 90)]]
 
 ## My notes
 

@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The black spot behind the gill stands out against wood and riprap. This finish works in clear, stained, or muddy water. It targets larger shad and crawfish near bluff walls, grass edges, docks, points, and rock.
+**Best conditions.** *(general practice)* The black spot behind the gill stands out against wood and riprap. This finish works in clear, stained, or muddy water. It targets larger shad and crawfish near bluff walls, grass edges, docks, points, and rock.
 
-**Forage it imitates.** Gold chrome sides flash like larger shad scales. The black back with scale pattern mimics crawfish shells. Bass key in on the yellow-ringed eye and orange tag near structure.
+**Forage it imitates.** *(general practice)* Gold chrome sides flash like larger shad scales. The black back with scale pattern mimics crawfish shells. Bass key in on the yellow-ringed eye and orange tag near structure.
 
 **When to pick another color.** *(general practice)* If the gold sides vanish in heavy stain, switch finishes. The black back may fade in bright sun. Try brighter hues when bass ignore the subtle scale pattern and orange belly tag.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-olive-flake-back-chrome-belly-black-spot|Unconfirmed - olive flake back chrome belly b... (Heddon Zara Spook 4.5)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

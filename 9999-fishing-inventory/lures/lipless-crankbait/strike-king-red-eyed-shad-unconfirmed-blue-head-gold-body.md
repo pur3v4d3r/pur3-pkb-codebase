@@ -90,7 +90,7 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 <!-- AI-DEPTH-START -->
 **Best conditions.** The blue head and back profile works well in clear to stained water. Retrieve this lipless crankbait near submerged grass, riprap, or points during pre-spawn, summer, or fall. The horizontal front treble on cloth aids presentation around these structures.
 
-**Forage it imitates.** A gold-metallic body with an orange-ish chin and black spot mimics shad, crawfish, or bluegill. The red eye adds a realistic trigger point for bass targeting these specific prey items in the water column.
+**Forage it imitates.** *(general practice)* A gold-metallic body with an orange-ish chin and black spot mimics shad, crawfish, or bluegill. The red eye adds a realistic trigger point for bass targeting these specific prey items in the water column.
 
 **When to pick another color.** *(general practice)* If the gold-metallic body and blue head fail to attract strikes, consider switching finishes. This custom-specialty look may not stand out enough in extremely murky water or when bass are ignoring flashy presentations.
 
@@ -98,6 +98,12 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

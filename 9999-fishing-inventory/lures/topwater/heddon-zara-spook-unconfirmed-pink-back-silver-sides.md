@@ -93,9 +93,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The hot pink back stands out against dark water, making this finish effective in muddy or stained conditions. Bass locate the silhouette easily when visibility is low. Retrieve it near docks or laydowns where fish hold tight to structure during post-spawn periods.
+**Best conditions.** *(general practice)* The hot pink back stands out against dark water, making this finish effective in muddy or stained conditions. Bass locate the silhouette easily when visibility is low. Retrieve it near docks or laydowns where fish hold tight to structure during post-spawn periods.
 
-**Forage it imitates.** Metallic silver sides mimic the flash of shad or herring, while the yellow eye with black pupil adds a lifelike focal point. The red front treble suggests injury, triggering strikes from aggressive predators targeting injured baitfish near submerged grass.
+**Forage it imitates.** *(general practice)* Metallic silver sides mimic the flash of shad or herring, while the yellow eye with black pupil adds a lifelike focal point. The red front treble suggests injury, triggering strikes from aggressive predators targeting injured baitfish near submerged grass.
 
 **When to pick another color.** *(general practice)* In clear water, the bright pink back may appear unnatural compared to natural forage. Switch to a more subdued finish when bass are wary. The high contrast works best in low light or murky water, not in crystal-clear flats.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch... (Rebel Pop-R (P60) 2.5)]]
+- [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver... (Heddon Zara Spook 4.5)]]
+- [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic si... (Megabass Ito Vision 110)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

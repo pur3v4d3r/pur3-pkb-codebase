@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-... (Rebel Pop-R (P60) 2.5)]]
+- [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides (Heddon Zara Spook 4.5)]]
+- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -119,5 +127,5 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Unconfirmed - smooth silver body, black back with scale print, holographic eye]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]]
 

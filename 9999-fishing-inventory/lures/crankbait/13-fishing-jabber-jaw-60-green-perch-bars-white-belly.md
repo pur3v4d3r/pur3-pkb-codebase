@@ -94,7 +94,7 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 <!-- AI-DEPTH-START -->
 **Best conditions.** The red-orange scale patch stands out in stained or muddy water, drawing strikes near wood and laydowns. This finish works well during pre-spawn and spawn periods when bass hold close to stumps and riprap. The chartreuse tail end adds visibility in clear water too, making it versatile across flats and shallow grass.
 
-**Forage it imitates.** Grey and chartreuse vertical bars mimic the flash of shad or bluegill. The olive-green head with a blue gill plate closely resembles a sunfish, while the translucent white belly suggests a crawfish underside. Bass often target these prey types near docks and chunk-rock structures.
+**Forage it imitates.** *(general practice)* Grey and chartreuse vertical bars mimic the flash of shad or bluegill. The olive-green head with a blue gill plate closely resembles a sunfish, while the translucent white belly suggests a crawfish underside. Bass often target these prey types near docks and chunk-rock structures.
 
 **When to pick another color.** *(general practice)* If water is extremely clear and bass are pressured, the dark olive back may appear too bold. In such cases, switch to a more natural shad pattern. The orange throat and black eye can also seem unnatural in very bright conditions, so consider a subtler finish for finicky fish.
 
@@ -102,6 +102,14 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+- [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
+- [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual-alt1.webp]]

@@ -99,6 +99,15 @@ Fluorocarbon in 15 to 17 lb is the standard; braid with a leader works for heavy
 
 Retailer copy says VMC trebles are pre-rigged on the Multi-Pitch version; this inventory's baits carry black trebles. Check the line tie for alignment: a bent tie makes the bait roll. Upgrade to a larger or round-bend treble if you want better hooking in grass. Stiffen the rod and sharpen hooks regularly since lipless baits get fouled and dull in grass.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 3 colorways, 3 lures |
+| Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, and is a search bait you can fish at any depth by counting it down; the crankbaits in this inventory float and run at a set depth. Use the Magic Man over grass, fall shad and open points; use a squarebill when you need a floating bait that deflects off wood and rock.

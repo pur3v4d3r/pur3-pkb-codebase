@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
+- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
+- [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated (Heddon Zara Spook 4.5)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble-actual-alt1.webp]]
 

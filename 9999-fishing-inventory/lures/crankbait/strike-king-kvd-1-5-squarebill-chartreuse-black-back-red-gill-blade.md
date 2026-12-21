@@ -7,8 +7,7 @@ tags:
 - fishing/color/chartreuse-bright
 - fishing/id/high
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Black Back/Chart
-- Strike King KVD 1.5 HC Squarebill (Silent) Black Back/Chart
+- strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade
 status: seedling
 certainty: established
 created: '2026-12-20'
@@ -53,6 +52,11 @@ image: strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade-actua
 # Strike King KVD 1.5 HC Squarebill (Silent) - Black Back/Chart
 
 ![[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade-actual.webp]]
+
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
 
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Black Back/Chart</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
@@ -111,6 +115,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body wi... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back (Strike King Hybrid Hunter 3.5)]]
+- [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 

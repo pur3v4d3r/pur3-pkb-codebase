@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chartreuse-yellow head stands out in stained or muddy water, while the opaque white body provides contrast in clear flats. This finish works well around docks and submerged grass during post-spawn periods when bass are actively hunting near structure.
 
-**Forage it imitates.** The sharp fade from yellow to white mimics the profile of shad or herring. The dark eye and red front treble add visual triggers that resemble injured baitfish, making this lure effective for targeting bluegill-sized prey in open water.
+**Forage it imitates.** *(general practice)* The sharp fade from yellow to white mimics the profile of shad or herring. The dark eye and red front treble add visual triggers that resemble injured baitfish, making this lure effective for targeting bluegill-sized prey in open water.
 
 **When to pick another color.** *(general practice)* If the chartreuse-yellow head appears too bright in heavily stained water, switch to a darker finish. The opaque white body may lack definition in murky conditions, so consider a more natural tone when visibility is extremely low.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-solid-chartreuse-yellow|Unconfirmed - solid chartreuse yellow (Heddon Zara Spook 4.5)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

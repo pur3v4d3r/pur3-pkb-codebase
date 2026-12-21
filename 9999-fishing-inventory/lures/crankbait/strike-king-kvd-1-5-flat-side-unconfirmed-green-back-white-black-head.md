@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading t... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad (6th Sense Cloud 9 C10)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

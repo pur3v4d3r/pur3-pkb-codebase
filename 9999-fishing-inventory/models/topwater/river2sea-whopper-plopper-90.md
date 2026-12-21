@@ -94,6 +94,16 @@ General practice: a 7'0"-7'3" medium-heavy rod with a fast tip balances the half
 
 Retailers list two #4 long-shank X-strong black nickel trebles; another retailer also mentions extra-strong hook hangers and wires. The front treble sits under the belly and the rear off the tail section. General practice: if the bait lies on its side, bend the line tie a hair opposite the lean; if the tail does not spin, straighten the wire shaft. Heavier trebles give more hooking power but slow the tail. Check hook points after rock contact.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 9 colorways, 9 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+| Sound | silent; 0 other topwater baits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast; the 75 is the finesse choice. Versus the 110: the 110 is one ounce and 4 3/8 in with a bigger bloop and better for big bass and thicker cover. The 90 is the everyday compromise, and in this inventory it carries the broadest color spread, including translucent finishes that lean toward clear water.

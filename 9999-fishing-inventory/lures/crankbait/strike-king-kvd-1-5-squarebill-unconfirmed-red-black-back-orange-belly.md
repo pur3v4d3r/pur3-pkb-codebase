@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange belly reflects light well in stained or muddy water, making the lure visible when clarity drops. This finish works near rock, riprap, and docks during pre-spawn, summer, or fall. The squarebill design allows it to deflect off stumps and laydowns without snagging.
+**Best conditions.** *(general practice)* The orange belly reflects light well in stained or muddy water, making the lure visible when clarity drops. This finish works near rock, riprap, and docks during pre-spawn, summer, or fall. The squarebill design allows it to deflect off stumps and laydowns without snagging.
 
-**Forage it imitates.** Black rib marks on the red-brown back mimic the segmented shell of crawfish. The orange underside suggests a bluegill or shad caught in shallow grass or flats. Bass often target these prey items near structure like riprap and docks.
+**Forage it imitates.** *(general practice)* Black rib marks on the red-brown back mimic the segmented shell of crawfish. The orange underside suggests a bluegill or shad caught in shallow grass or flats. Bass often target these prey items near structure like riprap and docks.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear, the dark back might appear too bulky. Switch to a more natural shad pattern if bass are rejecting the crawfish profile. The orange belly can look unnatural in very bright, shallow conditions without cover.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw|Unconfirmed — Orange back with black scale-pa... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

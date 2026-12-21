@@ -35,8 +35,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
+- [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Unconfirmed - clear ghost with feather]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body|Unconfirmed - pink head clear silver foil body]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-yellow-head-clear-smoke-body|Unconfirmed - yellow head clear smoke body]] x1 - medium (review)
 

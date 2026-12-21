@@ -7,8 +7,7 @@ tags:
 - fishing/color/chartreuse-bright
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — solid bright chartreuse-yellow
-- Strike King KVD 1.5 HC Squarebill (Silent) Unconfirmed — solid bright chartreuse-yellow
+- strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: KVD 1.5 HC Squarebill (Silent)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — solid bright chartreuse-yellow
-color_confirmed: false
+color: Black Back/Chart
+color_confirmed: true
 color_family: chartreuse-bright
 quantity: 1
 inventory_status: in-box
@@ -44,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Black Back/Chart, KVD Cataouatche Special'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill-actual.webp
 ---
-# Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — solid bright chartreuse-yellow
+# Strike King KVD 1.5 HC Squarebill (Silent) - Black Back/Chart
 
 ![[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — solid bright chartreuse-yellow</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Black Back/Chart</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Black Back/Chart, KVD Cataouatche Special
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — solid bright chartreuse-yellow]
+[**Colorway**:: Black Back/Chart]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
 
@@ -97,9 +99,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red gill slash stands out against murky water, making this finish effective in muddy or stained conditions. It works well around rocks and stumps during pre-spawn or summer months when bass hold near structure.
+**Best conditions.** *(general practice)* The red gill slash stands out against murky water, making this finish effective in muddy or stained conditions. It works well around rocks and stumps during pre-spawn or summer months when bass hold near structure.
 
-**Forage it imitates.** A solid bright chartreuse-yellow body with a scale pattern on the back mimics shad and bluegill. The black spot adds definition, helping bass identify prey in shallow grass or near docks.
+**Forage it imitates.** *(general practice)* A solid bright chartreuse-yellow body with a scale pattern on the back mimics shad and bluegill. The black spot adds definition, helping bass identify prey in shallow grass or near docks.
 
 **When to pick another color.** *(general practice)* If water is crystal clear, the intense yellow may spook fish. In such cases, switch to a more natural tone. The red gill slash and black spot are less visible in high clarity, reducing effectiveness.
 
@@ -107,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

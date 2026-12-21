@@ -7,8 +7,8 @@ tags:
 - fishing/color/black-blue
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Brown Craw
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting
-color_confirmed: false
+color: Brown Craw
+color_confirmed: true
 color_family: black-blue
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Brown Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark-actual.webp
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw
 
 ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Brown Craw
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting]
+[**Colorway**:: Brown Craw]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
 
@@ -116,5 +119,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The aqua-blue tail cuts through stained water effectively, matching the lure's versatility in clear to muddy conditions. Use this finish on flats or near submerged grass during post-spawn and summer periods. The red eye-ring tint adds a subtle flash that bass notice when walking the bait across points or laydowns.
 
-**Forage it imitates.** Yellow-gold holographic sides mimic the reflective scales of shad and herring, while the gray back provides a natural silhouette. The black honeycomb gill spot and red gill line suggest injury or distress, triggering strikes from bass targeting bluegill. This combination works well in various water clarities.
+**Forage it imitates.** *(general practice)* Yellow-gold holographic sides mimic the reflective scales of shad and herring, while the gray back provides a natural silhouette. The black honeycomb gill spot and red gill line suggest injury or distress, triggering strikes from bass targeting bluegill. This combination works well in various water clarities.
 
 **When to pick another color.** *(general practice)* If the white belly and gray back appear too subtle in heavily stained water, switch to a brighter finish. The aqua-blue tail may not stand out enough near docks or lily pads when visibility is extremely low. Consider darker tones if bass are ignoring the holographic flash during overcast summer days.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse late... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

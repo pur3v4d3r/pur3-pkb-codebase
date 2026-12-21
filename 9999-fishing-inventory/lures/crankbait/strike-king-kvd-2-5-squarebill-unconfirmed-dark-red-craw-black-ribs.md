@@ -99,7 +99,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 <!-- AI-DEPTH-START -->
 **Best conditions.** The heavy black rib bars stand out against wood and riprap in stained or muddy water. This finish works near bluff-walls, docks, and rock points where bass hold tight to structure. The dark profile remains visible even when clarity drops significantly.
 
-**Forage it imitates.** Deep burgundy-red sides mimic the shell of a crawfish hiding near grass-edges or points. The orange-red belly adds a flash that resembles larger shad moving through clear water. Bass often key on this contrast when foraging along hard structure.
+**Forage it imitates.** *(general practice)* Deep burgundy-red sides mimic the shell of a crawfish hiding near grass-edges or points. The orange-red belly adds a flash that resembles larger shad moving through clear water. Bass often key on this contrast when foraging along hard structure.
 
 **When to pick another color.** *(general practice)* If the black eye and dark back become too subtle in extremely murky conditions, switch to a brighter option. This finish relies on contrast with wood or rock; if visibility is near zero, a high-visibility lure may trigger more strikes.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 

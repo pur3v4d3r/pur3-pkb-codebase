@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Sexy Shad
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Sexy Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe
-color_confirmed: false
+color: Sexy Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Sexy Shad, Chartreuse Sexy Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral-actual.webp
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Sexy Shad
 
 ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Sexy Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Sexy Shad, Chartreuse Sexy Shad
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]
+[**Colorway**:: Sexy Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
 

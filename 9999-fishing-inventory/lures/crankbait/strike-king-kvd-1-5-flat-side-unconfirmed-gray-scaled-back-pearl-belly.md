@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — gray scaled back, pearl belly, black spot
-- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — gray scaled back, pearl belly, black spot
+- Strike King KVD 1.5 HC Flat Side Crankbait - Blue Gizzard Shad
+- Strike King KVD 1.5 HC Flat Side Crankbait Blue Gizzard Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Flat Side Crankbait
 size_label: '1.5'
 category: crankbait
 subcategory: flat-side
-color: Unconfirmed — gray scaled back, pearl belly, black spot
-color_confirmed: false
+color: Blue Gizzard Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
-- 'color candidates (session 4, unverified): Blue Gizzard Shad, Natural Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly-actual.webp
 ---
-# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — gray scaled back, pearl belly, black spot
+# Strike King KVD 1.5 HC Flat Side Crankbait - Blue Gizzard Shad
 
 ![[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — gray scaled back, pearl belly, black spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Blue Gizzard Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
-> - color candidates (session 4, unverified): Blue Gizzard Shad, Natural Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — gray scaled back, pearl belly, black spot]
+[**Colorway**:: Blue Gizzard Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 

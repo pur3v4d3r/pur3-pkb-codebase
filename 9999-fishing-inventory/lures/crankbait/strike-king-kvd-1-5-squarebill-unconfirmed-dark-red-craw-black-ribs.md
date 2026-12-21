@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — dark red back and sides with black rib bars
-- Strike King KVD 1.5 HC Squarebill (Silent) Unconfirmed — dark red back and sides with black rib bars
+- Strike King KVD 1.5 HC Squarebill (Silent) - Delta Red
+- Strike King KVD 1.5 HC Squarebill (Silent) Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Squarebill (Silent)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — dark red back and sides with black rib bars
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -44,27 +44,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Delta Red, Sam Rayburn Red Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs-actual.webp
 ---
-# Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — dark red back and sides with black rib bars
+# Strike King KVD 1.5 HC Squarebill (Silent) - Delta Red
 
 ![[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — dark red back and sides with black rib bars</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Delta Red, Sam Rayburn Red Craw
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — dark red back and sides with black rib bars]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -107,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — Deep burgundy-red back and side... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

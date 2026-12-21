@@ -100,9 +100,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The pale chartreuse tint on the back and belly helps bass spot the lure in stained or muddy water. Cast near docks, laydowns, or submerged grass during post-spawn periods. The translucent body allows it to work effectively even when visibility is low, making it a versatile choice for murky flats.
+**Best conditions.** *(general practice)* The pale chartreuse tint on the back and belly helps bass spot the lure in stained or muddy water. Cast near docks, laydowns, or submerged grass during post-spawn periods. The translucent body allows it to work effectively even when visibility is low, making it a versatile choice for murky flats.
 
-**Forage it imitates.** Silver foil inserts and the red painted gill mimic injured shad or herring. The white feather on the rear treble adds vibration, resembling struggling bluegill. This combination appeals to bass looking for easy meals near stumps, lily pads, or points where prey congregates.
+**Forage it imitates.** *(general practice)* Silver foil inserts and the red painted gill mimic injured shad or herring. The white feather on the rear treble adds vibration, resembling struggling bluegill. This combination appeals to bass looking for easy meals near stumps, lily pads, or points where prey congregates.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural finish. The chartreuse edge might stand out too much in pristine conditions. Choose a subdued tone when fish ignore flashy presentations, especially if they prefer subtle imitations of local forage.
 
@@ -110,6 +110,13 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear (Heddon Zara Spook 4.5)]]
+- [[megabass-pop-x-unconfirmed-translucent-amber-cicada|Unconfirmed - translucent amber/yellow body,... (Megabass Pop-X 2.5)]]
 
 ## My notes
 
@@ -123,5 +130,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

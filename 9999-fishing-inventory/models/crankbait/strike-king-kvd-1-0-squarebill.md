@@ -102,6 +102,18 @@ A 6'10"-7'2" medium-power moderate-action fiberglass or composite crankbait rod,
 
 The treble hooks hang from split rings on a solid-body bait. Several of the baits I photographed carry feathered rear trebles or a blade, which adds drag and lift and slightly shortens the running depth. If the bait runs off-center, bend the line-tie slightly toward the side it veers away from in tiny increments; confirm it in a bucket or at the dock before fishing. Swap to sharper, stronger trebles when the factory hooks dull.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 8 colorways, 11 lures |
+| Cited depth | 2 to 4 ft |
+| Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+| Sound | silent; 4 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-3/4 inch, 5/8 oz, 3-6 ft) in this inventory. Pick it for pressured, clear, shallow water; move to the 1.5 for the all-round bait and the 2.5 for dirty water and heavier cover.
@@ -135,12 +147,12 @@ The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]] | 2 | high |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Chart Perch]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] | 1 | high |
+| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-green-back-chartreuse-sides-orange-belly|Unconfirmed — dark green back, chartreuse sides, orange belly]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black bars, orange belly]] | 2 | medium |
-| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Unconfirmed — olive back with scale print, pearl white belly, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Unconfirmed — olive back, pale cream belly, dark vertical bars]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back|Unconfirmed — olive/yellow back, black tiger bars, orange belly and throat]] | 2 | medium |
 
 > [!methodology-and-sources]- Sources

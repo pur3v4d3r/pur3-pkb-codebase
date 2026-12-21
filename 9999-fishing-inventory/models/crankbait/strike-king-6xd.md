@@ -93,6 +93,17 @@ General practice: 7'6-8'6 glass or composite deep-crank rod (long rods have more
 
 Tackle Warehouse lists the 6XD with the standard trebles and recommends the hook upgrade. The inventory items mostly show silver/black treble sets and one with bronze-tinted trebles, so factory or replaced hooks cannot be told apart from photos. Tuning by line-tie bend, as for any crank; check the bill for stress cracks on the deepest-diving baits, as it is the most-flexed part of this bait. (General bass-fishing practice, not a Strike King claim.)
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 16 colorways, 18 lures |
+| Cited depth | ? to 17 ft |
+| Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-5xd|Strike King Pro Model 5XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tackle Warehouse: the 6XD is the deepest and heaviest, the pick for 17 ft+ fish and for heavy vibration. It is also the hardest to fish all day. In this inventory it has the widest color spread after the 3XD, mostly natural shad, chrome, and craw patterns.
@@ -125,22 +136,22 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw]] | 1 | medium |
 | [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] | 1 | high |
+| [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Gizzard Shad]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Natural Bream]] | 2 | medium |
+| [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad]] | 1 | medium |
 | [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 2 | high |
+| [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Sexy Shad]] | 1 | medium |
+| [[strike-king-6xd-unconfirmed-tan-orange-back-white-belly|TN Shad 2.0]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]] | 1 | low |
 | [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-chrome-holographic-blue-tint|Unconfirmed — chrome holographic blue tint]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Unconfirmed — dark green back silver yellow line]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Unconfirmed — gray back pearl white spot]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Unconfirmed — gray silver yellow line white belly]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Unconfirmed — lime green back yellow belly]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink chin]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Unconfirmed — realistic olive orange belly red eye]] | 2 | medium |
-| [[strike-king-6xd-unconfirmed-red-black-craw|Unconfirmed — red black craw]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-tan-orange-back-white-belly|Unconfirmed — tan orange back white belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK6XD.html

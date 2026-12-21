@@ -52,7 +52,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]]
 
-- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Unconfirmed - chrome, black back, blue stripe]] x1 - medium (review)
+- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
 
 ### [[heddon-zara-puppy|Heddon Zara Puppy 3]]
 
@@ -60,12 +60,12 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
-- [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]] x1 - medium (review)
+- [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]] x1 - medium (review)
+- [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]] x1 - medium (review)
 
 ### [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]
 
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|Unconfirmed — dark back holo scale flash]] x1 - low (review)
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|American Shad]] x1 - low (review)
 
 ### [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]
 
@@ -95,7 +95,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
 
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Brown Craw]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 

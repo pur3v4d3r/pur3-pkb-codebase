@@ -104,6 +104,13 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill (Strike King Pro Model 3XD)]]
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots-actual-alt1.webp]]
 
@@ -119,5 +126,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-custom-specialty|Custom / Specialty]]
-- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]]
+- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]]
 

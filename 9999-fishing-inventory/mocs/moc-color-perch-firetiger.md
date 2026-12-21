@@ -89,8 +89,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger|Unconfirmed — chartreuse-green back with black tiger stripes]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Unconfirmed — green back with black tiger spots]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger|Green Pump Craw]] x1 - medium (review)
 
 ### [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]
 

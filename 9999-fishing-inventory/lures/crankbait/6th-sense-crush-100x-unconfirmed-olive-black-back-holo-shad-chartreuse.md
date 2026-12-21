@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-red-eye|Unconfirmed — pearl holo shad red eye (6th Sense Cloud 9 C10)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-black-back-holo-shad-chartreuse-actual-alt1.webp]]
 

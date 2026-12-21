@@ -95,6 +95,17 @@ General practice: 7-7'6 medium or medium-heavy glass or composite crankbait rod 
 
 Stock hooks on the retail listing are described only as upgradeable trebles; Tackle Warehouse recommends upgrading. In practice, swap to sharper, stronger trebles one size up in gauge only if the bait's balance still allows it, and check that the bait swims straight out of the box: if it tracks to one side, bend the line tie slightly the opposite direction in tiny increments. Replace split rings that show rust before fishing saltwater-adjacent or brackish water. The inventory items show a mix of silver/black and red-painted front trebles; the red is cosmetic. (General bass-fishing practice, not a Strike King claim.)
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 23 colorways, 28 lures |
+| Cited depth | 10 to 12 ft |
+| Depth rank in category | 5 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same retailer's pages: the 3XD is about half the weight of the 5XD and trades 3-5 feet of depth for a smaller profile and an easier retrieve. Choose 3XD at 8-12 ft in clear water, 5XD for the 12-15 ft ledge, 6XD only when fish are truly deep, since it requires heavier gear and more arm to fish all day.
@@ -126,24 +137,24 @@ Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]] | 1 | high |
+| [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Chartreuse Shad]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw]] | 1 | medium |
+| [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Delta Red]] | 1 | medium |
 | [[strike-king-3xd-fire-tiger-black-bars|Firetiger]] | 4 | high |
+| [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Pearl Chart Belly]] | 1 | medium |
 | [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
 | [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-black-blue-bars-red-eye|Unconfirmed — black blue bars red eye]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale]] | 2 | medium |
-| [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Unconfirmed — bright orange red black craw]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-cream-olive-back-red-eye-purple-spot|Unconfirmed — cream olive back red eye purple spot]] | 1 | medium |
-| [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Unconfirmed — dark red black tiger craw]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly|Unconfirmed — green back black fleck yellow belly]] | 1 | medium |
-| [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Unconfirmed — lavender gray back pearl white]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill]] | 2 | medium |
 | [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot]] | 1 | medium |
-| [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Unconfirmed — pearl white translucent two spots]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yellow belly]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck]] | 1 | medium |

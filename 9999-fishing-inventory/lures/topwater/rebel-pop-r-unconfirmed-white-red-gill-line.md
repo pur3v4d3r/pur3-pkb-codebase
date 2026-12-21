@@ -7,8 +7,7 @@ tags:
 - fishing/color/bone-white
 - fishing/id/medium
 aliases:
-- Rebel Pop-R (P60) 2.5 - Unconfirmed - white/cream with red gill line, holographic eye
-- Rebel Pop-R (P60) Unconfirmed - white/cream with red gill line, holographic eye
+- rebel-pop-r-unconfirmed-white-red-gill-line
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: Pop-R (P60)
 size_label: '2.5'
 category: topwater
 subcategory: popper
-color: Unconfirmed - white/cream with red gill line, holographic eye
-color_confirmed: false
+color: Bone
+color_confirmed: true
 color_family: bone-white
 quantity: 1
 inventory_status: in-box
@@ -42,25 +41,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: rebel-pop-r-unconfirmed-white-red-gill-line-actual.webp
 ---
-# Rebel Pop-R (P60) 2.5 - Unconfirmed - white/cream with red gill line, holographic eye
+# Rebel Pop-R (P60) 2.5 - Bone
 
 ![[rebel-pop-r-unconfirmed-white-red-gill-line-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[rebel-pop-r-unconfirmed-white-red-gill-line-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Rebel Pop-R (P60) 2.5 - Unconfirmed - white/cream with red gill line, holographic eye</span> - quantity **1**, identification confidence **medium**. Model note: [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>Rebel Pop-R (P60) 2.5 - Bone</span> - quantity **1**, identification confidence **medium**. Model note: [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - white/cream with red gill line, holographic eye]
+[**Colorway**:: Bone]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bone-white|Bone / White]]]
 
@@ -92,14 +96,21 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The holographic three-dimensional eye catches light in clear water, making this finish effective near docks and laydowns. Bass often key on the red painted gill slash when hunting along points or shallow grass during pre-spawn and summer months.
+**Best conditions.** *(general practice)* The holographic three-dimensional eye catches light in clear water, making this finish effective near docks and laydowns. Bass often key on the red painted gill slash when hunting along points or shallow grass during pre-spawn and summer months.
 
-**Forage it imitates.** A cream white body paired with an orange-red mouth interior mimics injured shad or small baitfish. The red thread on the rear treble adds flash that resembles struggling bluegill, triggering strikes from bass patrolling lily pads or open water flats.
+**Forage it imitates.** *(general practice)* A cream white body paired with an orange-red mouth interior mimics injured shad or small baitfish. The red thread on the rear treble adds flash that resembles struggling bluegill, triggering strikes from bass patrolling lily pads or open water flats.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth (Heddon Chug'N Spook)]]
+- [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Bone (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -113,5 +124,5 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]]
 

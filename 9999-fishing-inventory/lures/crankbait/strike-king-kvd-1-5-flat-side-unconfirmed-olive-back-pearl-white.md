@@ -97,7 +97,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-green back fades into pearl white sides, making this finish effective in clear to stained water. Cast near points, ledges, wood, grass edges, or rock where bass hold. The flat side design allows for precise placement around these structures without snagging easily.
+**Best conditions.** *(general practice)* The olive-green back fades into pearl white sides, making this finish effective in clear to stained water. Cast near points, ledges, wood, grass edges, or rock where bass hold. The flat side design allows for precise placement around these structures without snagging easily.
 
 **Forage it imitates.** A faint orange throat sits below the pearl white belly, suggesting shad or bluegill. The lack of spots keeps the profile simple and natural. This coloration mimics common forage found near rock and wood cover, appealing to bass looking for easy meals.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars (6th Sense Cloud 9 C10)]]
+- [[strike-king-kvd-2-5-squarebill-green-back-yellow-stripe-chartreuse|Olive Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-pale-blue-pearl-green-line|Unconfirmed — pale blue pearl body with green... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

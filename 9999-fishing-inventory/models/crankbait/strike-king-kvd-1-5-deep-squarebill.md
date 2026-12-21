@@ -92,6 +92,17 @@ A 7'6" medium-heavy cranking rod, 6.4:1 or lower reel, and 10-12 lb fluorocarbon
 
 Several baits in the inventory have red or black-nickel trebles, a feathered rear treble, or a long split ring on the rear; those mods add drag and can shorten depth. Reviewers on the retailer pages report inconsistent running; test each bait and tune the line-tie in small increments.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 20 colorways, 20 lures |
+| Cited depth | ? to 10 ft |
+| Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against the Flat Side (8-10 ft) it has a larger body and longer overall length according to retailer listings.
@@ -122,19 +133,19 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Brown Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] | 1 | high |
 | [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Unconfirmed — Dark brick-red back and sides with black rib barring]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Unconfirmed — Dark olive/black back]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Unconfirmed — Near-solid black/dark charcoal body with faint brown spotting]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Unconfirmed — Olive-gold bluegill/green-sunfish pattern with dark back and scale/barring detail]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pearl sides]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-orange-yellow-honeycomb|Unconfirmed — Orange-amber back fading to yellow belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-pearl-white-olive-back-speckle|Unconfirmed — Pearl/off-white sides]] | 1 | medium |

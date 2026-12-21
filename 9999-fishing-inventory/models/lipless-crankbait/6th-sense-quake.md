@@ -89,6 +89,15 @@ General practice, not manufacturer guidance: a 7' medium-heavy moderate-fast rod
 
 Manufacturer: black nickel trebles, 3D eyes, detailed gill plates and durable hardware. Lipless baits are not tuned like billed cranks, but check that the line tie is straight and the bait does not roll. Heavier trebles are a common upgrade for big fish in grass (general practice). Keep hooks sharp, since a lipless bait lives or dies on the hookset.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 12 colorways, 30 lures |
+| Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 oz, high-pitched rattle) and Duke (55/65mm) are other lipless options in the brand's lineup. Versus the billed crankbaits here it covers water faster and works at any depth, but is less snag-resistant in wood and rock.
@@ -98,9 +107,9 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 <!-- AI-DEPTH-START -->
 **Problem: Rolling Action.** Lipless cranks roll if the line tie is misaligned. Check that the back-mounted tie sits straight relative to the flat face. If it wobbles excessively, adjust the knot or snap position until the vibration feels tight and consistent through the rod.
 
-**Problem: Hook Failure.** Black nickel trebles can dull quickly when ripping through submerged grass. Keep hooks razor-sharp to ensure solid hooksets, as this bait type relies on immediate penetration. Consider upgrading to heavier trebles if targeting large bass in heavy cover for added durability.
+**Problem: Hook Failure.** *(general practice)* Black nickel trebles can dull quickly when ripping through submerged grass. Keep hooks razor-sharp to ensure solid hooksets, as this bait type relies on immediate penetration. Consider upgrading to heavier trebles if targeting large bass in heavy cover for added durability.
 
-**Problem: Line Abrasion.** Ripping through grass edges or ledges wears down standard lines fast. Use fluorocarbon leaders when fishing braid to prevent cutting the line on submerged structure. This setup maintains strength while allowing the bait to reach deeper flats and points without snapping.
+**Problem: Line Abrasion.** *(general practice)* Ripping through grass edges or ledges wears down standard lines fast. Use fluorocarbon leaders when fishing braid to prevent cutting the line on submerged structure. This setup maintains strength while allowing the bait to reach deeper flats and points without snapping.
 
 **FAQ: Best Retrieve Style.** Vary your speed based on conditions. Use steady retrieves for searching, rip-and-fall motions through grass, or yo-yo techniques on ledges. The belly-heavy design ensures a headfirst fall during pauses, creating strike opportunities every time you stop the retrieve.
 

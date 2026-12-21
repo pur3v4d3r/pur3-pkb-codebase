@@ -95,6 +95,18 @@ A 7'6" to 8' medium-heavy cranking rod, a 5.4:1 to 6.4:1 reel and 10-12 lb fluor
 
 Retailer reviews cited on the TW page mention eyes coming loose and so-so hooks; I am only passing that on as reviewer feedback, not testing. Check the 3D eyes and consider upgrading trebles. Tune by bending the line-tie in small steps toward the side the bait veers away from, since a long lip makes tuning more sensitive.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 19 colorways, 19 lures |
+| Cited depth | 8 to 10 ft |
+| Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] |
+| Sound | silent; 4 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a slimmer body and silent action. Against the Deep Diver in this inventory (listed at 10 ft, bigger body) it is the smaller, more subtle bait.
@@ -104,9 +116,9 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 <!-- AI-DEPTH-START -->
 **Problem: Veering.** The long lip makes this bait sensitive to minor asymmetries. If it pulls left or right, bend the line-tie eye in small increments toward the opposite side. Do not overcorrect at once. This adjustment restores a straight track without altering the wobble pattern.
 
-**Problem: Loose Eyes.** Reviewer feedback indicates the three-dimensional eyes may detach during heavy use. Inspect them before each outing and secure any loose pieces with a drop of cyanoacrylate or epoxy. This prevents loss of visual appeal and avoids snagging on debris.
+**Problem: Loose Eyes.** *(general practice)* Reviewer feedback indicates the three-dimensional eyes may detach during heavy use. Inspect them before each outing and secure any loose pieces with a drop of cyanoacrylate or epoxy. This prevents loss of visual appeal and avoids snagging on debris.
 
-**Problem: Hook Sharpness.** Stock trebles are reported as average quality. Upgrade to sharper, heavier-duty hooks for better penetration in wood or rock cover. Ensure the split rings are tight and corrosion-free to prevent bait loss on hard strikes.
+**Problem: Hook Sharpness.** *(general practice)* Stock trebles are reported as average quality. Upgrade to sharper, heavier-duty hooks for better penetration in wood or rock cover. Ensure the split rings are tight and corrosion-free to prevent bait loss on hard strikes.
 
 **FAQ: How deep does it run?** This model reaches depths between eight and ten feet. The long lip drives it down quickly after the cast. Maintain a steady retrieve with the rod tip pointed down to keep the lip engaged with the bottom structure for maximum vibration.
 
@@ -120,7 +132,7 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 **Winter.** Slow down the retrieve in cold water. The flat sides track well in current, allowing precise placement near ledges. Keep the rod pointed down to feel bottom contact through the line. The silent body relies on vibration, which travels efficiently in dense, cold conditions.
 
-**When not to throw it.** Avoid heavy timber where the long lip snags easily. Do not use in shallow water less than eight feet deep, as the bait will not reach its intended running depth. Skip this lure if you need loud rattling action, since the solid body is silent and relies solely on vibration.
+**When not to throw it.** *(general practice)* Avoid heavy timber where the long lip snags easily. Do not use in shallow water less than eight feet deep, as the bait will not reach its intended running depth. Skip this lure if you need loud rattling action, since the solid body is silent and relies solely on vibration.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
@@ -131,23 +143,23 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line|Sexy Shad]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Unconfirmed — bright red body, black craw rib print]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly|Unconfirmed — chartreuse scaled back, yellow lateral line, white belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash, black spot]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white belly, black head patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Unconfirmed — dark red body, bold black bars]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-top-view-only|Unconfirmed — dark red/black back (top view only)]] | 1 | low |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly|Unconfirmed — gray scaled back, pearl belly, black spot]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, black spot and gill slash]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-olive-back-pearl-white|Unconfirmed — olive back, pearl white sides, light orange throat]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-orange-red-line-art-craw|Unconfirmed — orange-red body with black line-art craw print]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-pale-blue-pearl-green-line|Unconfirmed — pale blue pearl body with green lateral line]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line|Unconfirmed — pearl white with blue sheen, yellow lateral line]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-tan-olive-back-white-belly|Unconfirmed — tan/olive back, white belly, black spot, orange throat]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-yellow-orange-scale-back-flake|Unconfirmed — yellow body with orange scaled back and fine flake]] | 1 | medium |
 

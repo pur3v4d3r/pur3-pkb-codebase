@@ -102,6 +102,12 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-realistic-bluegill-print|Unconfirmed — Realistic printed bluegill fini... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

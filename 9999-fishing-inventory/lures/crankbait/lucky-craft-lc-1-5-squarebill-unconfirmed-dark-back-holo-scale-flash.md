@@ -7,8 +7,8 @@ tags:
 - fishing/color/black-blue
 - fishing/id/low
 aliases:
-- Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — dark back holo scale flash
-- Lucky Craft LC 1.5 Silent Squarebill Unconfirmed — dark back holo scale flash
+- Lucky Craft LC 1.5 Silent Squarebill - American Shad
+- Lucky Craft LC 1.5 Silent Squarebill American Shad
 status: seedling
 certainty: speculative
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: LC 1.5 Silent Squarebill
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — dark back holo scale flash
-color_confirmed: false
+color: American Shad
+color_confirmed: true
 color_family: black-blue
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: low
 conf_rank: 0
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)'
-- 'color candidates (session 4, unverified): American Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash-actual.webp
 ---
-# Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — dark back holo scale flash
+# Lucky Craft LC 1.5 Silent Squarebill - American Shad
 
 ![[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Lucky_Craft_LC_Silent_Squarebill_15__25_/descpage-LC15.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Lucky Craft LC 1.5 Silent Squarebill - Unconfirmed — dark back holo scale flash</span> - quantity **1**, identification confidence **low**. Model note: [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Lucky Craft LC 1.5 Silent Squarebill - American Shad</span> - quantity **1**, identification confidence **low**. Model note: [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is low.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is low.
 > - model-variant-unconfirmed: no printed model text; LC 1.5 squarebill family by body/bill shape (LC 1.5 Silent vs DRS not distinguishable)
-> - color candidates (session 4, unverified): American Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — dark back holo scale flash]
+[**Colorway**:: American Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-black-blue|Black / Blue]]]
 

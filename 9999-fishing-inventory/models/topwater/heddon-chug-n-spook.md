@@ -90,6 +90,15 @@ General practice, not manufacturer guidance: a 6'6"-7' medium-heavy casting rod 
 
 The retailer lists #6 hooks on the Jr. and #4 on the standard size. Hook size for the inventory items cannot be recorded until the size is confirmed. Two items show a red front treble and a black rear treble. Keep replacement trebles the same weight so the tail does not sink. If the bait rolls to one side, check the eye.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes noise and spit. Versus a popper: the Chug'N has a smoother glide and can be walked; a popper only pops.
@@ -124,7 +133,7 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Unconfirmed - cream white with red gill line, 3D eye]] | 1 | medium |
+| [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth]] | 1 | medium |
 | [[heddon-chug-n-spook-unconfirmed-holographic-baitfish|Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources

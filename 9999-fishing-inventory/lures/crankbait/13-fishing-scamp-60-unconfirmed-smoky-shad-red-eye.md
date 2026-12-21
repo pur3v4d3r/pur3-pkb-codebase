@@ -102,6 +102,12 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost|Unconfirmed — dark brown back, pearl/clear si... (13 Fishing Scamp 60)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye-actual-alt1.webp]]
 

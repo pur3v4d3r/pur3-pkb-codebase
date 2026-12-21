@@ -92,6 +92,16 @@ General practice: 7' medium or medium-heavy rod with moderate action (a paraboli
 
 Tackle Warehouse lists VMC vanadium cone-cut trebles and recommends upgrading. Photos show black trebles, with some having a red-tinted or silver treble, so replacement hooks may be present. The bait has no lip; to tune it, bend the line tie slightly if it rolls over to one side. A bait that does not vibrate properly may have a bent line tie or a damaged eye; the 3D eyes are glued on. Check hooks for dulling on rock.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 7 colorways, 7 lures |
+| Cited depth | none, so it cannot be ranked against the other 5 lipless crankbaits |
+| Buoyancy | sinking; 3 other lipless crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Within this inventory, the Red Eyed Shad is the only lipless; the others in this batch (3XD/5XD/6XD, Hybrid Hunter) are lipped crankbaits. Use the lipless for covering open water quickly and for grass tops, and the lipped baits for deflecting cover at set depths.

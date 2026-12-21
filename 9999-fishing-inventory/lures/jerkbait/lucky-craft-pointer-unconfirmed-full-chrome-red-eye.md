@@ -101,6 +101,12 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back (Strike King Red Eyed Shad)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

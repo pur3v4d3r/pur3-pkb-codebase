@@ -94,12 +94,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The lime-green back stands out in stained water during pre-spawn or summer months. Cast near rock points or riprap where bass hold. The bright chartreuse tone triggers strikes when visibility is low, making it effective around chunk-rock and wood cover.
 
-**Forage it imitates.** Pearl white belly with black spots mimics shad or bluegill. The red gill line adds a flash that resembles injured baitfish. Bass often target this profile near flats, interpreting the movement as vulnerable prey like perch or craw.
+**Forage it imitates.** *(general practice)* Pearl white belly with black spots mimics shad or bluegill. The red gill line adds a flash that resembles injured baitfish. Bass often target this profile near flats, interpreting the movement as vulnerable prey like perch or craw.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white be... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
 
 ## My notes
 

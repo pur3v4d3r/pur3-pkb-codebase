@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

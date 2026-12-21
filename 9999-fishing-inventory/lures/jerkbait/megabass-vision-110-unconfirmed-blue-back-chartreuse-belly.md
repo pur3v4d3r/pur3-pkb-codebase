@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[megabass-vision-110|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad|Unconfirmed - silver holographic (13 Fishing Magic Man 65)]]
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly-actual-alt1.webp]]
 

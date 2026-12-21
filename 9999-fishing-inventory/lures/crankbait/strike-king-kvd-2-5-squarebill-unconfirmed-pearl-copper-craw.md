@@ -97,7 +97,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The dark red eye stands out against the copper flanks in stained water. This finish works well near wood, riprap, and bluff walls where bass hold tight. The squarebill design allows you to deflect off cover without snagging, making it effective around docks and rock piles in clear to muddy conditions.
+**Best conditions.** *(general practice)* The dark red eye stands out against the copper flanks in stained water. This finish works well near wood, riprap, and bluff walls where bass hold tight. The squarebill design allows you to deflect off cover without snagging, making it effective around docks and rock piles in clear to muddy conditions.
 
 **Forage it imitates.** Gold crescent scale marks mimic the reflective sides of larger shad. The cream-white belly provides a natural profile that matches baitfish swimming near grass edges and points. This color pattern also resembles crawfish, especially when worked slowly along the bottom near structure.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw (Strike King Red Eyed Shad)]]
+- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale (Strike King Pro Model 3XD)]]
+- [[13-fishing-jabber-jaw-60-unconfirmed-brown-craw-orange-spots|Unconfirmed — red-brown craw back, gold sides... (13 Fishing Jabber Jaw 60)]]
 
 ## My notes
 

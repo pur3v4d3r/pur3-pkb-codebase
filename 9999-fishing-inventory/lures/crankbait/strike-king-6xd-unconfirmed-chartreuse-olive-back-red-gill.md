@@ -102,6 +102,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-olive-spots|Unconfirmed — Pale chartreuse-yellow body wit... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[megabass-dog-x-diamante|the model note]
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-gold-olive-black-spots-baby-bass-style|Unconfirmed - gold olive black spots baby bas... (Heddon Zara Spook 4.5)]]
+- [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
+- [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass (Heddon Zara Spook 4.5)]]
+
 > [!example]- Alternate photo views
 > ![[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back-actual-alt1.webp]]
 

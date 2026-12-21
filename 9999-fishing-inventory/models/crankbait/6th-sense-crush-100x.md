@@ -98,6 +98,18 @@ General practice, not manufacturer guidance: a 6'8" to 7'2" medium-heavy glass o
 
 Manufacturer spec: #2 trebles and a faint rattle chamber (do not expect a loud knock). Check that the bait tracks straight and bend the line tie slightly if it veers. Squarebills pound their hooks on every cast, so keep points sharp after rock contact. The red front trebles and rear-hook fiber seen on several inventory crops are owner modifications used for flash and a trigger; they are optional.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 16 colorways, 16 lures |
+| Cited depth | 2 to 5 ft |
+| Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Sound | faint-rattle; 0 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are the smaller versions; the 100X is the power size. Versus the Curve 55 (5-9 ft, round bill) it is shallower and more cover-oriented, and versus the Cloud 9 divers it is a cover bait rather than a structure bait.

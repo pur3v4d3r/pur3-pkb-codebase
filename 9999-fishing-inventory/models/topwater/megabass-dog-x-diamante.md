@@ -96,6 +96,15 @@ A 3/4 oz bait needs a rod with enough tip to snap the bait side to side without 
 
 Factory hooks are three Gamakatsu SP-MH #5 trebles per retailer spec. Our sample has the front treble swapped for red hardware (red front, black middle/rear), a common modification to give a strike trigger. When changing hooks, match the factory size and weight, because heavier trebles can drag the tail down and change the walk. If it rides crooked or only walks one way, bend the line tie slightly, check that the split ring is not stuck, and try both loop and snap options. Sharpen or replace trebles that have dulled on rocks.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied walker with a rattle option and a wider range of holographic finishes; the Spook's body is a bit more laid-back and gives a different sound. Against the smaller Pop-X in this inventory, the Dog-X targets suspended or schooling bass further from the boat rather than short, loud pops over cover.
@@ -105,7 +114,7 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 <!-- AI-DEPTH-START -->
 **Problem: Crooked Walk.** If the lure refuses to glide evenly, check the split ring for binding. A stuck ring prevents free rotation, causing one-sided movement. Adjust the line tie angle slightly to correct bias. Ensure the hook hangers are not twisted against each other. This adjustment restores the pivot action needed for a proper side-to-side walk.
 
-**Problem: Dull Trebles.** Factory Gamakatsu SP-MH hooks may dull after striking rocky cover or heavy structure. Replace them immediately to prevent missed strikes. When swapping, match the original number five size and weight profile. Heavier replacements can sink the tail, ruining the surface action and reducing strike efficiency.
+**Problem: Dull Trebles.** *(general practice)* Factory Gamakatsu SP-MH hooks may dull after striking rocky cover or heavy structure. Replace them immediately to prevent missed strikes. When swapping, match the original number five size and weight profile. Heavier replacements can sink the tail, ruining the surface action and reducing strike efficiency.
 
 **Problem: Tight Line Drag.** *(general practice)* Keep the line semi-tight rather than fully taut. Excessive tension restricts the head kick, killing the glide width. Slack line allows a wider arc but risks tangling. Find the balance where the bait pivots freely without dragging the tail down into the water column.
 

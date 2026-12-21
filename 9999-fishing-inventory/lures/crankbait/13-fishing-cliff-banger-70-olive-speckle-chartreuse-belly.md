@@ -94,6 +94,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+- [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
+- [[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars|Unconfirmed — translucent olive-green body, b... (Tactical Bassin DD Crank 75)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual-alt1.webp]]
 

@@ -94,7 +94,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The bright green back with black tiger bars cuts through stained or muddy water effectively. This finish works well near wood, riprap, and bluff walls where bass hold tight. The dark eye adds a realistic profile that triggers strikes in low visibility without needing extra flash.
+**Best conditions.** *(general practice)* The bright green back with black tiger bars cuts through stained or muddy water effectively. This finish works well near wood, riprap, and bluff walls where bass hold tight. The dark eye adds a realistic profile that triggers strikes in low visibility without needing extra flash.
 
 **Forage it imitates.** Yellow belly with orange throat mimics the underside of larger shad or crawfish. The contrast between the green back and vibrant underbelly creates a natural silhouette. Bass often key in on this profile when foraging along grass edges, docks, or rocky points.
 
@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars (6th Sense Cloud 9 C10)]]
+- [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
 

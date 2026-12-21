@@ -104,6 +104,18 @@ Fluorocarbon of 12 to 15 lb is the right default: sinks the line, gives some str
 
 Retailer copy lists high-quality VMC treble hooks. The blade pivots on a ring against metal cheeks, so check for wear, a bent blade or a bent line tie that will make it run off to one side. Tune by bending the tie slightly opposite the direction the bait pulls. The metal parts can chatter loudly or go quiet if the pivot is gummed with debris; rinse after use and check the ring. Treble hooks should be replaced when rusted; since blade-and-cheek contact is the design, do not file it smooth.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 9 colorways, 15 lures |
+| Cited depth | ? to 4 ft |
+| Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for clean deflection, while the Jabber Jaw adds the bladed-jig thump and a metal lip that self-clears light weeds. Use the Scamp when fish are pressured or the water is clear and still, and the Jabber Jaw when you need vibration or have scattered weeds. Versus the Cliff Banger: the Jabber Jaw is a four-foot-and-shallower bait; the Cliff Banger is a deep crank.

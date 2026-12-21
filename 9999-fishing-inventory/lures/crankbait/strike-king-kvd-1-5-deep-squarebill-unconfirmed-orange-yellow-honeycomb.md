@@ -93,7 +93,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The honeycomb scale pattern breaks up the silhouette against submerged grass and wood. This finish works well in clear or stained water during fall. Bass often hold near rock or stumps where this squarebill can be deflected without snagging.
+**Best conditions.** *(general practice)* The honeycomb scale pattern breaks up the silhouette against submerged grass and wood. This finish works well in clear or stained water during fall. Bass often hold near rock or stumps where this squarebill can be deflected without snagging.
 
 **Forage it imitates.** An orange-amber back fading to a yellow belly mimics the profile of bluegill or crawfish. The black eye adds definition that triggers strikes from bass hunting near grass edges. This color scheme suggests baitfish movement in shallow cover.
 
@@ -103,6 +103,12 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw (Strike King Red Eyed Shad)]]
 
 ## My notes
 
@@ -116,5 +122,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

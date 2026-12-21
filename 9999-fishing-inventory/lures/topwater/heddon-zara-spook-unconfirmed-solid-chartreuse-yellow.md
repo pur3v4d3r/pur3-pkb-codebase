@@ -93,7 +93,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The solid opaque bright chartreuse-yellow body cuts through stained or muddy water effectively. Bass locate this high-contrast silhouette on flats or near submerged grass during post-spawn and summer months. The dark brown-black eye provides a focal point when fish are hesitant to strike in low visibility.
+**Best conditions.** *(general practice)* The solid opaque bright chartreuse-yellow body cuts through stained or muddy water effectively. Bass locate this high-contrast silhouette on flats or near submerged grass during post-spawn and summer months. The dark brown-black eye provides a focal point when fish are hesitant to strike in low visibility.
 
 **Forage it imitates.** This finish mimics shad, herring, or bluegill due to its uniform bright tone. The lack of scale pattern suggests a fleeing baitfish rather than a specific species. Retrieve it near docks, laydowns, stumps, lily pads, or points where these forage items congregate in clear to muddy water.
 
@@ -101,6 +101,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[heddon-zara-spook-unconfirmed-yellow-head-white-body|Unconfirmed - yellow head white body (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -114,5 +122,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

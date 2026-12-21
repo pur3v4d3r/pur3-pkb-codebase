@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark brick-red back and sides with black rib barring
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Unconfirmed — Dark brick-red back and sides with black rib barring
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Delta Red
+- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — Dark brick-red back and sides with black rib barring
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Delta Red'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw-actual.webp
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark brick-red back and sides with black rib barring
+# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Delta Red
 
 ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Unconfirmed — Dark brick-red back and sides with black rib barring</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Delta Red
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — Dark brick-red back and sides with black rib barring]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -95,7 +98,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 <!-- AI-DEPTH-START -->
 **Best conditions.** The dark brick-red back cuts through stained water effectively, while the black rib barring provides definition in clear conditions. This finish works well around grass edges and submerged wood where bass hold during fall.
 
-**Forage it imitates.** Black rib barring on the sides mimics the natural striping found on bluegill and crawfish. The orange belly adds a flash that resembles shad in low light, making this lure versatile for targeting multiple prey types near rock structures.
+**Forage it imitates.** *(general practice)* Black rib barring on the sides mimics the natural striping found on bluegill and crawfish. The orange belly adds a flash that resembles shad in low light, making this lure versatile for targeting multiple prey types near rock structures.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, the dark brick-red tones may lack visibility compared to brighter finishes. In very clear water with pressured fish, a more natural shad pattern might outperform this bold craw-red imitation near stumps.
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-scamp-60-red-crawfish-black-ribs|Mudbug Punch (13 Fishing Scamp 60)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -116,5 +127,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 

@@ -100,6 +100,13 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye|Unconfirmed — clear/ghost smoky shad, grey-br... (13 Fishing Scamp 60)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-gray-back-pearl-yellow|Unconfirmed — Gray scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost-actual-alt1.webp]]
 

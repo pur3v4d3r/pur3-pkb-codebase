@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 <!-- AI-DEPTH-START -->
 **Best conditions.** The blue back stripe catches light in clear water, making this finish effective on flats and riprap. Bass often hold near submerged grass edges during pre-spawn or fall. The chrome texture adds flash that triggers strikes when fish are suspended over points.
 
-**Forage it imitates.** A red eye and pink belly edge mimic injured shad or bluegill. The black spot near the gill line suggests a crawfish shadow. This combination appeals to bass hunting in stained water where natural prey like minnows and shellfish are abundant.
+**Forage it imitates.** *(general practice)* A red eye and pink belly edge mimic injured shad or bluegill. The black spot near the gill line suggests a crawfish shadow. This combination appeals to bass hunting in stained water where natural prey like minnows and shellfish are abundant.
 
 **When to pick another color.** *(general practice)* If the chrome scale body appears too bright in heavy cover, switch to a darker hue. The silver hooks reflect intensely, which can spook fish in very clear conditions. Choose a more subdued finish when bass ignore flashy presentations near grass edges.
 

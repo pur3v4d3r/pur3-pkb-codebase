@@ -90,7 +90,7 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The dark blue-gray back blends into shadowed bluff walls and ledges. This finish works in clear or stained water during pre-spawn, fall, and winter. The long clear bill helps it dive deep near points and open-water structures where bass hold tight to the bottom.
+**Best conditions.** *(general practice)* The dark blue-gray back blends into shadowed bluff walls and ledges. This finish works in clear or stained water during pre-spawn, fall, and winter. The long clear bill helps it dive deep near points and open-water structures where bass hold tight to the bottom.
 
 **Forage it imitates.** *(general practice)* Chrome silver body with multicolor holographic scale foil mimics shad or baitfish flash. The black eye adds realism. In stained water, the rainbow reflection attracts attention from a distance, while the dark back provides a natural silhouette against open-water backgrounds.
 
@@ -100,6 +100,14 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
+- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
 
 ## My notes
 

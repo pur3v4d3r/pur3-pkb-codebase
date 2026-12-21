@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly
-- Strike King Pro Model 6XD Unconfirmed — gray silver yellow line white belly
+- Strike King Pro Model 6XD - Sexy Shad
+- Strike King Pro Model 6XD Sexy Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 6XD
 size_label: 6XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — gray silver yellow line white belly
-color_confirmed: false
+color: Sexy Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Sexy Shad, Sexy Blue Back Herring'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly-actual.webp
 ---
-# Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly
+# Strike King Pro Model 6XD - Sexy Shad
 
 ![[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK6XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Unconfirmed — gray silver yellow line white belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Sexy Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Sexy Shad, Sexy Blue Back Herring
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — gray silver yellow line white belly]
+[**Colorway**:: Sexy Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -95,7 +98,7 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The gray-blue scaled back blends into shadowed rock ledges in clear water. This finish works well when bass hold near structure during summer or fall. The white belly provides contrast against bright sunlight, making the lure visible without appearing unnatural.
 
-**Forage it imitates.** A yellow lateral line mimics the natural markings of adult shad or big bluegill. The black spot near the tail adds definition, resembling injured prey. This color profile suggests a healthy forage fish moving through stained water near rocky cover.
+**Forage it imitates.** *(general practice)* A yellow lateral line mimics the natural markings of adult shad or big bluegill. The black spot near the tail adds definition, resembling injured prey. This color profile suggests a healthy forage fish moving through stained water near rocky cover.
 
 **When to pick another color.** *(general practice)* If the water becomes extremely murky, the subtle gray-blue tones may vanish. Switch to a brighter or darker finish when bass ignore this natural presentation. The white belly offers less contrast in heavy silt compared to high-visibility patterns.
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-tan-gray-back-yellow-stripe-pearl|Unconfirmed — Gray-tan scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Gizzard Shad (Strike King Pro Model 6XD)]]
 
 ## My notes
 

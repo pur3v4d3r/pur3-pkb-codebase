@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange and blue holographic squiggle on the silver sides catches light well in stained water. This finish works near submerged grass edges and ledges during pre-spawn or fall periods. The dark gray-black back provides a natural silhouette against darker bottoms, making it effective when bass hold near points or flats.
+**Best conditions.** *(general practice)* The orange and blue holographic squiggle on the silver sides catches light well in stained water. This finish works near submerged grass edges and ledges during pre-spawn or fall periods. The dark gray-black back provides a natural silhouette against darker bottoms, making it effective when bass hold near points or flats.
 
 **Forage it imitates.** *(general practice)* The silver sides with holographic markings mimic the flash of shad or baitfish schooling in open water. The yellow eye adds a realistic focal point that can trigger strikes from predatory bass. This color profile suggests a forage base that relies on movement and reflection rather than specific pattern matching.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, h... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner (Heddon Zara Spook 4.5)]]
 
 ## My notes
 

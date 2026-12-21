@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe
-- Lucky Craft LV-500 Max Unconfirmed - pearl white, chartreuse lateral stripe
+- Lucky Craft LV-500 Max - Chartreuse Shad
+- Lucky Craft LV-500 Max Chartreuse Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: LV-500 Max
 size_label: '500'
 category: lipless-crankbait
 subcategory: lipless
-color: Unconfirmed - pearl white, chartreuse lateral stripe
-color_confirmed: false
+color: Chartreuse Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -43,29 +43,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'red front treble: verify factory vs swap'
-- 'color candidates (session 4, unverified): Chartreuse Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.webp
 ---
-# Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe
+# Lucky Craft LV-500 Max - Chartreuse Shad
 
 ![[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Lucky Craft LV-500 Max - Unconfirmed - pearl white, chartreuse lateral stripe</span> - quantity **1**, identification confidence **medium**. Model note: [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
+> <span style='color: #FFC700;'>Lucky Craft LV-500 Max - Chartreuse Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - red front treble: verify factory vs swap
-> - color candidates (session 4, unverified): Chartreuse Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - pearl white, chartreuse lateral stripe]
+[**Colorway**:: Chartreuse Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -97,7 +100,7 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The violet-tinted back blends into shadowed water over ledges and points. This finish works in clear or stained water during pre-spawn, fall, or winter months. Bass often hold near submerged grass edges or flats where the lure's vibration draws strikes without needing heavy cover penetration.
+**Best conditions.** *(general practice)* The violet-tinted back blends into shadowed water over ledges and points. This finish works in clear or stained water during pre-spawn, fall, or winter months. Bass often hold near submerged grass edges or flats where the lure's vibration draws strikes without needing heavy cover penetration.
 
 **Forage it imitates.** *(general practice)* A pearl white body with a pale gray hue mimics small shad or baitfish. The thin chartreuse-yellow lateral stripe adds flash that triggers reaction strikes. Since specific forage data is unavailable, this color generally appeals to bass targeting silvery prey in open water or near structure.
 
@@ -107,6 +110,14 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
+- [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 

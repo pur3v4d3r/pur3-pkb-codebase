@@ -113,6 +113,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble (6th Sense Crush 100X Squarebill)]]
+- [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Chartreuse Shad (Strike King Pro Model 3XD)]]
+- [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides (13 Fishing Magic Man 65)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -7,8 +7,8 @@ tags:
 - fishing/color/chartreuse-bright
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 6XD - Unconfirmed — lime green back yellow belly
-- Strike King Pro Model 6XD Unconfirmed — lime green back yellow belly
+- Strike King Pro Model 6XD - Green Back/Chart
+- Strike King Pro Model 6XD Green Back/Chart
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 6XD
 size_label: 6XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — lime green back yellow belly
-color_confirmed: false
+color: Green Back/Chart
+color_confirmed: true
 color_family: chartreuse-bright
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Green Back/Chart'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-6xd-unconfirmed-lime-green-back-yellow-belly-actual.webp
 ---
-# Strike King Pro Model 6XD - Unconfirmed — lime green back yellow belly
+# Strike King Pro Model 6XD - Green Back/Chart
 
 ![[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK6XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Unconfirmed — lime green back yellow belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Green Back/Chart</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Green Back/Chart
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — lime green back yellow belly]
+[**Colorway**:: Green Back/Chart]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly|Unconfirmed — green back black fleck yellow b... (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
 
 ## My notes
 

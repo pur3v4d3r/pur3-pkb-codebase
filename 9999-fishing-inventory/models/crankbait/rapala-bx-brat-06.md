@@ -97,6 +97,18 @@ General practice: a 6'6"-7'0" medium fast rod with a parabolic bend (glass or co
 
 Stock hooks are two No. 6 VMC black nickel round bend trebles (manufacturer). General practice: tune by bending the line tie opposite the lean, in tiny increments; keep the bill free of weeds; if it runs shallow or flips, check the lip alignment. Swapping to a #5 premium treble helps on bigger fish but changes the action slightly. Do not file down the clear bill.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 2 lures |
+| Cited depth | ? to 6 ft |
+| Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a squarebill with a hard-hitting kick-out while the OG Slim is a flat-sided, slimmer-bodied crank with a tighter wobble. The BX Brat is for cover contact, the OG Slim for open rock and wood edges where you want a quieter, tighter action.

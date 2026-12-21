@@ -7,8 +7,8 @@ tags:
 - fishing/color/chartreuse-bright
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — chartreuse scaled back, yellow lateral line, white belly
-- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — chartreuse scaled back, yellow lateral line, white belly
+- Strike King KVD 1.5 HC Flat Side Crankbait - Chartreuse Sexy Shad
+- Strike King KVD 1.5 HC Flat Side Crankbait Chartreuse Sexy Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Flat Side Crankbait
 size_label: '1.5'
 category: crankbait
 subcategory: flat-side
-color: Unconfirmed — chartreuse scaled back, yellow lateral line, white belly
-color_confirmed: false
+color: Chartreuse Sexy Shad
+color_confirmed: true
 color_family: chartreuse-bright
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
-- 'color candidates (session 4, unverified): Chartreuse Sexy Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly-actual.webp
 ---
-# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — chartreuse scaled back, yellow lateral line, white belly
+# Strike King KVD 1.5 HC Flat Side Crankbait - Chartreuse Sexy Shad
 
 ![[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — chartreuse scaled back, yellow lateral line, white belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Chartreuse Sexy Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
-> - color candidates (session 4, unverified): Chartreuse Sexy Shad
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — chartreuse scaled back, yellow lateral line, white belly]
+[**Colorway**:: Chartreuse Sexy Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
 
@@ -99,7 +102,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse-green scaled back cuts through stained water effectively, while the bold yellow lateral line draws attention in clear conditions. This finish works well around points and ledges where bass hold near structure.
+**Best conditions.** *(general practice)* The chartreuse-green scaled back cuts through stained water effectively, while the bold yellow lateral line draws attention in clear conditions. This finish works well around points and ledges where bass hold near structure.
 
 **Forage it imitates.** A white belly paired with an orange throat mimics the profile of shad or bluegill. The black spot adds definition, suggesting a craw when worked near wood or grass-edges.
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, wh... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

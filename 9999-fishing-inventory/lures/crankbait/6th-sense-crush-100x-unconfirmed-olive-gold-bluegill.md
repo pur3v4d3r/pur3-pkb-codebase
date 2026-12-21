@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-gold-olive-black-spots-baby-bass-style|Unconfirmed - gold olive black spots baby bas... (Heddon Zara Spook 4.5)]]
+- [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill-actual-alt1.webp]]
 

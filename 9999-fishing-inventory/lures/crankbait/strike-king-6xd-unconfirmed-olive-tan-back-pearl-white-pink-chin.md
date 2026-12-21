@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pear... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

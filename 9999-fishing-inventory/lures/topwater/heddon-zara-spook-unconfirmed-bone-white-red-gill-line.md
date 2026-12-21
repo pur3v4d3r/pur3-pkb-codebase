@@ -7,8 +7,8 @@ tags:
 - fishing/color/bone-white
 - fishing/id/medium
 aliases:
-- Heddon Zara Spook 4.5 - Unconfirmed - bone white red gill line
-- Heddon Zara Spook Unconfirmed - bone white red gill line
+- Heddon Zara Spook 4.5 - Bone
+- Heddon Zara Spook Bone
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Zara Spook
 size_label: '4.5'
 category: topwater
 subcategory: walking-bait
-color: Unconfirmed - bone white red gill line
-color_confirmed: false
+color: Bone
+color_confirmed: true
 color_family: bone-white
 quantity: 1
 inventory_status: in-box
@@ -42,33 +42,36 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'feathered rear treble: verify factory vs aftermarket'
 - 'size class on mat grid ~9.5 cm body length (rough): possibly smaller than standard Zara Spook'
-- 'color candidates (session 4, unverified): Bone'
 - 'size: standard 4.5 in accepted by user (S5)'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-spook-unconfirmed-bone-white-red-gill-line-actual.webp
 ---
-# Heddon Zara Spook 4.5 - Unconfirmed - bone white red gill line
+# Heddon Zara Spook 4.5 - Bone
 
 ![[heddon-zara-spook-unconfirmed-bone-white-red-gill-line-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-zara-spook-unconfirmed-bone-white-red-gill-line-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Unconfirmed - bone white red gill line</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Bone</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - feathered rear treble: verify factory vs aftermarket
 > - size class on mat grid ~9.5 cm body length (rough): possibly smaller than standard Zara Spook
-> - color candidates (session 4, unverified): Bone
 > - size: standard 4.5 in accepted by user (S5)
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - bone white red gill line]
+[**Colorway**:: Bone]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bone-white|Bone / White]]]
 
@@ -111,6 +114,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yell... (Strike King Pro Model 3XD)]]
+- [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone (Rebel Pop-R (P60) 2.5)]]
+- [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone (Rebel Pop-R (P60) 2.5)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -123,5 +134,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

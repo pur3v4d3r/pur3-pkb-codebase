@@ -104,6 +104,18 @@ A 7' medium-power, moderate-action rod, a 5.4:1 to 6.4:1 reel, and 10-12 lb fluo
 
 Stock trebles are decent but dull quickly on rock; upgrading to a sharper treble is the single best modification. Split rings can bend if you horse snagged baits. Tune by bending the line-tie in small increments toward the side the bait veers away from; test beside the boat. Clear-billed baits with chipped lip edges will run off-line and should be retired to the garage.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 43 colorways, 52 lures |
+| Cited depth | 3 to 6 ft |
+| Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Sound | silent; 4 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same shallow depth band. Against the 2.5 it is smaller, lighter (3/8 versus 5/8 oz) and more natural in clear water. The Hard Knock adds rattles (and TW lists it 2-3/4 inch), while the Flat Side is a deeper (8-10 ft) variant of the same shape.
@@ -111,7 +123,7 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 ## Field notes
 
 <!-- AI-DEPTH-START -->
-**Problem: Bent Split Rings.** Horsing snagged baits often bends split rings, compromising hook security. Replace stock rings with heavier gauge wire to withstand impact with rock or wood. This hardware upgrade prevents failure during aggressive retrieves near cover like riprap or stumps.
+**Problem: Bent Split Rings.** *(general practice)* Horsing snagged baits often bends split rings, compromising hook security. Replace stock rings with heavier gauge wire to withstand impact with rock or wood. This hardware upgrade prevents failure during aggressive retrieves near cover like riprap or stumps.
 
 **Problem: Dull Treble Hooks.** Stock trebles dull quickly on rocky bottoms, reducing hook-up ratios. Upgrading to sharper aftermarket hooks is the single best modification for this lure type. Sharp points penetrate bass mouths more effectively, especially when targeting fish holding near hard structure or laydowns where quick strikes are common.
 
@@ -139,9 +151,22 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Chili Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad]] | 3 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back|Gizzard Shad]] | 2 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger|Green Pump Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Orange Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Oyster]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] | 3 | high |
@@ -149,36 +174,23 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-ghost|Unconfirmed — black back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-blue-back-chartreuse-scales|Unconfirmed — blue back and sides with chartreuse-green wash on shoulder]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Unconfirmed — bright red-orange body with black rib/scribble marks]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red gill slash]] | 1 | low |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger|Unconfirmed — chartreuse-green back with black tiger stripes]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot|Unconfirmed — chartreuse-yellow body]] | 2 | low |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled black on back and tail]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-navy-back-blue-white-yellow-belly|Unconfirmed — dark navy/black scaled back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Unconfirmed — dark olive-green back with black barring]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — dark red back and sides with black rib bars]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-black-back|Unconfirmed — gold metallic body with black back and black gill patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Unconfirmed — green back with black tiger spots]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-green-speckle-back|Unconfirmed — green speckled back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vertical bars]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back|Unconfirmed — grey back]] | 2 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Unconfirmed — grey-olive back with scale pattern]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic|Unconfirmed — metallic gold-olive body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Unconfirmed — olive-brown back with dark bars]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-smoke-olive-back-ghost|Unconfirmed — olive-brown scaled back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scale pattern]] | 4 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Unconfirmed — pale grey-blue scaled back]] | 3 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Unconfirmed — pearl white-beige body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-purple-back-yellow-belly|Unconfirmed — purple back and head]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-red-back-chartreuse-belly-craw|Unconfirmed — red back with black ribs]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly|Unconfirmed — red-brown/black back with black rib marks]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-smoke-scribble-back|Unconfirmed — silver-grey translucent body with dark scribble/marble back pattern]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — solid bright chartreuse-yellow]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-white-black-speckle-back-red-gill|Unconfirmed — white body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-white-olive-back-red-gill-blue-tail|Unconfirmed — white body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-unconfirmed-white-sea-green-back|Unconfirmed — white pearl body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly|Unconfirmed — yellow-green back with dark barring]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger]] | 1 | high |
 

@@ -7,8 +7,7 @@ tags:
 - fishing/color/bluegill-green
 - fishing/id/medium
 aliases:
-- 6th Sense Curve 55 - Unconfirmed — blue gray bluegill orange belly
-- 6th Sense Curve 55 Unconfirmed — blue gray bluegill orange belly
+- 6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: Curve 55
 size_label: '55'
 category: crankbait
 subcategory: medium-diver
-color: Unconfirmed — blue gray bluegill orange belly
-color_confirmed: false
+color: Bluegill Spawn
+color_confirmed: true
 color_family: bluegill-green
 quantity: 1
 inventory_status: in-box
@@ -43,29 +42,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-check: long clear bill resembles Cloud 9 series; verify Curve 55 identity'
-- 'color candidates (session 4, unverified): Bluegill Spawn'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: 6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly-actual.webp
 ---
-# 6th Sense Curve 55 - Unconfirmed — blue gray bluegill orange belly
+# 6th Sense Curve 55 - Bluegill Spawn
 
 ![[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://6thsensefishing.com/products/curve).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>6th Sense Curve 55 - Unconfirmed — blue gray bluegill orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-curve-55|6th Sense Curve 55]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>6th Sense Curve 55 - Bluegill Spawn</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-curve-55|6th Sense Curve 55]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-check: long clear bill resembles Cloud 9 series; verify Curve 55 identity
-> - color candidates (session 4, unverified): Bluegill Spawn
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — blue gray bluegill orange belly]
+[**Colorway**:: Bluegill Spawn]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
 
@@ -108,6 +110,14 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
+- [[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly|Unconfirmed — blue bluegill orange belly (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -120,5 +130,5 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Unconfirmed — gray purple shad willow blade]]
+- Other colorways of this model: [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]]
 

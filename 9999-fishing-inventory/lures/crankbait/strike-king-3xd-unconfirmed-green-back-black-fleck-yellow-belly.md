@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The green back with black flecks cuts through stained water effectively. This finish works well near points, ledges, and chunk-rock structures. Bass often hold along grass-edges and around stumps in these scenarios. The gold eye adds a subtle flash that attracts attention without spooking fish in clear to moderately stained conditions.
+**Best conditions.** *(general practice)* The green back with black flecks cuts through stained water effectively. This finish works well near points, ledges, and chunk-rock structures. Bass often hold along grass-edges and around stumps in these scenarios. The gold eye adds a subtle flash that attracts attention without spooking fish in clear to moderately stained conditions.
 
 **Forage it imitates.** A yellow belly paired with a green back mimics the profile of bluegill and perch. The black flecks suggest the mottled patterns found on crawfish shells. This color scheme also resembles shad when viewed from above. The silver treble hooks add a reflective quality that enhances the imitation of schooling baitfish.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 

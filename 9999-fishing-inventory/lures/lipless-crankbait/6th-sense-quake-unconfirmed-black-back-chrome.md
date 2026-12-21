@@ -87,9 +87,9 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The solid black smoke back fades into clear chrome sides, creating a silhouette that cuts through stained water effectively. This contrast helps bass locate the lure when visibility drops. The holographic gold-rainbow eye adds a flash point that draws attention in low-light scenarios without relying on heavy vibration alone.
+**Best conditions.** *(general practice)* The solid black smoke back fades into clear chrome sides, creating a silhouette that cuts through stained water effectively. This contrast helps bass locate the lure when visibility drops. The holographic gold-rainbow eye adds a flash point that draws attention in low-light scenarios without relying on heavy vibration alone.
 
-**Forage it imitates.** The clear chrome belly and silver sides mimic the reflective underside of shad. The absence of spots or bars keeps the profile clean, resembling a fleeing baitfish rather than a crayfish. The gold-rainbow eye detail provides a realistic focal point that triggers strikes from predators targeting schooling forage.
+**Forage it imitates.** *(general practice)* The clear chrome belly and silver sides mimic the reflective underside of shad. The absence of spots or bars keeps the profile clean, resembling a fleeing baitfish rather than a crayfish. The gold-rainbow eye detail provides a realistic focal point that triggers strikes from predators targeting schooling forage.
 
 **When to pick another color.** *(general practice)* If the water is extremely murky, the subtle fade from black to chrome may lack sufficient contrast. In such cases, a brighter or more opaque finish might be needed. The holographic eye helps, but the overall translucency of the sides can disappear in heavy silt, requiring a switch to a more visible pattern.
 

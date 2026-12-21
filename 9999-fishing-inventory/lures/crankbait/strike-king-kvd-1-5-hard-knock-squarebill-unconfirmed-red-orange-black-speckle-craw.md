@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly
-- Strike King KVD 1.5 Hard Knock Squarebill Unconfirmed — red back with heavy black speckle craw print, orange belly
+- Strike King KVD 1.5 Hard Knock Squarebill - Chili Craw
+- Strike King KVD 1.5 Hard Knock Squarebill Chili Craw
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 Hard Knock Squarebill
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — red back with heavy black speckle craw print, orange belly
-color_confirmed: false
+color: Chili Craw
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -43,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Fire Craw, Delta Red, Chili Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual.webp
 ---
-# Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly
+# Strike King KVD 1.5 Hard Knock Squarebill - Chili Craw
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — red back with heavy black speckle craw print, orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - Chili Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Fire Craw, Delta Red, Chili Craw
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — red back with heavy black speckle craw print, orange belly]
+[**Colorway**:: Chili Craw]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -106,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly (Strike King Red Eyed Shad)]]
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual-alt1.webp]]
 
@@ -121,5 +132,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]]
+- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]]
 

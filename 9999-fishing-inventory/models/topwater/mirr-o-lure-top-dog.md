@@ -82,6 +82,15 @@ General practice, not manufacturer guidance: a 6'6"-7' medium-heavy casting rod,
 
 The items carry black or nickel trebles with some tarnish on the pearl item. Replace with trebles of the same weight; if the bait does not walk, check the line tie for bending and the hook hangers for rust and weight.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are similar sizes but the MirrOlure has a stamped body and red-eye finish. If the stamps are absent, these items may be a different walking bait.

@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light (13 Fishing Jabber Jaw 60)]]
+- [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

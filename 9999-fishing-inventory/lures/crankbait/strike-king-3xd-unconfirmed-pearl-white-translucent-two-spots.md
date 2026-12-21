@@ -7,8 +7,8 @@ tags:
 - fishing/color/bone-white
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 3XD - Unconfirmed — pearl white translucent two spots
-- Strike King Pro Model 3XD Unconfirmed — pearl white translucent two spots
+- Strike King Pro Model 3XD - Pearl Chart Belly
+- Strike King Pro Model 3XD Pearl Chart Belly
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 3XD
 size_label: 3XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — pearl white translucent two spots
-color_confirmed: false
+color: Pearl Chart Belly
+color_confirmed: true
 color_family: bone-white
 quantity: 1
 inventory_status: in-box
@@ -43,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Pearl Chart Belly'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots-actual.webp
 ---
-# Strike King Pro Model 3XD - Unconfirmed — pearl white translucent two spots
+# Strike King Pro Model 3XD - Pearl Chart Belly
 
 ![[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK3XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 3XD - Unconfirmed — pearl white translucent two spots</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 3XD - Pearl Chart Belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Pearl Chart Belly
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — pearl white translucent two spots]
+[**Colorway**:: Pearl Chart Belly]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bone-white|Bone / White]]]
 
@@ -105,6 +108,13 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body wi... (River2Sea Whopper Plopper 110)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

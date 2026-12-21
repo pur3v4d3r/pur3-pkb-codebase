@@ -102,7 +102,7 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The dark gray-black back with vertical bars cuts through stained water effectively. This finish works well around wood and rock structures during pre-spawn or fall. The red front treble adds flash in clear conditions, making it a versatile choice for various water clarities.
+**Best conditions.** *(general practice)* The dark gray-black back with vertical bars cuts through stained water effectively. This finish works well around wood and rock structures during pre-spawn or fall. The red front treble adds flash in clear conditions, making it a versatile choice for various water clarities.
 
 **Forage it imitates.** Vertical bars on the dark back mimic shad patterns. The orange and yellow belly with red throat suggests bluegill or crawfish. This color combination targets multiple forage types, appealing to bass looking for different prey in various environments.
 
@@ -112,6 +112,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-crush-100x-unconfirmed-green-perch-bars-red-treble|Unconfirmed — green perch bars red treble (6th Sense Crush 100X Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back|Unconfirmed — olive/yellow back, black tiger... (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble-actual-alt1.webp]]

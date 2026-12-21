@@ -95,6 +95,15 @@ Fluorocarbon in 10 to 14 lb is the practical choice: it sinks, which helps the b
 
 The retailer line lists Mustad KVD Elite Triple Grip trebles; this inventory's baits mostly carry a red front treble with a black rear treble, which suggests a factory or owner color swap, so confirm per lure. Check that the split rings are not bent and that the line tie is centered on the bill; a deep-diving crank that tracks to one side should be tuned by bending the tie a hair opposite the direction it runs. Sharpen or swap trebles when rust shows; the clear bill rarely needs repair but check for hairline stress at the screw-eye. Bill stamp (12FT vs 15FT) should guide line size: lighter line digs deeper, heavier line runs a bit shallower.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 12 colorways, 15 lures |
+| Cited depth | none, so it cannot be ranked against the other 24 crankbaits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are shallow-water squarebill-style baits (1-4 ft), while the Cliff Banger lives from roughly 12 to 15 ft depending on the bill stamp. Choose it when a Scamp or Jabber Jaw will not reach the fish; choose the Magic Man lipless when the fish are over grass or suspended and you need a fast sinking cast-and-rip instead of a diving crank.

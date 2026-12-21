@@ -99,6 +99,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-unconfirmed-brown-olive-back-silver|Unconfirmed — dark brown/olive back, silver-w... (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-cliff-banger-70-unconfirmed-holo-shad-pearl-red-eye|Unconfirmed — dark blue-grey back with hologr... (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-cliff-banger-70-purple-back-silver-gold-stripe|Purple Nurple (13 Fishing Cliff Banger 70)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-blue-back-silver-shad-spot-actual-alt1.webp]]
 

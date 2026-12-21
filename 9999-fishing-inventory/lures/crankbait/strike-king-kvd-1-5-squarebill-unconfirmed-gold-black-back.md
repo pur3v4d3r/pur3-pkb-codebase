@@ -106,6 +106,12 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

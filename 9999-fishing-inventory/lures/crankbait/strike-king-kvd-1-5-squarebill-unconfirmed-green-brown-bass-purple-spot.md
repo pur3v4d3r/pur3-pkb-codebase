@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The purple gill spot stands out against murky water, making this finish effective in muddy or stained conditions. Cast near rock, riprap, or docks where bass hold during pre-spawn, summer, and fall. The squarebill design deflects off stumps and laydowns without snagging.
+**Best conditions.** *(general practice)* The purple gill spot stands out against murky water, making this finish effective in muddy or stained conditions. Cast near rock, riprap, or docks where bass hold during pre-spawn, summer, and fall. The squarebill design deflects off stumps and laydowns without snagging.
 
 **Forage it imitates.** Dark vertical bars on a green-brown back mimic the profile of bluegill or crawfish. The pinkish white belly adds realism when viewed from below. This color pattern suggests bottom-dwelling prey, suitable for targeting bass feeding near shallow grass or flats.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 
 ## My notes
 

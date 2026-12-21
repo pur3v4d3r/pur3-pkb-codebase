@@ -93,6 +93,17 @@ General practice: 7'6-8' glass or composite crankbait rod, 5.3:1-6.4:1 reel, 10-
 
 The retailer page recommends upgrading the stock trebles. The inventory item carries a red front treble and a black rear treble (mixed), so at least one hook was replaced; treat the hooks as a condition note, not a factory spec. Tune by bending the line tie in tiny increments toward the side the bait runs away from, testing at boat-side speed each time. Check split rings; deep cranks absorb a lot of rock contact. (General bass-fishing practice, not a Strike King claim.)
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | ? to 15 ft |
+| Depth rank in category | 4 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackle Warehouse: the 5XD is the pick when the 3XD will not reach and the 6XD is too much bait to cast all day. In-hand, body shape is the only available discriminator and it is subtle; stamps and length measurement are the only reliable ways to separate it from a 6XD.

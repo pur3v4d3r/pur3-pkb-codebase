@@ -97,6 +97,17 @@ General practice, not manufacturer guidance: a 6'6" to 7' medium crankbait rod w
 
 Manufacturer spec: #4 short-shank black nickel trebles. Tune by bending the line tie if the bait runs off-center; the weight chamber makes it sensitive to small errors. The willow-blade on one inventory bait is an owner mod; it adds flash but may reduce depth slightly and foul in grass. The compact body leaves little margin for oversize hooks, so stay with #4 short-shank equivalents.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 4 colorways, 4 lures |
+| Cited depth | 5 to 9 ft |
+| Depth rank in category | 9 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rounder lip and more erratic action. Versus the Crush 50X squarebill (2-5 ft, 3/8 oz) it runs deeper and is a subtler, rock-friendly bait rather than a wood-crasher.
@@ -116,7 +127,7 @@ Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rou
 
 **fall.** Target bass holding near chunk-rock, rock, flats, grass-edges, and points. Use a steady medium-speed wandering retrieve, deflecting the bait off cover and pausing to trigger strikes. This lure hunts shad, small bluegill, and crawfish in clear water between fifty-five and sixty-five degrees.
 
-**When not to throw it.** Avoid this medium-diver when water temperatures fall below fifty-five or rise above sixty-five degrees. It performs poorly in stained or muddy conditions where bass rely on vibration over sight. Do not use in heavy, thick vegetation that will snag the trebles or impede the lip's deflection.
+**When not to throw it.** *(general practice)* Avoid this medium-diver when water temperatures fall below fifty-five or rise above sixty-five degrees. It performs poorly in stained or muddy conditions where bass rely on vibration over sight. Do not use in heavy, thick vegetation that will snag the trebles or impede the lip's deflection.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
@@ -127,10 +138,10 @@ Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rou
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]] | 1 | medium |
+| [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]] | 1 | medium |
 | [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]] | 1 | high |
 | [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] | 1 | medium |
-| [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Unconfirmed — blue gray bluegill orange belly]] | 1 | medium |
-| [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Unconfirmed — gray purple shad willow blade]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/curve

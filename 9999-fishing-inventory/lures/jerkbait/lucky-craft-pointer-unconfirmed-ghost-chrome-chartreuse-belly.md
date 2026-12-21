@@ -92,16 +92,24 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse belly stripe cuts through stained water, while the clear back lets light pass in clear lakes. This finish works on bluff walls and ledges during pre-spawn or winter months when bass hold tight to structure.
+**Best conditions.** *(general practice)* The chartreuse belly stripe cuts through stained water, while the clear back lets light pass in clear lakes. This finish works on bluff walls and ledges during pre-spawn or winter months when bass hold tight to structure.
 
 **Forage it imitates.** *(general practice)* Chrome sides with a blue-green head mimic the flash of shad or baitfish. The gold eye adds realism, suggesting a live target rather than plastic. This translucent profile triggers strikes from cautious fish in open water.
 
-**When to pick another color.** If the water turns muddy, the visible internal foil and clear back may lack contrast. Switch to a solid pattern when bass ignore subtle presentations. The short clear bill suits open water, not heavy cover.
+**When to pick another color.** *(general practice)* If the water turns muddy, the visible internal foil and clear back may lack contrast. Switch to a solid pattern when bass ignore subtle presentations. The short clear bill suits open water, not heavy cover.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-stripe|Unconfirmed - clear body black back chartreus... (Strike King Red Eyed Shad)]]
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line (Strike King Pro Model 6XD)]]
 
 ## My notes
 

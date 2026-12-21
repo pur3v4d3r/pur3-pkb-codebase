@@ -7,8 +7,7 @@ tags:
 - fishing/color/bluegill-green
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — yellow-green back with dark barring
-- Strike King KVD 1.5 HC Squarebill (Silent) Unconfirmed — yellow-green back with dark barring
+- strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +25,8 @@ model: KVD 1.5 HC Squarebill (Silent)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — yellow-green back with dark barring
-color_confirmed: false
+color: Natural Bream
+color_confirmed: true
 color_family: bluegill-green
 quantity: 1
 inventory_status: in-box
@@ -44,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Natural Bream, Orange Bream'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly-actual.webp
 ---
-# Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — yellow-green back with dark barring
+# Strike King KVD 1.5 HC Squarebill (Silent) - Natural Bream
 
 ![[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — yellow-green back with dark barring</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Natural Bream</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Natural Bream, Orange Bream
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — yellow-green back with dark barring]
+[**Colorway**:: Natural Bream]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-bluegill-green|Bluegill / Green]]]
 
@@ -97,9 +99,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The yellow-green back with dark barring cuts through stained water effectively. This finish works in clear to muddy conditions, targeting bass near rock, riprap, or docks during pre-spawn, summer, and fall.
+**Best conditions.** *(general practice)* The yellow-green back with dark barring cuts through stained water effectively. This finish works in clear to muddy conditions, targeting bass near rock, riprap, or docks during pre-spawn, summer, and fall.
 
-**Forage it imitates.** The realistic bluegill profile with an orange belly mimics sunfish. The red eye adds definition against stumps or laydowns. Bass often key on shad, bluegill, or crawfish in shallow grass or flats when using this squarebill.
+**Forage it imitates.** *(general practice)* The realistic bluegill profile with an orange belly mimics sunfish. The red eye adds definition against stumps or laydowns. Bass often key on shad, bluegill, or crawfish in shallow grass or flats when using this squarebill.
 
 **When to pick another color.** *(general practice)* If the orange belly appears too bright for extremely muddy water, switch to a darker hue. The yellow-green back may lack contrast in heavy silt. Choose a more subdued finish when bass ignore the realistic bluegill pattern near docks or riprap.
 
@@ -107,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vert... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Natural Bream (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

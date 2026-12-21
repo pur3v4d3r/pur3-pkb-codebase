@@ -49,6 +49,11 @@ image: heddon-zara-puppy-black-back-chrome-scale-actual.webp
 
 ![[heddon-zara-puppy-black-back-chrome-scale-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-zara-puppy-black-back-chrome-scale-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Heddon Zara Puppy 3 - Black Shiner</span> - quantity **1**, identification confidence **high**. Model note: [[heddon-zara-puppy|Heddon Zara Puppy 3]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -116,5 +121,5 @@ Sources and basis for each spec are on [[heddon-zara-puppy|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[heddon-zara-puppy-unconfirmed-white-shad-print|Unconfirmed - pearl white with dark shad scale print, yellow eye]]
+- Other colorways of this model: [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]]
 

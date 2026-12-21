@@ -163,6 +163,7 @@ def main():
     warnings = []
     n_item = n_model = 0
     eff_qty = {i["item_slug"]: i["quantity"] for i in items}
+    by_slug = {i["item_slug"]: i for i in items}
     alias_count = defaultdict(int)
     for i in items:
         m_ = models[i["model_slug"]]
@@ -229,6 +230,11 @@ def main():
         b.append(f"# {title}\n")
         if actual:
             b.append(f"![[{actual}]]\n")
+        off = (i.get("images") or {}).get("official")
+        if off and (VAULT / "_attachments" / "lures" / off).exists():
+            src = (i["images"].get("official_source_url") or "").strip()
+            b.append("> [!example]- Official reference photo\n> ![[" + off + "]]\n>\n> Retailer product photo of this colorway, for comparison with my lure"
+                     + (f" (source: {src})" if src else "") + ".\n")
         b.append(f"> [!abstract] Overview\n> {span('#FFC700', title)} - quantity **{fm['quantity']}**, "
                  f"identification confidence **{conf}**. Model note: {wl(i['model_slug'], model_title(m))}. "
                  f"Category: {wl(moc_cat(cat), CAT_LABEL[cat])}.\n")
@@ -267,6 +273,12 @@ def main():
         b.append(f"> [!helpful-tip] {FAM_LABEL[i['color_family']]} at a glance\n> Best in: {fam_cond}. Full notes: {wl(moc_color(i['color_family']))}. "
                  f"Retrieve, cover and gear tactics for this bait are on {wl(i['model_slug'], model_title(m))}.\n")
         b.extend(render_depth(i, "Color guidance"))
+        sim = [x_ for x_ in i.get("similar", []) if x_["slug"] in by_slug]
+        if sim:
+            b.append("## Similar finishes in my box\n")
+            b.append("Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):\n")
+            b.extend(f"- {wl(x_['slug'], (lambda c_: c_ if len(c_) <= 48 else c_[:45].rstrip() + '...')(by_slug[x_['slug']]['color']) + ' (' + model_title(models[by_slug[x_['slug']]['model_slug']]) + ')')}" for x_ in sim)
+            b.append("")
         if alts:
             b.append("> [!example]- Alternate photo views\n" + "\n".join(f"> ![[{a}]]" for a in alts) + "\n")
         b.append("## My notes\n")
@@ -280,6 +292,33 @@ def main():
         b.append("")
         write(path, fm_block(fm) + "\n".join(b) + "\n")
         n_item += 1
+
+
+    def role_section(slug, m):
+        cat_ = m["category"]
+        peers = [k for k, v in models.items() if v["category"] == cat_ and k != slug]
+        mx = sval(m["specs"], "depth_max_ft")
+        mn = sval(m["specs"], "depth_min_ft")
+        out = ["## Role in my tackle box\n"]
+        rows = [f"| Owned | {len(by_model.get(slug, []))} colorways, {sum(eff_qty[x['item_slug']] for x in by_model.get(slug, []))} lures |"]
+        if mx is not None:
+            pd = [(k, sval(models[k]["specs"], "depth_max_ft")) for k in peers if sval(models[k]["specs"], "depth_max_ft") is not None]
+            deeper = sum(1 for _, d_ in pd if d_ > mx)
+            rows.append(f"| Cited depth | {mn if mn is not None else '?'} to {mx} ft |")
+            rows.append(f"| Depth rank in category | {deeper + 1} of {len(pd) + 1} models with a cited depth (1 = deepest) |")
+            same = [k for k, d_ in pd if abs(d_ - mx) <= 2]
+            if same:
+                rows.append("| Similar depth | " + ", ".join(wl(k, model_title(models[k])) for k in sorted(same)[:5]) + " |")
+        else:
+            rows.append(f"| Cited depth | none, so it cannot be ranked against the other {len(peers)} {CAT_LABEL[cat_].lower()} |")
+        for key, lab in (("buoyancy", "Buoyancy"), ("sound_profile", "Sound")):
+            v_ = sval(m["specs"], key)
+            if v_:
+                same = [k for k in peers if sval(models[k]["specs"], key) == v_]
+                rows.append(f"| {lab} | {v_}; {len(same)} other {CAT_LABEL[cat_].lower()} share it |")
+        out.append("| Fact | Value |\n|---|---|\n" + "\n".join(rows) + "\n")
+        out.append(f"Built from cited specs only; see {wl('guide-depth-coverage', 'Depth coverage')} and {wl('guide-pick-a-bait', 'Pick a bait')} for the whole box.\n")
+        return out
 
     # ------------------------------------------------------------------ model notes
     for slug, m in sorted(models.items()):
@@ -354,6 +393,7 @@ def main():
         b.append(body["gear_and_knots"] + "\n")
         b.append("## Hardware and tuning\n")
         b.append(body["hardware_and_tuning"] + "\n")
+        b.extend(role_section(slug, m))
         if body.get("comparisons"):
             b.append("## Compared with other models in this inventory\n")
             b.append(body["comparisons"] + "\n")
@@ -441,6 +481,7 @@ def main():
     # ------------------------------------------------------------------ field guides (deterministic, no LLM)
     GUIDES = [("guide-conditions-matrix", "Conditions matrix"), ("guide-depth-coverage", "Depth coverage"),
               ("guide-color-coverage", "Color coverage"), ("guide-sound-and-buoyancy", "Sound and buoyancy"),
+              ("guide-pick-a-bait", "Pick a bait"),
               ("glossary-fishing-terms", "Glossary")]
 
     def mqty(s):
@@ -534,6 +575,28 @@ def main():
             g += f"**{k}** ({len(groups[k])} models, {sum(mqty(s) for s in groups[k])} lures): " + ", ".join(
                 wl(s, model_title(models[s])) for s in sorted(groups[k], key=lambda z: model_title(models[z]).lower())) + "\n\n"
     write(VAULT / "guides" / "guide-sound-and-buoyancy.md", g + see_also("guide-sound-and-buoyancy"))
+
+    # 6 pick a bait (decision lists per category)
+    g = guide_fm("Pick a bait", ["fishing/planning"]) + "# Pick a bait: start here\n\n"
+    g += ("> [!abstract] How to use\n> Choose the bait type, then the depth you need to reach, then the water clarity. "
+          "Depth comes only from cited specs; models without one are listed separately. Clarity comes from each model's recorded tactics.\n\n")
+    for c_ in cats_:
+        g += f"## {CAT_LABEL[c_]}\n\n"
+        ms_ = [s for s, m in models.items() if m["category"] == c_]
+        for lab, lo_, hi_ in bands:
+            bm = [s for s in ms_ if (lambda d_: d_ is not None and lo_ <= d_ <= hi_)(sval(models[s]["specs"], "depth_max_ft"))]
+            if not bm:
+                continue
+            g += f"**{lab}**\n\n"
+            for cl in CLAR[:3]:
+                cm = [s for s in bm if cl in (models[s].get("tactics") or {}).get("water_clarity", [])]
+                if cm:
+                    g += f"- {cl.title()} water: " + ", ".join(mlink(s) for s in sorted(cm, key=lambda z: model_title(models[z]).lower())) + "\n"
+            g += "\n"
+        nd = [s for s in ms_ if sval(models[s]["specs"], "depth_max_ft") is None]
+        if nd:
+            g += "**Depth not cited**\n\n- " + ", ".join(mlink(s) for s in sorted(nd, key=lambda z: model_title(models[z]).lower())) + "\n\n"
+    write(VAULT / "guides" / "guide-pick-a-bait.md", g + see_also("guide-pick-a-bait"))
 
     # 5 glossary (hand-written, generic definitions; no lure-specific claims)
     TERMS = [

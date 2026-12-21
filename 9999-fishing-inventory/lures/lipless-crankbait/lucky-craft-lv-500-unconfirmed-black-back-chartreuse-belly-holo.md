@@ -106,6 +106,13 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head (River2Sea Whopper Plopper 90)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

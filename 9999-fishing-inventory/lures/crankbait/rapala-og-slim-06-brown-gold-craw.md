@@ -51,6 +51,11 @@ image: rapala-og-slim-06-brown-gold-craw-actual.webp
 
 ![[rapala-og-slim-06-brown-gold-craw-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[rapala-og-slim-06-brown-gold-craw-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rapala OG Slim 06 (Ott's Garage Slim) - Dark Brown Crawdad</span> - quantity **1**, identification confidence **high**. Model note: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly|Unconfirmed — olive craw orange belly (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale (Strike King Pro Model 3XD)]]
 
 ## My notes
 

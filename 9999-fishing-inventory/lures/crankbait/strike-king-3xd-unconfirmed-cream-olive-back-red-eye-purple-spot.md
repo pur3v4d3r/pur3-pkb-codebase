@@ -106,6 +106,12 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-unconfirmed-purple-back-red-body-yellow-belly|Unconfirmed - purple back red body yellow belly (Strike King Red Eyed Shad)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

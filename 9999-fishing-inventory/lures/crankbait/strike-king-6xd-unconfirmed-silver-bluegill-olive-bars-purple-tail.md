@@ -100,6 +100,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purp... (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-unconfirmed-bluegill-green-scaled-yellow-belly|Unconfirmed - bluegill green scaled yellow belly (Strike King Red Eyed Shad)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

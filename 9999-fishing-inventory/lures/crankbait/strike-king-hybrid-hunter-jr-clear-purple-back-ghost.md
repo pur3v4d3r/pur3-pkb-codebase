@@ -51,6 +51,11 @@ image: strike-king-hybrid-hunter-jr-clear-purple-back-ghost-actual.webp
 
 ![[strike-king-hybrid-hunter-jr-clear-purple-back-ghost-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-hybrid-hunter-jr-clear-purple-back-ghost-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Jr_Crankbait/descpage-SKHHJR.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Hybrid Hunter Jr. 3 - Ghost Purple</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -94,7 +99,7 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The purple back with white dot scale pattern cuts through stained water effectively. This finish works well around docks, wood, and rock structures. It also performs near grass edges and flats where bass hold in clear to moderately stained conditions.
+**Best conditions.** *(general practice)* The purple back with white dot scale pattern cuts through stained water effectively. This finish works well around docks, wood, and rock structures. It also performs near grass edges and flats where bass hold in clear to moderately stained conditions.
 
 **Forage it imitates.** The yellow-orange gill head and yellow eye mimic the profile of juvenile bluegill. The translucent clear body with white belly suggests shad or crawfish. Bass often key on these forage types when they are present near laydowns or rocky points.
 
@@ -104,6 +109,13 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail|Unconfirmed - Clear/translucent body (River2Sea Whopper Plopper 90)]]
 
 ## My notes
 
@@ -117,5 +129,5 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Unconfirmed — dark blue back, chrome sides]], [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Unconfirmed — holographic gold]], [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]], [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]], [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red]]
 

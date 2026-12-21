@@ -96,6 +96,13 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-jerkbait-unconfirmed-olive-back-chrome-dark-eye|Unconfirmed - olive back, chrome-white sides,... (6th Sense Jerkbait (unidentified; Provoke 106 family candidate))]]
+- [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad (6th Sense Curve 55)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-jerkbait-unconfirmed-black-olive-back-red-eye-actual-alt1.webp]]
 

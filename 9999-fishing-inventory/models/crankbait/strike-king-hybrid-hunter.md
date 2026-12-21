@@ -95,6 +95,17 @@ Retailer listings (not verified on the cited page) suggest heavy line. General p
 
 Tackle Warehouse recommends upgrading trebles on this bait. Inventory shows a rear treble on the red-craw and others with a red or mixed front treble. Tune with line-tie bends if it runs off. The bill is an L-shape: check that it has not been bent back before blaming the bait. (General bass-fishing practice, not a Strike King claim.)
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 3 colorways, 3 lures |
+| Cited depth | 3 to 5 ft |
+| Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the full-size is double the weight and 1 ft deeper, throws farther, and pushes more water. Choose the full-size for stained water, heavy cover, and big fish; the Jr for clear water and pressured fish. Versus a standard squarebill, the Hybrid Hunter is wider with a different bill and runs a few inches deeper.
@@ -130,8 +141,8 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back]] | 1 | high |
+| [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]] | 1 | medium |
 | [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]] | 1 | high |
-| [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html

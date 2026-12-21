@@ -66,5 +66,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-conditions-matrix|Conditions matrix]]
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

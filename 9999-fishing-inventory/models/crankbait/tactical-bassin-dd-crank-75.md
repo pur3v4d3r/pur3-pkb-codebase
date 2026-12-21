@@ -98,6 +98,18 @@ General practice, not manufacturer guidance: a 7'6"-8' deep-crank rod with a par
 
 Retailer lists an R2S Short Shank #2 hook; inventory photos show a red front treble and a black rear treble. Tune by bending the line tie if the bait tracks off-center. Replace hooks with the same size and weight to preserve the balance.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | ? to 18 ft |
+| Depth rank in category | 1 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger. Versus a 6th Sense Cloud 9 C10 or C15: those are larger deep-diving cranks from other brands; this DD 75 is a 3 in, 3/4 oz option.

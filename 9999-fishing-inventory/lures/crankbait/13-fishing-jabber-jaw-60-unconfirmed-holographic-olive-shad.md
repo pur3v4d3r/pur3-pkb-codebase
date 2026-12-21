@@ -106,6 +106,14 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad (Heddon Zara Spook 4.5)]]
+- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble (6th Sense Crush 100X Squarebill)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad-actual-alt1.webp]]
 

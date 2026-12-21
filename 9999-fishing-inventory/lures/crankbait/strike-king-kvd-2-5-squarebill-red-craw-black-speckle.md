@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Chili Craw (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -95,6 +95,17 @@ General practice, not manufacturer guidance: a 7'6" to 8' heavy crankbait rod in
 
 Manufacturer spec: #1 black nickel trebles, which are stout and rarely need upgrading; sharpen after rocky contact. The line tie sets the track, so if the bait rolls or veers, bend it back with pliers. If you replace hooks, replace split rings with equally strong ones, since the heavy body stresses cheap rings.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | 13 to 17 ft |
+| Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[strike-king-5xd|Strike King Pro Model 5XD]], [[strike-king-6xd|Strike King Pro Model 6XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 oz, 16-22 ft) and C25 (95mm, 1.9 oz, 23-27 ft) go deeper. The C15 is the first in the line that needs a stout rod because of the weight, and next to the lipped squarebills in this inventory it is not a cover bait at all but a bottom-contact structure crank.
@@ -120,7 +131,7 @@ The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 
 
 **winter.** Slow down the retrieve significantly to match sluggish bass metabolism. Target deep ledges and rock structures where fish hold tight to cover. Let the lure sink fully before beginning a minimal drag along the bottom. The heavy kick upon recovery helps detect subtle bites in cold, clear water conditions.
 
-**When not to throw it.** Avoid using this deep-diver in shallow weed beds or around heavy timber where the long bill will snag frequently. The heavy body and stout hooks make it unsuitable for finesse presentations in tight quarters. Do not cast into dense vegetation as debris on the trebles will ruin the action and require constant cleaning.
+**When not to throw it.** *(general practice)* Avoid using this deep-diver in shallow weed beds or around heavy timber where the long bill will snag frequently. The heavy body and stout hooks make it unsuitable for finesse presentations in tight quarters. Do not cast into dense vegetation as debris on the trebles will ruin the action and require constant cleaning.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

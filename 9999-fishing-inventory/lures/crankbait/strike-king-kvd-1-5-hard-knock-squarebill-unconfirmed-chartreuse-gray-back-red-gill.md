@@ -7,8 +7,8 @@ tags:
 - fishing/color/chartreuse-bright
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot
-- Strike King KVD 1.5 Hard Knock Squarebill Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot
+- Strike King KVD 1.5 Hard Knock Squarebill - Chart Black Back
+- Strike King KVD 1.5 Hard Knock Squarebill Chart Black Back
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 Hard Knock Squarebill
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot
-color_confirmed: false
+color: Chart Black Back
+color_confirmed: true
 color_family: chartreuse-bright
 quantity: 1
 inventory_status: in-box
@@ -43,27 +43,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Chart Black Back'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill-actual.webp
 ---
-# Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot
+# Strike King KVD 1.5 Hard Knock Squarebill - Chart Black Back
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - Chart Black Back</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Chart Black Back
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — yellow-chartreuse body, gray scaled back, red gill slash, black spot]
+[**Colorway**:: Chart Black Back]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-chartreuse-bright|Chartreuse / Bright]]]
 
@@ -105,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash,... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill-actual-alt1.webp]]

@@ -95,9 +95,9 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The teal-green belly reflects light well in stained or muddy water, making the lure visible when clarity drops. Squarebill design helps deflect off wood and laydowns without snagging. This finish works across pre-spawn through fall seasons, especially near riprap or chunk-rock where bass hold tight to structure.
+**Best conditions.** *(general practice)* The teal-green belly reflects light well in stained or muddy water, making the lure visible when clarity drops. Squarebill design helps deflect off wood and laydowns without snagging. This finish works across pre-spawn through fall seasons, especially near riprap or chunk-rock where bass hold tight to structure.
 
-**Forage it imitates.** Orange dots on the lower flank mimic crawfish markings, while gold/olive sides suggest shad or bluegill. The red-brown back with black wavy bars adds realism for bottom-oriented prey. In clear water, these details help bass identify the lure as natural forage rather than an artificial object.
+**Forage it imitates.** *(general practice)* Orange dots on the lower flank mimic crawfish markings, while gold/olive sides suggest shad or bluegill. The red-brown back with black wavy bars adds realism for bottom-oriented prey. In clear water, these details help bass identify the lure as natural forage rather than an artificial object.
 
 **When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, switch to a more subtle finish. The black flecks and bold orange dots may stand out too much in high-visibility conditions. For deeper flats or open water without cover, a different profile or color might better match the local forage and light penetration.
 
@@ -105,6 +105,14 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-red-back-chartreuse-belly|Unconfirmed — Red back with black rib bars an... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-brown-craw-orange-spots-actual-alt1.webp]]

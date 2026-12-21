@@ -99,7 +99,7 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse-yellow head cuts through stained water effectively. Bass locate this bright profile near wood and stumps during pre-spawn or fall. The black back with scale pattern provides contrast against chunk-rock and laydowns in clear to stained clarity.
+**Best conditions.** *(general practice)* The chartreuse-yellow head cuts through stained water effectively. Bass locate this bright profile near wood and stumps during pre-spawn or fall. The black back with scale pattern provides contrast against chunk-rock and laydowns in clear to stained clarity.
 
 **Forage it imitates.** *(general practice)* A black round spot behind the gill mimics a fleeing shad or baitfish. The chartreuse-yellow sides suggest a panicked prey item darting through cover. This finish works when bass target small, active forage near riprap and submerged timber.
 
@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie (13 Fishing Jabber Jaw 60)]]
 
 ## My notes
 

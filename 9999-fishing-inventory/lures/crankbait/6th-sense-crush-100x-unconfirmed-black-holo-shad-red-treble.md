@@ -113,6 +113,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-red-eye|Unconfirmed — pearl holo shad red eye (6th Sense Cloud 9 C10)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble-actual-alt1.webp]]
 

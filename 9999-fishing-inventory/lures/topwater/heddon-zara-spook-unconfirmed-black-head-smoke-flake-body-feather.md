@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Heddon Zara Spook 4.5 - Unconfirmed - black head smoke flake body feather
-- Heddon Zara Spook Unconfirmed - black head smoke flake body feather
+- Heddon Zara Spook 4.5 - Flitter Shad
+- Heddon Zara Spook Flitter Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Zara Spook
 size_label: '4.5'
 category: topwater
 subcategory: walking-bait
-color: Unconfirmed - black head smoke flake body feather
-color_confirmed: false
+color: Flitter Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -42,31 +42,34 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'feathered rear treble: verify factory vs aftermarket'
-- 'color candidates (session 4, unverified): Flitter Shad'
 - 'size: standard 4.5 in accepted by user (S5)'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather-actual.webp
 ---
-# Heddon Zara Spook 4.5 - Unconfirmed - black head smoke flake body feather
+# Heddon Zara Spook 4.5 - Flitter Shad
 
 ![[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Unconfirmed - black head smoke flake body feather</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>Heddon Zara Spook 4.5 - Flitter Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[heddon-zara-spook|Heddon Zara Spook 4.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - feathered rear treble: verify factory vs aftermarket
-> - color candidates (session 4, unverified): Flitter Shad
 > - size: standard 4.5 in accepted by user (S5)
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - black head smoke flake body feather]
+[**Colorway**:: Flitter Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad|Unconfirmed — dark olive back, holographic ra... (13 Fishing Jabber Jaw 60)]]
+- [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble (6th Sense Crush 100X Squarebill)]]
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -121,5 +132,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
 

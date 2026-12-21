@@ -94,9 +94,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive scaled back blends into stained water while the white body stands out in clear conditions. This finish works near rock, riprap, and docks during pre-spawn, summer, and fall. The red gill slash adds a flash that attracts bass in shallow grass or around stumps.
+**Best conditions.** *(general practice)* The olive scaled back blends into stained water while the white body stands out in clear conditions. This finish works near rock, riprap, and docks during pre-spawn, summer, and fall. The red gill slash adds a flash that attracts bass in shallow grass or around stumps.
 
-**Forage it imitates.** A white body with an olive scaled back mimics shad and bluegill. The red gill slash and black spot suggest injury, triggering strikes from bass hunting crawfish near laydowns or flats. This color profile matches natural prey found in clear to muddy water.
+**Forage it imitates.** *(general practice)* A white body with an olive scaled back mimics shad and bluegill. The red gill slash and black spot suggest injury, triggering strikes from bass hunting crawfish near laydowns or flats. This color profile matches natural prey found in clear to muddy water.
 
 **When to pick another color.** *(general practice)* If the blue-chrome tail fails to draw attention in heavy cover, switch to a darker finish. The white body may lack contrast in very murky water where bass rely on vibration over sight. Consider brighter hues when fish ignore the subtle olive scaled back.
 
@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-green-back-yellow-stripe-chartreuse|Olive Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+- [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink... (Strike King Pro Model 6XD)]]
 
 ## My notes
 

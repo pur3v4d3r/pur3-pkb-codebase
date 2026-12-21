@@ -98,6 +98,15 @@ General practice, not manufacturer guidance: a 6'6" to 7' medium-power spinning 
 
 Two treble hooks are specified by the retailer; hook sizes are not listed on the page cited, so check the packaging. The inventory crops show black trebles; some factory Puppies come with feathered rear trebles. Replace with a treble the same weight if you change hooks. If the Puppy only walks one way, check the eye for bending, and tie a looser knot. A too-heavy rear treble sinks the tail and kills the walk.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning gear, makes a smaller wake and swing, and gets more strikes from smaller or finicky fish; the Spook is a casting-gear bait with more water displacement. Versus the Chug'N Spook Jr.: the Jr. has a cupped face that pops and chugs; the Puppy just glides.
@@ -129,7 +138,7 @@ Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning 
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[heddon-zara-puppy-black-back-chrome-scale|Black Shiner]] | 1 | high |
-| [[heddon-zara-puppy-unconfirmed-white-shad-print|Unconfirmed - pearl white with dark shad scale print, yellow eye]] | 1 | medium |
+| [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html

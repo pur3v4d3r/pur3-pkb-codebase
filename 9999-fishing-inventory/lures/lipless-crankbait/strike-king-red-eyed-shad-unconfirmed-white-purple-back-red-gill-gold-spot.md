@@ -99,6 +99,14 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-red-eyed-shad-2tap-unconfirmed-white-purple-back-red-gill-black-spot|Unconfirmed - white purple back red gill blac... (Strike King Red Eyed Shad 2-TAP)]]
+- [[strike-king-red-eyed-shad-unconfirmed-pearl-white-black-purple-back-scales|Unconfirmed - pearl white black purple back s... (Strike King Red Eyed Shad)]]
+- [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

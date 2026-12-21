@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 3XD - Unconfirmed — dark red black tiger craw
-- Strike King Pro Model 3XD Unconfirmed — dark red black tiger craw
+- Strike King Pro Model 3XD - Delta Red
+- Strike King Pro Model 3XD Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 3XD
 size_label: 3XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — dark red black tiger craw
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'hook color: verify factory vs swap'
-- 'color candidates (session 4, unverified): Delta Red, Phantom Watermelon Red Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-3xd-unconfirmed-dark-red-black-tiger-craw-actual.webp
 ---
-# Strike King Pro Model 3XD - Unconfirmed — dark red black tiger craw
+# Strike King Pro Model 3XD - Delta Red
 
 ![[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK3XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 3XD - Unconfirmed — dark red black tiger craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 3XD - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - hook color: verify factory vs swap
-> - color candidates (session 4, unverified): Delta Red, Phantom Watermelon Red Craw
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — dark red black tiger craw]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -100,9 +103,9 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The black tiger bars cut through stained water while the dark red body holds visibility in clear lakes. Run this finish along chunk-rock ledges and stump lines where bass hold during fall. The orange-red belly adds a subtle flash that triggers strikes near grass edges without spooking wary fish.
+**Best conditions.** *(general practice)* The black tiger bars cut through stained water while the dark red body holds visibility in clear lakes. Run this finish along chunk-rock ledges and stump lines where bass hold during fall. The orange-red belly adds a subtle flash that triggers strikes near grass edges without spooking wary fish.
 
-**Forage it imitates.** Dark red mottling mimics the shell of crawfish hiding in rock crevices. The orange-red belly suggests injured shad or bluegill drifting near points. Bass often mistake this pattern for perch when they school along drop-offs, making it a versatile choice for targeting multiple prey types.
+**Forage it imitates.** *(general practice)* Dark red mottling mimics the shell of crawfish hiding in rock crevices. The orange-red belly suggests injured shad or bluegill drifting near points. Bass often mistake this pattern for perch when they school along drop-offs, making it a versatile choice for targeting multiple prey types.
 
 **When to pick another color.** *(general practice)* If the water turns extremely muddy, the dark red body may vanish too quickly. Switch away from this finish when bass ignore the black tiger bars in heavy cover. A brighter hue works better if fish are not reacting to the subtle orange-red belly flash near stumps.
 
@@ -110,6 +113,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 

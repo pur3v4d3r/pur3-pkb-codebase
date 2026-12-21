@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

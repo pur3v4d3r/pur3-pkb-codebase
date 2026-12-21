@@ -97,9 +97,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The red gill crescent stands out against the bright chartreuse-yellow body, making this lure effective in stained or muddy water where visibility is low. The squarebill design allows it to deflect off wood and riprap without snagging, keeping it near cover like bluff-walls and docks.
+**Best conditions.** *(general practice)* The red gill crescent stands out against the bright chartreuse-yellow body, making this lure effective in stained or muddy water where visibility is low. The squarebill design allows it to deflect off wood and riprap without snagging, keeping it near cover like bluff-walls and docks.
 
-**Forage it imitates.** A black spot on the side mimics the markings of larger shad, while the scale pattern adds realism. The yellow eye draws attention in murky conditions. This finish suggests a healthy baitfish or crawfish, triggering strikes from bass holding near grass-edges and points.
+**Forage it imitates.** *(general practice)* A black spot on the side mimics the markings of larger shad, while the scale pattern adds realism. The yellow eye draws attention in murky conditions. This finish suggests a healthy baitfish or crawfish, triggering strikes from bass holding near grass-edges and points.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear, the solid bright chartreuse-yellow body may appear too artificial. In such cases, switch to a more natural finish. The red gill crescent and black spot are bold features that work best when bass need high-contrast visuals to locate prey.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

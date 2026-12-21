@@ -51,6 +51,11 @@ image: strike-king-hybrid-hunter-chartreuse-black-back-red-gill-actual.webp
 
 ![[strike-king-hybrid-hunter-chartreuse-black-back-red-gill-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-hybrid-hunter-chartreuse-black-back-red-gill-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Hybrid Hunter 3.5 - Chart Black Back</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -105,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body wi... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
@@ -117,5 +130,5 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]], [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Unconfirmed — red with black craw bars]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]], [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]]
 

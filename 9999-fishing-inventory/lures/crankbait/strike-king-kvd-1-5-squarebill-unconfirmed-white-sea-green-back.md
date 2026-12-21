@@ -97,16 +97,24 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse tail tip catches light well in stained or muddy water, making the lure visible when clarity drops. This finish works across clear to murky conditions because the white pearl body provides contrast against dark rock or ripap. Retrieve near stumps or docks where bass hold during pre-spawn or summer months.
+**Best conditions.** *(general practice)* The chartreuse tail tip catches light well in stained or muddy water, making the lure visible when clarity drops. This finish works across clear to murky conditions because the white pearl body provides contrast against dark rock or ripap. Retrieve near stumps or docks where bass hold during pre-spawn or summer months.
 
 **Forage it imitates.** Sea-green scales fading into a bright tail mimic shad moving through shallow flats. The orange throat and black spot suggest the profile of bluegill or crawfish hiding near laydowns. Bass often mistake this natural presentation for injured prey in clear water.
 
-**When to pick another color.** If the white pearl body looks too bright against heavy grass, switch to a darker hue. The sea-green back may not stand out enough in very muddy water compared to high-visibility patterns. Use this finish when natural forage like shad are present.
+**When to pick another color.** *(general practice)* If the white pearl body looks too bright against heavy grass, switch to a darker hue. The sea-green back may not stand out enough in very muddy water compared to high-visibility patterns. Use this finish when natural forage like shad are present.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/viol... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
+- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
 

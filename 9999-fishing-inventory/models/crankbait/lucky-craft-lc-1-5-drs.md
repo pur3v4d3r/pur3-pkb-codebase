@@ -85,6 +85,18 @@ General practice: 12-15 lb fluorocarbon, medium-power 6'6-7' crankbait rod, loop
 
 Check that the rattle moves freely before fishing; the item shows a clear removable-style bill and split rings with two trebles. Tune the line tie if the bait tracks off center.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | 3 to 4 ft |
+| Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Buoyancy | floating; 6 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventory squarebills it is the small, loud option.

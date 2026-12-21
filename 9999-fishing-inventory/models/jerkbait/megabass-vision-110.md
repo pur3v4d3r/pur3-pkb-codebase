@@ -98,6 +98,18 @@ The manufacturer's page suggests a 6'11" medium/fast rod, a high-speed reel of a
 
 Factory hooks are light-wire Katsuage out-barb trebles per the Megabass page; the inventory baits carry black-nickel trebles. Because hooks are light, check them often and replace with the same size and weight so suspending balance holds. General practice (not sourced to Megabass): if the bait floats or sinks too much, add suspend strips or lead tape to the belly; if it runs crooked, tune the line tie slightly.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 3 colorways, 3 lures |
+| Cited depth | 4 to 6 ft |
+| Depth rank in category | 1 of 2 models with a cited depth (1 = deepest) |
+| Similar depth | [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] |
+| Buoyancy | suspending; 2 other jerkbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is the traditional-style version; the FX Tour Premium is a separate retailer listing at the same 4-3/8 inch and 1/2 oz with a distinct finish line, so use their records separately.
@@ -105,7 +117,7 @@ Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is th
 ## Field notes
 
 <!-- AI-DEPTH-START -->
-**Problem: Hook Bending.** The factory light-wire Katsuage trebles bend or dull sooner than heavy hooks during hard strikes. Check them often after each catch. Replace with the same size and weight to maintain suspending balance. Using heavier hooks may alter buoyancy, causing the bait to sink or float instead of hanging at depth.
+**Problem: Hook Bending.** *(general practice)* The factory light-wire Katsuage trebles bend or dull sooner than heavy hooks during hard strikes. Check them often after each catch. Replace with the same size and weight to maintain suspending balance. Using heavier hooks may alter buoyancy, causing the bait to sink or float instead of hanging at depth.
 
 **Problem: Buoyancy Drift.** If the lure floats or sinks too much, add suspend strips or lead tape to the belly. This adjusts neutral buoyancy without changing hook weight. Ensure the bait hangs level when paused. Incorrect balance ruins the strike trigger, as bass expect the lure to stay at depth during the pause phase.
 

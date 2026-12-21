@@ -40,5 +40,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-conditions-matrix|Conditions matrix]]
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-color-coverage|Color coverage]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

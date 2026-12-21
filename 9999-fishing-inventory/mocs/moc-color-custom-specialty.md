@@ -50,7 +50,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]
 
-- [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Unconfirmed — holographic gold]] x1 - medium (review)
+- [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]
 

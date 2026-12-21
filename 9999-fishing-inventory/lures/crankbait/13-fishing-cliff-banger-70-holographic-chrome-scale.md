@@ -98,6 +98,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
+- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow hologr... (Lucky Craft Pointer (SP / Deep Diver))]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
 

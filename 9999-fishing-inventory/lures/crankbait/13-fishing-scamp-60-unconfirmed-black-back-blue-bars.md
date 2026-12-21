@@ -93,7 +93,7 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The dark vertical bars on the blue sides break up the lure's outline in stained or muddy water. This finish works well around wood, laydowns, and riprap where bass hold tight to structure. The black-green back provides a natural shadow profile when fishing clear water near docks or chunk-rock.
 
-**Forage it imitates.** Blue sides with dark vertical bars mimic the lateral line and striping of shad or bluegill. The black-green back suggests a darker dorsal profile found in these forage species. This color pattern appeals to bass targeting schooling baitfish or panfish near shallow grass or stumps.
+**Forage it imitates.** *(general practice)* Blue sides with dark vertical bars mimic the lateral line and striping of shad or bluegill. The black-green back suggests a darker dorsal profile found in these forage species. This color pattern appeals to bass targeting schooling baitfish or panfish near shallow grass or stumps.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, a more natural shad pattern might outperform this high-contrast finish. The black eye and dark bars can look too bold in pristine conditions. Switch to a lighter belly or translucent hue when fish ignore bold markings.
 

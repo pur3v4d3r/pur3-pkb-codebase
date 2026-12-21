@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King Hybrid Hunter 3.5 - Unconfirmed — red with black craw bars
-- Strike King Hybrid Hunter Unconfirmed — red with black craw bars
+- Strike King Hybrid Hunter 3.5 - Delta Red
+- Strike King Hybrid Hunter Delta Red
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Hybrid Hunter
 size_label: '3.5'
 category: crankbait
 subcategory: medium-diver
-color: Unconfirmed — red with black craw bars
-color_confirmed: false
+color: Delta Red
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -43,29 +43,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - size-class by grid only (full)
-- 'color candidates (session 4, unverified): Delta Red, Fire Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars-actual.webp
 ---
-# Strike King Hybrid Hunter 3.5 - Unconfirmed — red with black craw bars
+# Strike King Hybrid Hunter 3.5 - Delta Red
 
 ![[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Hybrid Hunter 3.5 - Unconfirmed — red with black craw bars</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Hybrid Hunter 3.5 - Delta Red</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - size-class by grid only (full)
-> - color candidates (session 4, unverified): Delta Red, Fire Craw
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — red with black craw bars]
+[**Colorway**:: Delta Red]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -99,7 +102,7 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 <!-- AI-DEPTH-START -->
 **Best conditions.** The orange belly glows in stained water, making the lure visible when clarity drops. Solid red bodies with black rib barring stand out against dark laydowns or riprap. This finish works well near docks and grass edges where bass hold during pre-spawn or summer months.
 
-**Forage it imitates.** Black craw bars on a red body mimic the shell of a crawfish. The orange belly suggests the underside of a bluegill or big shad. Bass often target these prey items around rock structures and laydowns, making this color profile effective for triggering strikes.
+**Forage it imitates.** *(general practice)* Black craw bars on a red body mimic the shell of a crawfish. The orange belly suggests the underside of a bluegill or big shad. Bass often target these prey items around rock structures and laydowns, making this color profile effective for triggering strikes.
 
 **When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold red body with black rib barring may appear too unnatural. In such cases, switch to a more subtle finish. The orange belly can also look suspicious in very bright, shallow conditions.
 
@@ -107,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red (Strike King Hybrid Hunter Jr. 3)]]
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

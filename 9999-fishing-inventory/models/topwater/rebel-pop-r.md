@@ -89,6 +89,15 @@ General practice: a 6'6"-7'0" medium fast rod gives sharp twitches and sets hook
 
 Hook size and count were not confirmed from a cited source in this research, so they are omitted from specs. Tackle Warehouse sells upgraded trebles as a related category. General practice: swap in premium trebles of similar weight so the bait stays level; trim the feather if it fouls; if the bait lies on its side or does not pop, check the face for cracks and the line tie for a bend.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 7 colorways, 9 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, lighter, concave-mouth chugger with a classic discrete pop, while the Whopper Ploppers are prop baits that burn across the surface and cover water. Use the Pop-R when you can target a specific piece of cover with deliberate cadence; use a Plopper when you need to cover water quickly.
@@ -127,13 +136,13 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]] | 1 | medium |
+| [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone]] | 1 | medium |
 | [[rebel-pop-r-fire-tiger|Fire Tiger]] | 1 | high |
 | [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]] | 2 | high |
+| [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]] | 1 | medium |
 | [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]] | 2 | medium |
-| [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Unconfirmed - pale glow-white body, yellow eye, yellow/white feather]] | 1 | medium |
 | [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth]] | 1 | low |
-| [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Unconfirmed - smooth silver body, black back with scale print, holographic eye]] | 1 | medium |
-| [[rebel-pop-r-unconfirmed-white-red-gill-line|Unconfirmed - white/cream with red gill line, holographic eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html

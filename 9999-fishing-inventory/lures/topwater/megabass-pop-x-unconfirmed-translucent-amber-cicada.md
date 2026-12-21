@@ -106,6 +106,13 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body|Unconfirmed - pink head clear silver foil body (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver fo... (Heddon Zara Spook 4.5)]]
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-translucent-amber-cicada-actual-alt1.webp]]
 

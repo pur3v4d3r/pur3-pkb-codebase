@@ -101,6 +101,18 @@ A 7'-7'6" medium-heavy rod with a moderate tip, 6.4:1 reel, and 12-15 lb fluoroc
 
 Heavier baits stress split rings and hook hangers more; check them after hits on rock. Several baits in the inventory have rear blades or feathers, which add drag and may change the running depth. Tune by bending the line-tie slightly in small increments and retest. Upgrade trebles when fishing big fish.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 38 colorways, 44 lures |
+| Cited depth | 3 to 6 ft |
+| Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
+| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Sound | silent; 4 other crankbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a better wind and stain bait but a less natural one in clear water. Against the 2.5 Wake Bait, which shares its body shape, the squarebill dives and the wake bait does not.
@@ -126,7 +138,7 @@ The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a b
 
 **Winter.** This lure is less effective when water falls below fifty-five degrees, as bass metabolism slows and they rarely chase active baits. Avoid throwing it in cold conditions unless targeting specific warm-water pockets near docks. Switch to slower-moving lures that hold position longer without requiring constant power retrieval.
 
-**When not to throw it.** Avoid using this squarebill in open water lacking cover, as it relies on bouncing off structure to trigger strikes. Do not use it when water temperatures drop below fifty-five degrees or exceed eighty degrees significantly, as bass activity declines. Skip it if you need a tight vibration pattern for clear-water finesse fishing.
+**When not to throw it.** *(general practice)* Avoid using this squarebill in open water lacking cover, as it relies on bouncing off structure to trigger strikes. Do not use it when water temperatures drop below fifty-five degrees or exceed eighty degrees significantly, as bass activity declines. Skip it if you need a tight vibration pattern for clear-water finesse fishing.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

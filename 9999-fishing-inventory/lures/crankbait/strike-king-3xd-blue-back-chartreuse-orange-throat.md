@@ -52,6 +52,11 @@ image: strike-king-3xd-blue-back-chartreuse-orange-throat-actual.webp
 
 ![[strike-king-3xd-blue-back-chartreuse-orange-throat-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-3xd-blue-back-chartreuse-orange-throat-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK3XD.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Pro Model 3XD - Powder Blue Back Char</span> - quantity **1**, identification confidence **high**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -107,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
+- [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 

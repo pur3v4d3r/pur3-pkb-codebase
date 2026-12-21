@@ -93,9 +93,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The silver holographic scale foil catches light in clear water, making the walking bait visible from a distance. This finish works well on flats or near docks where bass hold during post-spawn periods. The cream back blends with stained water while the red eye ring adds contrast against submerged grass.
+**Best conditions.** *(general practice)* The silver holographic scale foil catches light in clear water, making the walking bait visible from a distance. This finish works well on flats or near docks where bass hold during post-spawn periods. The cream back blends with stained water while the red eye ring adds contrast against submerged grass.
 
-**Forage it imitates.** Cream sides over silver holographic scales mimic shad or herring moving through open water. The red front treble and black-nickel rear treble add flash that resembles fleeing baitfish. This color pattern suggests injured bluegill when worked near laydowns or stumps in summer heat.
+**Forage it imitates.** *(general practice)* Cream sides over silver holographic scales mimic shad or herring moving through open water. The red front treble and black-nickel rear treble add flash that resembles fleeing baitfish. This color pattern suggests injured bluegill when worked near laydowns or stumps in summer heat.
 
 **When to pick another color.** *(general practice)* If the red eye ring with black pupil becomes too conspicuous in muddy water, switch to a darker finish. The bone-white back may lack definition under heavy cloud cover or at night. Consider more natural tones when bass ignore the flash of silver holographic scales.
 
@@ -103,6 +103,12 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[heddon-zara-spook-unconfirmed-red-head-pearl-white-holographic|Unconfirmed - red head pearl white holographic (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -116,5 +122,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

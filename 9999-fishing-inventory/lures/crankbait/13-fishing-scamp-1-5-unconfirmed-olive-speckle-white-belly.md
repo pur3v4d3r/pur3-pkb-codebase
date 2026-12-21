@@ -110,6 +110,14 @@ Sources and basis for each spec are on [[13-fishing-scamp-1-5|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly|Unconfirmed — blue bluegill orange belly (6th Sense Crush 100X Squarebill)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-1-5-unconfirmed-olive-speckle-white-belly-actual-alt1.webp]]
 

@@ -99,9 +99,9 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The deep navy blue back blends into shadowed water near wood and stumps. This finish works in clear to stained water during pre-spawn through winter. Bass hold near laydowns, rock, riprap, and docks where the squarebill body deflects off structure without snagging.
+**Best conditions.** *(general practice)* The deep navy blue back blends into shadowed water near wood and stumps. This finish works in clear to stained water during pre-spawn through winter. Bass hold near laydowns, rock, riprap, and docks where the squarebill body deflects off structure without snagging.
 
-**Forage it imitates.** A yellow dot scale row mimics shad and bluegill. The gray-silver sides with a tan belly reflect light like baitfish in open water or near cover. The white fiber tuft at the rear hook adds vibration, attracting crawfish-eating bass in murky conditions.
+**Forage it imitates.** *(general practice)* A yellow dot scale row mimics shad and bluegill. The gray-silver sides with a tan belly reflect light like baitfish in open water or near cover. The white fiber tuft at the rear hook adds vibration, attracting crawfish-eating bass in murky conditions.
 
 **When to pick another color.** *(general practice)* If the gray-silver sides appear too bright in heavy stain, switch to a darker profile. When bass ignore the tan belly near docks, try a more aggressive pattern. The navy back may fade in very clear water, requiring a more natural shad imitation.
 
@@ -109,6 +109,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner (6th Sense Quake Lipless Crankbait)]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad-actual-alt1.webp]]

@@ -90,7 +90,7 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The clear bill and gold-olive translucency work well in stained water where light penetration is limited. Bass often hold near bluff walls or ledges during pre-spawn and fall periods. This finish allows the lure to remain visible without appearing overly bright, making it effective when fish are suspended over open water or points.
+**Best conditions.** *(general practice)* The clear bill and gold-olive translucency work well in stained water where light penetration is limited. Bass often hold near bluff walls or ledges during pre-spawn and fall periods. This finish allows the lure to remain visible without appearing overly bright, making it effective when fish are suspended over open water or points.
 
 **Forage it imitates.** *(general practice)* Black vertical bars and an orange chin suggest a small perch or baitfish with high contrast markings. The silver-green tail adds flash that mimics the reflective scales of live prey. These visual cues trigger strikes from bass looking for injured or slow-moving forage in deeper structures during winter months.
 
@@ -100,6 +100,14 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-orange-gold-perch-green-head|Unconfirmed — orange gold perch green head (6th Sense Cloud 9 C10)]]
+- [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch (River2Sea Whopper Plopper 110)]]
 
 ## My notes
 

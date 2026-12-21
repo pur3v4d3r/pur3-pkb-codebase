@@ -95,12 +95,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The blue-gray back with scale print blends into stained water where bass hold near submerged grass or laydowns. This finish works well in clear to muddy conditions during post-spawn and summer months, especially around docks and points where structure concentrates fish.
 
-**Forage it imitates.** Yellow/pearl sides with fine flake mimic the reflective quality of shad or herring. The white belly and black shoulder spot add contrast that resembles injured baitfish, making this lure effective when targeting species like bluegill in shallow flats or lily-pad edges.
+**Forage it imitates.** *(general practice)* Yellow/pearl sides with fine flake mimic the reflective quality of shad or herring. The white belly and black shoulder spot add contrast that resembles injured baitfish, making this lure effective when targeting species like bluegill in shallow flats or lily-pad edges.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble (6th Sense Crush 100X Squarebill)]]
+- [[13-fishing-cliff-banger-70-unconfirmed-holo-shad-pearl-red-eye|Unconfirmed — dark blue-grey back with hologr... (13 Fishing Cliff Banger 70)]]
+- [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -114,5 +122,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

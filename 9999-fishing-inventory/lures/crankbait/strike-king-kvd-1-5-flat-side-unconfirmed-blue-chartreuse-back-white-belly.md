@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

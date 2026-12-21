@@ -7,8 +7,8 @@ tags:
 - fishing/color/shad-natural
 - fishing/id/medium
 aliases:
-- Strike King Pro Model 6XD - Unconfirmed — gray back pearl white spot
-- Strike King Pro Model 6XD Unconfirmed — gray back pearl white spot
+- Strike King Pro Model 6XD - Gizzard Shad
+- Strike King Pro Model 6XD Gizzard Shad
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: Pro Model 6XD
 size_label: 6XD
 category: crankbait
 subcategory: deep-diver
-color: Unconfirmed — gray back pearl white spot
-color_confirmed: false
+color: Gizzard Shad
+color_confirmed: true
 color_family: shad-natural
 quantity: 1
 inventory_status: in-box
@@ -42,27 +42,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Gizzard Shad, Blue Gizzard Shad'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-6xd-unconfirmed-gray-back-pearl-white-spot-actual.webp
 ---
-# Strike King Pro Model 6XD - Unconfirmed — gray back pearl white spot
+# Strike King Pro Model 6XD - Gizzard Shad
 
 ![[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/descpage-SK6XD.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Unconfirmed — gray back pearl white spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King Pro Model 6XD - Gizzard Shad</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-6xd|Strike King Pro Model 6XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Gizzard Shad, Blue Gizzard Shad
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — gray back pearl white spot]
+[**Colorway**:: Gizzard Shad]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-shad-natural|Shad / Natural]]]
 
@@ -103,6 +106,14 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Sexy Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

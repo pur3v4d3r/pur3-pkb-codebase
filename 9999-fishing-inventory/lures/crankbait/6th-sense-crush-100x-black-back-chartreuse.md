@@ -94,9 +94,9 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The solid bright chartreuse sides cut through stained water effectively. Bass locate this high-contrast profile near wood, stumps, and riprap during pre-spawn or fall. The black back with scale pattern provides a natural silhouette against docks and laydowns in clear to stained clarity.
+**Best conditions.** *(general practice)* The solid bright chartreuse sides cut through stained water effectively. Bass locate this high-contrast profile near wood, stumps, and riprap during pre-spawn or fall. The black back with scale pattern provides a natural silhouette against docks and laydowns in clear to stained clarity.
 
-**Forage it imitates.** Bright chartreuse belly mimics the reflective underside of shad or bluegill. The black back with scale pattern suggests a crawfish shell when worked near rock or wood. This finish targets forage listed in model tactics without relying on seasonal assumptions.
+**Forage it imitates.** *(general practice)* Bright chartreuse belly mimics the reflective underside of shad or bluegill. The black back with scale pattern suggests a crawfish shell when worked near rock or wood. This finish targets forage listed in model tactics without relying on seasonal assumptions.
 
 **When to pick another color.** *(general practice)* If water clarity drops below stained levels, the bright chartreuse sides may appear too artificial. Switch away from this finish when bass ignore high-contrast profiles near docks or laydowns. The black eye and hooks remain visible but lack subtlety in heavy tannins.
 
@@ -104,6 +104,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-black-back-chartreuse-actual-alt1.webp]]

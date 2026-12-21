@@ -51,6 +51,11 @@ image: rapala-og-slim-06-chartreuse-craw-orange-belly-actual.webp
 
 ![[rapala-og-slim-06-chartreuse-craw-orange-belly-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[rapala-og-slim-06-chartreuse-craw-orange-belly-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html).
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rapala OG Slim 06 (Ott's Garage Slim) - Chartreuse Rootbeer Crawdad</span> - quantity **1**, identification confidence **high**. Model note: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -96,7 +101,7 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 <!-- AI-DEPTH-START -->
 **Best conditions.** The chartreuse-yellow body with green flake stands out in clear to stained water. This finish works well around rock, chunk-rock, riprap, wood, stumps, points, and ledges during pre-spawn, post-spawn, summer, and fall periods when bass are active near structure.
 
-**Forage it imitates.** Black crawfish-segment line art on the sides mimics crawfish movement. The chartreuse-yellow body with green flake also resembles shad and bluegill, making this lure effective for targeting multiple forage types in various water conditions.
+**Forage it imitates.** *(general practice)* Black crawfish-segment line art on the sides mimics crawfish movement. The chartreuse-yellow body with green flake also resembles shad and bluegill, making this lure effective for targeting multiple forage types in various water conditions.
 
 **When to pick another color.** *(general practice)* If the orange lower edge does not attract attention in heavily stained water, consider switching to a more visible finish. The chartreuse-yellow body with green flake may lose effectiveness in extremely murky conditions where contrast is critical.
 
@@ -104,6 +109,14 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled... (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

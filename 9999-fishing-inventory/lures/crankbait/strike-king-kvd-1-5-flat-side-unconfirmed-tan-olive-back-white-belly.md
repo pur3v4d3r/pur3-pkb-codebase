@@ -97,7 +97,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The tan-olive back with subtle scale print blends into stained water near points and ledges. This finish works well around wood and rock where bass hold. The orange throat adds a flash that attracts attention in clear water too.
+**Best conditions.** *(general practice)* The tan-olive back with subtle scale print blends into stained water near points and ledges. This finish works well around wood and rock where bass hold. The orange throat adds a flash that attracts attention in clear water too.
 
 **Forage it imitates.** A white belly paired with an orange throat mimics shad and bluegill. The black spot suggests a crawfish silhouette when viewed from above. This combination appeals to bass hunting near grass edges or rocky structures.
 
@@ -107,6 +107,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scal... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-green-back-yellow-stripe-chartreuse|Olive Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-tan-gray-back-yellow-stripe-pearl|Unconfirmed — Gray-tan scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 

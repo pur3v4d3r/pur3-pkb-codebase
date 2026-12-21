@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-back-tan-belly|Unconfirmed — Black head/back fading to blue-... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt1.webp]]
 

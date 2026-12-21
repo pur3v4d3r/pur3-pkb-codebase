@@ -86,12 +86,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 <!-- AI-DEPTH-START -->
 **Best conditions.** The olive-green scaled back with black vertical bars blends into stained water near grass edges and submerged vegetation. This finish works well in clear to stained conditions across pre-spawn, post-spawn, summer, fall, and winter seasons when targeting shad along flats, points, and ledges.
 
-**Forage it imitates.** Pearl white sides paired with an orange throat and belly edge mimic the flash of baitfish. While the model tactics list shad, the bluegill color family suggests it also resembles sunfish forage, making it effective in various water clarities where bass hunt near structure.
+**Forage it imitates.** *(general practice)* Pearl white sides paired with an orange throat and belly edge mimic the flash of baitfish. While the model tactics list shad, the bluegill color family suggests it also resembles sunfish forage, making it effective in various water clarities where bass hunt near structure.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 
 ## My notes
 

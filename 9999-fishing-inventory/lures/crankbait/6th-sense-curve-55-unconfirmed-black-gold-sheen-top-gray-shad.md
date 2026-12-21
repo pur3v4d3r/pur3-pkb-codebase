@@ -110,6 +110,13 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-jerkbait-unconfirmed-black-olive-back-red-eye|Unconfirmed - olive-black back, chrome-white... (6th Sense Jerkbait (unidentified; Provoke 106 family candidate))]]
+- [[6th-sense-jerkbait-unconfirmed-olive-back-chrome-dark-eye|Unconfirmed - olive back, chrome-white sides,... (6th Sense Jerkbait (unidentified; Provoke 106 family candidate))]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad-actual-alt1.webp]]
 
@@ -125,5 +132,5 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Unconfirmed — blue gray bluegill orange belly]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Unconfirmed — gray purple shad willow blade]]
+- Other colorways of this model: [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]]
 

@@ -93,6 +93,18 @@ Use the same gear as the standard Vision 110: a medium or medium-fast 6'8" to 7'
 
 Our sample carries black-nickel trebles at the front, middle and tail. Replace them with the same size and weight so the suspension stays neutral. General practice (not sourced to Megabass): if the bait floats or sinks, add or remove suspend strips or lead tape; if it runs crooked, tune the line tie.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 1 colorways, 1 lures |
+| Cited depth | 4 to 6 ft |
+| Depth rank in category | 1 of 2 models with a cited depth (1 = deepest) |
+| Similar depth | [[megabass-vision-110|Megabass Ito Vision 110]] |
+| Buoyancy | suspending; 2 other jerkbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Against the standard Vision 110 in this inventory, it shares the length, weight and depth on the retailer pages, so the difference lies in the FX finish and body print, which I could not source in detail. Against the Lucky Craft Pointer in this inventory, the Vision is the more darty, bill-driven bait.

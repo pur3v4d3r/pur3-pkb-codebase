@@ -99,6 +99,13 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream (13 Fishing Cliff Banger 70)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual-alt1.webp]]
 

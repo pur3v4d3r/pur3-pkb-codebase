@@ -93,9 +93,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The holographic eye catches light even in muddy water, making this finish effective across clear to stained conditions. Walk it along flats or near submerged grass during post-spawn and summer months when bass hold shallow.
+**Best conditions.** *(general practice)* The holographic eye catches light even in muddy water, making this finish effective across clear to stained conditions. Walk it along flats or near submerged grass during post-spawn and summer months when bass hold shallow.
 
-**Forage it imitates.** Full chrome plating mimics the flash of shad, herring, or bluegill. The red front treble adds a subtle blood trail effect that triggers strikes from predatory bass hunting in open water or around docks.
+**Forage it imitates.** *(general practice)* Full chrome plating mimics the flash of shad, herring, or bluegill. The red front treble adds a subtle blood trail effect that triggers strikes from predatory bass hunting in open water or around docks.
 
 **When to pick another color.** *(general practice)* If visibility drops significantly, switch to a darker finish. The nickel-plated body relies on flash; in heavy cover like laydowns or stumps, bass may prefer more defined profiles over reflective surfaces.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad|Unconfirmed - silver holographic (13 Fishing Magic Man 65)]]
+- [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Unconfirmed - black back chrome sides]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Unconfirmed - black gold bars feather]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Unconfirmed - black head smoke flake body feather]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
 

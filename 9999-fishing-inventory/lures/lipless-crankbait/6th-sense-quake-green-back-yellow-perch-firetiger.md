@@ -86,12 +86,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 **Forage it imitates.** Solid yellow sides paired with a red-orange belly edge mimic the flash of shad. The black vertical bars and head mask add definition that resembles baitfish movement. This colorway targets shad effectively, especially when they school near grass edges or points in clear to stained water.
 
-**When to pick another color.** If the black spot behind the gill blends too much with dark cover, switch to a lighter finish. In heavy winter conditions or deep ledges, this perch-firetiger pattern may lack contrast. Choose a more subdued tone when bass ignore the bright green back and yellow sides in murky water.
+**When to pick another color.** *(general practice)* If the black spot behind the gill blends too much with dark cover, switch to a lighter finish. In heavy winter conditions or deep ledges, this perch-firetiger pattern may lack contrast. Choose a more subdued tone when bass ignore the bright green back and yellow sides in murky water.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head (River2Sea Whopper Plopper 90)]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

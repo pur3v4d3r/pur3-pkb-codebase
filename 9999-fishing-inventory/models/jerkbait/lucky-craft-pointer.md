@@ -85,6 +85,16 @@ General practice: 6'6-7'2 medium rod with a moderate tip, 8-12 lb fluorocarbon; 
 
 Items show black nickel trebles and a clear plastic bill. Suspension varies with trebles and temperature; weighted stick-on strips can fine tune it (general practice).
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 14 colorways, 17 lures |
+| Cited depth | none, so it cannot be ranked against the other 3 jerkbaits |
+| Buoyancy | suspending; 2 other jerkbaits share it |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the squarebills in this set it is a finesse suspending search bait; versus the Pointer 100SP (standard) the deep-diver variant gets deeper but is less neutral.
@@ -96,9 +106,9 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 **Problem: Hook Snags on Cover.** *(general practice)* Black nickel trebles can catch on bluff walls or ledges. Ensure split rings are tight and hooks move freely without binding against the body. If snagging persists, consider trimming the bill slightly to reduce depth penetration near heavy structure, though this sacrifices some diving capability for better clearance around obstacles.
 
-**Problem: Line Twist Accumulation.** The darting action creates significant line twist over time. Use an 8 to 12 lb fluorocarbon leader as recommended for general practice to reduce visibility and abrasion. If using braided main line, add a swivel above the lure to prevent twisting from reaching your reel, maintaining smooth retrieves through stained or clear water conditions.
+**Problem: Line Twist Accumulation.** *(general practice)* The darting action creates significant line twist over time. Use an 8 to 12 lb fluorocarbon leader as recommended for general practice to reduce visibility and abrasion. If using braided main line, add a swivel above the lure to prevent twisting from reaching your reel, maintaining smooth retrieves through stained or clear water conditions.
 
-**FAQ: When should I pause?** Pause immediately after each jerk sequence. The suspending nature of this lure means it hangs neutral when motionless. Bass often strike during this stillness, mistaking the bait for an injured or dying minnow. Keep pauses longer in winter or pre-spawn periods when fish are less active and require more time to commit to the presentation.
+**FAQ: When should I pause?** *(general practice)* Pause immediately after each jerk sequence. The suspending nature of this lure means it hangs neutral when motionless. Bass often strike during this stillness, mistaking the bait for an injured or dying minnow. Keep pauses longer in winter or pre-spawn periods when fish are less active and require more time to commit to the presentation.
 
 **FAQ: How deep does it dive?** The deep-diver bill propels this slender minnow past standard four to five foot depths. It reaches deeper water columns effectively, making it suitable for targeting bass holding near ledges or open-water structures. Adjust your retrieve speed to control exact depth, but expect it to run significantly deeper than shallow-running jerkbaits in similar conditions.
 
@@ -119,6 +129,7 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad]] | 2 | medium |
 | [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]] | 1 | low |
 | [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow holographic scales]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]] | 1 | medium |
@@ -129,7 +140,6 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 | [[lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear|Unconfirmed - olive-gold back, pink-silver translucent sides]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-olive-black-pike-chrome|Unconfirmed - olive/black back with white drip bars, chrome sides]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only|Unconfirmed - pale pearl-gray (seen from top only)]] | 1 | low |
-| [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Unconfirmed - pearl white body with chartreuse-yellow lateral stripe]] | 2 | medium |
 | [[lucky-craft-pointer-unconfirmed-white-holographic-scales-chartreuse-head|Unconfirmed - pearl white, holographic scale dots, chartreuse head tint]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly|Unconfirmed - translucent ghost back, chrome sides, chartreuse belly]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-gold-perch-black-bars-clear|Unconfirmed - translucent gold perch with black bars]] | 1 | medium |

@@ -84,6 +84,15 @@ General practice: a 6'10" to 7'2" medium-power fast-action rod, a baitcaster or 
 
 General practice; hooks not verified for this bait. Tune by bending the line tie so the bait tracks straight on a twitch. Sharper trebles are a common upgrade, and suspend strips or lead tape adjust buoyancy for neutral depth. Check the belly and lip for a stamped model number to settle the identity.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 2 colorways, 2 lures |
+| Cited depth | none, so it cannot be ranked against the other 3 jerkbaits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper and the 106SK is slow-sinking; the HyperJerk 70 (2.76 in, 3/8 oz) is smaller. Settle the identity by comparing lip shape and weight in hand.

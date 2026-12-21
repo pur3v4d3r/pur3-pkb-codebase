@@ -89,6 +89,15 @@ General practice: a 7'3"-7'11" medium-heavy to heavy rod with a fast tip, 30-50 
 
 Retail text lists two #2 trebles (another source says #4; verify on your own bait). The line tie is on the nose, the front treble hangs beneath the belly and the rear off the tail. General practice: if it rides crooked or rolls, bend the line tie a hair away from the lean; straighten the tail shaft if it stalls; a sturdier #2 improves hooking on 4+ lb bass but can slow the tail slightly, so test boatside.
 
+## Role in my tackle box
+
+| Fact | Value |
+|---|---|
+| Owned | 7 colorways, 7 lures |
+| Cited depth | none, so it cannot be ranked against the other 9 topwater baits |
+
+Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
+
 ## Compared with other models in this inventory
 
 Versus the 90 and 75: the 110 is bigger and heavier (1 oz vs about 1/2 oz) and casts farther with a deeper, louder note and a larger bow wave; best on big water, heavy cover and big bass. The 90 is the everyday size and the 75 the finesse option on pressured water. In this inventory the 110 set leans toward bone/white and chrome finishes for shad forage, with Loon and Perch for contrast.

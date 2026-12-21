@@ -7,8 +7,8 @@ tags:
 - fishing/color/craw-red
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — bright red body, black craw rib print
-- Strike King KVD 1.5 HC Flat Side Crankbait Unconfirmed — bright red body, black craw rib print
+- Strike King KVD 1.5 HC Flat Side Crankbait - Chili Craw
+- Strike King KVD 1.5 HC Flat Side Crankbait Chili Craw
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Flat Side Crankbait
 size_label: '1.5'
 category: crankbait
 subcategory: flat-side
-color: Unconfirmed — bright red body, black craw rib print
-color_confirmed: false
+color: Chili Craw
+color_confirmed: true
 color_family: craw-red
 quantity: 1
 inventory_status: in-box
@@ -44,29 +44,32 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
 - 'model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used'
-- 'color candidates (session 4, unverified): Chili Craw, Fire Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs-actual.webp
 ---
-# Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — bright red body, black craw rib print
+# Strike King KVD 1.5 HC Flat Side Crankbait - Chili Craw
 
 ![[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Unconfirmed — bright red body, black craw rib print</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Flat Side Crankbait - Chili Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
+> Colorway name is confirmed; identification is medium.
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
-> - color candidates (session 4, unverified): Chili Craw, Fire Craw
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — bright red body, black craw rib print]
+[**Colorway**:: Chili Craw]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-craw-red|Craw / Red]]]
 
@@ -109,6 +112,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-red-craw-black-speckle|Chili Craw (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Chili Craw (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
 
 ## My notes
 

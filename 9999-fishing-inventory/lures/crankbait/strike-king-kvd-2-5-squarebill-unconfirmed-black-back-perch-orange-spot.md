@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark ver... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-unconfirmed-orange-gold-perch-green-head|Unconfirmed — orange gold perch green head (6th Sense Cloud 9 C10)]]
+- [[lucky-craft-pointer-unconfirmed-gold-perch-black-bars-clear|Unconfirmed - translucent gold perch with bla... (Lucky Craft Pointer (SP / Deep Diver))]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

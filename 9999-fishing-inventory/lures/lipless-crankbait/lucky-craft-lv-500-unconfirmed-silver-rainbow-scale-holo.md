@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
+- [[13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad|Unconfirmed - silver holographic (13 Fishing Magic Man 65)]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

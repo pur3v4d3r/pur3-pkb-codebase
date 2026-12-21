@@ -61,6 +61,7 @@ modified: '2026-12-20'
 - [[guide-depth-coverage|Depth coverage]]
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
+- [[guide-pick-a-bait|Pick a bait]]
 - [[glossary-fishing-terms|Glossary]]
 
 ## Dashboards

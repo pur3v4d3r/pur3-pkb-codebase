@@ -96,6 +96,14 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill|Unconfirmed — olive gold bluegill (6th Sense Crush 100X Squarebill)]]
+- [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill (13 Fishing Jabber Jaw 60)]]
+- [[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly|Olive Crush (13 Fishing Cliff Banger 70)]]
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-green-bluegill-orange-belly-actual-alt1.webp]]
 

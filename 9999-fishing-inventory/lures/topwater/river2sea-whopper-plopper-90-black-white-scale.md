@@ -92,7 +92,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 <!-- AI-DEPTH-START -->
 **Best conditions.** The gloss black body stands out sharply in clear, stained, or tannic water. Retrieve this lure near shallow grass, submerged vegetation, docks, laydowns, points, flats, and lily pads during post-spawn, summer, and fall periods to trigger strikes from bass holding in these structures.
 
-**Forage it imitates.** White mesh-scale flanks and a white gill bar mimic the profile of shad, bluegill, or small perch. The red eye adds a vital flash that draws attention from predatory fish targeting these specific baitfish species in open water or around cover.
+**Forage it imitates.** *(general practice)* White mesh-scale flanks and a white gill bar mimic the profile of shad, bluegill, or small perch. The red eye adds a vital flash that draws attention from predatory fish targeting these specific baitfish species in open water or around cover.
 
 **When to pick another color.** *(general practice)* If the white-spotted tail and high-contrast markings fail to attract bites, switch to a more natural finish. Bass may ignore this bold pattern when forage is scarce or water conditions demand subtle presentations that blend better with the surroundings.
 
@@ -100,6 +100,14 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body (River2Sea Whopper Plopper 75)]]
+- [[river2sea-whopper-plopper-110-black-white-scale|Loon (River2Sea Whopper Plopper 110)]]
+- [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

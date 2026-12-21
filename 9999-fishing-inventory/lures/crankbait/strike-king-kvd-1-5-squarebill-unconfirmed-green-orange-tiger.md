@@ -7,8 +7,8 @@ tags:
 - fishing/color/perch-firetiger
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse-green back with black tiger stripes
-- Strike King KVD 1.5 HC Squarebill (Silent) Unconfirmed — chartreuse-green back with black tiger stripes
+- Strike King KVD 1.5 HC Squarebill (Silent) - Green Pump Craw
+- Strike King KVD 1.5 HC Squarebill (Silent) Green Pump Craw
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,8 +26,8 @@ model: KVD 1.5 HC Squarebill (Silent)
 size_label: '1.5'
 category: crankbait
 subcategory: squarebill
-color: Unconfirmed — chartreuse-green back with black tiger stripes
-color_confirmed: false
+color: Green Pump Craw
+color_confirmed: true
 color_family: perch-firetiger
 quantity: 1
 inventory_status: in-box
@@ -44,27 +44,30 @@ id_confidence: medium
 conf_rank: 1
 needs_human_review: true
 review_reasons:
-- color-name-unconfirmed
-- 'color candidates (session 4, unverified): Firetiger, Green Pump Craw'
+- color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 image: strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger-actual.webp
 ---
-# Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse-green back with black tiger stripes
+# Strike King KVD 1.5 HC Squarebill (Silent) - Green Pump Craw
 
 ![[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger-actual.webp]]
 
+> [!example]- Official reference photo
+> ![[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger-official.webp]]
+>
+> Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).
+
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Unconfirmed — chartreuse-green back with black tiger stripes</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - Green Pump Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
-> Colorway name is NOT confirmed; identification is medium.
-> - color-name-unconfirmed
-> - color candidates (session 4, unverified): Firetiger, Green Pump Craw
+> Colorway name is confirmed; identification is medium.
+> - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
 ## Identification
 
-[**Colorway**:: Unconfirmed — chartreuse-green back with black tiger stripes]
+[**Colorway**:: Green Pump Craw]
 
-[**Colorway-Confirmed**:: no (descriptive placeholder)]
+[**Colorway-Confirmed**:: yes]
 
 [**Color-Family**:: [[moc-color-perch-firetiger|Perch / Fire Tiger]]]
 
@@ -97,9 +100,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse-green back cuts through stained water effectively. Black tiger stripes add contrast against rock or ripap structures. This finish works in clear to muddy conditions during pre-spawn, summer, and fall months when bass hold near stumps, laydowns, shallow grass, flats, or docks.
+**Best conditions.** *(general practice)* The chartreuse-green back cuts through stained water effectively. Black tiger stripes add contrast against rock or ripap structures. This finish works in clear to muddy conditions during pre-spawn, summer, and fall months when bass hold near stumps, laydowns, shallow grass, flats, or docks.
 
-**Forage it imitates.** Orange belly paired with black tiger stripes mimics the profile of bluegill and crawfish. The chartreuse-green back suggests shad movement in shallow cover. Squarebill design allows precise deflection off hard structure like rock or docks while targeting these specific prey types.
+**Forage it imitates.** *(general practice)* Orange belly paired with black tiger stripes mimics the profile of bluegill and crawfish. The chartreuse-green back suggests shad movement in shallow cover. Squarebill design allows precise deflection off hard structure like rock or docks while targeting these specific prey types.
 
 **When to pick another color.** *(general practice)* If water clarity drops significantly below muddy thresholds, consider a more solid profile. The chartreuse-green back may lack visibility in extremely dark conditions compared to high-contrast solids. Black tiger stripes and orange belly work best when some light penetrates the water column.
 
@@ -107,6 +110,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly (6th Sense Crush 100X Squarebill)]]
+- [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars,... (13 Fishing Scamp 60)]]
 
 ## My notes
 

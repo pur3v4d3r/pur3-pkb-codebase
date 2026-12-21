@@ -108,6 +108,14 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 <!-- AI-DEPTH-END -->
 
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-red-eye|Unconfirmed — pearl holo shad red eye (6th Sense Cloud 9 C10)]]
+- [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars (6th Sense Cloud 9 C10)]]
+- [[6th-sense-crush-100x-unconfirmed-olive-black-back-holo-shad-chartreuse|Unconfirmed — olive black back holo shad char... (6th Sense Crush 100X Squarebill)]]
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-teal-back-pearl-olive-holo-actual-alt1.webp]]
 

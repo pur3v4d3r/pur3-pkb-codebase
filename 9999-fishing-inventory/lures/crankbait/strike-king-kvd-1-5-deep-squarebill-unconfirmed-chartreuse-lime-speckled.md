@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 <!-- AI-DEPTH-START -->
 **Best conditions.** The green-lime back cuts through stained water effectively, while the white lower belly provides contrast in clearer sections. Run this near grass edges or submerged wood where bass hold during fall. The bright chartreuse tone stands out when visibility drops slightly.
 
-**Forage it imitates.** Fine black speckling on the lime body mimics the natural markings of shad or bluegill. The dark eye adds realism to the profile, suggesting a live baitfish moving through cover. This finish suggests small schooling prey rather than bottom-dwelling craws.
+**Forage it imitates.** *(general practice)* Fine black speckling on the lime body mimics the natural markings of shad or bluegill. The dark eye adds realism to the profile, suggesting a live baitfish moving through cover. This finish suggests small schooling prey rather than bottom-dwelling craws.
 
 **When to pick another color.** *(general practice)* If the water becomes extremely murky, the white belly may lack sufficient contrast against heavy sediment. In such cases, switch to a darker profile that blocks light better. The current chartreuse tone works best when some light penetrates the water column.
 
@@ -103,6 +103,14 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
+
+## Similar finishes in my box
+
+Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
+
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad (6th Sense Cloud 9 C10)]]
 
 ## My notes
 
@@ -116,5 +124,5 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Unconfirmed — Blue-gray back with yellow-chartreuse lateral stripe]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
 
