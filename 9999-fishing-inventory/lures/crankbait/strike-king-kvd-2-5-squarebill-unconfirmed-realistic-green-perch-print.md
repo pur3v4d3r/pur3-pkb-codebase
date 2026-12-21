@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green perch scale pattern blends into stained water near wood or riprap. This finish works in clear to muddy conditions around bluff walls and docks. The realistic print helps bass ignore the lure when visibility drops, making it effective near rock points and grass edges.
+
+**Forage it imitates.** Dark vertical bars mimic the profile of larger shad or crawfish. The copper belly adds flash that attracts attention in low light. This realistic printed finish suggests a natural prey item, triggering strikes from bass hunting near structure like docks and points.
+
+**When to pick another color.** *(general practice)* If the red-orange eye fails to draw attention in very clear water, switch to a brighter hue. The olive-green perch scale pattern may vanish in high-visibility conditions. Choose a more contrasting finish when bass are not reacting to this subtle, realistic presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

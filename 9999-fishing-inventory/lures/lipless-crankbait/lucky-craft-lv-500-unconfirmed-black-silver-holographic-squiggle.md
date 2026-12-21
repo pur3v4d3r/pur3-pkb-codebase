@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange and blue holographic squiggle on the silver sides catches light well in stained water. This finish works near submerged grass edges and ledges during pre-spawn or fall periods. The dark gray-black back provides a natural silhouette against darker bottoms, making it effective when bass hold near points or flats.
+
+**Forage it imitates.** *(general practice)* The silver sides with holographic markings mimic the flash of shad or baitfish schooling in open water. The yellow eye adds a realistic focal point that can trigger strikes from predatory bass. This color profile suggests a forage base that relies on movement and reflection rather than specific pattern matching.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle holographic squiggle may not stand out enough. In such cases, a brighter or more solid color might be better. The red front treble and gold split ring are visible details but do not influence forage imitation significantly in low visibility conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

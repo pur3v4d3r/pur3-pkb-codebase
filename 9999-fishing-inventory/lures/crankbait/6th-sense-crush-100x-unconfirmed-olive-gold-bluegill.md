@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back with bars blends into stained water near wood or stumps. This finish works in clear to stained clarity during pre-spawn through winter. The gold sides add flash when bass hold near riprap or docks, making it effective across multiple seasons without needing heavy cover.
+
+**Forage it imitates.** Gold and orange honeycomb sides mimic the reflective scales of shad or bluegill. The black gill spot reinforces a sunfish profile, while the white thread on the rear treble suggests movement. These visual cues target bass feeding on small forage near rock or laydowns.
+
+**When to pick another color.** *(general practice)* If water is extremely murky, the subtle olive back may lack contrast. In such cases, switch to a brighter hue. The current finish relies on moderate clarity to show its barred pattern and honeycomb sides effectively against wood or stumps.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill-actual-alt1.webp]]
 

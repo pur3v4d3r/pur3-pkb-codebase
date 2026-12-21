@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The rainbow holographic scale flash cuts through stained water effectively, drawing attention when visibility drops. This finish works well around wood and stumps during pre-spawn or fall periods. The dark chrome sides help it blend into chunk-rock environments while the silver belly provides necessary contrast in clear conditions.
+
+**Forage it imitates.** *(general practice)* Black-blue back fading into dark chrome sides suggests a baitfish with heavy lateral line markings. The silver belly mimics the reflective underside of shad or bluegill sunfish. This color pattern resembles injured forage that has lost its natural camouflage, triggering reaction strikes from bass holding near laydowns.
+
+**When to pick another color.** *(general practice)* If the black eye and dark back become too subtle in heavily stained water, switch to a brighter hue. The rainbow flash may not penetrate murky depths as well as solid chartreuse or orange finishes. Consider changing colors when bass ignore the silver belly reflection despite active feeding signs near riprap.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The faint purple-grey scaled back blends into submerged grass and riprap edges in clear to stained water. This finish works well on flats and points during pre-spawn, summer, or fall when bass hold near structure.
+
+**Forage it imitates.** *(general practice)* A pearlescent white body with blue sheen mimics shad, while the large black spot behind the gill suggests a bluegill. The thin yellow lateral line adds realism for crawfish imitation in general practice.
+
+**When to pick another color.** *(general practice)* If the red eye and pearl blue sheen fail to attract strikes in heavy cover, switch to a darker hue. The subtle scaled back may lack visibility in murky water where high-contrast patterns perform better for general bass fishing.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

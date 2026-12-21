@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The yellow ringed eye stands out against the black-olive head when light filters through stained water. This finish works well near bluff-walls and ledges where bass hold during pre-spawn or winter months. The chrome silver sides add flash in clear water, helping locate fish on points or in open-water zones.
+
+**Forage it imitates.** *(general practice)* White vertical drip bars mimic the pattern of baitfish scales. The chrome silver sides reflect light like shad or herring, while the olive back blends with submerged structure. This combination suggests a fleeing school of small forage, triggering strikes from bass holding near ledges or open-water edges.
+
+**When to pick another color.** *(general practice)* If the water is heavily stained and visibility drops, the yellow-gold drip bars may not stand out enough. In such cases, switch to a brighter or more contrasting finish. The current design suits clear to moderately stained conditions but loses effectiveness when bass rely less on sight.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

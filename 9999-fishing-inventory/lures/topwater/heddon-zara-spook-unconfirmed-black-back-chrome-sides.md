@@ -92,6 +92,18 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The polished chrome sides catch light effectively in clear water, making the walking bait visible from a distance. This finish works well on flats or near docks where bass hold during post-spawn periods. The black head provides a solid silhouette against bright skies, aiding detection by fish in stained conditions.
+
+**Forage it imitates.** Scale-printed back and chrome sides mimic the flash of shad or herring moving along submerged grass. The small holographic eye adds realism to the profile, suggesting a live baitfish. This combination appeals to bass targeting forage near laydowns or stumps where prey congregates.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

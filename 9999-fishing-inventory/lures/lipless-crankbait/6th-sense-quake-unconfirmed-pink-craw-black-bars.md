@@ -80,6 +80,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green chrome eye stands out against the hot pink body in clear water. This finish works well near grass edges and submerged vegetation where bass hold during pre-spawn or summer months. The irregular black bars help break up the silhouette when fishing points or ledges in stained conditions.
+
+**Forage it imitates.** The darker red-pink back mimics the dorsal shading of shad. While the hot pink hue is unusual, the black spots and bars suggest a distressed baitfish or crawfish. This combination appeals to bass looking for injured prey near flats or structure during post-spawn periods.
+
+**When to pick another color.** *(general practice)* The black mask around the eye may appear too bold in very murky water. If visibility drops significantly, a more natural shad pattern might be better. The hot pink body can look artificial in extremely clear, shallow flats where bass are pressured.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

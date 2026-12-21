@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse tail tip catches light well in stained or muddy water, making the lure visible when clarity drops. This finish works across clear to murky conditions because the white pearl body provides contrast against dark rock or ripap. Retrieve near stumps or docks where bass hold during pre-spawn or summer months.
+
+**Forage it imitates.** Sea-green scales fading into a bright tail mimic shad moving through shallow flats. The orange throat and black spot suggest the profile of bluegill or crawfish hiding near laydowns. Bass often mistake this natural presentation for injured prey in clear water.
+
+**When to pick another color.** If the white pearl body looks too bright against heavy grass, switch to a darker hue. The sea-green back may not stand out enough in very muddy water compared to high-visibility patterns. Use this finish when natural forage like shad are present.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

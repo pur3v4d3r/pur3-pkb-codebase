@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple-black back blends into shadowed rock ledges and chunk-rock structures. This finish works in clear to stained water during pre-spawn through fall. Bass hold near riprap, stumps, and points where the dark dorsal profile matches natural cover edges.
+
+**Forage it imitates.** Chartreuse-yellow lateral wash over pearl-white sides mimics shad and bluegill. The black gill spot and ring eye add realistic detail for crawfish imitation near wood cover. These markings trigger strikes when bass key on small baitfish or crustaceans.
+
+**When to pick another color.** *(general practice)* If water turns extremely muddy, the pearl-white/gray sides may lack contrast. Switch to a brighter hue when bass ignore subtle shad patterns. The chartreuse wash helps in stained water but fails in heavy silt where high-visibility plastics perform better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

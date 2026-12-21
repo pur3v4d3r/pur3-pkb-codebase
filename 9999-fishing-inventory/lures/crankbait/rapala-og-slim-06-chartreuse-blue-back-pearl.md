@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow belly edge cuts through stained water, making this finish visible when clarity drops. Bass often hold near rock or chunk-rock in pre-spawn and summer phases. The aqua-blue back blends with riprap shadows, allowing the lure to trigger strikes on points and ledges where fish ambush prey.
+
+**Forage it imitates.** Pearl white sides paired with a black gill spot mimic shad or bluegill drifting near stumps. The orange throat blush on some units adds a crawfish-like profile, appealing to bass hunting in wood cover. This color scheme suggests small baitfish moving along ledges during post-spawn and fall periods.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the bright chartreuse belly may appear unnatural. Switch to a more subdued finish when bass ignore flashy presentations near open rock. The ring eye and scale print work well in stained conditions, but muted tones often outperform this vibrant look in high-visibility scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[megabass-vision-110|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[megabass-vision-110|Megabass Ito Vision 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic silver scale-pattern sides reflect light effectively in clear or stained water. This finish works well near points, bluff-walls, docks, open-water, and submerged-grass during pre-spawn, fall, winter, or post-spawn periods when bass are active.
+
+**Forage it imitates.** The bright chartreuse belly contrasts with the metallic blue-to-black back to mimic shad and baitfish. The dark eye with gold ring adds realism, helping the lure resemble natural prey that bass target in these conditions.
+
+**When to pick another color.** *(general practice)* The black nickel trebles may not stand out enough in very murky water. If visibility drops significantly, consider a more solid or high-contrast finish that cuts through the murk better than this holographic silver and chartreuse combination.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly-actual-alt1.webp]]
 

@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The prism holographic eye catches light in clear water, while the olive body blends into stained conditions. This finish works near laydowns and docks where bass hold. The gold-orange belly adds flash when sun hits the surface, making it effective around wood and rock structures.
+
+**Forage it imitates.** The holographic gold scales mimic juvenile bluegill moving through grass-edges. The olive back suggests shad drifting near flats, while the gill plate detail hints at crawfish hiding under cover. This color profile appeals to bass hunting varied prey in mixed environments.
+
+**When to pick another color.** *(general practice)* If water turns muddy, the holographic eye may not stand out enough. In heavy grass, the gold-orange belly might look unnatural compared to darker finishes. Consider switching when bass ignore flashy lures or when targeting deeper, less active fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

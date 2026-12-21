@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The deep metallic red body reflects light well in stained water, while the black craw bars provide definition in clear conditions. This finish works effectively around submerged grass and riprap edges where bass hold during pre-spawn or summer months.
+
+**Forage it imitates.** Black craw bars paired with an orange-yellow belly edge mimic the profile of a crawfish or bluegill. The red eye adds a realistic touch that triggers strikes from bass targeting shad or smaller baitfish near flats and points.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle contrast of the black bars may vanish. In such cases, switch to a brighter or more solidly colored lure that stands out better against heavy sediment, ensuring visibility remains high for hesitant fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

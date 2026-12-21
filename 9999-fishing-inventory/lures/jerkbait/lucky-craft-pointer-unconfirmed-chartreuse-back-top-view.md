@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid bright chartreuse back stands out in stained water or clear depths near bluff walls. This high-visibility finish works well during pre-spawn, fall, and winter when bass hold on points or ledges. The clear deep-diver bill helps it reach target zones without snagging.
+
+**Forage it imitates.** *(general practice)* A lime-colored back suggests a small, flashy baitfish rather than a specific species. In open water or near structure, this brightness mimics the flash of shad or minnows. The lack of flank detail means it relies on movement and color contrast to trigger strikes.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, this bright chartreuse may appear too artificial. Switch to a darker or more natural finish when bass are pressured or feeding on bottom-dwelling prey. The unknown flank limits its realism in heavy cover scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

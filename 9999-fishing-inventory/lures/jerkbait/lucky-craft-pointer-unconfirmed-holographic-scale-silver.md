@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark blue-gray back blends into shadowed bluff walls and ledges. This finish works in clear or stained water during pre-spawn, fall, and winter. The long clear bill helps it dive deep near points and open-water structures where bass hold tight to the bottom.
+
+**Forage it imitates.** *(general practice)* Chrome silver body with multicolor holographic scale foil mimics shad or baitfish flash. The black eye adds realism. In stained water, the rainbow reflection attracts attention from a distance, while the dark back provides a natural silhouette against open-water backgrounds.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle holographic scales may not stand out enough. The chrome silver body relies on light reflection, so switch to a more solid or high-contrast pattern if visibility drops significantly below what stained water typically offers.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

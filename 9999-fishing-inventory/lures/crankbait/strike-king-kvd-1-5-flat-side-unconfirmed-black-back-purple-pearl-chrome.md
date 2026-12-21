@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back line contrasts sharply against stained water, making the lure visible from a distance. Cast near points and ledges where bass hold. The chrome-pearl sides with purple sheen near tail flash effectively in clear water too. Retrieve steadily along rock or wood cover to trigger strikes.
+
+**Forage it imitates.** A yellow cheek and gold eye mimic the profile of a bluegill or shad. The chrome-pearl sides with purple sheen near tail suggest a schooling baitfish moving through grass-edges. Bass often target these forage types near structure. The lack of spots keeps the profile clean and natural.
+
+**When to pick another color.** *(general practice)* If water turns extremely muddy, the chrome-pearl sides with purple sheen near tail may not provide enough contrast. Switch to a brighter or darker finish in heavy silt. The black back line works well in stained conditions, but pure darkness might be needed for zero visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

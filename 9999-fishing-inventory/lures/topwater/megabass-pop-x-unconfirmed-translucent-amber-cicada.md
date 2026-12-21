@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[megabass-pop-x|Megabass Pop-X 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pink flash insert catches light in clear water, making the lure visible when bass are sight-feeding. Stained water also works well because the translucent amber body allows internal dark bars to create contrast against murky backgrounds. Retrieve near docks or grass edges where structure concentrates fish during spawn or summer months.
+
+**Forage it imitates.** Dark brown molded head and pale marking on the back resemble a bluegill's profile. The clear amber-yellow body with internal bars mimics shad or small baitfish seen through water. This finish suggests injured prey, triggering strikes from bass hunting near flats or laydowns.
+
+**When to pick another color.** *(general practice)* If the gray/black feather dressed rear treble blends too much with heavy cover, switch to a brighter option. In very murky water, the translucent body may lack definition, so choose a solid-colored lure instead. Avoid this finish if bass are ignoring subtle presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-translucent-amber-cicada-actual-alt1.webp]]
 

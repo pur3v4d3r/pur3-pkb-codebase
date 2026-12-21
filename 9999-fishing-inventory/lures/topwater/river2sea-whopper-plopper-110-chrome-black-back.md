@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The glitter-grey prop tail catches light in clear water, making the lure visible from a distance. Bass often target this flash near docks or laydowns during pre-spawn and summer months. The chrome body reflects sunlight effectively in open-water flats, drawing strikes when fish are suspended.
+
+**Forage it imitates.** A red gill line mimics the blood vessels of a dying shad or bluegill. The full chrome body with scale texture resembles large shiners struggling on the surface. Bass mistake this movement for injured prey, especially near submerged grass or lily-pads where baitfish congregate.
+
+**When to pick another color.** *(general practice)* The black head eye stands out sharply in muddy water, potentially spooking wary fish. In tannic conditions, a more natural finish may blend better with the surroundings. If bass ignore the high-contrast chrome back, switch to a subdued pattern that matches the murky environment.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-110-chrome-black-back-actual-alt1.webp]]
 

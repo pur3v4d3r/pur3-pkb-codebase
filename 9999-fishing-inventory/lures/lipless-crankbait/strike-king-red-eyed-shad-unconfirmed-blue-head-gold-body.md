@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue head and back profile works well in clear to stained water. Retrieve this lipless crankbait near submerged grass, riprap, or points during pre-spawn, summer, or fall. The horizontal front treble on cloth aids presentation around these structures.
+
+**Forage it imitates.** A gold-metallic body with an orange-ish chin and black spot mimics shad, crawfish, or bluegill. The red eye adds a realistic trigger point for bass targeting these specific prey items in the water column.
+
+**When to pick another color.** *(general practice)* If the gold-metallic body and blue head fail to attract strikes, consider switching finishes. This custom-specialty look may not stand out enough in extremely murky water or when bass are ignoring flashy presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

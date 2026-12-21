@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-tan back blends into stained water near submerged grass or wood. This finish works well in clear to stained conditions during fall. Bass often hold near rock, stumps, or grass edges where this squarebill can be worked effectively.
+
+**Forage it imitates.** White pearl sides and belly mimic shad or bluegill. The black gill spot adds realism for craw imitation. This color profile suggests natural prey found around structure like wood or rock in various water clarities.
+
+**When to pick another color.** *(general practice)* If the olive-tan back appears too dark in very clear water, switch to a lighter option. When bass ignore the white pearl belly near grass edges, try a more aggressive hue. This finish suits fall conditions best.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

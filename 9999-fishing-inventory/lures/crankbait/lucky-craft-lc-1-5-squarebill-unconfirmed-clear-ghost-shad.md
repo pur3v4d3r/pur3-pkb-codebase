@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The white shell-like bill cuts through stained water effectively, maintaining visibility when clarity drops. This finish works well around wood and laydowns during pre-spawn or fall periods. The translucent body allows light to pass through, making it suitable for clear conditions as well.
+
+**Forage it imitates.** *(general practice)* Blue-pearl sides with a yellow-olive lateral stripe mimic small baitfish or shad. The light speckle and black spot behind the gill add realism, resembling injured prey. These details help attract bass in various water types without relying on specific forage claims.
+
+**When to pick another color.** *(general practice)* If targeting deeper structures like chunk-rock or riprap, consider a more opaque finish. The clear ghost shad may lack contrast in heavily stained waters. Opt for brighter colors when bass are less active or visibility is extremely low.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -79,6 +79,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright cobalt blue back stands out in clear water, while the chrome sides flash effectively in stained conditions. Run this lure along grass edges and submerged vegetation where bass hold near points and ledges during pre-spawn or post-spawn periods.
+
+**Forage it imitates.** The orange-peach belly edge mimics the natural underside of shad, making this finish a direct match for that specific forage. The red-brown eye and black spot behind the gill add realistic detail to the profile.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the chrome sides may not provide enough contrast. Consider switching when bass ignore the shad-like profile on flats or ledges, indicating a need for different prey imitation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

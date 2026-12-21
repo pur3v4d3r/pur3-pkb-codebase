@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple-black back blends into shadowed water while gold glitter catches light in clear or stained conditions. Run this lipless crankbait along grass edges, submerged vegetation, or riprap during pre-spawn, summer, and fall. The vibration helps locate fish near points and flats where structure concentrates baitfish.
+
+**Forage it imitates.** A red body with a yellow belly edge mimics the profile of shad, crawfish, or bluegill. The black spot and white 2-TAP stamp add visual triggers that resemble injured prey. Silver hooks remain inconspicuous while the lure rattles through cover, enticing strikes from bass targeting these specific forage types.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the gold glitter and red body may lack sufficient contrast. Switch to a brighter or more solid hue when bass ignore the subtle flash of this finish. The black eye and purple back work well in stained water but might fade in heavy silt compared to high-visibility alternatives.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

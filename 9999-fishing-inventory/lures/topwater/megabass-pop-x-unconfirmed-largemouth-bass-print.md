@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[megabass-pop-x|Megabass Pop-X 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black dorsal area blends into shadowed water while green-gold sides catch light in clear or stained conditions. Bass often hold near shallow grass edges, docks, and points during spawn through fall. Retrieve with pauses to let the popper settle before striking.
+
+**Forage it imitates.** Dark spot rows on green-gold flanks mimic bluegill patterns, while the molded bass-face head suggests a small baitfish or shad. The red-threaded rear treble adds flash that triggers reaction strikes from ambush predators hiding near laydowns or flats.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the subtle green-gold sides may lack visibility. Switch to a brighter finish when bass ignore the natural bluegill-green profile. The black back works well in stained water but can fade in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-largemouth-bass-print-actual-alt1.webp]]
 

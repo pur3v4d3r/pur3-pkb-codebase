@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver eye catches light in clear water, making this finish effective near submerged grass or wood. Bass often hold along rock structures during fall when visibility is good. The faint iridescent blue sheen helps the lure stand out without appearing unnatural in stained conditions.
+
+**Forage it imitates.** A solid pearl white body mimics shad or bluegill, common prey near grass edges. The lack of a back pattern keeps the profile simple, resembling baitfish that school in open water. Craws may also be targeted if retrieved slowly over rocky bottoms.
+
+**When to pick another color.** *(general practice)* If the water becomes heavily stained or muddy, switch to a darker finish with more contrast. The faint lilac sheen might not provide enough visibility in low-light scenarios. A patterned back could help attract attention when bass are less active.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

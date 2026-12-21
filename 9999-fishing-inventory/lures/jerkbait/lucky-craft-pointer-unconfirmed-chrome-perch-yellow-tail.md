@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green barred back blends into stained water near bluff walls. Chrome holographic flanks catch light in clear water over ledges. This finish works well during pre-spawn and fall when bass hold points or open water.
+
+**Forage it imitates.** *(general practice)* Olive-green bars mimic small perch moving along structure. The chrome head and flanks suggest a shad with reflective scales. Yellow-gold translucent tail tip adds flash that attracts attention in low light.
+
+**When to pick another color.** *(general practice)* If water is extremely murky, the chrome holographic flanks may not stand out enough. In heavy cover, a darker back might be more effective. Consider switching if bass ignore the yellow-gold tail tip during winter strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

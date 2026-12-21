@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back blends into stained or tannic water where visibility drops. Cast near docks, laydowns, or shallow grass during post-spawn, summer, or fall. The black vertical bars break up the silhouette against submerged vegetation and lily pads, making it effective in clear to murky conditions alike.
+
+**Forage it imitates.** Black vertical bars mimic the pattern of small perch or bluegill. The silver stripe adds flash reminiscent of shad, while the red gill line and fin suggest injury or vitality. Bass often target these forage types near points and flats, especially when the clear belly reflects light from below.
+
+**When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, the bold black head and red accents may appear unnatural. In such cases, switch to a more subdued finish. The olive-green back works well in stained water, but high-visibility colors might be needed if fish ignore this pattern despite proper presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-curve-55|6th Sense Curve 55]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black-purple back with gold honeycomb sheen cuts through clear water effectively. This finish works well near chunk-rock and flats in fall. The dark eye adds definition against rock structures, making it a solid choice for points and grass-edges where bass hold.
+
+**Forage it imitates.** Gray-silver sides with purple tint mimic shad and small bluegill. The white head contrasts sharply, resembling the bright underside of baitfish. This color profile suggests crawfish imitation near rock cover, appealing to bass feeding on natural prey in clear conditions.
+
+**When to pick another color.** *(general practice)* If water clarity drops, the gold honeycomb sheen may lack visibility. Switch away from this finish when targeting deeper flats without rock structure. The purple tint might not stand out in stained water, so choose a brighter option for low-visibility scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad-actual-alt1.webp]]
 

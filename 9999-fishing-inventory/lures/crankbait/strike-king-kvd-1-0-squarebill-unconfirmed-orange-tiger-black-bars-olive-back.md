@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red eye stands out against the dark olive-yellow back when light filters through stained water. This finish works well near stumps and docks where bass hold after spawning. The bold black tiger bars break up the outline, making it effective in clear water too.
+
+**Forage it imitates.** Orange sides and belly mimic the flash of small bluegill or young shad. The scale print on the back adds realism, while the black tiger bars suggest movement in the water. Crawfish are also targeted by this color scheme near wood cover.
+
+**When to pick another color.** *(general practice)* If the orange throat blends too much with muddy flats, switch to a brighter hue. In heavy grass or riprap, the dark olive-yellow back may not stand out enough. Consider a more contrasting finish if bass ignore this one during fall.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark green-black scaled back blends into shadowed rock ledges in clear or stained water. This finish works well during summer and fall when bass hold near structure. The gold eye adds a subtle flash that draws attention without spooking fish in moderate light.
+
+**Forage it imitates.** Silver-blue sides and belly mimic the reflective underside of adult shad or big bluegill. The yellow-green lateral line suggests movement through water, appealing to bass hunting near rock cover. This color profile matches common forage found in deeper structures during warmer months.
+
+**When to pick another color.** *(general practice)* If the silver-blue sides appear too bright in heavily stained water, switch to a darker finish. The gold eye may stand out too much in murky conditions, reducing effectiveness. In such cases, choose a more subdued color that matches low visibility environments.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

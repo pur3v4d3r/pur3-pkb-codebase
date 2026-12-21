@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple gill spot stands out against murky water, making this finish effective in muddy or stained conditions. Cast near rock, riprap, or docks where bass hold during pre-spawn, summer, and fall. The squarebill design deflects off stumps and laydowns without snagging.
+
+**Forage it imitates.** Dark vertical bars on a green-brown back mimic the profile of bluegill or crawfish. The pinkish white belly adds realism when viewed from below. This color pattern suggests bottom-dwelling prey, suitable for targeting bass feeding near shallow grass or flats.
+
+**When to pick another color.** *(general practice)* If the red eye and purple gill spot appear too bold in crystal clear water, switch to a more natural shad pattern. In highly pressured areas, bass may reject high-contrast finishes. Choose a subtler hue when fish are wary or visibility is extremely high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

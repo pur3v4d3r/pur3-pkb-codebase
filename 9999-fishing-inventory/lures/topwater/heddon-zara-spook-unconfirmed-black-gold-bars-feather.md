@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic eye catches light even when the water is stained or muddy. This finish works well on flats or near docks during post-spawn and summer periods. The glossy black body provides a strong silhouette against lily pads or submerged grass, making it effective in various clarity levels.
+
+**Forage it imitates.** Cream and gold curved bars along the side mimic the lateral lines of shad or herring. The purple tint at the belly adds a subtle flash that resembles bluegill scales. The red-wrapped white feather on the rear treble suggests injured baitfish, triggering strikes from bass hunting in laydowns or stumps.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the high-contrast black body might appear too bold. In such cases, a more natural or translucent finish could be less intimidating. The red front treble also stands out sharply, which may deter fish in very bright, shallow conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange belly reflects light well in stained or muddy water, making the lure visible when clarity drops. This finish works near rock, riprap, and docks during pre-spawn, summer, or fall. The squarebill design allows it to deflect off stumps and laydowns without snagging.
+
+**Forage it imitates.** Black rib marks on the red-brown back mimic the segmented shell of crawfish. The orange underside suggests a bluegill or shad caught in shallow grass or flats. Bass often target these prey items near structure like riprap and docks.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the dark back might appear too bulky. Switch to a more natural shad pattern if bass are rejecting the crawfish profile. The orange belly can look unnatural in very bright, shallow conditions without cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

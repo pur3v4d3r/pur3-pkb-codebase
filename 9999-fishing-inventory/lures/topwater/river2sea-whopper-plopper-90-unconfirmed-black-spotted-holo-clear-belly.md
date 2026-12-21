@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse fin stands out against the clear belly in stained or tannic water. Bass locate this profile easily near docks, laydowns, and lily pads during post-spawn, summer, and fall periods. The silver-holographic back catches light on flats and points where fish hold shallow.
+
+**Forage it imitates.** Black spots on the silver-holographic back mimic injured shad or small perch. The grey speckled tail section adds realism for bluegill presentations. This finish suggests a struggling baitfish near submerged grass and shallow-grass edges, triggering reaction strikes from ambush predators.
+
+**When to pick another color.** *(general practice)* If the black head blends too much into dark water, switch finishes. The clear belly may lack definition in extremely murky conditions where solid patterns perform better. Avoid this translucent-ghost style when bass ignore subtle flash and prefer high-contrast solids.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

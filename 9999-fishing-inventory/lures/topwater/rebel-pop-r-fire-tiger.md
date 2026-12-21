@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red ring eye with black pupil stands out in clear water near docks or laydowns. Bass often key on this high-contrast marking during pre-spawn and spawn periods when fish hold shallow. The hex scale print adds subtle flash that triggers strikes in stained water around lily pads or points.
+
+**Forage it imitates.** Green back with black tiger bars mimics the profile of bluegill or small baitfish. The yellow-orange belly suggests a shad caught in sunlight, while the white feather rear treble adds movement resembling a fleeing frog. This combination appeals to bass hunting near stumps or open water flats.
+
+**When to pick another color.** *(general practice)* If the green back blends too much with heavy summer vegetation, switch to a darker finish. In extremely murky fall water, the yellow-orange belly may lack visibility compared to solid white or chartreuse options. Choose a more aggressive pattern when bass ignore the subtle hex scale print.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

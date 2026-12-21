@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The copper-brown scale print catches light in stained water, making the lure visible when clarity is low. This finish works well around rocks and stumps where bass hold tight. The gold eye adds a final flash that triggers strikes in muddy environments.
+
+**Forage it imitates.** *(general practice)* A metallic gold-bronze body suggests a shad or baitfish with a reflective side. The black head and back mimic the dorsal shadow of schooling prey. Bass often target this profile when natural forage is silvery and active near docks.
+
+**When to pick another color.** *(general practice)* If the water clears up, the black spot may look too bold against bright backgrounds. Switch away from this finish when bass ignore high-contrast patterns in clear conditions. A more natural hue might work better when visibility is high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales-actual-alt1.webp]]
 

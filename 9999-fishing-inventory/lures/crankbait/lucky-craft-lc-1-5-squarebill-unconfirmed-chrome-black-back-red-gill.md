@@ -96,6 +96,18 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The rainbow holographic flash on the chrome sides cuts through stained water effectively. This finish works well around wood and riprap during pre-spawn or fall periods. The clear bill helps maintain a steady squarebill action near stumps and chunk-rock without snagging immediately.
+
+**Forage it imitates.** *(general practice)* A black back paired with a silver belly mimics the silhouette of shad or small baitfish. The red gill line adds a subtle injury cue that can trigger strikes in clear water. The fine diamond-cross-hatch pattern breaks light to resemble natural scale texture.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

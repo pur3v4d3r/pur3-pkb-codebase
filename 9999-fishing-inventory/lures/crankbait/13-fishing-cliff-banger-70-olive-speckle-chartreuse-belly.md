@@ -80,6 +80,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back with black speckles blends into chunk-rock ledges and bluff-walls. This finish works in clear or stained water during pre-spawn, summer, and fall. Cast near points where bass hold along structure edges.
+
+**Forage it imitates.** Pale yellow-chartreuse belly mimics the flash of shad or bluegill. The dark bars and black spot behind the gill suggest a crawfish hiding in submerged grass. Bass target these profiles when foraging near structure.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the red eye and olive tones may lack contrast. Switch to brighter finishes if bass ignore the subtle black speckles. Use high-visibility colors when fish are not responding to natural bluegill-green patterns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual-alt1.webp]]
 

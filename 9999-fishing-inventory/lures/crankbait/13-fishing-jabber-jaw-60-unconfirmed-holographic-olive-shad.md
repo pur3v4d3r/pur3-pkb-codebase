@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black trebles and dark olive back keep the profile subtle in stained or muddy water. This finish works near wood, stumps, or riprap where bass hold tight. The holographic flank adds just enough flash to trigger strikes without spooking fish in clear water.
+
+**Forage it imitates.** Rainbow-holographic scales mimic the iridescent sides of shad or bluegill. The translucent smoky belly suggests a forage fish viewed from below. This color pattern closely resembles natural prey found around docks, shallow grass, and chunk-rock structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the black eye and dark head may vanish. Switch to a brighter hue when bass ignore subtle presentations. The clear belly helps in clarity, but heavy silt might require more contrast or vibration to locate the lure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad-actual-alt1.webp]]
 

@@ -83,6 +83,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple tail-top stands out against submerged grass edges in clear water. This finish works well on flats and riprap during pre-spawn or fall. The black ear spot adds definition when bass hold near points.
+
+**Forage it imitates.** Green-chartreuse scaled sides mimic the lateral line of a bluegill. The yellow-orange belly suggests a shad caught in stained water. Crawfish patterns emerge when the lure vibrates near grass edges, appealing to bass hunting for bottom-dwelling prey.
+
+**When to pick another color.** *(general practice)* If the gold ringed eye fails to trigger strikes in heavy summer heat, switch options. The silver fade may lack contrast in very murky conditions. Consider darker profiles when bass ignore the subtle green-chartreuse scales during low-light periods.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

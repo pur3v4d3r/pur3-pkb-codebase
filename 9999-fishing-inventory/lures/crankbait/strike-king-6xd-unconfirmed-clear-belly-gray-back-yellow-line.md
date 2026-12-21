@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray back blends into shadowed rock ledges while the blue glitter catches light in clear or stained water. This finish works well when bass hold near structure during summer and fall, using the rattle chambers to attract attention without spooking fish.
+
+**Forage it imitates.** A translucent belly with visible rattle chambers mimics adult shad or big bluegill. The yellow-green lateral line and black spot suggest movement patterns of schooling baitfish, while the overall profile can resemble a large crawfish near rocky cover.
+
+**When to pick another color.** *(general practice)* If water turns muddy or visibility drops significantly, switch to a more opaque finish. The blue glitter and translucent body may lack definition in heavy stain, making it harder for bass to locate the lure compared to solid-colored alternatives.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

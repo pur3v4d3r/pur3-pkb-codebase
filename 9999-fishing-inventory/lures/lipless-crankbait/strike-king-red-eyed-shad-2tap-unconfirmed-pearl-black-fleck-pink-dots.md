@@ -83,6 +83,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange belly edge catches light in stained water, making the lure visible when clarity drops. This finish works well on flats and riprap during pre-spawn or fall. The heavy black speckled bars provide definition against submerged grass edges where bass hold.
+
+**Forage it imitates.** Pink dots scattered across the pearl-white body mimic injured shad or bluegill. The red eye adds a realistic focal point that triggers strikes from predatory bass. This combination suggests a vulnerable baitfish moving through open water or near structure.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy, the pearl-white body may lack sufficient contrast. In such cases, switch to a darker hue with more flash. The black speckled bars help in clear water but might not stand out enough in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

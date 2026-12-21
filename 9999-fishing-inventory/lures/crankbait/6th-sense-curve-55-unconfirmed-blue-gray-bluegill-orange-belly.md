@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-curve-55|6th Sense Curve 55]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye catches light in clear water, making this finish effective near chunk rock and flats. Bass often hold on points or grass edges during fall, where the purple-pearl sides provide subtle flash without spooking fish in transparent conditions.
+
+**Forage it imitates.** Gray-blue barred back patterns mimic small bluegill moving over rock. The orange belly suggests crawfish hiding near structure, while the overall profile resembles shad drifting along grass edges. These visual cues trigger strikes from bass hunting in clear water.
+
+**When to pick another color.** *(general practice)* If visibility drops, the purple-pearl sides may lack contrast needed for detection. Switch away from this finish when targeting deep cover where bold outlines matter more than subtle flash. The gold eye works best in clear water, not stained conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

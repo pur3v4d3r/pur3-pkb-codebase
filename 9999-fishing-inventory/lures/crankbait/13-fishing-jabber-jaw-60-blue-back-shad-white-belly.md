@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-grey back fading to white suits stained or muddy water where visibility drops. This squarebill works well around wood, stumps, and riprap during pre-spawn through fall. The natural profile holds up in clear water too, making it a versatile choice for flats and shallow grass.
+
+**Forage it imitates.** Grey scale patterns on the lower body mimic shad and bluegill. The orange-red eye adds life, while the black spot behind the gill breaks up the outline slightly. This finish suggests crawfish near chunk-rock or docks, appealing to bass hunting in structured areas.
+
+**When to pick another color.** *(general practice)* If water turns extremely dark, the white belly may lack contrast. In heavy cover like laydowns, a darker back might stand out more. When bass ignore natural shad patterns, switching to brighter finishes can trigger strikes, especially if fish are not feeding actively.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt1.webp]]
 

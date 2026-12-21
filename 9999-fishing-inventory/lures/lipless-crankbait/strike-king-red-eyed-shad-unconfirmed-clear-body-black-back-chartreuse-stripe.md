@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-green glitter on the black scaled back catches light in clear water, making it effective during pre-spawn and summer months. This finish works well around submerged grass and riprap where bass hold near structure.
+
+**Forage it imitates.** A chartreuse lateral stripe paired with an orange throat mimics the profile of shad or bluegill. The translucent lower body reveals internal mechanics, adding a realistic silhouette that appeals to bass hunting in stained water near grass edges.
+
+**When to pick another color.** *(general practice)* If the red eye and black spot fail to trigger strikes in heavy cover, switch to a more opaque finish. This translucent ghost style may lack definition in murky conditions where bass rely on vibration over sight.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The faint pale-yellow tint on the pearlescent cream-white body stands out in stained or tannic water. Bass locate this profile easily near docks, laydowns, or shallow grass during pre-spawn and summer months. The clear pearl prop adds subtle flash without overpowering the natural look.
+
+**Forage it imitates.** A white belly paired with a red-brown eye mimics injured shad or large shiners. This finish suggests bluegill or gizzard shad struggling on the surface. The pale-yellow tint enhances visibility when bass key on silvery forage in open water or near points.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy, switch to a darker hue. The pearlescent cream-white body may lack contrast in heavy silt. In crystal-clear conditions, a more natural bone-white without yellow tint often performs better near lily pads or submerged grass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white-actual-alt1.webp]]
 

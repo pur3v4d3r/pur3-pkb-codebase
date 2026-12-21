@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The heavy rainbow holographic foil flanks catch light in clear water, making the lure visible when bass are holding near grass edges or submerged vegetation. This finish works well on flats and points where fish key on flash during pre-spawn or summer months.
+
+**Forage it imitates.** Olive-gold back with diamond-scale texture mimics the natural sheen of shad, while the chartreuse underbelly edge adds a subtle contrast that resembles baitfish movement. The red eye provides a focal point that triggers strikes from predatory bass.
+
+**When to pick another color.** *(general practice)* If stained water reduces visibility, the holographic olive back may not stand out enough compared to brighter finishes. In such cases, switch to a more solid or high-contrast color that cuts through murkiness better than this reflective design.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

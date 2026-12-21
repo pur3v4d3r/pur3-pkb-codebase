@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bold black rib bars stand out against the dark red back when water is stained or muddy. This contrast helps bass locate the lure near rocks, stumps, laydowns, shallow grass, and docks where visibility is low.
+
+**Forage it imitates.** *(general practice)* The orange belly and throat mimic the underside of a crayfish or small baitfish. The dark red back with black bars suggests a shadowed crustacean hiding in structure, appealing to bass hunting near cover.
+
+**When to pick another color.** *(general practice)* If the water clears up, the dark red back and black bars may appear too bold. Switch to a more natural finish when bass are wary or when fishing in clear water where subtle presentations work better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly-actual-alt1.webp]]
 

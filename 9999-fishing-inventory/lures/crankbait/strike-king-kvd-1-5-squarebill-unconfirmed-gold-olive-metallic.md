@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The metallic gold-olive body reflects light effectively in clear water, while the red/orange throat flash draws attention in stained or muddy conditions. This finish works well around rock, riprap, stumps, and docks during pre-spawn, summer, and fall periods.
+
+**Forage it imitates.** The gold eye and dark back mimic the profile of shad, while the red/orange throat flash suggests injured bluegill or crawfish. The metallic sheen enhances visibility, making it an effective choice for targeting these prey types in various water conditions.
+
+**When to pick another color.** *(general practice)* If the gold-olive body appears too bright in very clear water, consider a more natural finish. Similarly, if the red/orange throat flash is not triggering strikes in heavily stained water, switch to a darker or more contrasting color for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

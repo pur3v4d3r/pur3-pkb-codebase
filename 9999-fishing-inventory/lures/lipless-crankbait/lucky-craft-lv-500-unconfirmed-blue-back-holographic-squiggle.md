@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green rainbow holographic squiggle catches light in stained water, making the lure visible without being overly bright. This finish works well on ledges and points where bass hold during pre-spawn or fall. The silver sides add flash that triggers strikes in clear to moderately stained conditions.
+
+**Forage it imitates.** *(general practice)* A blue back with a pearl belly mimics the profile of small shad or baitfish. The holographic pattern adds movement that resembles injured prey, appealing to bass in submerged grass or along grass edges. This color scheme suggests a forage item commonly found near flats and structure.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the silver sides and pearl belly may lack enough contrast. In such cases, a darker or more solid color might perform better. The red front treble adds attention but does not compensate for low visibility in heavy stain.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

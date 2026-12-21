@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid opaque bone body cuts through stained or muddy water effectively. Cast near docks, stumps, or lily pads during post-spawn and summer periods. The red painted gill arc adds a subtle flash that bass notice in these specific cover types.
+
+**Forage it imitates.** A yellow-green eye paired with a cream belly mimics the profile of shad, herring, or bluegill. The rear treble dressed with white feather enhances this resemblance. Bass often strike this walking bait when it moves across submerged grass or flats.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the red front treble might appear too bold. Switch to a more natural finish if bass are wary. The bone-white body works well in most conditions, but high visibility can sometimes deter cautious fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

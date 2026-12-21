@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green-olive head with black gill patch blends into chunk-rock and riprap structures. This finish works well on points and flats during pre-spawn, post-spawn, summer, and fall periods when bass hold near wood or rock cover.
+
+**Forage it imitates.** Orange and gold barred flanks paired with black bars mimic the profile of shad, bluegill, perch, and crawfish. The dark eye adds a realistic focal point that triggers strikes from bass hunting these specific forage types.
+
+**When to pick another color.** *(general practice)* If the orange gold perch green head appears too bright in stained water, switch to a more subdued pattern. The high contrast of black bars against gold flanks may spook fish in clear conditions where natural prey looks less vibrant.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

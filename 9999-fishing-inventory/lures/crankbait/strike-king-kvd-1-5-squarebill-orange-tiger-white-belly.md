@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange back with black tiger bars stands out against rock and riprap in clear to muddy water. This finish works well during pre-spawn, summer, and fall when bass hold near stumps, laydowns, shallow grass, flats, or docks.
+
+**Forage it imitates.** Black tiger bars on an orange body mimic crawfish shells, while the white belly suggests shad or bluegill. The clear bill adds subtle flash that helps trigger strikes from bass hunting near structure.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly beyond muddy conditions, the orange back may not stand out enough. Consider switching to a more visible finish when targeting fish in extremely low visibility or heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

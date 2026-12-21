@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver holographic scale foil catches light in clear water, making the walking bait visible from a distance. Bass often key on this flash when hunting shad or herring near flats and submerged grass. The red head provides a focal point that stands out against darker backgrounds like docks or laydowns.
+
+**Forage it imitates.** Pearl white body with silver holographic scale foil mimics the reflective side of shad and herring. The red head suggests a wounded bluegill or injured baitfish, triggering strikes from bass holding near stumps or lily pads. This combination appeals to predators looking for easy meals in stained water.
+
+**When to pick another color.** *(general practice)* If the holographic eye and silver foil seem too bright in muddy conditions, switch to a more subdued finish. Bass may ignore high-contrast lures when visibility is low. A darker or more natural tone might blend better with the murky environment, increasing your chances of a strike.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

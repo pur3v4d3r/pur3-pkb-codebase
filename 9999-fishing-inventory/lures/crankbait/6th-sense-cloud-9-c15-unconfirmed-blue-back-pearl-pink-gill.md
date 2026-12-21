@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c15|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold-green eye stands out against rock and bluff-walls in clear water. This finish works well on ledges and points during pre-spawn, summer, fall, or winter. The dark blue back blends with deeper structures while the pearl sides catch light.
+
+**Forage it imitates.** Pink gill blush and chartreuse belly suggest shad, bluegill, or perch. The pearl white sides mimic natural prey profiles. Bass often target these forage types near stumps and rock cover in clear conditions.
+
+**When to pick another color.** *(general practice)* If water clarity drops, the dark blue back may appear too subtle. Switch away from this finish when targeting areas without ledges or points. The specific eye and gill details lose impact in stained environments.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

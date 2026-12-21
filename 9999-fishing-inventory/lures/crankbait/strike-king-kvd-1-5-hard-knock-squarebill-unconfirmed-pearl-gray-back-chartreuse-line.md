@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange throat patch stands out in stained water. This squarebill works well around rock, stumps, laydowns, shallow grass, and docks. The blue glitter adds flash when light is limited.
+
+**Forage it imitates.** *(general practice)* A pearl white belly with fine blue glitter mimics shad or baitfish. The gray scaled back and yellow-chartreuse lateral line suggest a forage fish profile. Bass often target these shapes in murky water.
+
+**When to pick another color.** *(general practice)* If the black spot and chartreuse line fail to trigger strikes, try a darker finish. Clear water often requires more natural tones. The bright elements here are best reserved for muddy conditions or heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line-actual-alt1.webp]]
 

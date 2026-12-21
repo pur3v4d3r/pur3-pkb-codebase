@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-ringed eye stands out in stained water, guiding bass toward the lure. This finish works well around wood and riprap where visibility is reduced. The gray scaled back blends with shadows near bluff-walls, making it effective in murky conditions.
+
+**Forage it imitates.** Pearl-white sides mimic the reflective quality of larger shad, while the yellow-cream belly sheen adds realism. The black spot near the tail suggests movement, appealing to bass hunting crawfish or baitfish in clear to muddy water.
+
+**When to pick another color.** *(general practice)* In very clear water, the gray scaled back may lack contrast. A brighter finish could be more effective if bass are keying on high-visibility prey. Consider switching when targeting shallow grass-edges or docks with less structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

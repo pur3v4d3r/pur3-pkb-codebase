@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The large blue holographic scale row catches light in stained water, making this finish visible when clarity drops. Squarebill crankbaits deflect off wood and rock effectively. Use this lure near stumps or riprap where bass hold during pre-spawn or fall periods.
+
+**Forage it imitates.** Black-olive back and pearl belly mimic shad or bluegill profiles. The chartreuse-olive sides add flash that attracts attention in clear water. This color pattern suggests a healthy baitfish, triggering strikes from bass hunting near docks or laydowns.
+
+**When to pick another color.** *(general practice)* If the black eye and dark back blend too much in heavy cover, switch to a brighter hue. In very murky water, the subtle holographic scales may not stand out enough. Choose a more contrasting finish when bass ignore this natural presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-black-back-holo-shad-chartreuse-actual-alt1.webp]]
 

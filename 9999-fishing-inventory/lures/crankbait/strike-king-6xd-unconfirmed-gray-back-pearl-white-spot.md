@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray scaled back blends into shadowed rock ledges where bass hold in clear or stained water. This finish works well during summer and fall when fish target structure. The pearl-white sides provide enough contrast to trigger strikes without spooking wary predators near rocky cover.
+
+**Forage it imitates.** A black gill spot mimics the distinct markings of adult shad and big bluegill. The absence of a yellow line keeps the profile natural for these prey species. Bass often mistake this presentation for injured or slow-moving baitfish near rocky bottom structure.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the pearl-white belly may lack sufficient visibility. In heavy cover where crawfish are primary forage, a darker or more contrasting finish might outperform this subtle gray and white combination. Switch if bass ignore the natural shad profile.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

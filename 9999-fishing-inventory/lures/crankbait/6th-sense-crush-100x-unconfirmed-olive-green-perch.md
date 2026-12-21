@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark green-black back blends into shadowed wood and riprap. Run this squarebill near stumps in clear or stained water during pre-spawn through winter. The olive-gold barred sides provide enough flash to attract attention without spooking fish in laydowns.
+
+**Forage it imitates.** Olive-gold barred sides mimic the pattern of bluegill or shad. The green gill plate with black patch adds realism for bass hunting near docks. This finish suggests a small baitfish or crawfish moving through rock cover.
+
+**When to pick another color.** *(general practice)* If the olive-gold bars vanish in heavy stain, switch finishes. The dark green-black back may disappear entirely in muddy water. Choose brighter options when visibility drops below what stained water allows for this perch-style pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-olive-green-perch-actual-alt1.webp]]
 

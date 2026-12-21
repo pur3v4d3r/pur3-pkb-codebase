@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange-painted nose stands out against submerged grass edges in stained water. This high-contrast finish works well on ledges and points during pre-spawn or fall periods. The yellow back fading to white provides enough visibility for bass to track the lure through flats with moderate cover.
+
+**Forage it imitates.** *(general practice)* Olive scale patterns on the lower sides mimic small baitfish or shad. The white sides and yellow back create a natural profile that resembles schooling forage in clear to stained water. This coloration suggests a healthy, active prey item moving along grass edges or open flats.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle olive scales may not provide enough contrast. In such cases, a brighter or darker finish might be more effective. The current yellow and white combination works best when visibility allows bass to see the detailed scale pattern and orange nose.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The matte black body absorbs light, making the glow-green curved bars stand out in stained or muddy water. This high-contrast profile works well around rock, riprap, and docks during pre-spawn, summer, or fall when bass hold near structure.
+
+**Forage it imitates.** Small orange spots combined with a gold eye mimic the reflective scales of shad or bluegill. The dark silhouette suggests a crawfish hiding in shallow grass, stumps, or laydowns, triggering strikes from bass hunting near flats.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold glow-green bars may appear too artificial. In such cases, switch to a more natural finish that lacks high-contrast markings to better match subtle forage profiles.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

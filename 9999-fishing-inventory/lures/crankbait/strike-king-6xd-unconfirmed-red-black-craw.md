@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright red-orange body stands out in stained water where visibility drops. This finish works well near ledges and rock structures during summer or fall. The black mottled pattern on the back adds contrast against dark substrates, helping bass locate the lure when light penetration is limited.
+
+**Forage it imitates.** Black bar patterns on the back mimic the shell markings of big crawfish. The red eye and orange hue suggest injured adult shad or large bluegill. These visual cues trigger strikes from bass hunting near rocky cover, as the color profile matches common prey found in those habitats.
+
+**When to pick another color.** *(general practice)* If water clarity improves significantly, the intense red-orange may appear too artificial. In very clear conditions, natural shad or bluegill imitations often perform better. The bold contrast of this finish is less effective when bass can see fine details and prefer subtle presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

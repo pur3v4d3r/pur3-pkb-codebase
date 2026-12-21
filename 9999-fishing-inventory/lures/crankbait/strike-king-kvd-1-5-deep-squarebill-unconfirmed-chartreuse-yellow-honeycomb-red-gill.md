@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green-olive back blends with submerged grass edges in stained water. This finish works well around wood and stumps during fall. The honeycomb scale pattern adds subtle flash that attracts bass without spooking them in clearer sections.
+
+**Forage it imitates.** A red gill slash mimics the blood trail of injured bluegill. The solid yellow-chartreuse body resembles shad with a honeycomb pattern suggesting crawfish texture. Bass target these prey types near rock and grass cover.
+
+**When to pick another color.** *(general practice)* The black spot stands out too much in very clear water, making bass wary. Switch to a more natural finish if fish are pressured. The bright chartreuse belly can be too aggressive when visibility is high and prey is scarce.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

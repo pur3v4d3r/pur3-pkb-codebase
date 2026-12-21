@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The rusty copper-red metallic body reflects light effectively in clear water, making it visible near rock and riprap. This finish also works well in stained conditions around docks and shallow grass, where bass hold during pre-spawn and summer months.
+
+**Forage it imitates.** Gold scale patterns on the metallic body mimic the flash of bluegill or shad. The overall red hue suggests crawfish, which bass target near stumps and laydowns. This combination appeals to predators looking for both baitfish and crustacean prey.
+
+**When to pick another color.** *(general practice)* If water becomes extremely muddy, the subtle gold moon pattern may lack contrast. In such cases, switch to a brighter or darker finish that stands out against heavy sediment. The current metallic red works best when some light penetration remains.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

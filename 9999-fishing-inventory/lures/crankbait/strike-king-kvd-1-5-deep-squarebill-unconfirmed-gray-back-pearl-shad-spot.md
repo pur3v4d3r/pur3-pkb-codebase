@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green sheen on the pearl white-silver sides catches light in clear to stained water. Run this lure near grass edges, submerged vegetation, wood, stumps, or rock during fall. The squarebill design helps deflect off cover while maintaining depth control.
+
+**Forage it imitates.** A gray smoke back paired with a black gill spot and yellow eye mimics shad, bluegill, or crawfish. The scale pattern adds realism to the profile. Bass often key on these forage types when they are schooling near structure in cooler water.
+
+**When to pick another color.** *(general practice)* If the green sheen and pearl sides appear too subtle in very murky water, switch to a higher-contrast finish. The gray smoke back may lack visibility when suspended solids block light penetration, making it harder for bass to locate the lure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

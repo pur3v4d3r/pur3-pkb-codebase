@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back with black blotch pattern blends into submerged grass and lily pads. This finish works in clear, stained, or muddy water during post-spawn and summer months. Bass often hold near docks, laydowns, stumps, points, and flats where this walking bait creates surface disturbance.
+
+**Forage it imitates.** A white belly paired with a gold eye mimics the profile of shad, herring, or bluegill. The red front treble and white feather on the rear hook add flash that attracts attention in various water clarities. Bass target these prey species near cover like stumps and points.
+
+**When to pick another color.** *(general practice)* If the black head and olive-green back become too visible in extremely clear water, switch to a more natural shade. In heavy stain or mud, this finish may lack contrast. Consider different hues when bass ignore the gold eye and white belly presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

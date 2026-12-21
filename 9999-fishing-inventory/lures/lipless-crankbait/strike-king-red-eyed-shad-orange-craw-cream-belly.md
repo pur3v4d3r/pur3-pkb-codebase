@@ -82,6 +82,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange back fading to cream belly stands out in clear or stained water. Run this lipless crankbait along grass edges, submerged grass, flats, riprap, and points during pre-spawn, summer, or fall when bass hold near structure.
+
+**Forage it imitates.** Black bars and the gill crescent mimic crawfish, while the grey scale-net panels suggest shad or bluegill. The gold-ringed eye adds realism, making this finish effective for targeting bass feeding on these specific prey types.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy or visibility drops significantly, the subtle grey scale-net panels may not be visible enough. In such cases, switch to a brighter or higher-contrast finish that cuts through heavy turbidity better than this orange and cream combination.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

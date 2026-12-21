@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black crawfish-style mottling on the back stands out in stained or muddy water. This finish works well around wood, laydowns, and riprap during pre-spawn through fall. The dark profile triggers strikes when visibility is low but bass are active near structure.
+
+**Forage it imitates.** Blue-green holographic scale sides mimic shad and bluegill, while the black mottling suggests crawfish. The blue belly completes the profile of common forage found near docks and shallow grass. Bass target these prey types in various water clarities.
+
+**When to pick another color.** *(general practice)* If the black eye and trebles seem too dark for very clear water, switch to a lighter option. The heavy black back may not stand out enough in bright conditions or open flats without cover. Choose brighter finishes when bass are wary of dark silhouettes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-black-blue-green-scales-actual-alt1.webp]]
 

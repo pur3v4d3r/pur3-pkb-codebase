@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow sides catch light well in stained or muddy water, making the squarebill profile visible to bass hiding near rock or riprap. This finish works effectively during pre-spawn and summer months when fish patrol shallow grass or flats near docks.
+
+**Forage it imitates.** Black tiger spots on the green back mimic the pattern of bluegill, while the orange belly suggests a crawfish. The combination appeals to bass targeting shad or sunfish around stumps and laydowns, offering a versatile profile for various forage types.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bright chartreuse sides may appear too artificial. In such cases, switch to a more natural finish that blends with the surroundings, reducing visibility while maintaining the squarebill's ability to deflect off cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

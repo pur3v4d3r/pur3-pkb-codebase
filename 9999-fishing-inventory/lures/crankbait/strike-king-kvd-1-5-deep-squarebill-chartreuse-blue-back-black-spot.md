@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The powder-blue back blends with open water while chartreuse sides flash in stained clarity. Run this squarebill along grass edges or submerged wood where bass hold during fall. The bright finish cuts through murk, making it effective when visibility drops but light still penetrates the surface.
+
+**Forage it imitates.** Chartreuse-yellow belly and sides mimic shad or bluegill in bright water. The black gill spot adds definition, suggesting a live bait profile. Bass often key on these colors when forage is active near rock or stump cover, especially as temperatures cool in the autumn months.
+
+**When to pick another color.** *(general practice)* If water turns extremely dark or tannic, the red gill accent may not stand out enough. Switch to a more natural shade when bass are pressured or feeding on craws in heavy cover. The bright chartreuse can spook fish in crystal-clear conditions where subtlety matters more than flash.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

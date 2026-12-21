@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow honeycomb scales catch light well in stained water, making the lure visible when clarity drops. Run it along grass edges or near docks during pre-spawn and summer months. The bright finish stands out against dark laydowns and riprap, triggering strikes from bass holding near structure.
+
+**Forage it imitates.** Black gill spots and red slashes mimic injured bluegill or crawfish hiding in rock piles. The honeycomb pattern suggests the iridescent scales of big shad moving through clear water. Bass often target these prey types near cover, so retrieve steadily to match their natural movement.
+
+**When to pick another color.** *(general practice)* If the black back blends too much with heavy shadow under docks, switch to a lighter belly. In extremely murky water, the chartreuse might not penetrate enough depth visually. Consider natural tones when bass are pressured and wary of bright finishes near laydowns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

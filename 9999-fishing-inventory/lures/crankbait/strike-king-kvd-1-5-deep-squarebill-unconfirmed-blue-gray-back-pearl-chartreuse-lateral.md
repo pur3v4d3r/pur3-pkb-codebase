@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-gray back blends into stained water while the yellow-chartreuse stripe catches light in clear currents. Run this squarebill along grass edges or near submerged wood where bass hold during fall. The orange chin accent adds a subtle flash that triggers strikes when visibility is moderate.
+
+**Forage it imitates.** Pearl white sides and the black spot mimic shad or bluegill profiles. The yellow-chartreuse lateral stripe suggests a healthy baitfish with active metabolism. Bass often target these forage types near rock structures or stump fields, making this finish effective for natural presentations.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the blue-gray back may lack contrast. Switch to brighter finishes when bass ignore subtle profiles. The orange chin accent helps in stained conditions but might not stand out enough in heavy silt or deep shadowed cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

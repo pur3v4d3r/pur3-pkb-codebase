@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back blends into shadowed rock and chunk-rock cover. Run this deep-diver along points and riprap during pre-spawn or summer months. The holographic scale row adds flash in stained water, while the gold eye catches light near wood structure.
+
+**Forage it imitates.** Pearl white sides mimic shad and bluegill profiles. The holographic scale row suggests a healthy baitfish or perch moving through flats. Bass often key on craws near rock, so this finish works when forage is mixed.
+
+**When to pick another color.** *(general practice)* If water clears up, the holographic scale row may look too flashy. Switch away from this finish if bass ignore the gold eye in heavy cover. Try darker tones when fish hold tight to wood and refuse bright presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

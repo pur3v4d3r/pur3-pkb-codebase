@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright red-orange back stands out in stained or muddy water, making it effective near wood and riprap. This finish works well during pre-spawn and fall when bass hold close to laydowns and chunk-rock. The black crackle ribbing adds definition against docks and shallow-grass edges.
+
+**Forage it imitates.** Black eye and red-orange sides mimic injured crawfish or bluegill near stumps. The color pattern suggests shad in clear water, while the dark back stripe enhances silhouette against wood cover. Bass often target these prey types around docks and shallow-grass during spawn.
+
+**When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, the bold red-orange may appear unnatural. Switch to a more subtle finish when targeting shad in open water without cover. The black hooks and crackle ribbing can look too aggressive in high-visibility conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual-alt1.webp]]
 

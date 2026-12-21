@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow body with green flake stands out in clear to stained water. This finish works well around rock, chunk-rock, riprap, wood, stumps, points, and ledges during pre-spawn, post-spawn, summer, and fall periods when bass are active near structure.
+
+**Forage it imitates.** Black crawfish-segment line art on the sides mimics crawfish movement. The chartreuse-yellow body with green flake also resembles shad and bluegill, making this lure effective for targeting multiple forage types in various water conditions.
+
+**When to pick another color.** *(general practice)* If the orange lower edge does not attract attention in heavily stained water, consider switching to a more visible finish. The chartreuse-yellow body with green flake may lose effectiveness in extremely murky conditions where contrast is critical.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

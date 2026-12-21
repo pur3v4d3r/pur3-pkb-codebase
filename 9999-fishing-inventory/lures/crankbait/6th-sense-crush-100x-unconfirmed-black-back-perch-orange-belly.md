@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray-blue barred sides break up the profile in stained water, making it harder for bass to spot the lure too early. This finish works well around wood and rock where visibility is reduced but not zero. The black-green back provides enough contrast against darker cover like laydowns or stumps.
+
+**Forage it imitates.** An orange-yellow belly mimics the reflective underside of shad and bluegill, triggering strikes from below. The barred sides suggest the pattern found on crawfish or small schooling fish. This color combination appeals to bass looking for high-contrast prey in clear to moderately stained water.
+
+**When to pick another color.** *(general practice)* If the water turns extremely muddy, the subtle gray-blue bars may disappear entirely. In such cases, a brighter or more solidly colored lure might be necessary. The orange belly loses its reflective advantage in heavy silt, so switch to something with higher visibility when clarity drops significantly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly-actual-alt1.webp]]
 

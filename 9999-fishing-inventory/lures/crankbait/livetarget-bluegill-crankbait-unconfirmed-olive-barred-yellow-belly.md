@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[livetarget-bluegill-crankbait|the model
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red edge at the gill stands out in stained water, while vertical bars on the dark olive back mimic natural shadows near rock and wood. This finish works well around docks and laydowns where bass hold during pre-spawn through summer months.
+
+**Forage it imitates.** A blue gill spot on the pale grey-green head signals sunfish to wary predators. The yellow-gold belly with painted fins completes the profile of a fleeing bluegill, making this lure effective when targeting bass that key on panfish near grass-edges.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the subtle mottled back may lack contrast. In such murky conditions, switch to a brighter or more solid-colored crankbait that offers higher visibility than this olive-barred finish provides.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly-actual-alt1.webp]]
 

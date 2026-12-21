@@ -94,6 +94,18 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The grey back blends into stained water while silver sides flash in clear light. This finish works across muddy to clear conditions, targeting shad and bluegill near rock or riprap. Use it on flats or docks during pre-spawn, summer, or fall when bass hold shallow cover like stumps or laydowns.
+
+**Forage it imitates.** Silver chrome pearl sides mimic the flash of shad and bluegill. The black gill spot adds definition, suggesting a live bait profile. This finish suggests crawfish near shallow grass or docks. Bass often key on these prey types in varied water clarity, from clear to muddy.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

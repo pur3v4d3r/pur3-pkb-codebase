@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[13-fishing-magic-man-m65|the model note
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green head blends into submerged grass edges where bass hold. Run this lipless crankbait through clear or stained water over flats and points. The black spot behind the gill adds definition in open water, making it effective during pre-spawn and fall when fish target shad.
+
+**Forage it imitates.** Pearl iridescent sides mimic the flash of a fleeing bluegill or shad. The gold eye draws attention in muddy conditions, while the blue-to-purple back matches natural prey profiles. Bass often strike this finish when foraging near ledges or grass edges during summer months.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle pearl belly may lack visibility. Switch to a brighter hue if bass ignore the black trebles and olive head in heavy cover. This finish works best when natural shad are present; choose darker tones if fish key on larger baitfish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl-actual-alt1.webp]]
 

@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark black and olive-gold metallic back with scale hint cuts through stained water effectively. This finish works well near ledges and rock structures where bass hold during summer or fall. The green flash on the flank adds subtle attraction in clear water without spooking fish.
+
+**Forage it imitates.** The dark black and olive-gold metallic back with scale hint mimics adult shad or big bluegill. The green flash on the flank suggests movement similar to big crawfish. This color profile targets forage that blends into rocky bottoms and ledge edges.
+
+**When to pick another color.** The dark black and olive-gold metallic back with scale hint may be too subtle in heavily stained water. If bass ignore the green flash on the flank, switch to a brighter finish. The very wide rounded clear bill helps maintain depth but does not compensate for poor visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-black head blends into shadowed ledges and points in clear or stained water. Run this lipless crankbait along grass edges during pre-spawn, fall, or winter months. The holographic flank catches light near submerged vegetation, triggering strikes when bass hold tight to structure.
+
+**Forage it imitates.** *(general practice)* A bright chartreuse belly stripe mimics the reflective underside of baitfish or shad. The gold-ringed eye adds realism, suggesting a live target moving through flats. Bass often key on this high-contrast profile when natural prey schools near cover in variable light conditions.
+
+**When to pick another color.** *(general practice)* If the translucent holographic scales fail to attract attention, switch to a more opaque finish. The red front treble and silver rear provide flash, but heavy stain may dull their effect. Choose darker or more solid patterns when visibility drops significantly below normal levels.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

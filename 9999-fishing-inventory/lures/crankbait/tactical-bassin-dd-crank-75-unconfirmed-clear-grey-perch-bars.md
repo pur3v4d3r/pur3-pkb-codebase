@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model n
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple sheen on the back catches light in clear water, making this finish effective near ledges and points. The translucent smoky-grey body allows it to blend with rock structures while remaining visible enough to trigger strikes from bass holding over hard bottom during summer or fall.
+
+**Forage it imitates.** Dark vertical perch bars combined with an orange throat patch mimic the profile of bluegill. The holographic eye adds realism, while the translucent body suggests shad. This combination targets bass looking for baitfish or panfish near rocky cover where these prey species often congregate.
+
+**When to pick another color.** *(general practice)* If water clarity drops, the clear lip and smoky-grey body may become too subtle. Switch to a more opaque or brighter finish when bass cannot see the purple sheen or perch bars. In stained conditions, solid colors often outperform this translucent ghost style.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars-actual-alt1.webp]]
 

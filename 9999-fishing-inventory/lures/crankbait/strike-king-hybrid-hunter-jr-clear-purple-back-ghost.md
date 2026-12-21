@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple back with white dot scale pattern cuts through stained water effectively. This finish works well around docks, wood, and rock structures. It also performs near grass edges and flats where bass hold in clear to moderately stained conditions.
+
+**Forage it imitates.** The yellow-orange gill head and yellow eye mimic the profile of juvenile bluegill. The translucent clear body with white belly suggests shad or crawfish. Bass often key on these forage types when they are present near laydowns or rocky points.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the white belly and translucent body may lack sufficient contrast. In such cases, switch to a more opaque or darker finish. The purple back works best when some light penetrates the water column.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

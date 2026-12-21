@@ -94,6 +94,18 @@ Sources and basis for each spec are on [[strike-king-5xd|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-5xd|Strike King Pro Model 5XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pale blue scaled back blends with open water while the chartreuse-yellow sides flash in stained clarity. This finish works well on ledges and points during summer or fall, targeting shad schools near rock or chunk-rock cover.
+
+**Forage it imitates.** An orange throat paired with a black gill spot mimics the profile of bluegill. The chartreuse-yellow belly suggests shad schools, while the overall bright presentation can also trigger strikes from bass hunting crawfish near structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

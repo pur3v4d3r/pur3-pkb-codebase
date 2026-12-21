@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid opaque yellow body stands out in stained or muddy water where visibility drops. This finish works well near docks, laydowns, and open water during pre-spawn through fall. The red gill line adds contrast that bass can track even when the water is tannic or murky.
+
+**Forage it imitates.** Red pectoral fin outline and red eye mimic injured shad or bluegill struggling near submerged grass. The clear prop with red tip suggests a fleeing baitfish tail. This color profile targets large shiners and gizzard shad, especially around lily pads and shallow-grass edges.
+
+**When to pick another color.** *(general practice)* If the water is crystal clear and bass are pressured, switch away from this bright yellow finish. The high visibility of the red gill line may spook fish in tight cover like points or flats. A more natural tone often works better when bass are wary and holding near submerged structures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

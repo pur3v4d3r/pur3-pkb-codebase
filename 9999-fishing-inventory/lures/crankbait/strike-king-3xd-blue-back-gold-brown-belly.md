@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The metallic blue head catches light well in clear water, making it effective near points and ledges. In stained conditions, the gold-brown translucent belly provides enough contrast for bass to locate the lure around chunk-rock and stumps during fall.
+
+**Forage it imitates.** A black gill spot signals bluegill or perch, while the purple-blue eye adds realism. The gold-brown translucent tail mimics shad movement, and the overall profile suggests crawfish when worked near grass-edges where bass ambush prey.
+
+**When to pick another color.** *(general practice)* If the metallic blue head appears too bright in heavy cover, switch to a darker finish. When water clarity drops significantly, the gold-brown translucent belly may lack definition, requiring a more solid or high-contrast alternative for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The honeycomb scales on the olive-brown back catch light in stained water, making this finish effective near stumps and docks. Bass often hold around wood or riprap during post-spawn periods when small bluegill are active. The metal-look bill adds subtle flash without spooking fish in clear conditions.
+
+**Forage it imitates.** A black spot behind the gill mimics the eye of a young shad or small bluegill. The pearl white to pink-tinged belly resembles the underside of these forage species. This color pattern suggests natural prey found near shallow grass and flats, appealing to bass looking for easy meals.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle olive-brown back may lack visibility. In heavy cover like thick shallow grass, a higher-contrast finish might trigger more strikes. Consider switching if bass ignore the natural shad-natural profile in favor of brighter or darker options.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

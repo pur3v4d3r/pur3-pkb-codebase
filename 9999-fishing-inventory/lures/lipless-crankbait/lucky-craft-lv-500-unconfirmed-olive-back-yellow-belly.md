@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple-tinted olive back with large scale pattern works well in clear to stained water. Retrieve along submerged grass edges, ledges, points, and flats during pre-spawn, fall, or winter periods when bass hold near structure.
+
+**Forage it imitates.** *(general practice)* The yellow lower belly paired with a white underside mimics the profile of small baitfish or bluegill. The dark eye and orange mouth detail add realistic focal points that trigger strikes from predatory bass.
+
+**When to pick another color.** *(general practice)* If water becomes extremely murky, the subtle purple tint in the olive back may lack visibility. Switch to a brighter or higher-contrast finish when bass ignore this profile despite proper retrieval along grass edges and flats.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

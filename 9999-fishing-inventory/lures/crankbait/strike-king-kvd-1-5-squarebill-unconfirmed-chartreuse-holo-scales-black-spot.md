@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic diamond scale foil catches light in stained or muddy water, making the lure visible when clarity drops. This finish works well around rocks and riprap during pre-spawn or summer months. The chartreuse-yellow body stands out against dark cover like stumps and laydowns.
+
+**Forage it imitates.** *(general practice)* A black gill spot suggests a bluegill profile, while the chartreuse-yellow body mimics shad in murky conditions. The dark grey back with crackle texture resembles crawfish shells near docks and shallow grass. This combination targets multiple forage types without relying on specific seasonal patterns.
+
+**When to pick another color.** *(general practice)* If the water is crystal clear, the bright chartreuse-yellow body may appear unnatural. In such cases, switch to a more subdued finish that blends with natural surroundings. The holographic foil might also draw unwanted attention in heavily pressured flats where bass are cautious.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot-actual-alt1.webp]]
 

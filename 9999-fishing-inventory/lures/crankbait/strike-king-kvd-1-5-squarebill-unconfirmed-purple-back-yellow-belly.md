@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple head stands out against dark rock and riprap. This finish works in clear, stained, or muddy water. It suits pre-spawn, summer, and fall periods near stumps, laydowns, shallow grass, flats, and docks.
+
+**Forage it imitates.** A yellow belly paired with a black spot mimics shad, bluegill, or crawfish. The purple back blends into shadowed structure while the bright underside triggers strikes from below.
+
+**When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, a more natural profile may be better. The bold purple head can look artificial in pristine conditions where subtle hues work best.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

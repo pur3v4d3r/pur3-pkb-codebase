@@ -80,6 +80,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid glossy black back absorbs light, making this finish effective in clear water near ledges and bluff walls. The blue metallic crackle sides provide enough flash to attract bass during pre-spawn and summer months when fish hold along chunk-rock structures.
+
+**Forage it imitates.** Blue belly and metallic scale patterns mimic the reflective underside of shad or bluegill. The dark profile suggests a crawfish silhouette when retrieved near submerged grass, offering a versatile prey profile that matches common forage in stained water conditions.
+
+**When to pick another color.** *(general practice)* If the blue metallic crackle sides appear too subtle in heavily stained water, switch to a brighter hue. The black eye and dark back may lack visibility when bass are suspended in open water without nearby cover like points or rock piles.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-black-back-blue-crackle-actual-alt1.webp]]
 

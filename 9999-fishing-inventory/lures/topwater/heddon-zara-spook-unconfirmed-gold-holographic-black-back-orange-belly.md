@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold holographic foil sides catch light even in muddy water, making this finish effective across clear to stained conditions. Use it on flats or near docks during post-spawn and summer periods when bass hunt actively along submerged grass or laydowns.
+
+**Forage it imitates.** Orange belly paired with black back mimics the profile of shad, herring, or bluegill. The prism scales add flash that triggers strikes from predatory bass hunting near lily pads, stumps, or points where these forage species congregate.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly beyond muddy levels, the holographic eye and foil may not stand out enough. Consider switching to a more solid or high-contrast finish if bass ignore the subtle flash of the gold sides in extremely low visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

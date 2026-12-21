@@ -85,6 +85,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[heddon-chug-n-spook|Heddon Chug'N Spook]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red painted gill slash stands out against murky water. This finish works well in stained or muddy conditions where visibility is low. Bass often key in near wood, docks, or grass edges when using this lure.
+
+**Forage it imitates.** A cream solid body with a silver 3D eye mimics shad or bluegill. The high contrast helps fish locate the target in low light or dirty water. It triggers strikes from predators hunting near structure.
+
+**When to pick another color.** *(general practice)* If the water clears up, switch away from this high-contrast look. The red front treble and black rear treble may appear too bold in clear conditions. Choose a more natural hue when visibility improves significantly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

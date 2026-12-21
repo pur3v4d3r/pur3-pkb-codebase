@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright green vertical bars along the back create high contrast against dark rock ledges and chunk-rock. This finish works well in clear to stained water during fall, especially near points, grass-edges, and stumps where bass hold.
+
+**Forage it imitates.** Black body with gold eye mimics the silhouette of bluegill or perch. The green bars suggest flash from shad scales, while the overall pattern can resemble crawfish movement near rocky structure.
+
+**When to pick another color.** *(general practice)* If water turns extremely muddy, the black body may lack visibility. Switch to a brighter or more reflective finish when bass ignore the green bars and gold eye in low-light scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

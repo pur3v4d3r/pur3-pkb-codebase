@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow lateral stripe cuts through stained water effectively. This finish works well on bluff walls and ledges during pre-spawn or winter months. The clear bill aids in precise depth control when targeting open-water structures.
+
+**Forage it imitates.** *(general practice)* A pearl white body with a gray spot behind the gill mimics small shad or baitfish. The black eye with a yellow ring adds realism for bass in clear water. This natural profile triggers strikes from cautious fish holding near points.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the subtle pearl white/gray body may lack visibility. Switch to a higher-contrast pattern when bass ignore this finish. The chartreuse stripe helps in stained conditions but might fade in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

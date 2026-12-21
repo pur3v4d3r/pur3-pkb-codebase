@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The faint silver foil catches light in clear water, making the lure visible without appearing unnatural. This finish works well on flats or near docks where bass hold during post-spawn periods. The translucent body mimics a dying baitfish, triggering strikes in stained or muddy conditions too.
+
+**Forage it imitates.** A black dot behind the rear insert suggests an injured shad or herring. The holographic eye adds realism, while the red-wrapped white feather on the treble hints at a fleeing bluegill. This combination appeals to bass hunting for small, vulnerable prey in shallow cover like submerged grass.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the clear ghost may lack contrast. In such cases, switch to a more opaque or darker finish for better visibility. Similarly, if bass are targeting larger prey, consider a lure with a bulkier profile instead of this slender walking bait.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

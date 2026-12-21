@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The light blue scaled back catches ambient light in clear water, making the lure visible without excessive flash. This finish works well around rock and riprap where bass hold near structure. The white body provides a natural profile that stands out against darker substrates like stumps or laydowns.
+
+**Forage it imitates.** A blue gill blush on the sides mimics the lateral line of shad or young bluegill. The dark eye adds definition, suggesting a live bait rather than an inert object. This coloration appeals to bass targeting small forage in shallow grass or near docks during pre-spawn and summer months.
+
+**When to pick another color.** *(general practice)* If the water turns muddy, the white body may lack contrast. In such cases, switch to a darker hue with more flash. The light blue back and blue gill blush are subtle; they might not trigger strikes when visibility drops significantly or when bass key in on crawfish near heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

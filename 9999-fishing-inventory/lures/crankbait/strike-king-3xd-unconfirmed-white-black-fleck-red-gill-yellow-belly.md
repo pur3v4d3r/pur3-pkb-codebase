@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red gill slash stands out against chunk-rock and ledges in stained water. This finish works well near stumps and grass-edges during fall when bass hold tight to structure. The white body provides enough contrast for clear water while the black flecks add subtle movement cues.
+
+**Forage it imitates.** Black flecks on a cream body mimic the mottled appearance of bluegill and perch. The yellow belly suggests shad, while the red gill slash hints at crawfish coloration. This combination targets multiple forage types commonly found around rock points and submerged timber.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the white body may lack sufficient visibility compared to darker finishes. In heavy cover where bass are pressured, a more aggressive red or chartreuse option might trigger better strikes than this subtle bone-white presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

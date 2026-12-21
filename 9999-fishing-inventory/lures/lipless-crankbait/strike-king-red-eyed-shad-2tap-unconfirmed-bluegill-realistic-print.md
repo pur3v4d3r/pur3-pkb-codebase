@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-gold scales catch light well in clear water, making this finish effective on flats and riprap. Bass often hold near submerged grass edges during pre-spawn or summer months. The realistic print helps the lure stand out against stained water while maintaining a natural profile around points.
+
+**Forage it imitates.** A black ear bar and red eye mimic a live bluegill closely. The orange belly suggests a crawfish or shad depending on the retrieve speed. This combination targets bass feeding on panfish or bottom-dwelling crustaceans, leveraging the specific markings to trigger strikes from wary fish.
+
+**When to pick another color.** *(general practice)* If water is extremely murky, the subtle olive-gold tones may lack visibility. Switch to a brighter finish when bass ignore the realistic bluegill pattern. The silver hooks add flash, but in heavy cover or low light, a more aggressive color might draw better attention from inactive fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

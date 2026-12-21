@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[13-fishing-magic-man-m65|the model note
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The prismatic holographic scale flash cuts through stained or muddy water where light penetration is low. This chrome finish triggers strikes in open water or along ledges during pre-spawn and summer months. The gray-silver back helps the lure blend into deeper flats while the orange eye draws attention.
+
+**Forage it imitates.** A fully silver body with gill-plate flash mimics shad or bluegill schooling near grass edges. The chrome reflection creates a realistic silhouette that bass target in clear water. This finish works well when fish are feeding on baitfish that reflect sunlight off their scales.
+
+**When to pick another color.** *(general practice)* If the orange/gold eye fails to attract attention in very dark water, switch to a more contrasting hue. The gray-silver back may disappear in heavy cover like submerged grass. Choose a different finish when bass ignore the subtle prismatic flash despite proper retrieval speed.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

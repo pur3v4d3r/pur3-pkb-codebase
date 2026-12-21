@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange throat stands out against rock and wood cover in clear or stained water. This finish works well on points and ledges where bass hold near grass edges. The bright sides attract attention when visibility is moderate, making it effective around structure without needing heavy cover penetration.
+
+**Forage it imitates.** Blue scaled back and chartreuse-yellow belly mimic shad and bluegill. The black spot adds definition similar to crawfish markings. This combination suggests a forage profile that blends open-water baitfish with bottom-dwelling crustaceans, appealing to bass hunting near structure in varied clarity.
+
+**When to pick another color.** *(general practice)* If water becomes extremely murky, the chartreuse sides may lack sufficient contrast. In very clear water with pressured fish, the bright finish might appear too artificial. Consider darker or more natural tones when bass are wary or when targeting deeper, less active forage.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

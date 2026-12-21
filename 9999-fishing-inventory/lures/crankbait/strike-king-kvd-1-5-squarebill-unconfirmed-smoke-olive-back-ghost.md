@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-brown scaled back blends into stained water where visibility drops. This finish works well near rock and ripap structures listed in the model tactics. Bass often hold close to these hard bottoms during pre-spawn or summer months, making this color effective for targeting fish that rely on cover.
+
+**Forage it imitates.** Visible rattle chambers and a black spot suggest movement similar to shad or bluegill. The translucent pearl sides add flash that mimics baitfish in clear to muddy conditions. This combination appeals to bass looking for active prey near docks or shallow grass areas.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and fish are wary, a more natural finish might be better. The olive-brown scaled back can stand out too much in such conditions. Consider switching if bass ignore this lure despite proper presentation around stumps or laydowns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

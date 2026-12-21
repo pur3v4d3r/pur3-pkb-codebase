@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic eye catches light even in muddy water, making this finish effective across clear to stained conditions. Walk it along flats or near submerged grass during post-spawn and summer months when bass hold shallow.
+
+**Forage it imitates.** Full chrome plating mimics the flash of shad, herring, or bluegill. The red front treble adds a subtle blood trail effect that triggers strikes from predatory bass hunting in open water or around docks.
+
+**When to pick another color.** *(general practice)* If visibility drops significantly, switch to a darker finish. The nickel-plated body relies on flash; in heavy cover like laydowns or stumps, bass may prefer more defined profiles over reflective surfaces.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -90,6 +90,18 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue metallic head catches light well in clear water, making it effective on flats or near docks. The holographic sides add flash that draws attention in stained conditions too. Use this finish when bass are holding around submerged grass or laydowns during post-spawn periods.
+
+**Forage it imitates.** Pale chartreuse-olive back and white belly mimic shad or herring, while the purple-pink holographic sides resemble bluegill. The orange-pink tail area adds movement that appeals to bass targeting these forage types in various water clarities.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

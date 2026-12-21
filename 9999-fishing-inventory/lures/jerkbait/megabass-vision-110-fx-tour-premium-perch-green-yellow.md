@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[megabass-vision-110-fx-tour-premium|the
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The glossy black back contrasts sharply against bright yellow-green flanks, making this finish effective in clear to stained water. Bass often target points and bluff walls during pre-spawn or fall periods. The vertical bars mimic natural prey movement near docks or submerged grass.
+
+**Forage it imitates.** Dark olive-green back and yellow belly with black vertical bars closely resemble a pumpkinseed perch. This pattern also suggests shad or baitfish due to its scale texture and gold eye detail. The green gill plate adds realism for fish holding near open-water structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the bright yellow-green flanks may lack visibility compared to more solid patterns. In heavy cover like thick submerged grass, a darker finish might perform better. Consider switching if bass are ignoring the perch-like appearance.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-fx-tour-premium-perch-green-yellow-actual-alt1.webp]]
 

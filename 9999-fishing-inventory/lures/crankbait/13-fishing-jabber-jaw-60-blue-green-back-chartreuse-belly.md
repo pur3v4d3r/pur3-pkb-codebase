@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse belly and orange throat stand out in stained or muddy water, drawing strikes when visibility drops. This finish works well around wood, laydowns, and riprap during pre-spawn through fall. The bright colors cut through murk, making it a reliable choice for bass holding near structure in less-than-clear conditions.
+
+**Forage it imitates.** A white and pale blue body with a green hex-scale back mimics shad, while the orange throat suggests a bluegill’s flash. The black spot near the tail hints at crawfish movement. These visual cues match common forage in shallow flats and grass, triggering reaction strikes from bass hunting near docks or chunk-rock.
+
+**When to pick another color.** *(general practice)* In clear water, the bright chartreuse belly may appear too artificial. Switch to a more natural finish when bass are wary or feeding on subtle prey. The blue stripe along the top helps in stained conditions, but if clarity improves, a muted tone might blend better with the environment and reduce suspicion.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt1.webp]]
 

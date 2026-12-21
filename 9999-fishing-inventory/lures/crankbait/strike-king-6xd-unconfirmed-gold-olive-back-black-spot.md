@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The metallic gold-olive sides catch light effectively in clear water near ledges. This finish works well when bass hold along rock structures during summer or fall. The silver belly with orange tint at the chin adds subtle flash that attracts attention without spooking fish in stained conditions.
+
+**Forage it imitates.** Black gill spot and gold eye mimic adult shad or big bluegill. The orange tint at the chin suggests injury, triggering strikes from bass targeting vulnerable prey. This coloration resembles forage found near rocky cover where bass ambush during warmer months.
+
+**When to pick another color.** *(general practice)* If water turns muddy, switch to a brighter finish with more contrast. The gold-olive back may lack visibility in heavy stain. Choose a lure with bold patterns when bass ignore subtle flash near ledges or rock piles.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

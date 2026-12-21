@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pale grey-blue scaled back blends into murky water, making this finish effective in muddy or stained conditions. The black gill spot provides a distinct silhouette against rocks and riprap. Retrieve steadily near docks or shallow grass where bass hold during pre-spawn or summer months.
+
+**Forage it imitates.** Pearl white and lavender sides mimic the reflective flank of shad or bluegill. The scaled texture on the back suggests a crawfish carapace when viewed from above. This natural palette works well in clear water, presenting a believable profile that triggers strikes from cautious fish.
+
+**When to pick another color.** *(general practice)* If the black gill spot fails to draw attention in extremely dark water, switch to a brighter hue. The subtle lavender belly may lack contrast in heavy cover like laydowns or stumps during fall. Choose a more aggressive pattern when bass are actively feeding on high-visibility prey.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

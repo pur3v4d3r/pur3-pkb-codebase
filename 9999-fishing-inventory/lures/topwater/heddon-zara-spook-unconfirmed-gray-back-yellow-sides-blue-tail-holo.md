@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The aqua-blue tail cuts through stained water effectively, matching the lure's versatility in clear to muddy conditions. Use this finish on flats or near submerged grass during post-spawn and summer periods. The red eye-ring tint adds a subtle flash that bass notice when walking the bait across points or laydowns.
+
+**Forage it imitates.** Yellow-gold holographic sides mimic the reflective scales of shad and herring, while the gray back provides a natural silhouette. The black honeycomb gill spot and red gill line suggest injury or distress, triggering strikes from bass targeting bluegill. This combination works well in various water clarities.
+
+**When to pick another color.** *(general practice)* If the white belly and gray back appear too subtle in heavily stained water, switch to a brighter finish. The aqua-blue tail may not stand out enough near docks or lily pads when visibility is extremely low. Consider darker tones if bass are ignoring the holographic flash during overcast summer days.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

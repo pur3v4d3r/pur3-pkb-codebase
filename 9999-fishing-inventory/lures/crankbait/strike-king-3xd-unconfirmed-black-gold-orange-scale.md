@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black scaled back provides a dark silhouette against stained water, while the gold amber sides catch light in clear conditions. This finish works well near points and ledges where bass hold during fall. The orange red eye adds contrast that triggers strikes from ambush predators hiding near chunk rock or stumps.
+
+**Forage it imitates.** Gold amber sides fading to an orange belly mimic the reflective flash of bluegill and perch. The black gill spot reinforces this baitfish profile. In clearer water, the silver nickel hooks add subtle flash that resembles shad scales. This color pattern effectively targets forage species commonly found near grass edges.
+
+**When to pick another color.** *(general practice)* If the orange belly appears too bright in heavily stained water, switch to a darker finish. The black scaled back may not provide enough contrast if visibility is extremely low. Consider a more natural shad pattern when targeting wary fish in clear water where the gold amber sides might look unnatural.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

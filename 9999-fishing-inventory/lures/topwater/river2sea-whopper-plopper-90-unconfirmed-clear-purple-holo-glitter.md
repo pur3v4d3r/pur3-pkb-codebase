@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic diamond scales catch light in clear water, making this finish effective when visibility is high. Bass often target shad near docks or laydowns during post-spawn periods. The purple iridescent sheen adds subtle flash that mimics natural prey movement without being overly aggressive.
+
+**Forage it imitates.** *(general practice)* A clear body with a grey glitter tail resembles small perch or bluegill swimming through shallow grass. The translucent ghost profile allows bass to see the lure's outline clearly, especially in stained water. This finish works well for imitating baitfish near submerged vegetation.
+
+**When to pick another color.** *(general practice)* If the dark back blends too much with tannic water, switch to a brighter option. The purple iridescent sheen may not stand out enough in heavy cover like lily pads or thick grass. In such cases, a more contrasting finish could improve visibility and attract strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter-actual-alt1.webp]]
 

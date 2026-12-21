@@ -80,6 +80,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[mirr-o-lure-top-dog|MirrOlure Top Dog]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid pearl white body stands out in stained water, making it effective near flats and docks. Bass often ambush from grass edges or points where visibility is low. The high contrast helps fish locate the lure when clarity drops.
+
+**Forage it imitates.** A pale ring around the black eye mimics the profile of shad or mullet. These forage species are common targets in shallow structures. The bright finish triggers strikes from predators looking for easy meals near cover.
+
+**When to pick another color.** *(general practice)* Tarnished trebles and a stark white body may be too visible in clear water. Switch to darker finishes if bass are wary or if the water is crystal clear. Subtle tones work better when fish need less contrast.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model n
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The clear lip allows light to pass through the translucent olive-green body, making it effective in clear water. Cast toward ledges and points where bass hold near rock structures during summer or fall.
+
+**Forage it imitates.** Black vertical bars and flecks on the olive-green body mimic the pattern of shad or bluegill. The blue patch at the gill adds a realistic detail that triggers strikes from predatory bass.
+
+**When to pick another color.** *(general practice)* If water clarity drops, the subtle translucency may become less visible. Switch to a more opaque or high-contrast finish when bass are not responding to the natural olive-green and black bar pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

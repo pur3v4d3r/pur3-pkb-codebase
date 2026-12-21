@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye catches light in stained water, making this finish visible when clarity drops. Run it along grass edges or near submerged wood where bass hold during fall. The chartreuse body stands out against dark cover, triggering strikes from hesitant fish.
+
+**Forage it imitates.** Brown and orange tiger bars on the back mimic crawfish shells hiding in rocks. The yellow body suggests a bluegill or shad with a bright flank. This combination appeals to bass looking for bottom-dwelling prey near stumps or rocky structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the chartreuse may look unnatural. Switch to a more subtle finish when bass are wary of bright hues. The tiger-barred pattern works best in stained conditions; use natural tones if visibility is high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

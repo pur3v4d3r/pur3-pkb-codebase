@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red gill slash stands out in stained water, making this finish effective when visibility drops. Use it around rock and riprap where bass hold tight to structure. The white body provides enough contrast for fish to locate the lure even in murky conditions.
+
+**Forage it imitates.** Black speckles on the back mimic the natural patterning of shad and bluegill. The yellow belly edge adds a subtle flash that resembles baitfish scales. This combination suggests a healthy, fleeing prey item moving through shallow grass or near docks.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural pattern. The blue eye and black spot may appear too bold in glassy conditions. Choose a subdued finish when fish ignore high-contrast presentations during bright daylight hours.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

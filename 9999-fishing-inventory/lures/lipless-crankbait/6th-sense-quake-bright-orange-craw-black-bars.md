@@ -79,6 +79,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid bright orange body stands out in stained water where visibility drops. Run this lure along grass edges and submerged grass during pre-spawn or summer months. The bold black vertical bars create a disruptive silhouette that triggers strikes from bass holding near points and ledges.
+
+**Forage it imitates.** Gold-olive flecks mixed with black dots along the sides mimic the iridescent scales of shad. While the orange hue is aggressive, the lateral markings suggest a fleeing baitfish. This finish works in clear water when bass are targeting schooling forage near flats.
+
+**When to pick another color.** *(general practice)* If the black eye and bright orange head seem too aggressive for cautious fish, switch to a more natural shade. In extremely clear water during winter, bass may ignore the bold contrast. Choose a subtle finish when targeting pressured fish that require less visual stimulation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

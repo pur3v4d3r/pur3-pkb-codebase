@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The fine yellow-cream crackle network on the black back breaks up the silhouette near wood and stumps. This pattern works in clear to stained water during pre-spawn, post-spawn, or fall. The dark eye helps bass lock on when retrieving around laydowns or chunk-rock.
+
+**Forage it imitates.** *(general practice)* A small dark spot on the yellow-chartreuse belly mimics a wounded baitfish or crayfish. The contrast between the black back and bright underside triggers strikes in stained water. This finish suggests injured prey hiding near riprap or submerged timber.
+
+**When to pick another color.** *(general practice)* If the yellow-chartreuse belly does not stand out in heavy cover, switch to a more solid hue. The crackle pattern may blend too much with murky debris. Choose a brighter or darker option when bass ignore the subtle network design near stumps.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

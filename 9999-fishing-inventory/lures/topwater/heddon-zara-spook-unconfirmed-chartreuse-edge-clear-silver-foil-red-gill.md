@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pale chartreuse tint on the back and belly helps bass spot the lure in stained or muddy water. Cast near docks, laydowns, or submerged grass during post-spawn periods. The translucent body allows it to work effectively even when visibility is low, making it a versatile choice for murky flats.
+
+**Forage it imitates.** Silver foil inserts and the red painted gill mimic injured shad or herring. The white feather on the rear treble adds vibration, resembling struggling bluegill. This combination appeals to bass looking for easy meals near stumps, lily pads, or points where prey congregates.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural finish. The chartreuse edge might stand out too much in pristine conditions. Choose a subdued tone when fish ignore flashy presentations, especially if they prefer subtle imitations of local forage.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

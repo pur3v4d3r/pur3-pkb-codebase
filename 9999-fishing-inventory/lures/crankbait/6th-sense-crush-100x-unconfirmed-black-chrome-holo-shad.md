@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic gill flash cuts through stained water to mimic baitfish movement. This finish works well around wood and rock structures where bass hold during pre-spawn or fall periods. The chrome-gray sides provide enough contrast in clear water without appearing unnatural.
+
+**Forage it imitates.** Black back and white fiber suggest a shad or bluegill silhouette from above. The holographic elements add life to the profile, appealing to bass targeting small schooling fish near docks or laydowns. It can also resemble crawfish when worked slowly over riprap.
+
+**When to pick another color.** *(general practice)* If visibility drops significantly in winter, switch to a more solid profile. The chrome-gray sides may lack definition in heavy silt. In extremely clear water with pressured fish, a natural shad pattern without flash might be less suspicious.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad-actual-alt1.webp]]
 

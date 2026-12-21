@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gloss black body stands out sharply in clear, stained, or tannic water. Retrieve this lure near shallow grass, submerged vegetation, docks, laydowns, points, flats, and lily pads during post-spawn, summer, and fall periods to trigger strikes from bass holding in these structures.
+
+**Forage it imitates.** White mesh-scale flanks and a white gill bar mimic the profile of shad, bluegill, or small perch. The red eye adds a vital flash that draws attention from predatory fish targeting these specific baitfish species in open water or around cover.
+
+**When to pick another color.** *(general practice)* If the white-spotted tail and high-contrast markings fail to attract bites, switch to a more natural finish. Bass may ignore this bold pattern when forage is scarce or water conditions demand subtle presentations that blend better with the surroundings.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

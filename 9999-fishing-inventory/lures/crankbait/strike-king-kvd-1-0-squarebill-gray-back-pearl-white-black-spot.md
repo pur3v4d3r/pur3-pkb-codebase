@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray back with honeycomb scales blends into stained water where bass hold near docks and shallow grass. This finish works well in clear water too, especially around riprap and wood during post-spawn or fall periods when fish target flats.
+
+**Forage it imitates.** Pearl white sides and belly mimic young shad drifting near stumps. The black spot behind the gill adds definition that resembles small bluegill or crawfish hiding in structure, making this lure effective for targeting these specific prey types.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the honeycomb scale pattern may lack visibility. In such cases, consider switching to a more contrasting finish that stands out against murky backgrounds, ensuring better detection by bass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

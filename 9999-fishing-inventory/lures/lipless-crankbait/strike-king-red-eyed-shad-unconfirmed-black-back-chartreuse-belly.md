@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange belly edge catches light in stained water, making the lure visible when clarity drops. This finish works well near submerged grass or riprap where bass hold during pre-spawn and summer months. The chartreuse scale-net pattern adds flash that triggers strikes in murky conditions.
+
+**Forage it imitates.** A black back with a silver lateral band mimics shad moving through flats or points. The solid chartreuse lower body suggests bluegill activity near grass edges. This combination appeals to bass feeding on small baitfish and crawfish in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the red eye fails to draw attention in very dark water, switch to a brighter option. The chartreuse belly may not stand out enough in heavy cover or deep flats during fall. Consider a more contrasting finish when bass are less active.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

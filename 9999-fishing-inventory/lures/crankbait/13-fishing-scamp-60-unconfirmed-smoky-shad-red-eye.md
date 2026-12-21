@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver-pearl sides catch light well in clear or stained water. This finish works near wood, stumps, and riprap during pre-spawn through fall. The translucent body helps bass see the lure without spooking them in moderate visibility.
+
+**Forage it imitates.** A grey-brown back mimics shad and bluegill profiles. The clear ghost body suggests a crawfish or small baitfish moving through shallow grass or laydowns. Bass often key on these forage types near docks and chunk-rock structures.
+
+**When to pick another color.** *(general practice)* If the water turns muddy, switch to a higher-contrast finish. The red eye and smoky shad tones may vanish in heavy silt. Choose brighter or darker hues when bass ignore subtle presentations in low-light or turbid conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye-actual-alt1.webp]]
 

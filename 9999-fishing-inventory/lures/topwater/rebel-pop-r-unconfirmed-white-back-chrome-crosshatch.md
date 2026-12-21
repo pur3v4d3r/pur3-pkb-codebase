@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver cross-hatched sides create erratic flashes that cut through stained water effectively. This finish works well near docks and laydowns where bass hold in shallow grass or open flats. The red mouth interior adds a subtle trigger point when the lure pauses, making it suitable for clear to moderately dirty conditions.
+
+**Forage it imitates.** Pearl white back mimics the dorsal profile of shad or small baitfish viewed from above. The chrome sides suggest the reflective scales of bluegill, while the red mouth hints at injured prey or frog lips. This combination appeals to bass targeting surface disturbances near lily pads or stumps.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the white feather rear treble may lack sufficient contrast. In heavy cover like thick grass, a darker back might penetrate better than this pearl white top view. Consider switching if bass ignore the subtle flash of the cross-hatched sides in murky conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

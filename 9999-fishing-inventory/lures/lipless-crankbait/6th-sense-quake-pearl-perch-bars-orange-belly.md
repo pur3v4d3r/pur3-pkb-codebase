@@ -81,6 +81,18 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green scaled back with black vertical bars blends into stained water near grass edges and submerged vegetation. This finish works well in clear to stained conditions across pre-spawn, post-spawn, summer, fall, and winter seasons when targeting shad along flats, points, and ledges.
+
+**Forage it imitates.** Pearl white sides paired with an orange throat and belly edge mimic the flash of baitfish. While the model tactics list shad, the bluegill color family suggests it also resembles sunfish forage, making it effective in various water clarities where bass hunt near structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-chartreuse back with vertical grey-green bars cuts through stained water effectively, while the white-pearl sides provide necessary flash in clear conditions. This finish works well on ledges and bluff-walls during pre-spawn, summer, or fall periods when bass hold near chunk-rock or submerged-grass.
+
+**Forage it imitates.** The orange scale-pattern patch on the belly and blue gill-flap accent mimic a bluegill closely. The overall profile also suggests shad or crawfish, making this lure versatile for targeting various forage types found around points and rocky structures.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the subtle grey-green bars may lack visibility. In such cases, switch to a brighter or more contrasting finish. The black eye and red front treble help, but high-visibility colors often perform better in heavy stain.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-green-bluegill-orange-belly-actual-alt1.webp]]
 

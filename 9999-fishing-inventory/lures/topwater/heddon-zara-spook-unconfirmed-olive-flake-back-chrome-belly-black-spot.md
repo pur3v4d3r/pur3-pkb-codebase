@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black-olive back with scale print cuts through stained or muddy water effectively. This finish works well on flats, submerged grass, and around docks during post-spawn or summer periods. The fine multi-color flake adds subtle flash in clear water while the dark profile remains visible in low light.
+
+**Forage it imitates.** The chrome belly paired with a black shoulder spot mimics shad, herring, or bluegill. The yellow eye ring and orange tint at the belly hook hanger add realistic detail that triggers strikes from bass targeting these specific forage species in open water or near cover.
+
+**When to pick another color.** *(general practice)* If the black treble hooks and dark back profile seem too subtle in very clear water, consider a brighter option. The olive flake back may not stand out enough when bass are keyed in on high-contrast prey, making this finish less effective than more vivid alternatives.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

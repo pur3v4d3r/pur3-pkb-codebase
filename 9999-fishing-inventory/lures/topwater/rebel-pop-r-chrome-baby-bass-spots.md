@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back blends into stained water near docks and laydowns. Cross-hatched chrome sides flash under sunlight in clear flats. Use this finish when bass hold shallow grass or lily pads during pre-spawn through fall. The black lateral spots break up the outline against stumps.
+
+**Forage it imitates.** White feather rear treble with red thread mimics a struggling bluegill or small baitfish. The yellow eye with black pupil adds realism to shad profiles. Black blotches on the back suggest injured frogs near points. This colorway targets multiple forage types in open water.
+
+**When to pick another color.** *(general practice)* If water turns muddy, the chrome sides may lack contrast. Switch away from this finish when bass ignore subtle shad patterns in heavy cover. The olive back works best in clear to stained conditions; darker finishes suit murky depths. Avoid if targeting deep-water structures where visibility drops.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

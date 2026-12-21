@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold-chrome sides reflect light effectively in clear water, while the black back provides a dark silhouette against stained or muddy backgrounds. This finish works well around rock, riprap, and docks during pre-spawn, summer, and fall periods when bass hold near structure.
+
+**Forage it imitates.** The orange throat accent mimics the bright underside of shad or bluegill, while the yellow lateral stripe suggests movement. The overall profile can also resemble crawfish when worked near stumps or laydowns, triggering strikes from bass hunting in shallow grass or flats.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky and visibility drops significantly, the subtle flash of the gold-chrome sides may not stand out enough. In such cases, a more solid or high-contrast pattern might be necessary to ensure the lure remains visible to bass hiding in heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -85,6 +85,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The deep blue head blends into shadowed bluff walls and chunk-rock ledges. This finish works in clear to stained water during pre-spawn, summer, or fall. The gold eye catches light near submerged grass points where bass hold tight to structure.
+
+**Forage it imitates.** Silver-white sides with a faint chartreuse tint mimic shad and bluegill. The white belly and black spot behind the gill add realistic contrast. Bass often mistake this profile for injured baitfish or crawfish near rocky cover.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the subtle chartreuse tint may vanish. Switch to brighter finishes when bass ignore the natural shad pattern. The deep blue back relies on some light penetration to define its shape against dark structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-blue-back-silver-shad-spot-actual-alt1.webp]]
 

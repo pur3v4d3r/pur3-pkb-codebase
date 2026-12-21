@@ -79,6 +79,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark blue-gray back blends into shadowed water while the yellow-chartreuse stripe flashes in sunlight. This finish works well in clear or stained water near grass edges and submerged vegetation. Bass often hold on flats, points, or ledges during pre-spawn through winter months.
+
+**Forage it imitates.** Chrome silver sides mimic the reflective flank of a shad. The black spot behind the gill and brown gill plate add realistic detail that matches natural baitfish profiles. This colorway targets shad effectively when they are schooling near structure.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle chrome silver may not stand out enough. In heavy cover where visibility drops further, a brighter or more contrasting finish might trigger strikes better than this natural shad pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

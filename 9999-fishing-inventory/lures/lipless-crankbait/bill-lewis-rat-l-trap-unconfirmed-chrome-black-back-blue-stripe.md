@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The mirror-chrome flank reflects light effectively in clear water, while the black back with blue edge stripe provides contrast in stained or muddy conditions. This finish works well around shallow grass, flats, points, and rock during pre-spawn, summer, and fall periods.
+
+**Forage it imitates.** The yellow eye with black pupil and dark spot behind the gill mimic small baitfish like shad or herring. The red tint at the nose adds a subtle flash that can trigger strikes from bass targeting these forage types in various water clarities.
+
+**When to pick another color.** *(general practice)* If visibility is extremely low, consider a more solid-colored lure. The chrome and blue stripe may not stand out enough in heavy cover or very murky water. Opt for brighter finishes when bass are less active or when targeting different forage.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

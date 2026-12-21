@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-brown scaled back blends into stained water near wood or riprap. This finish works in clear to muddy conditions around bluff-walls and docks. The realistic bluegill pattern holds up well when bass hold tight to structure like grass-edges or points.
+
+**Forage it imitates.** An orange belly paired with a dark gill plate marking mimics larger shad. The orange-brown eye adds realism for bass targeting crawfish near rock or points. This bluegill-style presentation appeals to fish holding around docks and grass-edges.
+
+**When to pick another color.** *(general practice)* If the orange belly looks too bright in very clear water, switch finishes. The olive-brown scaled back may vanish in heavy mud, requiring a higher-contrast option. Avoid this realistic bluegill pattern when bass ignore natural forage presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

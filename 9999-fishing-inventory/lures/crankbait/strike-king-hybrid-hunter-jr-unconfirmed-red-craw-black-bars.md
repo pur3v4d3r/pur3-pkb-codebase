@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange belly reflects light effectively in stained water, while the solid red body stands out against dark wood or rock. This finish works well near laydowns and docks where bass hold.
+
+**Forage it imitates.** Black rib barring mimics the segmented legs of crawfish, appealing to bass hunting around grass edges. The dark red fin adds contrast that resembles injured juvenile bluegill or shad near flats.
+
+**When to pick another color.** *(general practice)* If water clarity is extremely high, the bold red body may appear unnatural. Switch to a more translucent finish when bass are wary of bright contrasts near open flats or clear rock structures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

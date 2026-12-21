@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-curve-55|6th Sense Curve 55]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray-black back blends into chunk-rock and flats in clear water. This finish works well near grass-edges and points during fall. The purple-silver sides catch light without standing out too much against natural shad.
+
+**Forage it imitates.** White-orange belly and gray head mimic small bluegill and crawfish. The willow-leaf blade adds flash that resembles shad movement. These colors suggest natural prey found around rock structures.
+
+**When to pick another color.** *(general practice)* Purple-silver sides may fade in stained water. If bass ignore the white-orange belly, try a brighter finish. The gray head works best when visibility is high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

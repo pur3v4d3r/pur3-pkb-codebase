@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-brown back blends into stained water while the metallic gold-yellow body flashes in clear light. Run this lure along grass edges and submerged vegetation where bass hold near structure. The narrow black vertical bars break up the outline, making it effective on points and ledges during pre-spawn or summer months.
+
+**Forage it imitates.** Narrow black vertical bars mimic the pattern of shad, which this lure targets according to model tactics. The orange belly and throat add a flash that attracts attention in low light or murky conditions. This finish works well when bass are feeding on small baitfish near flats or submerged grass.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural finish without the bright orange belly. The green gill wash and black head mask may stand out too much in pristine conditions. Choose a subtler option when fish are pressured or visibility is high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

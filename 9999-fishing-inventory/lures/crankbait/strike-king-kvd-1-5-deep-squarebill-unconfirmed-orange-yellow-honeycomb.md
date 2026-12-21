@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The honeycomb scale pattern breaks up the silhouette against submerged grass and wood. This finish works well in clear or stained water during fall. Bass often hold near rock or stumps where this squarebill can be deflected without snagging.
+
+**Forage it imitates.** An orange-amber back fading to a yellow belly mimics the profile of bluegill or crawfish. The black eye adds definition that triggers strikes from bass hunting near grass edges. This color scheme suggests baitfish movement in shallow cover.
+
+**When to pick another color.** *(general practice)* If the water turns extremely murky, this amber and yellow combination may lack sufficient contrast. Switch to a brighter or darker finish when bass ignore the honeycomb pattern. In heavy stain, high-visibility colors often outperform this subtle gradient.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

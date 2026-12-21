@@ -90,6 +90,18 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-gold back catches light well in stained or muddy water, while the silver sides provide flash in clear conditions. This finish works on flats, submerged grass, docks, laydowns, stumps, lily pads, and points during post-spawn and summer periods.
+
+**Forage it imitates.** Black lateral line marks on the silver sides mimic shad or herring profiles. The red head with black gill art suggests a bluegill face, appealing to bass targeting these specific prey types in shallow cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

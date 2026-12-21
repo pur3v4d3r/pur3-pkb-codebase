@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark blue-black back blends into shadowed laydowns and rock piles. This finish works in clear to stained water where bass hold near docks or grass edges. The chrome sides with blue tint provide enough flash to attract attention without spooking fish in moderate light.
+
+**Forage it imitates.** Chrome sides with a blue tint mimic the reflective scales of shad or juvenile bluegill. The red throat accent suggests injured prey, triggering strikes from bass hunting near wood cover. This color pattern effectively represents small baitfish moving along flats.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle blue tint may not stand out enough. In such cases, switch to a brighter or more solid color. The gold eye adds realism but does not compensate for low visibility in heavy stain.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

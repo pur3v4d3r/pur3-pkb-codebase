@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange gill flash cuts through stained water, drawing attention near rock ledges and wood. This finish works well in clear to stained conditions, especially around points and grass edges where bass hold.
+
+**Forage it imitates.** Blue-to-chartreuse scales mimic shad or bluegill, while the black spot suggests a crawfish silhouette. The white belly and orange throat flash enhance visibility, making this lure effective for targeting various forage types in different water conditions.
+
+**When to pick another color.** *(general practice)* If the blue back blends too much with dark cover, switch to a more contrasting finish. In heavily stained water, the chartreuse might not stand out enough; consider brighter colors for better visibility and strike rates.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

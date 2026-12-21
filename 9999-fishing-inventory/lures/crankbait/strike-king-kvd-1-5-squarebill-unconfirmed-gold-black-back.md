@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black gill patch stands out against sunlit rock or riprap. This finish works in clear, stained, or muddy water during pre-spawn, summer, and fall. It performs well around stumps, laydowns, shallow grass, flats, and docks where bass hold near structure.
+
+**Forage it imitates.** Gold metallic body with black back suggests shad or bluegill. The dark gill area adds contrast that mimics baitfish profiles. Bass often target these species near cover like docks or stumps, making this color effective when forage is visible.
+
+**When to pick another color.** *(general practice)* If the black back blends too much with dark water, switch to a brighter option. In heavy cover like laydowns or shallow grass, high-visibility colors may draw more strikes. Consider alternatives if bass ignore the gold metallic body.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

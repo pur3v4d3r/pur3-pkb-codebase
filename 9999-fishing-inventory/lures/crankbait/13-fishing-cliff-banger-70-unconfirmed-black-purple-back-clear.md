@@ -85,6 +85,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The glossy black back with green and purple sheen cuts through stained water effectively. This finish works well on chunk-rock ledges and bluff-walls during pre-spawn or summer months. The dark profile remains visible in clear water while the sheen adds necessary flash for hesitant fish.
+
+**Forage it imitates.** A purple-violet shoulder paired with a clear-pearl belly mimics the profile of shad or bluegill. The silver gill plate and orange throat add realistic detail that triggers strikes from bass hunting near submerged grass or points. This color scheme suggests healthy, natural prey.
+
+**When to pick another color.** *(general practice)* If the red eye and black rear treble become too distinct in very clear water, switch to a more natural hue. The high-contrast orange throat may spook wary fish in low-light conditions. Choose a subtler finish when bass are pressured or visibility is exceptionally high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear-actual-alt1.webp]]
 

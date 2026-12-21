@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The honeycomb scales on the blue-gray back catch light well in clear water, making this finish effective around docks and riprap. The chartreuse lateral line adds visibility when bass hold near stumps or shallow grass during post-spawn periods.
+
+**Forage it imitates.** A white pearl belly paired with an orange throat mimics the profile of small bluegill. The black spot behind the gill and yellow cheek markings help replicate young shad or crawfish, providing a realistic target for bass in stained water.
+
+**When to pick another color.** *(general practice)* If the blue-gray back blends too much into heavy wood cover, switch to a brighter hue. The subtle honeycomb pattern may lack contrast in very murky conditions where high-visibility chartreuse alone might not suffice for attracting strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

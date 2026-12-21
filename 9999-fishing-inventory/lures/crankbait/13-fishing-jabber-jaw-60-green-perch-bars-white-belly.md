@@ -89,6 +89,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red-orange scale patch stands out in stained or muddy water, drawing strikes near wood and laydowns. This finish works well during pre-spawn and spawn periods when bass hold close to stumps and riprap. The chartreuse tail end adds visibility in clear water too, making it versatile across flats and shallow grass.
+
+**Forage it imitates.** Grey and chartreuse vertical bars mimic the flash of shad or bluegill. The olive-green head with a blue gill plate closely resembles a sunfish, while the translucent white belly suggests a crawfish underside. Bass often target these prey types near docks and chunk-rock structures.
+
+**When to pick another color.** *(general practice)* If water is extremely clear and bass are pressured, the dark olive back may appear too bold. In such cases, switch to a more natural shad pattern. The orange throat and black eye can also seem unnatural in very bright conditions, so consider a subtler finish for finicky fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual-alt1.webp]]
 

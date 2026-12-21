@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive and gold back blends into stained water near chunk rock or riprap. This finish works well in clear to stained conditions during pre-spawn, post-spawn, summer, or fall. Bass often hold near ledges, points, wood, or stumps where this lure can be worked effectively.
+
+**Forage it imitates.** Black crawfish-segment line art on the silver-white glitter belly suggests a bottom-dwelling crustacean. The orange lower edge and yellow eye with black eyebrows add contrast that mimics shad or bluegill. This combination targets forage found around rock structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle olive back may lack visibility. In such cases, a brighter or more contrasting finish might be better. The silver-white glitter belly helps in stained water but may not stand out enough in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly-actual-alt1.webp]]
 

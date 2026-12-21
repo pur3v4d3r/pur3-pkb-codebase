@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark gray-black back with vertical bars cuts through stained water effectively. This finish works well around wood and rock structures during pre-spawn or fall. The red front treble adds flash in clear conditions, making it a versatile choice for various water clarities.
+
+**Forage it imitates.** Vertical bars on the dark back mimic shad patterns. The orange and yellow belly with red throat suggests bluegill or crawfish. This color combination targets multiple forage types, appealing to bass looking for different prey in various environments.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, consider a brighter finish. The white-gray sides may not stand out enough in heavy stain. Switch to a more vibrant color if bass are ignoring this lure's subtle presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble-actual-alt1.webp]]
 

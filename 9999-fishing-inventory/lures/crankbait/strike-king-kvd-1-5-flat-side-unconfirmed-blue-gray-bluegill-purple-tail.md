@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye catches light in clear water, making this lure effective near points and ledges. The chartreuse-green scaled flank stands out in stained conditions around wood or rock. Bass often hold along grass-edges where the orange belly patch provides a high-contrast silhouette against darker backgrounds.
+
+**Forage it imitates.** A large black gill spot suggests bluegill, while the purple/lavender rear back mimics shad. The orange belly patch can resemble crawfish when retrieved near bottom structure. This combination targets multiple forage types without relying on a single profile.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the blue-gray head may lack visibility compared to brighter finishes. In heavy cover where bass are pressured, a more aggressive flash might trigger strikes better than this subtle chartreuse-green scaled flank. Consider switching if fish ignore the gold eye detail.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

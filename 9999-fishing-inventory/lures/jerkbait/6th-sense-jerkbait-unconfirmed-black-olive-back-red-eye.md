@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold logo print catches light on bluff walls in clear water. This finish works well near rock and points during pre-spawn periods. Bass often hold along grass edges where the chrome sides provide a subtle flash without spooking fish in stained conditions.
+
+**Forage it imitates.** The red eye and white belly mimic shad or herring. The scale etch on the dark olive back adds realism for minnows. This combination suggests a natural prey item that bass target near submerged grass and docks, relying on movement rather than bright color to trigger strikes.
+
+**When to pick another color.** *(general practice)* If the chrome pearl sides fail to attract attention in heavy cover, switch options. The black back may disappear in very murky water where higher contrast is needed. Consider brighter finishes if bass ignore the subtle holographic flash during low-light periods.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-jerkbait-unconfirmed-black-olive-back-red-eye-actual-alt1.webp]]
 

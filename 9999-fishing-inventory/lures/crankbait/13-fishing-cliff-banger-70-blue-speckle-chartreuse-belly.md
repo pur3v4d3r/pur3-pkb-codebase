@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The light blue back with black speckle spatter cuts through stained water effectively. This finish works well on ledges and points during pre-spawn or summer months. The chartreuse-white belly adds visibility when bass hold near chunk-rock or bluff-walls, making it a reliable choice for clear to stained conditions.
+
+**Forage it imitates.** A pearl-white gill plate paired with a chartreuse-white belly mimics shad and bluegill. The black eye and spot add definition, suggesting a live bait profile. This colorway appeals to bass targeting small forage near submerged grass or rocky structures, leveraging natural prey patterns.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the light blue back may lack contrast. In such cases, switch to a darker finish. The red front treble and black rear treble provide some flash, but heavy silt can obscure the chartreuse-white belly, reducing effectiveness in low-visibility scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly-actual-alt1.webp]]
 

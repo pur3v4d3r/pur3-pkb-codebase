@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pearl white-beige body reflects light effectively in clear water, making it visible to bass holding near rock or riprap. This finish also works well in stained conditions around docks and shallow grass, where the minimal back pattern avoids spooking wary fish during pre-spawn or summer months.
+
+**Forage it imitates.** An orange-tan blush behind the gill mimics the natural coloring of bluegill and shad. The pearl white-beige body suggests a healthy baitfish, while the subtle tones can resemble crawfish when retrieved near stumps or laydowns, appealing to bass feeding on varied forage in flats.
+
+**When to pick another color.** *(general practice)* If water becomes extremely muddy, the pearl white-beige body may lack sufficient contrast. In such cases, switch to a darker or more vibrant finish. The minimal back pattern offers little definition in heavy silt, so choose a lure with stronger visual cues for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

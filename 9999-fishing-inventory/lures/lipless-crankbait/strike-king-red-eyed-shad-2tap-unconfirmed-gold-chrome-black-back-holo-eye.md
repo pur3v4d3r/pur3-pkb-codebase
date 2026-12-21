@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic rainbow eye catches light in clear water, making the lure visible when bass are sight-feeding. The gold chrome mirror body reflects sunlight effectively on flats and riprap. Use this finish during pre-spawn or summer when fish hold near submerged grass edges or points.
+
+**Forage it imitates.** The black back contrasts with the orange belly edge, mimicking the profile of shad or bluegill. The chrome flash suggests a schooling baitfish moving through stained water. Bass often key on crawfish near grass edges, where this color pattern stands out against darker vegetation.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle orange belly edge may lack definition. Switch to a higher-contrast finish if bass ignore the gold chrome reflection in heavy cover. The holographic eye works best when light penetrates; choose darker tones if visibility drops significantly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

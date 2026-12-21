@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome-silver sides flash brightly in clear water, drawing strikes near wood or riprap. This finish works well in stained or muddy conditions too, especially around docks and shallow grass during pre-spawn or fall. The blue-tinted eye adds realism when bass are holding tight to cover like stumps or chunk-rock.
+
+**Forage it imitates.** Black spots on the white belly mimic the pattern of shad or bluegill. The dark blue back blends with overhead shadows, while chrome sides reflect light like a schooling fish. This combination suggests baitfish movement, making it effective when targeting forage that hangs near laydowns or shallow structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy and visibility drops significantly, a more solid or high-contrast pattern may outperform this chrome-silver finish. The blue head and dark back might not stand out enough in heavy silt. Consider switching if bass ignore the flash despite proper retrieval speed near cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad-actual-alt1.webp]]
 

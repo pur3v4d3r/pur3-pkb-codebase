@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold amber head catches light in stained water, while the dark olive back blends near wood and stumps. This finish works well in clear to stained conditions during pre-spawn or fall when bass hold around laydowns and chunk rock.
+
+**Forage it imitates.** *(general practice)* Large blue purple orange holographic scales mimic the flash of a shad or baitfish. The pearl white belly suggests a forage profile that stands out in low light, appealing to bass looking for silvery prey near riprap structures.
+
+**When to pick another color.** *(general practice)* If the black eye and dark back become too subtle in heavy cover, switch to a brighter hue. This finish may lack definition in very murky water where high contrast is needed to trigger strikes from wary fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

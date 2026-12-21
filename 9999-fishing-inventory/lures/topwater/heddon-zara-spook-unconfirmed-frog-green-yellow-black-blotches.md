@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The large black blotches on the green and yellow back create high contrast against lily pads and submerged grass. This finish works in clear, stained, or muddy water during post-spawn and summer months. Bass often hold near docks, laydowns, stumps, and points where they ambush prey.
+
+**Forage it imitates.** The painted frog head detail with a gold eye mimics an injured amphibian or small baitfish. The cream belly with black speckling resembles shad, herring, or bluegill. These visual cues trigger strikes from bass hunting in flats and shallow cover.
+
+**When to pick another color.** *(general practice)* The red front treble and black rear treble add flash but may not match local forage if water is extremely stained. If bass ignore the frog-like profile, switch to a more natural bluegill-green hue. Adjust based on how visible the black speckling appears in current light.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

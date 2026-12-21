@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-gray back blends into shadowed rock and chunk-rock cover. Run this deep-diver over points and riprap during pre-spawn or summer months. The faint vertical bars break up the silhouette against structured bottoms like wood or flats, making it effective when bass hold tight to cover.
+
+**Forage it imitates.** Pearl white sides and belly mimic shad or bluegill. The gold-yellow eye adds a lifelike focal point that triggers strikes from bass targeting perch or crawfish near rock structures. This natural finish works well when forage is schooling along flats or around wood cover.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle olive-gray back may lack visibility. Switch to a brighter finish if bass ignore the faint vertical bars in stained conditions. The pearl white belly might not stand out enough in heavy cover or low-light scenarios.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

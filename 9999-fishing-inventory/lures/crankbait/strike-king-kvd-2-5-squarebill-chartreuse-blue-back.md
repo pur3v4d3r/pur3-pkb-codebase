@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The sky-blue scaled back reflects light well in clear water, while the bright chartreuse body stands out in stained or muddy conditions. This finish works near wood, riprap, bluff-walls, grass-edges, docks, points, and rock where bass hold.
+
+**Forage it imitates.** The black spot and yellow eye mimic the profile of larger shad. The bright chartreuse body also suggests crawfish movement near structure. These visual cues trigger strikes from bass hunting in clear, stained, or muddy water.
+
+**When to pick another color.** *(general practice)* If the sky-blue scaled back appears too subtle in heavy cover, switch to a darker finish. When the bright chartreuse body looks unnatural in very clear water, choose a more natural shade. Adjust based on how bass react to the black spot and yellow eye.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

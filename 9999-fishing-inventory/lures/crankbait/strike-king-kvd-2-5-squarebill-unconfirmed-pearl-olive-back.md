@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green wash on the back blends into stained water while the pearl-white body stands out in clear streams. This finish works near wood, riprap, and bluff-walls where bass hold tight to structure. The light eye adds a subtle flash that triggers strikes without spooking wary fish in variable clarity.
+
+**Forage it imitates.** A pale belly and orange throat mimic the underside of larger shad or crawfish hiding near grass-edges. The pearl-white body reflects light like a school fish, while the olive-green tail suggests a crustacean retreating into cover. This color profile targets bass feeding on bottom-dwelling prey around docks and points.
+
+**When to pick another color.** *(general practice)* If the water turns extremely muddy, the pearl-white body may lack enough contrast to be seen. In such cases, switch to a darker or more vibrant finish that cuts through heavy silt. The olive-green wash helps in stained water but might disappear completely in thick mud, requiring a bolder presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

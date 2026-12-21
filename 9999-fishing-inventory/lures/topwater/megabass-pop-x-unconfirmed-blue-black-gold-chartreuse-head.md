@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[megabass-pop-x|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[megabass-pop-x|Megabass Pop-X 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse head cap stands out in stained water, while the blue-black back blends into shadowed grass edges. This finish works well near docks and points where bass hold during spawn or summer. The gold holographic sides add flash that attracts attention in clear water too.
+
+**Forage it imitates.** Gold and rainbow holographic sides mimic the shimmer of shad or small baitfish. The silver belly reinforces this resemblance, while the chartreuse feather on the rear treble adds movement that mimics struggling prey. Bluegill patterns are suggested by the overall color scheme.
+
+**When to pick another color.** *(general practice)* If water clarity is extremely low, the blue lower jaw and chartreuse head may not stand out enough. In such cases, a brighter or more contrasting finish could be better. Similarly, if targeting deeper flats, a darker back might perform worse than a lighter alternative.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head-actual-alt1.webp]]
 

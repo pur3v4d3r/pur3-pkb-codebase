@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The opaque pearl-white body stands out against dark submerged grass or laydowns. This finish works in clear to muddy water because the white prop creates a distinct silhouette. Bass locate it easily near docks or lily pads where light penetrates the surface.
+
+**Forage it imitates.** A red eye paired with an unmarked pearl body mimics a fleeing shad or bluegill. The white prop adds flash that resembles splashing baitfish like large shiners. This profile triggers strikes from bass hunting gizzard shad in open water.
+
+**When to pick another color.** *(general practice)* If the water is extremely stained and visibility drops, a darker back might draw more attention. The pearl-white body can look too bright in heavy tannic water. Switch to a deeper hue when bass ignore the high-contrast silhouette near points.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back blends into shadowed rock ledges and chunk-rock cover. This finish works well in clear or stained water during pre-spawn, post-spawn, summer, and fall. Bass often hold near stumps, wood, points, and riprap where this lure can be worked effectively.
+
+**Forage it imitates.** Crawfish-segment line art on the deep red-orange body mimics crayfish. The yellow-gold eye adds realism for shad or bluegill presentations. This color profile targets natural prey found around structure like ledges and wood in various water clarities.
+
+**When to pick another color.** *(general practice)* If the deep red-orange body appears too dark in very murky water, switch finishes. The black back may vanish in heavy stain where higher contrast is needed. Consider lighter options when bass ignore this crawfish-segment pattern near stumps or riprap.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

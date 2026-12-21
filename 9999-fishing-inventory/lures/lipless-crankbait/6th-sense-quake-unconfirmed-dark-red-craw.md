@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple-blue wash on the head stands out in stained water where visibility drops. This finish works well along grass edges and submerged vegetation during pre-spawn or post-spawn periods. The deep red body provides enough contrast for bass to track the vibration through slightly murky conditions.
+
+**Forage it imitates.** Faint gold-olive vertical bars on the sides mimic the lateral line of shad. The orange belly reflects light similarly to baitfish scales when retrieved near flats or points. These markings help the lure resemble small schooling fish rather than bottom-dwelling crawfish despite the red tones.
+
+**When to pick another color.** *(general practice)* If water is extremely clear, the deep red body may appear too dark and unnatural. Switch to a more translucent finish when bass are wary of bold contrasts. The burnt-orange tones can look suspicious in high-visibility conditions where subtle shad patterns perform better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

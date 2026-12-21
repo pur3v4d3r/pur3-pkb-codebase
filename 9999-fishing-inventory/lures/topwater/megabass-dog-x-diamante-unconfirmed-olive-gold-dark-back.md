@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[megabass-dog-x-diamante|the model note]
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back and olive-gold holographic sides create a distinct silhouette against the sky. This finish works well in clear to stained water, particularly along grass edges or open-water points during summer and fall. The dark eye adds realism when bass are looking up from below.
+
+**Forage it imitates.** Faint bass-style mottling on the gold-olive sides mimics injured baitfish or shad. The white belly provides high contrast, while the red front treble adds a flash of color that can trigger strikes from aggressive predators targeting schooling forage in shallow flats.
+
+**When to pick another color.** *(general practice)* If water becomes extremely murky, the subtle mottling may lack visibility. In such cases, switch to a brighter or more solidly colored lure. The current finish relies on its holographic scale pattern and dark eye for definition, which can fade in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back-actual-alt1.webp]]
 

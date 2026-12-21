@@ -89,6 +89,18 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic three-dimensional eye catches light in clear water, making this finish effective near docks and laydowns. Bass often key on the red painted gill slash when hunting along points or shallow grass during pre-spawn and summer months.
+
+**Forage it imitates.** A cream white body paired with an orange-red mouth interior mimics injured shad or small baitfish. The red thread on the rear treble adds flash that resembles struggling bluegill, triggering strikes from bass patrolling lily pads or open water flats.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

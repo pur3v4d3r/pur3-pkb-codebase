@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[mirr-o-lure-top-dog|MirrOlure Top Dog]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange nose tint stands out in stained water, drawing strikes near docks and grass edges. This chartreuse back works well on flats where bass hold shallow. The silver flank adds flash that triggers reaction bites in low visibility.
+
+**Forage it imitates.** Silver scaled flanks with dark outlines mimic shad and mullet profiles. The yellow-green ring around the black eye adds realism to the baitfish appearance. Bass target these prey types near points and structure.
+
+**When to pick another color.** *(general practice)* If water clears up, the bright chartreuse belly may look unnatural. Switch to more subtle finishes when bass ignore high-contrast patterns. The silver side panel loses effectiveness in crystal clear conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

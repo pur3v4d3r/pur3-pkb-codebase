@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black craw barring on the back stands out against submerged grass and wood in stained water. This finish works well near rock and stumps during fall when bass hold tight to cover. The bright red body provides enough contrast for fish to locate the lure even as light fades.
+
+**Forage it imitates.** The orange-red belly and black eye mimic a bluegill or crawfish hiding near grass edges. The bright red body suggests an injured shad, triggering strikes from bass hunting in clear to stained water. These colors blend natural prey signals with high visibility for aggressive feeding.
+
+**When to pick another color.** *(general practice)* If the black craw barring on the back appears too dark in very murky water, switch to a lighter finish. The bright red body may look unnatural in extremely clear conditions where subtle tones work better. Choose different colors when bass ignore high-contrast patterns near wood and rock.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

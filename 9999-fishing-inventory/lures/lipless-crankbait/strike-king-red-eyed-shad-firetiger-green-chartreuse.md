@@ -82,6 +82,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright green back with black tiger bars stands out in clear to stained water. This finish works well during pre-spawn, summer, and fall when bass hunt near submerged grass, grass edges, flats, riprap, or points. The high-contrast pattern triggers strikes in varied light levels.
+
+**Forage it imitates.** Chartreuse-yellow lower body and orange belly edge mimic shad, crawfish, and bluegill. The red gill arc and red spots on the side add realism to these prey profiles. Bass associate these colors with common forage found in shallow structures.
+
+**When to pick another color.** *(general practice)* If water turns extremely murky, the bright green back may lack definition. In such cases, switch to a darker or more solid hue. The red eye and tiger bars rely on visibility that heavy silt can obscure, reducing strike rates.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

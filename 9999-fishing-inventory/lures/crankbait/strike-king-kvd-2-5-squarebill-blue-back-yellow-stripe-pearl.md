@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-gray scaled back blends into stained water while the yellow lateral stripe catches light in clear conditions. This finish works near wood, riprap, and bluff-walls where bass hold. The orange throat accent draws strikes when visibility drops slightly.
+
+**Forage it imitates.** A pearl-white belly with glitter flake mimics the flash of larger shad swimming near grass-edges. The black spot behind the gill adds realism to the profile. Bass often mistake this lure for crawfish hiding under docks or along rock points.
+
+**When to pick another color.** *(general practice)* If the water turns extremely muddy, the subtle yellow stripe may vanish. Switch to a brighter pattern when bass ignore the natural shad profile. The orange throat helps in stained water but might not stand out enough in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

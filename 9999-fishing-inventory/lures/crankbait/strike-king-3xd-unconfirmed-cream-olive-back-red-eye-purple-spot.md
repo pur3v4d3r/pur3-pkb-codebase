@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive speckled back blends into chunk-rock and ledge structures where bass hold in fall. This finish works well in clear to stained water, allowing the lure to mimic natural prey near grass-edges and stumps without spooking fish.
+
+**Forage it imitates.** A cream body with a purple gill patch suggests bluegill or perch profiles. The red eye adds contrast that triggers strikes from bass targeting shad or crawfish near rocky points and submerged timber during cooler months.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the pale-yellow body may lack visibility. Switch to a brighter finish when bass ignore the subtle olive speckling and purple spot, especially if they are not responding to natural forage imitations near cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

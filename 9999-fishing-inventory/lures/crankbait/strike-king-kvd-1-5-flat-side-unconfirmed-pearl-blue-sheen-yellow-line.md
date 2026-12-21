@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue sheen on the pearl white body catches light effectively in clear water. This finish works well around points and ledges where bass hold near structure. The yellow lateral line adds visibility when fishing grass edges or rock piles, making it a versatile choice for stained conditions too.
+
+**Forage it imitates.** A pearl white body with a yellow lateral line mimics shad and bluegill. The black spot near the tail suggests injury or movement, attracting strikes from bass targeting crawfish. The yellow-ringed eye adds realism, helping the lure blend naturally among schools of baitfish in open water.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, this finish may lack contrast. The blue sheen and yellow lateral line work best in clear to slightly stained conditions. In heavy cover like thick grass or deep wood, a darker or more aggressive pattern might draw better attention from wary bass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

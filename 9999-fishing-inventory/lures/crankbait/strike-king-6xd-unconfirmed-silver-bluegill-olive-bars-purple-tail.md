@@ -88,6 +88,18 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye and silver-blue head catch light well in clear water over ledges. This finish works when bass hold near rock structures during summer or fall. The vertical olive bars provide definition against bright backgrounds, making it effective in stained water where contrast matters.
+
+**Forage it imitates.** Olive green scaled bars mimic the lateral lines of adult shad or big bluegill. The purple tail tip and yellow-orange belly suggest movement similar to big crawfish near rocks. Bass often target these prey species when they congregate around hard structure in deeper water.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

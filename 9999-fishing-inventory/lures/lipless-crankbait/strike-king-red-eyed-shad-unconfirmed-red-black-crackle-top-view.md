@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back with red crackle veining cuts through stained water effectively. This finish works well in clear or stained conditions, particularly around submerged grass, riprap, and points during pre-spawn, summer, or fall periods when bass hold near structure.
+
+**Forage it imitates.** Red crackle veining against a black background mimics the shell patterns of crawfish. The narrower profile suggests shad or bluegill movement. Bass often target these prey items near grass edges and flats where this lipless crankbait can be worked effectively.
+
+**When to pick another color.** *(general practice)* If the red crackle veining appears too dark in very murky water, switch to a brighter finish. This black-backed lure relies on contrast; if visibility drops significantly, bass may not detect the subtle markings needed to trigger strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

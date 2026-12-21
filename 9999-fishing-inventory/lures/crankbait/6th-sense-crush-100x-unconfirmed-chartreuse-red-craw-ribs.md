@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The copper-brown back blends into shadowed wood and laydowns. This finish works in clear or stained water near stumps, rock, riprap, and docks. Bass often hold these structures during pre-spawn, spawn, post-spawn, fall, and winter months.
+
+**Forage it imitates.** Red ribbed craw markings mimic crustaceans hiding under cover. The chartreuse-yellow body suggests shad or bluegill in the water column. Squarebill design allows bumping structure without snagging, triggering strikes from fish guarding these prey types.
+
+**When to pick another color.** *(general practice)* Black hooks provide contrast but may spook fish in very clear water. If bass ignore the chartreuse flash, switch to a more natural shad pattern. In heavy stained water, a brighter solid color might outperform this complex craw finish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-chartreuse-red-craw-ribs-actual-alt1.webp]]
 

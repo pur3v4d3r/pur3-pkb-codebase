@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-violet back with bars stands out in clear or stained water. Run this squarebill near wood, laydowns, stumps, rock, riprap, or docks during pre-spawn, spawn, post-spawn, fall, or winter. The visual contrast helps bass locate the lure against dark structure.
+
+**Forage it imitates.** Blue-pearl sides and an orange-yellow belly mimic shad, bluegill, or crawfish. The color profile suggests a foraging fish or crustacean moving through the water column. Bass often key on these natural prey items when they are available near structure.
+
+**When to pick another color.** *(general practice)* If the blue-pearl sides fail to attract strikes, consider switching finishes. The orange-yellow belly may be too bright for extremely murky water or too subtle for very clear conditions. Adjust based on how well the lure contrasts with the current water clarity.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly-actual-alt1.webp]]
 

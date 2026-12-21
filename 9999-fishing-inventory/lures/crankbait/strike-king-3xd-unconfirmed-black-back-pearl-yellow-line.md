@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black scaled back absorbs light, making this finish effective in clear or stained water. Cast near points, ledges, chunk-rock, rock, grass-edges, and stumps during fall. The gold eye adds a subtle flash that holds attention without spooking fish in these specific structures.
+
+**Forage it imitates.** Olive-yellow lateral line combined with pearl sides mimics bluegill, shad, perch, and crawfish. The red front treble suggests injury or movement, triggering strikes from bass hunting these prey types near rocky cover or grass edges in autumn conditions.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the pearl belly may lack sufficient contrast. In heavy turbidity, switch to a brighter or more solid profile. The gold eye and black back work best when some light penetration exists to highlight the lateral line.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

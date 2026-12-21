@@ -83,6 +83,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The grey-purple gill plate stands out against chunk-rock ledges and bluff-walls. This finish works well in clear to stained water during pre-spawn, summer, or fall. Retrieve along points where bass hold near submerged grass.
+
+**Forage it imitates.** Silver-white sides with a faint lavender tint mimic shad and bluegill. The dark brown back helps it blend with crawfish shadows. Bass often mistake this profile for injured baitfish near structure.
+
+**When to pick another color.** *(general practice)* If the white belly looks too bright in heavy stain, switch finishes. The red front treble may spook fish in very clear water. Try a darker hue when bass ignore this shad-natural presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-brown-olive-back-silver-actual-alt1.webp]]
 

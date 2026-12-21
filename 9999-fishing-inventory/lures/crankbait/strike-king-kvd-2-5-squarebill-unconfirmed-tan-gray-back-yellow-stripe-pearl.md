@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange throat stands out against dark wood or riprap in stained water. This finish works well near bluff walls and docks where bass hold tight to structure. The gray-tan scaled back blends with rocky points, making it effective when fish are wary of bright colors.
+
+**Forage it imitates.** A yellow lateral stripe mimics the flash of larger shad moving along grass edges. The white pearl belly reflects light like a baitfish, while the black spot adds definition. This combination suggests a wounded or fleeing prey item near cover.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy, the subtle gray-tan scaled back may lack visibility. In such cases, switch to a brighter hue. The orange throat helps in stained conditions but might not penetrate heavy silt as effectively as high-contrast patterns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

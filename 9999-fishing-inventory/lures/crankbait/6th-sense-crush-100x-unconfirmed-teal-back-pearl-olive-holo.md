@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The teal-blue back blends into stained water while the pearl white belly flashes in clear light. This finish works near wood, laydowns, and rock structures. Bass often hold around stumps and docks during pre-spawn through winter months.
+
+**Forage it imitates.** Olive-yellow upper sides with sparse holographic dots mimic shad and bluegill. The brown eye adds realism for crawfish imitation. These natural tones help the lure resemble common prey found around riprap and submerged timber.
+
+**When to pick another color.** *(general practice)* If water turns extremely muddy, the pearl white belly may lack visibility. Consider darker finishes when bass ignore subtle holographic dots. Switch away from this shad-natural profile if forage shifts heavily toward bright minnows.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-teal-back-pearl-olive-holo-actual-alt1.webp]]
 

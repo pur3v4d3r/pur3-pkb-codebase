@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The amber eye stands out against the lilac back in clear water near rock or riprap. This finish works well during pre-spawn and summer when bass hold near grass edges or docks. The split ring on the rear treble allows natural movement through laydowns without snagging.
+
+**Forage it imitates.** Yellow-chartreuse belly fading from pearl-white sides mimics big shad and bluegill. The black-gray fin adds contrast that resembles crawfish legs in stained water. Bass often key on this profile when forage is visible near structure.
+
+**When to pick another color.** *(general practice)* If the lilac back looks too bright in heavy cover, switch to a darker hue. The open angle of the rear treble may not penetrate thick vegetation as well as a weedless option. Consider different finishes when water clarity drops significantly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

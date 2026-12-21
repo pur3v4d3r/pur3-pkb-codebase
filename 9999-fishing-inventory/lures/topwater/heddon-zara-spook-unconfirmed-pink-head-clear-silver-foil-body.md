@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The hot pink head stands out against dark water, making this finish effective in stained or muddy conditions where visibility is low. The clear body with silver foil mimics natural light refraction, drawing strikes from bass holding near docks, laydowns, or submerged grass during post-spawn and summer months.
+
+**Forage it imitates.** Silver scale inserts on the translucent body resemble shad or herring, while the pink head may mimic injured baitfish. This combination appeals to bass targeting small forage like bluegill near flats, points, or lily pads, especially when water clarity allows some visual detail.
+
+**When to pick another color.** *(general practice)* If the black eye and red front treble fail to attract attention in clear water, switch to a more natural finish. In highly stained conditions, the pink head might not provide enough contrast, so consider a brighter or darker option for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

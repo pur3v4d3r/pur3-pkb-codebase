@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[megabass-vision-110|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[megabass-vision-110|Megabass Ito Vision 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The see-through shell revealing internal weights works well in clear water where bass inspect prey closely. This translucent profile also holds up in stained conditions, allowing the lure to remain visible without appearing unnatural.
+
+**Forage it imitates.** Pale silver-pearl sides mimic the reflective flank of shad or baitfish. The clear bill and pearl-white body create a ghostly silhouette that resembles injured forage drifting near points or bluff walls, triggering strikes from cautious fish.
+
+**When to pick another color.** *(general practice)* If the red eye fails to draw attention in heavy cover like submerged grass, switch to a more opaque finish. The clear pearl white may lack definition when visibility drops significantly, making solid colors preferable for aggressive targeting.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-unconfirmed-clear-pearl-white-red-eye-actual-alt1.webp]]
 

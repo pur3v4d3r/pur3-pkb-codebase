@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome holographic silver sides with blue tint flash intensely in clear water, drawing strikes from ledges and rock. This finish works well in stained water too, where the gold eye provides a focal point for bass hunting adult shad or big bluegill during summer and fall.
+
+**Forage it imitates.** Black head and gold eye mimic the profile of adult shad, while the chrome holographic silver sides with blue tint reflect light like big bluegill scales. The lack of a visible gill spot keeps the silhouette clean, appealing to bass targeting big crawfish near rocky structure.
+
+**When to pick another color.** *(general practice)* If water turns muddy, the chrome holographic silver sides with blue tint may lack contrast. Switch when bass ignore the gold eye and black head combination. In heavy cover where visibility drops further, a more solid pattern might outperform this reflective finish on ledges.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

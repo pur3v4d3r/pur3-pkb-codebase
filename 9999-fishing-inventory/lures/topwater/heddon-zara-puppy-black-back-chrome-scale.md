@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[heddon-zara-puppy|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-puppy|Heddon Zara Puppy 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red nose tint stands out against dark submerged grass or dock pilings in clear water. This finish works well on points and flats during post-spawn periods when bass are actively hunting near structure.
+
+**Forage it imitates.** Hex scale print fading to chrome sides mimics the flash of juvenile shad or minnows. The large white eye with black pupil adds a realistic profile that small bluegill often display when schooling near cover.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the chrome belly and hex scale print may lack sufficient contrast. Consider switching to a more solid or high-contrast finish when visibility is poor and bass rely less on visual cues.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[heddon-zara-puppy-black-back-chrome-scale-actual-alt1.webp]]
 

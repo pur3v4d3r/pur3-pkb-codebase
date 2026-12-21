@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray smoke back blends into stained water while the orange green holographic squiggle catches light in clear zones. Run this lipless crankbait along grass edges or ledges during pre-spawn and fall when bass hold near submerged vegetation or points.
+
+**Forage it imitates.** *(general practice)* Silver pearl flanks mimic the flash of shad or baitfish schooling near flats. The translucent body allows light to pass through, creating a ghostly profile that resembles injured prey in winter conditions where visibility is low and fish are less aggressive.
+
+**When to pick another color.** *(general practice)* If the black eye and red front treble fail to trigger strikes in heavy cover, switch to a more solid pattern. The holographic squiggle may look too busy in muddy water, so choose a simpler finish when clarity drops significantly below stained levels.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

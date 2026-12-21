@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bold black bars over the back create strong contrast in stained water, helping bass locate the lure. This finish works well near points and ledges where fish hold. The deep red body stands out against rock or wood cover, making it effective when visibility is reduced but not zero.
+
+**Forage it imitates.** The red-orange belly and dark red body mimic the underside of a crawfish or injured bluegill. The black bars suggest the shell patterns of crustaceans hiding near grass edges. This color profile appeals to bass targeting bottom-dwelling prey in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the black eye and red tones may not provide enough flash. In very clear water with high pressure, a more natural shad pattern might be less suspicious. Switch if bass are ignoring the bold contrast of the bars and belly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

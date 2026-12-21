@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray honeycomb-scaled back blends into stained water near rock or wood. This finish works well on points and ledges where bass hold in clear to slightly murky conditions. The black spot adds definition when light filters through the surface, making it effective around grass edges.
+
+**Forage it imitates.** A pearl belly paired with a gray scaled back mimics shad and bluegill. The gold-rainbow eye catches light like natural prey, while the black spot suggests injury or movement. This combination appeals to bass hunting near structure in both clear and stained water.
+
+**When to pick another color.** *(general practice)* If the gray honeycomb-scaled back fades too much in heavy cover, switch to a darker finish. In very clear water, the pearl belly may stand out less than needed. Choose brighter colors when bass ignore this subtle presentation near grass edges or wood.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

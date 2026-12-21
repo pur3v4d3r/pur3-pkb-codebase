@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The faint blue-lavender sheen catches light well in clear water, making it effective near points and ledges. This translucent look also works in stained conditions around chunk-rock or stumps where bass hold during fall.
+
+**Forage it imitates.** Two black dot eyes mimic the profile of bluegill or perch. The pearl-white body with translucent qualities resembles shad, while the overall shape suggests crawfish when worked along grass-edges.
+
+**When to pick another color.** *(general practice)* If water becomes extremely murky, the subtle blue-lavender sheen may lack visibility. Switch to a higher-contrast finish if bass ignore the translucent pearl-white body near rock structures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

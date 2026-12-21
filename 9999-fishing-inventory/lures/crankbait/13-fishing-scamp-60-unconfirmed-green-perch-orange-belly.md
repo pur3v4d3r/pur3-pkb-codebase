@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The lime-green back with grey bars stands out in stained water where bass rely on silhouette. This squarebill works well around wood and riprap, mimicking shad or bluegill near docks and chunk-rock. The chartreuse tail adds flash in muddy conditions, drawing strikes from fish holding shallow-grass edges during pre-spawn activity.
+
+**Forage it imitates.** White-pearl sides paired with an orange scale-patch on the belly resemble a bluegill or shad. The black eye and blue gill accent add realism, making this finish effective for targeting bass feeding on crawfish near laydowns. The contrast helps fish identify prey in clear water.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the bright chartreuse tail may appear unnatural. In such cases, switch to a more subdued finish. The grey bars and lime-green back work best in stained or muddy water, so choose a different lure when visibility is high and bass are wary.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly-actual-alt1.webp]]
 

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange patch on the face stands out in stained or muddy water. This finish works well near rock, stumps, laydowns, shallow grass, and docks where bass hold tight to structure.
+
+**Forage it imitates.** *(general practice)* Copper-tan spots on the gill area suggest a baitfish with natural markings. The silver-gray body mimics shad or similar forage that reflects light in low-visibility water.
+
+**When to pick another color.** *(general practice)* If the water clears up, the blue sheen on the black bars may become too subtle. Switch to a brighter or more natural pattern when visibility improves and bass rely less on contrast.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots-actual-alt1.webp]]
 

@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark gill plate and black eye create a sharp silhouette against wood or riprap. This finish works well in clear to stained water during pre-spawn, post-spawn, or fall. The strong metallic flake on the olive-green sides adds flash near laydowns or chunk-rock where bass hold.
+
+**Forage it imitates.** *(general practice)* Olive-green to gold sides with a gold belly mimic the profile of a bluegill. The strong metallic flake suggests scales catching light. This color family generally targets panfish, which are common forage near stumps and wood structures in various water clarities.
+
+**When to pick another color.** *(general practice)* If the blue back blends too much with deep shadows, switch away. The gold belly may stand out too starkly in very murky water. Consider different finishes if bass ignore the metallic flake near chunk-rock or laydowns during pre-spawn or fall periods.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

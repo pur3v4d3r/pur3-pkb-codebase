@@ -93,6 +93,18 @@ Sources and basis for each spec are on [[rapala-bx-brat-06|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[rapala-bx-brat-06|Rapala BX Brat 06]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome-silver scaled sides reflect light effectively in clear to stained water. This finish works well around wood, laydowns, stumps, rock, riprap, chunk-rock, and docks during pre-spawn, spawn, post-spawn, and fall periods when bass hold near structure.
+
+**Forage it imitates.** A large gill-side spot combined with pearl-pink belly and red-orange lower throat mimics shad, bluegill, or crawfish. The yellow-orange gill fin print adds realistic detail that triggers strikes from bass hunting these specific prey items near cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

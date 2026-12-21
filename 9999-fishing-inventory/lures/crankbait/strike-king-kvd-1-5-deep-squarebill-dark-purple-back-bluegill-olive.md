@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark purple-black back blends into shadowed water near submerged grass or wood. This finish works in clear to stained water during fall. Bass often hold near rock or stumps where the lure can bump structure without snagging.
+
+**Forage it imitates.** The blue-gray gill plate and olive-green barred flank mimic a bluegill. The orange-brown belly suggests a crawfish hiding in grass edges. This combination targets shad, bluegill, or craw depending on the specific cover encountered.
+
+**When to pick another color.** *(general practice)* The black spot stands out less in heavy stain. If water clarity drops significantly, switch to a brighter pattern. In very clear water with high pressure, a more natural shad profile might outperform this bold bluegill imitation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

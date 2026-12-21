@@ -95,6 +95,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The rainbow holographic foil catches light in clear water, making the lure visible when bass are sight-feeding. This finish works well around wood and riprap where fish hold near structure. The black back provides a natural silhouette against overhead cover, triggering strikes from ambush predators.
+
+**Forage it imitates.** Silver-chrome tones mimic the flash of shad and bluegill schools. The gold eye adds realism to baitfish profiles, while the black rear treble suggests movement through murky water. This combination appeals to bass targeting small forage near docks and shallow grass.
+
+**When to pick another color.** *(general practice)* If stained or muddy water reduces visibility, switch to a more solid-colored lure with higher contrast. The silver-chrome may blend too much in low-light conditions, reducing strike rates. Opt for darker finishes when bass are less active or feeding on crawfish near chunk-rock.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble-actual-alt1.webp]]
 

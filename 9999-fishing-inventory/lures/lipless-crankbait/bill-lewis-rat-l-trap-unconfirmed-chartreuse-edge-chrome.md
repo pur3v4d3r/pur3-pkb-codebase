@@ -87,6 +87,18 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic sheen on the chrome flank catches light effectively in clear water. This finish works well around shallow grass and rock points during pre-spawn or summer months. The bright chartreuse edges provide contrast needed when bass are holding near flats.
+
+**Forage it imitates.** Bright chartreuse back and belly edges mimic the flash of shad or herring. The chrome pearl-silver body reflects light like small baitfish scales. This combination appeals to bass targeting schooling forage in stained or muddy water conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

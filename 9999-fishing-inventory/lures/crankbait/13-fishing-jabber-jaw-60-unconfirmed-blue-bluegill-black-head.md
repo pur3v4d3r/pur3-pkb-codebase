@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark vertical bars on the blue metallic sides break up the silhouette in stained or muddy water. This finish works near wood, laydowns, and riprap where bass hold tight to structure. The black head helps mask the lure against shadows under docks or chunk-rock during pre-spawn and fall periods.
+
+**Forage it imitates.** A yellow-orange gill patch paired with a cream throat mimics the flash of shad or bluegill. The black trebles add contrast that draws attention in low light. This color scheme suggests baitfish moving through shallow grass or flats, appealing to bass looking for easy meals near cover.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold blue bars might stand out too much. In such cases, switch to a more natural or subtle finish. The black head can also appear unnatural in bright sunlight on open flats without nearby structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head-actual-alt1.webp]]
 

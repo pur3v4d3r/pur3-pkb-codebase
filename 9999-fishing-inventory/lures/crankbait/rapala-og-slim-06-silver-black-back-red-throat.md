@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver glitter-scale sides catch light effectively in clear or stained water. This finish works well around rock, chunk-rock, riprap, wood, stumps, points, and ledges during pre-spawn, post-spawn, summer, and fall periods when bass hold near structure.
+
+**Forage it imitates.** A white belly paired with a red throat and gill area mimics the profile of shad, crawfish, or bluegill. The yellow-ring black eye adds realism to this presentation, helping bass identify the lure as natural prey in various water conditions.
+
+**When to pick another color.** *(general practice)* If visibility drops significantly below stained levels, the black back and silver glitter may not stand out enough. Consider switching to a more opaque or high-contrast finish when bass struggle to locate prey in extremely murky water.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

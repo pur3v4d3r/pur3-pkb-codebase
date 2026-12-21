@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange-gold eye stands out in stained water, while the bright green back fades into clear visibility. Use this finish on points and ledges where bass hold near wood or rock. The chartreuse-bright family works well when fish are active along grass edges.
+
+**Forage it imitates.** A black head patch mimics the dark dorsal of a bluegill or craw. The white belly suggests the underside of shad. This combination appeals to bass hunting near structure, blending natural prey cues with high-visibility flash for aggressive strikes.
+
+**When to pick another color.** *(general practice)* If the black spot behind the gill looks too bold in murky water, switch to a more subdued finish. In heavy cover, this bright green back may spook wary fish. Choose darker tones when bass are less active or visibility is extremely low.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

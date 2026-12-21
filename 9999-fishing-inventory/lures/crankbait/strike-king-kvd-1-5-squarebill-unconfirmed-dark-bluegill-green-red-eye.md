@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark olive-green back blends into murky water, making it effective in muddy or stained conditions. The black barring adds contrast that stands out when bass are holding near rock, riprap, or docks during pre-spawn and summer months.
+
+**Forage it imitates.** Bluegill print on the sides mimics sunfish, while the red eye draws attention. This finish suggests shad or crawfish movement, appealing to bass hunting in shallow grass or around stumps and laydowns.
+
+**When to pick another color.** *(general practice)* If water is crystal clear, the heavy black barring may appear unnatural. In such cases, a more translucent or natural-toned lure might work better, especially when targeting wary fish in open flats.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The hot pink back stands out against dark water, making this finish effective in muddy or stained conditions. Bass locate the silhouette easily when visibility is low. Retrieve it near docks or laydowns where fish hold tight to structure during post-spawn periods.
+
+**Forage it imitates.** Metallic silver sides mimic the flash of shad or herring, while the yellow eye with black pupil adds a lifelike focal point. The red front treble suggests injury, triggering strikes from aggressive predators targeting injured baitfish near submerged grass.
+
+**When to pick another color.** *(general practice)* In clear water, the bright pink back may appear unnatural compared to natural forage. Switch to a more subdued finish when bass are wary. The high contrast works best in low light or murky water, not in crystal-clear flats.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

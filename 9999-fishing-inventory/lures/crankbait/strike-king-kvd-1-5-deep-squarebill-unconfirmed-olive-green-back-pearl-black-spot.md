@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back fading to pearl sides works well in clear or stained water. Run it near grass edges, submerged grass, wood, stumps, or rock during fall.
+
+**Forage it imitates.** *(general practice)* The pink-white belly tint and black gill spot mimic shad, bluegill, or craw. The scale pattern adds realism for these prey types in general bass fishing practice.
+
+**When to pick another color.** *(general practice)* If the olive-green back fading to pearl sides looks too dark, switch when visibility drops further. The pink-white belly tint may stand out in heavy stain, suggesting a different finish is better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

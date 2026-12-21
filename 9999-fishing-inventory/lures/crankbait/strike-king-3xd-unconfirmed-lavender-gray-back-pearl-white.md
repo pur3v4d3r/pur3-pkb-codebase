@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The yellow-green line along the lavender-gray back catches light in clear water, making it effective near chunk-rock and ledges. Bass often hold around stumps and grass-edges during fall, where this deep-diver can reach structure without snagging immediately.
+
+**Forage it imitates.** Pearl-white sides paired with a black spot mimic the profile of bluegill or perch. The red front treble adds flash that attracts attention in stained water, suggesting injured prey like crawfish or shad moving along rocky points.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the subtle lavender-gray back may lack visibility. Switch to a brighter finish when bass ignore the natural shad-like appearance, especially if they are not responding to the pearl-white belly near heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red eye stands out against murky water, making this finish effective in stained or tannic conditions. The chartreuse back provides enough contrast for bass to locate the lure even when visibility is reduced. Use it near docks or laydowns where shadows create natural ambush points.
+
+**Forage it imitates.** Clear silver sides mimic the reflective flank of shad or small perch. The light-blue translucent tail section adds a subtle flash that resembles fleeing baitfish. This combination suggests injured prey, triggering reaction strikes from bass holding near shallow grass or points.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are pressured, switch to a more natural hue. The bright chartreuse back may appear too artificial in pristine conditions. Opt for subtle finishes when fish are wary or feeding on less conspicuous forage like crayfish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

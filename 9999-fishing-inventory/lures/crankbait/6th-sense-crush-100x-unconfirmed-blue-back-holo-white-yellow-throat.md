@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-black back blends into shadowed wood and riprap, while the holographic scale row catches light in clear or stained water. This finish works near stumps and docks during pre-spawn through winter, matching the lure's broad seasonal utility.
+
+**Forage it imitates.** White pearl sides with a yellow throat dab mimic shad or bluegill profiles. The holographic row adds flash that attracts attention in low light, suggesting baitfish movement without relying on specific seasonal patterns not listed.
+
+**When to pick another color.** *(general practice)* If water turns extremely muddy, the subtle holographic scale row may lack visibility. In such cases, switch to a higher-contrast pattern that stands out against heavy sediment, as this finish relies on light reflection rather than bold opacity.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-blue-back-holo-white-yellow-throat-actual-alt1.webp]]
 

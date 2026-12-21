@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-gold back blends into stained water while the pink-silver translucent flanks catch light in clear zones. This finish works well on bluff walls and ledges during pre-spawn or fall. The dark gill spot adds definition when bass hold near points or open-water structure.
+
+**Forage it imitates.** *(general practice)* Pink-silver translucent sides mimic the reflective quality of shad or small baitfish. The glitter flake enhances flash in low light, while the gold head and eye draw attention from a distance. This color profile suggests a natural prey item found in open water.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle pink-silver translucency may lack visibility. In such cases, a brighter or more contrasting finish could be more effective. The clear bill and dark gill spot provide some definition, but high-contrast colors often perform better in heavy stain.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-brown scaled back blends into stained water near rock and riprap. This finish works well in clear to muddy conditions during pre-spawn, summer, and fall. Bass often hold around stumps, laydowns, shallow grass, flats, and docks where this squarebill can be worked effectively.
+
+**Forage it imitates.** A pink-tinged pearl white belly mimics the reflective underside of shad. The black gill spot adds realism for bluegill imitation. This color profile also suggests crawfish when worked near structure, matching the natural prey list provided in the model tactics.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, a more subtle finish might be better. The olive-brown back can appear too dark in very bright, shallow flats. Consider switching if fish ignore the pink-tinged belly, indicating they prefer a different forage profile or less flash.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

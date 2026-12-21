@@ -84,6 +84,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-gray metallic back reflects light effectively in clear water, while the chrome sides add flash for stained conditions. This finish works well along grass edges and submerged vegetation where bass hold near structure like points and ledges during pre-spawn or post-spawn periods.
+
+**Forage it imitates.** The blue hex fish-scale print combined with chrome sides mimics the appearance of shad. The large gold-ringed black eye and brown gill plate add realistic detail that triggers strikes from bass targeting schooling forage in open water or near flats.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the subtle blue-gray tones may lack visibility. In such cases, switch to a brighter or more contrasting finish that stands out against heavy sediment. The current chrome and metallic blend is optimized for clear to moderately stained water clarity.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-quake-unconfirmed-blue-back-chrome-hex-scale-actual-alt1.webp]]
 

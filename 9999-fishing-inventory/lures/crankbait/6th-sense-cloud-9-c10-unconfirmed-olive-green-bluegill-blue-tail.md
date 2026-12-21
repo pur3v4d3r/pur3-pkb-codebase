@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-brown back blends into chunk-rock and riprap during pre-spawn or summer. Bass hold near points and flats where this deep-diver reaches structure. The dark eye adds contrast against wood cover, making the profile distinct even in moderate light.
+
+**Forage it imitates.** Pearl-blue flank and blue tail section mimic shad or bluegill. Black bars suggest perch patterns while the overall finish hints at craws near rock. This color family targets multiple forage types commonly found around structure in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the pearl-blue flank appears too bright in heavy stain, switch finishes. The olive-brown back may lack definition in very murky conditions. Choose higher contrast options when bass ignore the subtle blue tail section and dark eye markings.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

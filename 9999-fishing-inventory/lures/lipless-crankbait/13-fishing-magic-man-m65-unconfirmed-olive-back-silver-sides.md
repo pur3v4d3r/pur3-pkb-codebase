@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[13-fishing-magic-man-m65|the model note
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The glittery silver gill plate catches light in clear water, making the lure visible when bass are sight-feeding. This finish works well on flats and points where shad congregate. The vertical line texture on the sides mimics natural movement, triggering strikes in stained or muddy conditions too.
+
+**Forage it imitates.** Olive-gold back with fine scale texture resembles shad and bluegill, common prey for bass. The silver/pearl sides and belly reflect light like natural fish scales. Gold-ringed eye adds realism, helping the lure blend into open-water or submerged-grass environments where these forage species thrive.
+
+**When to pick another color.** *(general practice)* If water is extremely murky, the black head fading to dark olive back may not stand out enough. In such cases, a brighter or more contrasting finish could improve visibility. Similarly, if bass are ignoring subtle patterns, switching to a bold color might yield better results during pre-spawn or post-spawn periods.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides-actual-alt1.webp]]
 

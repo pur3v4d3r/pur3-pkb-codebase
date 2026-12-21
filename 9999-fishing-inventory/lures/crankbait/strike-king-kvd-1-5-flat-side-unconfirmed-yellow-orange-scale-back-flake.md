@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green-tinted throat helps this finish blend into stained water near grass edges or rock ledges. The orange honeycomb scaled back provides enough contrast for bass to spot the lure in clear water around points and wood.
+
+**Forage it imitates.** Fine dark flake scattered over a yellow body mimics the flash of shad or bluegill. The orange scaled back suggests the shell tones of a crawfish, making this lure effective when targeting multiple forage types in mixed cover.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the subtle green throat may lack visibility. Consider switching if bass ignore the fine flake pattern, as heavier contrast might be needed in extremely murky conditions where this finish fades.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

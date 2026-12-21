@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome cross-hatched flanks scatter light effectively in clear or stained water. This finish works near docks, laydowns, and shallow grass during pre-spawn through fall. The visual disturbance triggers strikes from bass holding around stumps, points, flats, or open water where structure concentrates prey.
+
+**Forage it imitates.** Black back and yellow eye with black pupil mimic injured shad or bluegill. The orange-red mouth suggests a wounded baitfish or frog. Bass target small baitfish and frogs near lily pads, making this profile effective when forage is active in shallow cover.
+
+**When to pick another color.** *(general practice)* White feather rear treble adds flash that may spook fish in extremely murky water. If bass ignore the chrome cross-hatch sides, switch to a darker profile. The black back provides silhouette contrast, but heavy stain might require more solid coloration without reflective elements.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

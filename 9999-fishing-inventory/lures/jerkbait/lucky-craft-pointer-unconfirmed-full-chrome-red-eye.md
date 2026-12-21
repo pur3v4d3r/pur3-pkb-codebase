@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The mirror chrome body reflects ambient light effectively in clear or stained water. This finish works well along bluff walls, points, and ledges during pre-spawn, fall, or winter periods. The dark etched scale pattern on the back adds subtle definition without breaking up the flash.
+
+**Forage it imitates.** *(general practice)* A full chrome body with a clear bill mimics shad or baitfish that rely on reflection for camouflage. The red eye with black pupil provides a realistic focal point for bass targeting schooling prey in open water or near structure edges.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the mirror chrome body may lack sufficient contrast. In such cases, switch to a more opaque finish. The dark etched scale pattern on the back helps in stained conditions but might not stand out enough in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

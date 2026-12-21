@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse and blue iridescent tint catches light well in stained water, while the green-olive back blends into grass edges. This finish works near wood or rock when bass hold close to structure. The black spot adds definition against submerged vegetation.
+
+**Forage it imitates.** Pearl white sides with a yellow eye mimic shad or bluegill drifting near cover. The green-olive back and black spot suggest crawfish hiding under stumps. This color profile matches natural prey found along grass lines in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle iridescent tint may not stand out enough. In very clear water with heavy cover, a darker back might provide better contrast. Consider switching if bass ignore the pearl white sides near rock structures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The maroon head stands out against tannic water where visibility drops. This finish works well in clear or stained conditions near docks and laydowns. Bass often key on the contrast between the dark purple-brown back and the silver belly when fishing shallow grass or lily pads during post-spawn periods.
+
+**Forage it imitates.** A clear body with brown glitter tail mimics a fleeing shad or small perch. The translucent nature allows light to pass through, resembling bluegill in stained water. This profile triggers strikes from bass hunting near points and flats where natural prey congregates.
+
+**When to pick another color.** *(general practice)* If the silver belly fails to attract attention in heavy cover, switch to a more opaque option. The dark purple-brown back may blend too much with submerged grass in very murky water. Consider brighter finishes when bass ignore the subtle flash of this translucent design.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail-actual-alt1.webp]]
 

@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome silver body reflects light effectively in clear water, making it visible to bass holding near riprap or points. This finish works well during pre-spawn and summer when fish are active on flats or submerged grass edges.
+
+**Forage it imitates.** A black scaled back paired with a red eye mimics the profile of shad or bluegill. The contrast helps bass identify the lure as prey in stained water, especially when retrieved along grass edges where forage congregates.
+
+**When to pick another color.** *(general practice)* If the black spot and chrome flash fail to attract strikes in heavy cover, switch to a more natural hue. This finish relies on visibility; if water clarity drops significantly, a darker or more subdued option may perform better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

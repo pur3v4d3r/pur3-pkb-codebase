@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse belly glows brightly in stained or muddy water, making it visible when clarity drops. This finish works well around rocks, riprap, and docks during pre-spawn, summer, or fall. The dark eye adds definition against the bright underside, helping bass locate the lure near shallow grass or laydowns.
+
+**Forage it imitates.** Black and teal speckles on the back mimic the mottled appearance of crawfish or bluegill. The chartreuse underside suggests the reflective scales of shad. This combination appeals to bass hunting near stumps or flats, where natural prey often hide among debris or vegetation.
+
+**When to pick another color.** *(general practice)* If water is extremely clear and bass are wary, the bright chartreuse may appear too artificial. In such cases, switch to a more natural hue. The high-contrast splatterback stands out in murky conditions but can spook fish in pristine clarity where subtle presentations work better.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-curve-55|6th Sense Curve 55]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The bright orange body stands out against chunk-rock and flats in clear water. Bass often hold near grass-edges and points during fall, making this high-contrast finish effective for locating fish that are staging on structure. The black vertical bars add definition when light penetrates the water column.
+
+**Forage it imitates.** Black speckles and an orange head mimic the shell patterns of crawfish hiding in rock piles. While the overall shape suggests a medium-diver profile, the coloration specifically targets bass feeding on bottom-dwelling crustaceans or small bluegill that share similar dark markings against lighter backgrounds.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the bright orange body may appear too stark and unnatural. In stained conditions, a more subdued finish often triggers better strikes because it blends with the murky background rather than standing out against it.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

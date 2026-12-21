@@ -96,6 +96,18 @@ Sources and basis for each spec are on [[megabass-vision-110|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[megabass-vision-110|Megabass Ito Vision 110]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold glitter flake visible in top view catches light effectively in clear to stained water. This finish works well around points, bluff walls, and docks during pre-spawn, fall, winter, or post-spawn periods when bass hold near structure.
+
+**Forage it imitates.** Dark blue vertical bars paired with silver chrome sides mimic the profile of shad and baitfish. The olive amber translucent head blends naturally into open water or submerged grass, presenting a realistic forage silhouette to suspended bass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-unconfirmed-olive-back-blue-bars-silver-actual-alt1.webp]]
 

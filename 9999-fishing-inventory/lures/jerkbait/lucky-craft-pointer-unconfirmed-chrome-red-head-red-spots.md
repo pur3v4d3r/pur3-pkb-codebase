@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-lime back stripe cuts through stained water effectively, while the chrome holographic body reflects light in clear conditions. This finish works well on bluff walls and points during pre-spawn or fall when bass hold near ledges.
+
+**Forage it imitates.** *(general practice)* Red dots along the upper flank suggest injured baitfish, while the chrome holographic body mimics shad flash. The red/crimson head and eye add a realistic profile that triggers strikes from bass hunting in open water or near structure.
+
+**When to pick another color.** *(general practice)* If the chartreuse-lime back stripe becomes too visible in heavy cover, switch to a darker finish. The chrome holographic body may spook fish in very clear water if bass are pressured, requiring a more natural tone.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

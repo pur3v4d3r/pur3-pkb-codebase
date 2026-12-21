@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The large rainbow holographic scale row along the back catches light effectively in clear or stained water. This flash pattern works well near submerged grass, grass edges, ledges, points, and flats during pre-spawn, fall, or winter periods when bass are active.
+
+**Forage it imitates.** *(general practice)* The silver body and belly mimic the reflective sides of shad or baitfish. The rainbow holographic scales add a chaotic flash that resembles injured prey, triggering strikes from bass hunting in open water or near structure during cooler months.
+
+**When to pick another color.** *(general practice)* If the silver belly and rainbow holographic scales appear too bright for extremely murky conditions, switch to a darker finish. The black eye and red front treble provide contrast, but heavy stain may require more solid coloration for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

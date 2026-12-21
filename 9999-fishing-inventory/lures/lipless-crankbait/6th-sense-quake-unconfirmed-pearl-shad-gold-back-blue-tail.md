@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-quake|6th Sense Quake Lipless Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The iridescent purple sheen on the pearl white body cuts through stained water effectively. This finish works well in clear to stained conditions, particularly along grass edges and submerged vegetation where bass hold during pre-spawn or summer months.
+
+**Forage it imitates.** Olive-gold scales fading to a blue tail mimic the profile of shad. The black spot behind the gill and gold eye add realistic detail, making this lure an effective imitation for targeting shad in flats or near ledges.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle purple sheen may not stand out. In such cases, consider a more contrasting finish. The black head and gold eye provide some visibility, but brighter options might be better in heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

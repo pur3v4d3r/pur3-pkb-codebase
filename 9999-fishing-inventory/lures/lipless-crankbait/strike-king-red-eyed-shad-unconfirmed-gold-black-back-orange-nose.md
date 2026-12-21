@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange-red nose patch catches light in stained water, while the gold-metallic sides flash near submerged grass edges. This finish works well on flats and points during pre-spawn or fall when bass hunt actively.
+
+**Forage it imitates.** A black scaled back mimics the dark dorsal profile of shad, while the red eye adds a lifelike detail that triggers strikes from bass targeting bluegill or crawfish near riprap.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the gold-metallic sides may not stand out enough against murky backgrounds. In such cases, switch to a more opaque finish that contrasts better with heavy sediment or thick vegetation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

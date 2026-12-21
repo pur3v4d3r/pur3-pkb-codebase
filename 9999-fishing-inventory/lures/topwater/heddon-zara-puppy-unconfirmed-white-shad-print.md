@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[heddon-zara-puppy|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-puppy|Heddon Zara Puppy 3]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pearl white body with fine dark scale print stands out in clear water. Cast near points or submerged grass where bass hold post-spawn. The yellow eye with a dark ring adds definition against bright flats or dock pilings, making the walking action visible without spooking fish.
+
+**Forage it imitates.** Fine dark scale print on the back and sides mimics juvenile shad. The black spot behind the gill resembles a small bluegill or minnow. This finish suggests injured prey, triggering strikes from bass hunting near docks or shallow flats where these forage species congregate.
+
+**When to pick another color.** *(general practice)* If water clarity drops, the pearl white body may lack contrast. Switch to darker finishes when bass ignore the subtle scale print. The yellow eye with dark ring works best in clear conditions; choose bolder patterns if fish are not responding to this natural shad imitation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[heddon-zara-puppy-unconfirmed-white-shad-print-actual-alt1.webp]]
 

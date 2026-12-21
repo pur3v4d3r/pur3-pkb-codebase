@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold-ringed eye stands out against dark wood and riprap. This finish works in clear, stained, or muddy water. Bass often hold near bluff walls, docks, points, and rock when using this squarebill.
+
+**Forage it imitates.** Bright lime-green curved rib stripes mimic the flash of larger shad. The black body and dark belly suggest crawfish hiding in grass edges. These visual cues trigger strikes from bass hunting near structure.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear, the high contrast of the green ribs may look unnatural. In such cases, a more subtle finish might be better. The black body can also vanish in very dark, tannin-stained water.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

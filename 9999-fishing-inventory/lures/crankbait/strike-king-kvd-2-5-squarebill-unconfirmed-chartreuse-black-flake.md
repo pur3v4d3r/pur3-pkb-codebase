@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange throat stands out against wood and riprap in clear to muddy water. This finish works well near bluff walls, docks, points, and rock where bass hold. The chartreuse-yellow body provides visibility even when stained water reduces light penetration.
+
+**Forage it imitates.** Fine black flake speckling on the green back mimics larger shad and crawfish. The dark eye adds realism to the profile. This color pattern suggests natural prey found around grass edges and rocky structures.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly or bass ignore bright finishes, consider switching. The chartreuse-yellow body may be too visible in extremely stained conditions where subtle tones perform better. Adjust based on fish response.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

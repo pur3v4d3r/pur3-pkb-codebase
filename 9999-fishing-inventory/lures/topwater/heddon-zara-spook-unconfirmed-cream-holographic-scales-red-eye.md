@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The silver holographic scale foil catches light in clear water, making the walking bait visible from a distance. This finish works well on flats or near docks where bass hold during post-spawn periods. The cream back blends with stained water while the red eye ring adds contrast against submerged grass.
+
+**Forage it imitates.** Cream sides over silver holographic scales mimic shad or herring moving through open water. The red front treble and black-nickel rear treble add flash that resembles fleeing baitfish. This color pattern suggests injured bluegill when worked near laydowns or stumps in summer heat.
+
+**When to pick another color.** *(general practice)* If the red eye ring with black pupil becomes too conspicuous in muddy water, switch to a darker finish. The bone-white back may lack definition under heavy cloud cover or at night. Consider more natural tones when bass ignore the flash of silver holographic scales.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

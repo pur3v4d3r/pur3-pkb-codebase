@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The heavy black rib bars stand out against wood and riprap in stained or muddy water. This finish works near bluff-walls, docks, and rock points where bass hold tight to structure. The dark profile remains visible even when clarity drops significantly.
+
+**Forage it imitates.** Deep burgundy-red sides mimic the shell of a crawfish hiding near grass-edges or points. The orange-red belly adds a flash that resembles larger shad moving through clear water. Bass often key on this contrast when foraging along hard structure.
+
+**When to pick another color.** *(general practice)* If the black eye and dark back become too subtle in extremely murky conditions, switch to a brighter option. This finish relies on contrast with wood or rock; if visibility is near zero, a high-visibility lure may trigger more strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

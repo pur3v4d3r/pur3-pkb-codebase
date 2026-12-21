@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-drs|the model note]]
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The laser-etched scale lines on the silver-gold back catch light in stained water near wood or riprap. This finish works well during pre-spawn and summer when bass hold close to chunk-rock or docks. The holographic orange-green flash adds visibility without being overly bright, making it suitable for both clear and murky conditions.
+
+**Forage it imitates.** *(general practice)* The gold/olive-gold body with darker back resembles small baitfish or crayfish. The orange-red head tint mimics injured prey, while the black eye adds realism. In general practice, these colors suggest a natural forage profile that bass might target near structure like docks or rock piles.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the holographic orange-green flash may stand out too much. Similarly, in heavy cover where subtle presentations work better, this finish might draw unwanted attention. Consider switching to a more subdued option if fish seem spooked by the bright elements.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[lucky-craft-lc-1-5-drs-unconfirmed-gold-black-hologram-actual-alt1.webp]]
 

@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue back stripe catches light in clear water, making this finish effective on flats and riprap. Bass often hold near submerged grass edges during pre-spawn or fall. The chrome texture adds flash that triggers strikes when fish are suspended over points.
+
+**Forage it imitates.** A red eye and pink belly edge mimic injured shad or bluegill. The black spot near the gill line suggests a crawfish shadow. This combination appeals to bass hunting in stained water where natural prey like minnows and shellfish are abundant.
+
+**When to pick another color.** *(general practice)* If the chrome scale body appears too bright in heavy cover, switch to a darker hue. The silver hooks reflect intensely, which can spook fish in very clear conditions. Choose a more subdued finish when bass ignore flashy presentations near grass edges.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

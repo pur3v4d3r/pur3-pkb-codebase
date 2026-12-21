@@ -91,6 +91,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The faint scale texture on the pale glow-white body stands out in clear or stained water. Bass often key on this profile near docks, laydowns, or open-water flats during pre-spawn through fall. The visual contrast helps fish locate the popper when light penetrates shallow grass or lily pads.
+
+**Forage it imitates.** A yellow eye with a black pupil mimics the profile of shad, bluegill, or small baitfish. The rear flash feather adds movement reminiscent of fleeing prey. This finish suggests injured forage near stumps or points, triggering strikes from bass hunting in shallow cover.
+
+**When to pick another color.** *(general practice)* If the yellow and white flash feather blends too much with bright sunlight, switch to a darker hue. In heavy stain or night fishing, this pale glow-white body may lack definition. Choose higher-contrast finishes when bass ignore subtle presentations in murky water.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

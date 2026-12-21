@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-yellow body with dark bars mimics sunfish moving through submerged grass or along riprap edges. Bass often hold near these structures in clear to stained water during pre-spawn, summer, and fall periods. The realistic scale pattern helps the lure blend into natural cover without standing out as artificial.
+
+**Forage it imitates.** Orange belly and red eye details closely match bluegill and sunfish profiles. While the model tactics list shad and crawfish, the visual cues strongly suggest panfish imitation. Bass may key on this finish when local forage includes small schooling fish or bottom-dwelling crustaceans near flats and points.
+
+**When to pick another color.** *(general practice)* If water clarity drops significantly below stained levels, the subtle olive-yellow tones may lack visibility. In heavy cover where bass rely on vibration over sight, a louder rattling lure with higher contrast might perform better. Consider switching if fish are ignoring the realistic print despite proper retrieval speed.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

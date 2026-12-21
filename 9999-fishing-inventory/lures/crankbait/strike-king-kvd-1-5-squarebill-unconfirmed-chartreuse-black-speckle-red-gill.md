@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow body speckled with black stands out in stained or muddy water where visibility drops. This high-contrast pattern triggers strikes near rock, riprap, and docks during pre-spawn or summer months when bass hold tight to structure.
+
+**Forage it imitates.** Black speckling on the back and tail mimics the natural markings of shad, bluegill, or crawfish. The red gill slash adds a wound-like visual cue that can provoke aggressive strikes from bass hunting in shallow grass or around laydowns.
+
+**When to pick another color.** *(general practice)* If water clarity is extremely high, the bright chartreuse-yellow may appear too artificial. In such cases, switch to a more natural finish that blends with clear surroundings, as bass often become wary of overly flashy presentations in pristine conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill-actual-alt1.webp]]
 

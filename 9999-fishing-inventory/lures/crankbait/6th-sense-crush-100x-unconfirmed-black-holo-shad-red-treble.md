@@ -99,6 +99,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back with holographic scales creates a distinct silhouette in clear to stained water. This finish works well around wood, laydowns, stumps, rock, riprap, and docks during pre-spawn, spawn, post-spawn, fall, and winter periods when bass hold near structure.
+
+**Forage it imitates.** Silver pearl sides with blue-red holo flecks mimic the flash of shad, bluegill, or crawfish. The gold eye adds a realistic focal point that triggers strikes from bass hunting these specific prey items in various water conditions.
+
+**When to pick another color.** *(general practice)* If the red front treble and black rear treble do not draw attention in extremely murky water, consider switching to a brighter or more contrasting finish. This particular combination relies on subtle flash rather than high visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble-actual-alt1.webp]]
 

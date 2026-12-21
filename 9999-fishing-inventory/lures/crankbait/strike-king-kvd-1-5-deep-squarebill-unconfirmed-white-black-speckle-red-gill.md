@@ -90,6 +90,18 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black speckled back breaks up the silhouette against submerged grass and wood. This finish works in clear or stained water during fall. Cast near rock, stumps, or grass edges where bass hold. The squarebill head deflects off cover effectively.
+
+**Forage it imitates.** A thin yellow-chartreuse belly line mimics the lateral stripe of shad or bluegill. The white pearl body provides a natural profile for these forage types. Bass often key on this contrast when fish are suspended near structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

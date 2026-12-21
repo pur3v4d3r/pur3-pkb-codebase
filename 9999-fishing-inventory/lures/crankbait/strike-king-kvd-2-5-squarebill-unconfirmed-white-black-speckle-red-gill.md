@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red gill crescent stands out against the white body in stained water. This finish works well near wood and riprap where bass hold. The squarebill design allows you to deflect off cover without snagging. It performs in clear, stained, or muddy water.
+
+**Forage it imitates.** Fine black speckle on the back mimics larger shad. The yellow belly line adds a flash that attracts attention. This color pattern resembles natural prey found near bluff walls and docks. It targets fish looking for shad or crawfish.
+
+**When to pick another color.** *(general practice)* The blue eye is subtle in very muddy water. If visibility drops significantly, a brighter finish may be better. The white body with black spot works well in clear conditions. Switch if bass ignore the natural presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

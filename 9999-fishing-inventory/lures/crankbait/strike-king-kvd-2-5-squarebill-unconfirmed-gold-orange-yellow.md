@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange-copper scaled back catches light in stained water, making the lure visible without spooking fish near wood or riprap. This finish works well around bluff-walls and docks where bass hold tight to structure.
+
+**Forage it imitates.** Black speckles on a gold-yellow body mimic the mottled appearance of larger shad or crawfish hiding in grass-edges. The orange eye adds a realistic focal point that triggers strikes from bass hunting near points or rock beds.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy, the yellow belly may lack enough contrast to stand out against dark bottoms. In such cases, switch to a brighter chartreuse option that cuts through heavy silt better than this gold-yellow finish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

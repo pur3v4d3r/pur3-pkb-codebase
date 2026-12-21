@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lv-500|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lv-500|Lucky Craft LV-500 Max]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The violet-tinted back blends into shadowed water over ledges and points. This finish works in clear or stained water during pre-spawn, fall, or winter months. Bass often hold near submerged grass edges or flats where the lure's vibration draws strikes without needing heavy cover penetration.
+
+**Forage it imitates.** *(general practice)* A pearl white body with a pale gray hue mimics small shad or baitfish. The thin chartreuse-yellow lateral stripe adds flash that triggers reaction strikes. Since specific forage data is unavailable, this color generally appeals to bass targeting silvery prey in open water or near structure.
+
+**When to pick another color.** *(general practice)* The black spot behind the gill and black eye provide definition but may lack contrast in very murky water. If visibility drops significantly, switch to a brighter or darker pattern. This finish relies on natural shad-like tones, so it performs best when bass are feeding on similar prey profiles.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

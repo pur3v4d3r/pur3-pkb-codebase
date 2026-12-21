@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black rim around the red-orange eye stands out in stained water. Run this deep-diver over rock, chunk-rock, and riprap during pre-spawn or summer months. Bass often hold near points and flats where shad and bluegill congregate. The holographic scale row adds subtle flash without spooking fish in moderate clarity.
+
+**Forage it imitates.** Pearl white sides mimic the reflective flank of a shad or bluegill. The holographic scale row suggests the iridescence found on perch and young baitfish. This finish works well when targeting schools of forage near wood cover. The natural color profile blends with open water presentations during fall.
+
+**When to pick another color.** *(general practice)* If the pearl white belly looks too bright in clear water, switch to a darker finish. When bass ignore the red-orange eye detail, try a more aggressive pattern. This shad-natural tone may fade into heavy cover like thick wood or dark rock. Use a higher-contrast lure if fish are not responding to subtle flash.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

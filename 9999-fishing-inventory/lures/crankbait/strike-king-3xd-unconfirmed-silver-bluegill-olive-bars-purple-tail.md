@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye catches light in clear water near chunk-rock ledges. Olive vertical bars with scale print blend into grass-edges where bass hold during fall. This finish works well around stumps and points when visibility is good to stained.
+
+**Forage it imitates.** A silver pearl head mimics shad while the purple tail tip suggests a crawfish. The yellow-orange belly resembles bluegill or perch near rock structures. Bass often target these prey types along ledges and grass-edges in falling water temperatures.
+
+**When to pick another color.** *(general practice)* If the olive vertical bars with scale print vanish in heavy stain, switch finishes. The purple tail tip may not trigger strikes if bass ignore subtle movement near stumps. Choose brighter options when clear-water tactics fail on points and ledges.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

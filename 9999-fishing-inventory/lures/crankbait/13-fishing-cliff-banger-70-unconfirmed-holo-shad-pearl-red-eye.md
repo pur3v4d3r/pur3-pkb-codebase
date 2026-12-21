@@ -83,6 +83,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic sheen on the dark blue-grey back catches light in clear water, making it effective near ledges and points. This finish works well in stained water too, especially around chunk-rock or bluff-walls where bass hold during pre-spawn, summer, or fall.
+
+**Forage it imitates.** Pearl and tan sides mimic shad, while the copper-red eye and orange-brown gill accent suggest bluegill or crawfish. These natural tones blend with submerged grass environments, appealing to bass feeding on typical forage in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the holographic sheen becomes too flashy in very murky water, switch to a more solid pattern. The dark blue-grey back may lack contrast in heavy silt, so choose brighter or darker finishes when visibility drops significantly below stained conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-unconfirmed-holo-shad-pearl-red-eye-actual-alt1.webp]]
 

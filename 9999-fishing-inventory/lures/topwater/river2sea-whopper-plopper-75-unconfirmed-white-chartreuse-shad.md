@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-75|the model 
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse lateral stripe cuts through stained water, making the lure visible when clarity drops. Use this finish near docks or shallow grass where bass hold in post-spawn or summer months. The blue-grey scaled back blends with open-water points, while the pink nose adds a subtle flash that triggers strikes in clear conditions.
+
+**Forage it imitates.** A white body paired with a black gill spot mimics small shad or minnows drifting near flats. The chartreuse-edged prop creates movement resembling bluegill fry fleeing cover. This combination appeals to bass hunting in open water or along points, where natural prey schools and stays visible.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, switch to a darker finish for better contrast. In heavy cover like thick grass, a more aggressive pattern may outperform this subtle design. Avoid using it when bass are keyed in on larger prey or during low-light conditions where visibility matters less.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad-actual-alt1.webp]]
 

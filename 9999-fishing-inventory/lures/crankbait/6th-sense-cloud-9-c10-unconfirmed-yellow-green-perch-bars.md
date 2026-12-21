@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange pectoral dab stands out in stained water where bass rely on silhouette and flash. Cast this deep-diver along chunk-rock or riprap edges during pre-spawn or summer months. The yellow-green body mimics natural forage, triggering strikes from fish holding near points or wood cover.
+
+**Forage it imitates.** Black perch bars on the back suggest a schooling baitfish like shad or bluegill. The pale belly and dark eye complete the profile of vulnerable prey. Bass often target these species near flats or rock structures, making this finish effective for targeting active feeders.
+
+**When to pick another color.** *(general practice)* If water clarity is extremely high, the yellow-green body may appear too bold. Switch to a more natural shad pattern when bass are pressured or feeding selectively. The orange dab can look unnatural in clear conditions, so reserve this finish for stained or murky environments.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The red eye stands out against the gloss black body in tannic or stained water. Bass locate this profile near docks, laydowns, and shallow grass during post-spawn through fall. The yellow-green mesh-scale flank adds subtle flash when retrieving across flats or points where light penetrates murky surfaces.
+
+**Forage it imitates.** Yellow head patch and gill bar mimic the bright markings of small perch or bluegill. The yellow-green dots on tail suggest struggling baitfish like shad. This combination triggers strikes from bass hunting near lily pads or submerged grass where these forage species congregate.
+
+**When to pick another color.** *(general practice)* If water is extremely clear, the high-contrast red eye and yellow head may appear too artificial. Switch to more natural finishes when bass are pressured or wary. The bold yellow-green mesh-scale flank works best in stained conditions rather than glassy clarity.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -85,6 +85,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[heddon-chug-n-spook|Heddon Chug'N Spook]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The turquoise lateral stripe cuts through stained water, drawing attention when visibility is low. Bass near wood or docks often key in on this flash. The dark gray back blends with shadows under cover, making the silver eye pop against murky backgrounds.
+
+**Forage it imitates.** Rainbow holographic scales mimic the iridescent flash of shad or bluegill. The row of black spots adds definition, resembling natural markings on baitfish. This finish suggests a wounded or fleeing prey item, triggering reaction strikes from ambush predators.
+
+**When to pick another color.** *(general practice)* If water clears up, the bright holographic sides may look unnatural. Switch to more subdued tones when bass are pressured or wary. The white belly stands out too much in crystal-clear conditions, potentially spooking fish instead of enticing them.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

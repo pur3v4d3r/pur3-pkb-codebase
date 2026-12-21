@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple back blends into shadowed water while the gold-glitter spot catches light in clear or stained conditions. Run this lipless crankbait along grass edges, submerged vegetation, or riprap during pre-spawn, summer, and fall periods when bass hold near structure.
+
+**Forage it imitates.** A white body with a thin chartreuse belly edge mimics the profile of shad or bluegill. The red gill arc and red eye add realistic detail that triggers strikes from bass hunting for small baitfish or crawfish near flats and points.
+
+**When to pick another color.** *(general practice)* If the gold-glitter spot fails to attract attention in very murky water, switch to a higher-contrast finish. The white body may lack visibility in heavy stain, so choose a brighter or darker option when bass ignore this subtle shad-natural presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

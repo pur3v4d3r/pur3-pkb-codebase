@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The deep navy blue back blends into shadowed water near wood and stumps. This finish works in clear to stained water during pre-spawn through winter. Bass hold near laydowns, rock, riprap, and docks where the squarebill body deflects off structure without snagging.
+
+**Forage it imitates.** A yellow dot scale row mimics shad and bluegill. The gray-silver sides with a tan belly reflect light like baitfish in open water or near cover. The white fiber tuft at the rear hook adds vibration, attracting crawfish-eating bass in murky conditions.
+
+**When to pick another color.** *(general practice)* If the gray-silver sides appear too bright in heavy stain, switch to a darker profile. When bass ignore the tan belly near docks, try a more aggressive pattern. The navy back may fade in very clear water, requiring a more natural shad imitation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad-actual-alt1.webp]]
 

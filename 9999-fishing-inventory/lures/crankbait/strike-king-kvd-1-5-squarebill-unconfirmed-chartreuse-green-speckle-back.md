@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green speckled back blends with submerged vegetation in stained water. This finish works well near rock and ripap where bass hold during pre-spawn. The chartreuse-yellow belly provides visibility in muddy conditions, making it effective around docks and shallow grass.
+
+**Forage it imitates.** Green speckled back patterns mimic the dorsal side of shad or bluegill. The orange throat tint adds a flash that attracts attention in clear water. This color combination suggests a healthy forage fish moving through flats or near laydowns.
+
+**When to pick another color.** *(general practice)* Green speckled back may stand out too much in very clear water during summer. If bass are ignoring the chartreuse-yellow belly, switch to a more natural shade. The orange throat tint can look artificial if fish are pressured or wary.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

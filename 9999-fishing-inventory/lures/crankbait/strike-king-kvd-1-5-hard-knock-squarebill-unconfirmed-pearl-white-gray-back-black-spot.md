@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gray honeycomb-scaled back breaks up the silhouette against murky water. This finish works well in stained or muddy conditions where bass rely on vibration and flash rather than sharp detail. The gold-rainbow eye adds a subtle glint that draws attention near rocks, stumps, or docks without standing out too brightly.
+
+**Forage it imitates.** *(general practice)* Pearl white sides and belly mimic the reflective underside of small shad or baitfish. The black spot near the tail suggests a natural marking found on many forage species. In low visibility, this color profile blends with suspended particles while still offering enough contrast to trigger strikes from ambush predators.
+
+**When to pick another color.** *(general practice)* If the water clears up significantly, the gray scaled back may appear too dull. Switch to a brighter or more contrasting finish when bass can see clearly and need higher visibility. The pearl white belly loses its advantage in crystal-clear water where natural prey colors stand out more distinctly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot-actual-alt1.webp]]
 

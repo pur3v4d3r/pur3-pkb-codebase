@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Bone / White at a glance
 > Best in: clear water, bright conditions, topwater and jerkbait presentations. Full notes: [[moc-color-bone-white]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The pale pearl white-gray back reflects light softly, making it effective in clear or stained water. Use this suspending jerkbait along bluff-walls, points, and ledges during pre-spawn, fall, or winter months when bass hold near structure.
+
+**Forage it imitates.** *(general practice)* A pale pearl white-gray back suggests a forage fish with minimal contrast. This bone-white profile mimics shad or baitfish that lack heavy markings, appealing to bass in open-water scenarios where subtle visibility is key.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, this pale pearl white-gray back may lack sufficient definition. Switch to a darker or higher-contrast finish when bass struggle to locate the lure in heavy stain or turbid conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -84,6 +84,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic fine-scale foil catches light in clear water near ledges and bluff walls. This flash mimics schooling baitfish during pre-spawn and summer months. Bass often hold on chunk-rock points where the silver-chrome body stands out against dark substrates.
+
+**Forage it imitates.** A grey-blue back paired with a silver-chrome belly resembles shad and bluegill. The gold eye adds realism to this profile. When retrieved over submerged grass, the lure suggests injured prey moving through open water near structure.
+
+**When to pick another color.** *(general practice)* If stained water obscures the red front treble and black rear treble contrast, switch to a darker finish. The holographic foil may lack definition in heavy tannins. Choose earthier tones when bass ignore bright flashes near chunk-rock cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
 

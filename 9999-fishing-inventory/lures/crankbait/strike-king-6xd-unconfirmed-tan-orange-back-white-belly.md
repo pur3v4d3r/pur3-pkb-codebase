@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-6xd|Strike King Pro Model 6XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse tail underside catches light in stained water, making the lure visible when clarity drops. This finish works well around rock and ledges during summer or fall, matching the deep-diving action needed for bass holding near structure.
+
+**Forage it imitates.** A tan orange scaled back with a white belly mimics adult shad or big bluegill. The black spot adds definition, helping the lure resemble natural prey like crawfish when retrieved near rocky bottoms in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the orange chin and chartreuse tail underside seem too bright for very clear water, switch to a more subdued finish. This pattern excels in stained conditions but may stand out unnaturally when visibility is high.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

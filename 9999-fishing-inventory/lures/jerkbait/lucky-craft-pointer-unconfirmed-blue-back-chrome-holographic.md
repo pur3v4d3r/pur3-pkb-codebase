@@ -87,6 +87,20 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic scribble markings catch light in clear water, making this finish effective on bluff walls and points. Use it during pre-spawn or fall when bass hold near ledges. The dark metallic blue back provides a natural silhouette against open-water structures.
+
+**Forage it imitates.** *(general practice)* Chrome silver sides and belly mimic the flash of shad or baitfish schooling near structure. The gold-ringed eye adds realism, suggesting a live target to bass holding on points or ledges in stained water conditions.
+
+**When to pick another color.** *(general practice)* If the clear bill and dark blue back become too visible in heavy cover, switch to a more opaque finish. In winter, if bass ignore the holographic markings, try a solid color that stands out against muddy bottoms.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

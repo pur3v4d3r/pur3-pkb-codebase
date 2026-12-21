@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold eye catches light in stained water, making the lure visible when clarity drops. This finish works well near wood or riprap where bass hold tight. The red back provides enough contrast against dark cover to trigger strikes without spooking fish.
+
+**Forage it imitates.** Black rib bars and dots mimic the segmented look of crawfish, while the bright chartreuse-yellow belly suggests a shad's reflective underside. This combination appeals to bass hunting near bluff-walls or grass-edges where both prey types are common.
+
+**When to pick another color.** *(general practice)* If the water is extremely muddy, the red back may not stand out enough. In such cases, a brighter or more contrasting finish could be more effective. The gold eye helps in stained conditions but might fade in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

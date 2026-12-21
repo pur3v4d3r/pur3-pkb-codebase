@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The gold-green gill flash catches light effectively in clear water, making this finish stand out against chunk-rock ledges and bluff-walls. Bass often hold near submerged grass during pre-spawn and summer months, where the blue back blends with deeper shadows while the pearlescent sides trigger strikes from wary fish.
+
+**Forage it imitates.** A white belly paired with a black spot behind the gill mimics the profile of shad and bluegill. The pearlescent lavender sides add depth to the imitation, suggesting healthy forage moving through stained water near points. This color pattern appeals to bass targeting schooling baitfish or bottom-dwelling crawfish.
+
+**When to pick another color.** *(general practice)* If the blue head and sides become too subtle in heavily stained water, switch to a brighter hue. The clear lip and gold eye work well in visibility, but low-light conditions may require more contrast. Consider darker finishes when bass ignore the subtle flash of this specific shad imitation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual-alt1.webp]]
 

@@ -90,6 +90,18 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black fleck speckle breaks up the outline against submerged grass and wood. This finish works in clear or stained water during fall. Cast near rock, stumps, or grass edges where bass hold structure. The squarebill head deflects off cover without snagging.
+
+**Forage it imitates.** Bright lime green back fading to chartreuse yellow sides mimics shad and bluegill. The black eye adds a realistic focal point. Bass often mistake this high-visibility pattern for injured baitfish or craws hiding near structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

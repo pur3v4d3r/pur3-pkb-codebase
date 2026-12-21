@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The solid bright red body stands out in stained water where visibility drops. Bass often key on this high-contrast profile near submerged grass edges or riprap during pre-spawn and summer months. The black speckle pattern adds texture that mimics natural movement, making it effective in both clear and murky conditions when fish are actively hunting.
+
+**Forage it imitates.** Black flecks scattered across the red body resemble crawfish shells, while the overall shape suggests shad or bluegill. This finish works well when bass are targeting bottom-dwelling prey near flats or points. The red eye enhances realism, drawing strikes from fish accustomed to foraging in areas with mixed vegetation and rocky structures.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural tone. The bright red body may appear too bold in such conditions, especially during fall when fish prefer subdued hues. A lure with less contrast could better match the forage profile without spooking cautious predators.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

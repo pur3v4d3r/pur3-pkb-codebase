@@ -93,6 +93,20 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[rebel-pop-r|Rebel Pop-R (P60) 2.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The holographic three-dimensional eye catches light in clear water, making this finish effective near docks and laydowns. The smooth silver body reflects sunlight well on flats and open water during pre-spawn through fall. Use it when bass are holding shallow around lily pads or stumps.
+
+**Forage it imitates.** A blue-black back with faint scale print mimics the dorsal profile of shad and small baitfish. The white feather rear treble with red thread suggests injured prey, attracting strikes from bass targeting bluegill or frogs near points and shallow grass.
+
+**When to pick another color.** *(general practice)* If stained water obscures the black spot behind the gill, switch to a higher-contrast pattern. The smooth silver body may lack definition in heavy cover like thick grass, where darker finishes often perform better. Avoid this finish if bass ignore subtle flash.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

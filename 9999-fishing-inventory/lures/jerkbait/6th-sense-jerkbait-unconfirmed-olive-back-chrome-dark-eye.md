@@ -84,6 +84,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome holographic sides catch light in clear water, making this finish effective near bluff walls and points. It also works in stained water around docks and submerged grass edges during pre-spawn or fall periods when bass hold structure.
+
+**Forage it imitates.** The black olive back paired with a white belly mimics shad, herring, minnows, and shiners. The dark gill spot adds realism to the profile, helping bass recognize the lure as natural prey in both clear and stained water conditions.
+
+**When to pick another color.** *(general practice)* If visibility drops significantly below stained levels, the chrome flash may become too subtle. In such cases, switch to a higher-contrast finish that stands out better against dark backgrounds or heavy cover where this olive and white profile might fade.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[6th-sense-jerkbait-unconfirmed-olive-back-chrome-dark-eye-actual-alt1.webp]]
 

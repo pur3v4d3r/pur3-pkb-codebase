@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The blue-purple back blends into shadowed water near wood and stumps. This finish works in clear to stained water during pre-spawn, post-spawn, and fall. The honeycomb scale pattern adds texture that holds attention when bass hold tight to laydowns or chunk-rock cover.
+
+**Forage it imitates.** *(general practice)* Olive-green sides with a honeycomb scale pattern mimic small sunfish. The yellowish-cream belly and subtle pink-blue sheen reflect light like a fleeing bluegill. Bass often target these forage types near riprap or submerged timber where this lure runs.
+
+**When to pick another color.** *(general practice)* If the black eye and olive sides fail to trigger strikes in heavy stain, switch to a brighter hue. The subtle sheen may vanish in muddy water, making this finish less visible. Choose high-contrast colors when clarity drops significantly below stained conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

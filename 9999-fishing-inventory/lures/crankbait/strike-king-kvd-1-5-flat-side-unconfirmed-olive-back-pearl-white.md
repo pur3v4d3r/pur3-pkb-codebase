@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-green back fades into pearl white sides, making this finish effective in clear to stained water. Cast near points, ledges, wood, grass edges, or rock where bass hold. The flat side design allows for precise placement around these structures without snagging easily.
+
+**Forage it imitates.** A faint orange throat sits below the pearl white belly, suggesting shad or bluegill. The lack of spots keeps the profile simple and natural. This coloration mimics common forage found near rock and wood cover, appealing to bass looking for easy meals.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the subtle olive back may not provide enough contrast. Switch to a brighter or darker finish when visibility drops significantly. The pearl white sides work well in stained water but might vanish in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

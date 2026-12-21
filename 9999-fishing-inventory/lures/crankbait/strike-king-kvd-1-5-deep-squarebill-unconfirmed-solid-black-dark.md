@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The glossy surface reflects light sharply, making the near-solid black body stand out in stained water. This finish works well around submerged grass and wood where bass hold during fall. The dark profile remains visible even when clarity drops.
+
+**Forage it imitates.** Faint brown spotting on the charcoal flank suggests a crawfish hiding in rock or stump cover. The black eye adds realism to this dark profile, mimicking shad or bluegill that bass target near grass edges.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bright, the heavy black body may appear too ominous. Switch to a lighter shade if bass ignore the dark silhouette near open rock structures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The tan and gold scaled back catches light well in stained water, while the pearl-white body stands out in clear conditions. This finish works near points, ledges, chunk rock, grass edges, and stumps during fall when bass hold structure.
+
+**Forage it imitates.** The black gill spot and silver eye mimic bluegill or perch profiles. The overall shad-natural palette suggests baitfish like shad, while the darker back hints at crawfish movement along rocky bottoms.
+
+**When to pick another color.** *(general practice)* If visibility drops too low for the pearl-white body to register, switch to a higher-contrast option. The red front treble adds flash, but heavy silt may still obscure the tan/gold back details.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

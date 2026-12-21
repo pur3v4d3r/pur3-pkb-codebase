@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow head stands out in stained or muddy water, while the opaque white body provides contrast in clear flats. This finish works well around docks and submerged grass during post-spawn periods when bass are actively hunting near structure.
+
+**Forage it imitates.** The sharp fade from yellow to white mimics the profile of shad or herring. The dark eye and red front treble add visual triggers that resemble injured baitfish, making this lure effective for targeting bluegill-sized prey in open water.
+
+**When to pick another color.** *(general practice)* If the chartreuse-yellow head appears too bright in heavily stained water, switch to a darker finish. The opaque white body may lack definition in murky conditions, so consider a more natural tone when visibility is extremely low.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

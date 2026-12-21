@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-1-5|the model note]].
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive-yellow back with black speckle cuts through stained or muddy water effectively. This squarebill design works well around wood, laydowns, stumps, riprap, chunk-rock, docks, and shallow-grass during pre-spawn, spawn, post-spawn, and fall periods.
+
+**Forage it imitates.** The white belly paired with a gold eye mimics shad, bluegill, or crawfish. The black spot adds definition that helps bass identify the profile against various backgrounds in clear to muddy conditions.
+
+**When to pick another color.** *(general practice)* If visibility is extremely high and fish are pressured, a more natural finish might be preferable. The bold black speckle and gold eye can sometimes appear too aggressive in very clear water where subtle presentations succeed.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-1-5-unconfirmed-olive-speckle-white-belly-actual-alt1.webp]]
 

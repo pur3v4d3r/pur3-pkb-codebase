@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black scaled shad back stands out against dark wood and riprap. This finish works in clear, stained, or muddy water. The visible rattle chambers provide vibration that bass detect near bluff walls and rock piles.
+
+**Forage it imitates.** A yellow-olive lateral band mimics the side profile of larger shad. The clear translucent belly with visible rattle chambers suggests a ghostly prey item. Bass often target crawfish near grass edges and docks using this profile.
+
+**When to pick another color.** *(general practice)* If the orange tag on belly hook hanger draws too much attention in very clear water, switch options. The black spot may look unnatural if bass are pressured. Consider more subtle finishes when fish ignore high-contrast markings.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

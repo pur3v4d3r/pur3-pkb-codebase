@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow head cuts through stained water effectively. This finish works well around wood and laydowns during pre-spawn or fall periods. The bright sides attract attention in clear conditions too, making it versatile for various cover types like stumps and riprap.
+
+**Forage it imitates.** *(general practice)* The black back with scale pattern suggests a baitfish silhouette. Without specific forage data, this color likely mimics small shad or minnows. The lack of a gill spot keeps the profile simple, appealing to bass looking for easy meals in murky environments.
+
+**When to pick another color.** *(general practice)* The black eye stands out against the yellow sides. If fish ignore this high-contrast look, try a more natural hue. The chartreuse might be too bright for very clear water, so switch to subtle tones when visibility is high and bass are cautious.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

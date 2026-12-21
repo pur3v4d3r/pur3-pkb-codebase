@@ -86,6 +86,20 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-scamp-60|13 Fishing Scamp 60]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark brown back blends into shadowed wood and laydowns. This finish works in clear, stained, or muddy water. It suits pre-spawn through fall periods. Bass often hold near stumps, riprap, chunk-rock, docks, or shallow-grass when targeting shad, bluegill, or crawfish.
+
+**Forage it imitates.** Pearl sides with a lavender-olive tint mimic the flash of shad. The ghost belly and pale eye suggest a translucent bluegill. Black hooks add contrast against crawfish shells. These visual cues trigger strikes from bass hunting near structure in various water clarities.
+
+**When to pick another color.** *(general practice)* If the lavender-olive tint looks too subtle in heavy stain, switch to a brighter hue. When bass ignore the ghost belly near docks, try a solid pattern. The pale eye may lack definition in very muddy water, requiring a higher-contrast option for better visibility.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost-actual-alt1.webp]]
 

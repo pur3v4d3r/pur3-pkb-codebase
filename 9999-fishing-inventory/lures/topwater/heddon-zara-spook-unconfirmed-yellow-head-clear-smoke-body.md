@@ -90,6 +90,20 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 > [!helpful-tip] Translucent / Ghost at a glance
 > Best in: very clear water, high pressure, finicky or post-front fish. Full notes: [[moc-color-translucent-ghost]]. Retrieve, cover and gear tactics for this bait are on [[heddon-zara-spook|Heddon Zara Spook 4.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse-yellow head stands out against dark water, making this finish effective in stained or muddy conditions where bass need high contrast. The silver foil insert adds flash that attracts attention even when visibility is low.
+
+**Forage it imitates.** A clear body with a dark smoke back mimics the profile of shad or herring, while the red front treble hints at injury. This combination appeals to bass targeting small baitfish near submerged grass or laydowns.
+
+**When to pick another color.** *(general practice)* In clear water, the translucent ghost appearance may lack definition compared to more natural finishes. If bass are ignoring the lure, switch to a solid-colored option that better matches local forage like bluegill or crayfish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chrome-silver sides reflect light effectively in clear water, while the red-brown back provides enough contrast for stained conditions. This finish works well around wood and riprap where bass hold near structure. The black spot adds definition when visibility drops slightly.
+
+**Forage it imitates.** Olive scaled stripe with yellow lateral line mimics the natural markings of larger shad. The chrome-silver belly suggests a baitfish profile, while the red-brown back hints at crawfish tones. This combination appeals to bass targeting both forage types.
+
+**When to pick another color.** *(general practice)* If water becomes extremely muddy, the subtle olive stripe may lack visibility. In such cases, a brighter or more contrasting finish could be more effective. The chrome-silver sides still offer some flash, but high-contrast colors might outperform this one in heavy silt.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

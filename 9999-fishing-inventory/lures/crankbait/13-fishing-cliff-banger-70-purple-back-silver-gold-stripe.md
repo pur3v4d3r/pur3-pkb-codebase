@@ -82,6 +82,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dark purple back with gold stripe stands out against chunk-rock ledges and bluff-walls. This finish works in clear or stained water during pre-spawn, summer, and fall. Cast near submerged grass where bass hold along points.
+
+**Forage it imitates.** Silver-white sides and a silver gill plate mimic shad and bluegill. The red front treble adds contrast that can trigger strikes from bass targeting crawfish near structure. This color profile matches natural prey found in rocky areas.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the silver-white sides may lack visibility. In heavy cover where bass are less active, a brighter finish might draw more attention. Consider switching if bass ignore the subtle purple and gold pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-purple-back-silver-gold-stripe-actual-alt1.webp]]
 

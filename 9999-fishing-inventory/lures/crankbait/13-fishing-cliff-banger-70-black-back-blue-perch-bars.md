@@ -80,6 +80,20 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 > [!helpful-tip] Black / Blue at a glance
 > Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black back with olive top bars blends into shadowed bluff walls and chunk-rock ledges. This finish works well in clear to stained water during pre-spawn, summer, or fall. The dark vertical bars on the blue-silver sides provide contrast against submerged grass.
+
+**Forage it imitates.** Blue-silver sides with dark vertical bars mimic shad and bluegill profiles. The white belly adds a reflective flash that crawfish also exhibit near structure. This color pattern targets forage commonly found around points and ledges in varying water clarity.
+
+**When to pick another color.** *(general practice)* If the red front treble and black rear treble stand out too much in very clear water, switch finishes. The olive top bars may lack definition in heavy stain compared to brighter options. Consider different hues when bass ignore the subtle contrast of this specific pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-black-back-blue-perch-bars-actual-alt1.webp]]
 

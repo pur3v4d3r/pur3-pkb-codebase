@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Chrome / Flash at a glance
 > Best in: bright sun, clear to lightly stained water, wind-ruffled surface. Full notes: [[moc-color-chrome-flash]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black scaled back absorbs light while the chrome sides flash. This finish works in clear or stained water near points, ledges, chunk-rock, rock, grass-edges, and stumps during fall.
+
+**Forage it imitates.** A yellow lateral line runs along silver-gray sides with a black spot. These markings mimic bluegill, shad, perch, and crawfish. The visual profile matches natural prey found in rocky or grassy structures.
+
+**When to pick another color.** *(general practice)* If the black spot and chrome flash fail to trigger strikes, switch finishes. Bass may ignore this profile if water clarity changes drastically or if forage shifts away from bluegill, shad, perch, or crawfish patterns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

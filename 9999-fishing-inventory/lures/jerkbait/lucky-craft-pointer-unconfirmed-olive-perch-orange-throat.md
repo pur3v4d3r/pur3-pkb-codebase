@@ -89,6 +89,18 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 > [!helpful-tip] Perch / Fire Tiger at a glance
 > Best in: stained water and spring pre-spawn; shallow cover where perch and sunfish live. Full notes: [[moc-color-perch-firetiger]]. Retrieve, cover and gear tactics for this bait are on [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The olive green back blends into stained water while the pearl cream belly with yellow wash catches light in clear conditions. Use this suspending jerkbait along bluff walls and points during pre-spawn or fall when bass hold near ledges.
+
+**Forage it imitates.** *(general practice)* Brown-purple vertical bars mimic the pattern of a schooling perch. The orange gill throat adds a flash that triggers strikes from bass hunting in open water or near structure during winter months.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

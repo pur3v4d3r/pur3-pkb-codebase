@@ -85,6 +85,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 > [!helpful-tip] Custom / Specialty at a glance
 > Best in: situational; use as a change-up. Full notes: [[moc-color-custom-specialty]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The purple and blue back blends into shadowed water while the red sides stand out in stained clarity. Run this finish along riprap or grass edges where bass hold during pre-spawn or summer months. The vibration helps locate fish in submerged grass without needing perfect visibility.
+
+**Forage it imitates.** Solid red sides mimic the hue of crawfish hiding near flats, while the thin yellow belly edge suggests shad or bluegill. The black spot behind the gill adds a natural break in pattern that triggers strikes from bass targeting these specific prey items in clear to stained water.
+
+**When to pick another color.** *(general practice)* If the red eye and solid red sides appear too bold in very murky water, switch to a more natural tone. This finish works well on points and flats, but if bass ignore the high contrast, try a lure with less flash or a different body profile for better results.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

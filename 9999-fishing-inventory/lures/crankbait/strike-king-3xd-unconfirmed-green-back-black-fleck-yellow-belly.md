@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green back with black flecks cuts through stained water effectively. This finish works well near points, ledges, and chunk-rock structures. Bass often hold along grass-edges and around stumps in these scenarios. The gold eye adds a subtle flash that attracts attention without spooking fish in clear to moderately stained conditions.
+
+**Forage it imitates.** A yellow belly paired with a green back mimics the profile of bluegill and perch. The black flecks suggest the mottled patterns found on crawfish shells. This color scheme also resembles shad when viewed from above. The silver treble hooks add a reflective quality that enhances the imitation of schooling baitfish.
+
+**When to pick another color.** *(general practice)* If the water becomes extremely murky, the green back with black flecks may lack sufficient contrast. In such cases, a brighter or more solid-colored lure might be more visible. Conversely, in very clear water, this finish could appear too bold. Adjust based on how well the gold eye and yellow belly stand out against the background.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

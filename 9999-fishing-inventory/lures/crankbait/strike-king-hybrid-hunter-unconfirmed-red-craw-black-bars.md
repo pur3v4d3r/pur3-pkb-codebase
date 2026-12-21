@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The orange belly glows in stained water, making the lure visible when clarity drops. Solid red bodies with black rib barring stand out against dark laydowns or riprap. This finish works well near docks and grass edges where bass hold during pre-spawn or summer months.
+
+**Forage it imitates.** Black craw bars on a red body mimic the shell of a crawfish. The orange belly suggests the underside of a bluegill or big shad. Bass often target these prey items around rock structures and laydowns, making this color profile effective for triggering strikes.
+
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold red body with black rib barring may appear too unnatural. In such cases, switch to a more subtle finish. The orange belly can also look suspicious in very bright, shallow conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

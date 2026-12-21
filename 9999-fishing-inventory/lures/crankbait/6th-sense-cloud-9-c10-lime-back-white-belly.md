@@ -89,6 +89,18 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The lime-green back stands out in stained water during pre-spawn or summer months. Cast near rock points or riprap where bass hold. The bright chartreuse tone triggers strikes when visibility is low, making it effective around chunk-rock and wood cover.
+
+**Forage it imitates.** Pearl white belly with black spots mimics shad or bluegill. The red gill line adds a flash that resembles injured baitfish. Bass often target this profile near flats, interpreting the movement as vulnerable prey like perch or craw.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

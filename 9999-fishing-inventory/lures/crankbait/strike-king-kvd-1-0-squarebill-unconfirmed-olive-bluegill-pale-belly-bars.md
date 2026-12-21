@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 > [!helpful-tip] Bluegill / Green at a glance
 > Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The copper scale print catches light in stained water, making this finish effective near docks and riprap. Bass often hold around wood and shallow grass during post-spawn periods. The squarebill design deflects off cover without snagging, allowing steady retrieves along flats where fish ambush prey.
+
+**Forage it imitates.** Faint dark vertical bars on the flank mimic small bluegill or young shad. The pale cream belly suggests a forage species found in clear to stained water. This color pattern appeals to bass targeting crawfish near stumps, as the olive-green back blends with natural debris.
+
+**When to pick another color.** *(general practice)* If the blue-ringed eye fails to trigger strikes in heavy cover, switch to a brighter finish. The olive-green back may lack visibility in murky water compared to high-contrast options. Consider different colors when bass ignore subtle patterns near wood or shallow grass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

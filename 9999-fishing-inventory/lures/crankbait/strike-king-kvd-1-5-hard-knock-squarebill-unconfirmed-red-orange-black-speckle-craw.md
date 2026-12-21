@@ -92,6 +92,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The dense black speckled craw print stands out in stained water. This finish works well around rock, stumps, and docks where bass hold tight. The dark red back provides enough contrast for fish to spot the lure in muddy conditions without spooking them.
+
+**Forage it imitates.** *(general practice)* Bright orange belly and head suggest a crayfish or small baitfish. The red flake adds flash that mimics injured prey. Bass often target crustaceans near shallow grass and laydowns, making this color profile effective for triggering strikes from ambush predators.
+
+**When to pick another color.** *(general practice)* Top view orange with black pepper may be too visible in clear water. Switch to a more natural shade if fish are pressured or visibility is high. The heavy contrast can deter cautious bass when they need subtle presentations rather than bold patterns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw-actual-alt1.webp]]
 

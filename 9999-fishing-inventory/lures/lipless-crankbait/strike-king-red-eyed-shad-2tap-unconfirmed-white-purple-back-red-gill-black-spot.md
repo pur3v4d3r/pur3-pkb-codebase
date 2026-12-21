@@ -88,6 +88,20 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad-2tap|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The chartreuse belly edge catches light well in stained water, while the purple-black back provides a natural silhouette in clear conditions. This finish works effectively on flats and riprap during pre-spawn, summer, or fall periods when bass are active near submerged grass edges.
+
+**Forage it imitates.** A white body with a red gill arc mimics shad and bluegill, while the black spot suggests crawfish presence. The orange chin adds subtle flash that attracts attention in varying light levels, making this lure versatile for targeting multiple prey types.
+
+**When to pick another color.** *(general practice)* If the water is extremely murky, the red eye and chartreuse details may not stand out enough. In such cases, consider a brighter or more contrasting finish to improve visibility. Similarly, if bass are ignoring shad-like patterns, try something resembling minnows instead.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

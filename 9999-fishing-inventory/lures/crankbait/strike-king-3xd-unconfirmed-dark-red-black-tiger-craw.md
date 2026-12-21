@@ -97,6 +97,20 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 > [!helpful-tip] Craw / Red at a glance
 > Best in: stained water, pre-spawn and early summer, rock and clay banks. Full notes: [[moc-color-craw-red]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-3xd|Strike King Pro Model 3XD]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The black tiger bars cut through stained water while the dark red body holds visibility in clear lakes. Run this finish along chunk-rock ledges and stump lines where bass hold during fall. The orange-red belly adds a subtle flash that triggers strikes near grass edges without spooking wary fish.
+
+**Forage it imitates.** Dark red mottling mimics the shell of crawfish hiding in rock crevices. The orange-red belly suggests injured shad or bluegill drifting near points. Bass often mistake this pattern for perch when they school along drop-offs, making it a versatile choice for targeting multiple prey types.
+
+**When to pick another color.** *(general practice)* If the water turns extremely muddy, the dark red body may vanish too quickly. Switch away from this finish when bass ignore the black tiger bars in heavy cover. A brighter hue works better if fish are not reacting to the subtle orange-red belly flash near stumps.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

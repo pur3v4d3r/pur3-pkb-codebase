@@ -94,6 +94,20 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 > [!helpful-tip] Shad / Natural at a glance
 > Best in: clear to lightly stained water, overcast to bright sun. Full notes: [[moc-color-shad-natural]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The green-olive head tint helps this finish blend into stained water near wood or riprap. The bold black vertical bars provide contrast against bluff walls and rock, making it effective in clear to muddy conditions where bass hold tight to structure.
+
+**Forage it imitates.** Bold black vertical bars on the sides mimic the segmented look of larger shad. The blue-gray body with a pearl sheen resembles the translucent quality of baitfish, while the overall profile suggests crawfish movement when worked along grass edges or docks.
+
+**When to pick another color.** *(general practice)* If water becomes extremely murky, the subtle pearl body may lack visibility. In such cases, switch to a brighter finish. The green-olive head tint works well in stained water but might fade too much in heavy silt compared to high-contrast patterns.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->

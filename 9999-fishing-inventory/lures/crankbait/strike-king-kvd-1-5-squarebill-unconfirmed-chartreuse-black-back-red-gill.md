@@ -96,6 +96,20 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 > [!helpful-tip] Chartreuse / Bright at a glance
 > Best in: stained to muddy water, low light, wind-roughened surface. Full notes: [[moc-color-chartreuse-bright]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]].
 
+## Color guidance
+
+<!-- AI-DEPTH-START -->
+**Best conditions.** The yellow-chartreuse honeycomb scales reflect light effectively in stained or muddy water, making the lure visible when clarity drops. This finish works well around rocks and riprap during pre-spawn or summer months, where bass hold near structure. The dark gray back helps break up the outline against overhead shadows.
+
+**Forage it imitates.** The red gill slash and black spot mimic the markings of a bluegill or shad, triggering strikes from bass looking for familiar prey. The chartreuse body suggests a healthy, active forage item, while the lack of a tail fin creates a subtle, erratic action that appeals to cautious fish.
+
+**When to pick another color.** *(general practice)* In clear water, the bright chartreuse may appear too artificial, so switch to more natural tones. If bass are ignoring the red gill slash and black markings, try a finish that better matches local shad or crawfish. The honeycomb pattern might stand out too much in heavily stained conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## My notes
 
 <!-- USER-NOTES-START -->
