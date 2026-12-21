@@ -97,6 +97,30 @@ The retailer page recommends upgrading the stock trebles. The inventory item car
 
 Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackle Warehouse: the 5XD is the pick when the 3XD will not reach and the 6XD is too much bait to cast all day. In-hand, body shape is the only available discriminator and it is subtle; stamps and length measurement are the only reliable ways to separate it from a 6XD.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bill Fouling in Weeds.** The bill design is optimized for hard cover like rock and ledges, not vegetation. In weedy lakes, the bill will snag frequently. Avoid casting into heavy grass or lily pads. Stick to open water near points or chunk-rock structures where the bait can deflect off hard surfaces without getting hung up.
+
+**Problem: Split Ring Wear.** Deep-diving cranks absorb significant impact when bouncing off rock bottoms. This stress accelerates wear on the split ring connecting the line to the lure. Inspect the ring regularly for stretching or opening. Replace it immediately if deformed to prevent losing the bait during a strike or bottom contact.
+
+**Problem: Running Away.** If the bait pulls to one side, adjust the line tie. Bend the eyelet slightly toward the direction it runs away from. Test at boat-side speed after each tiny adjustment. This tuning ensures the lure tracks straight and maintains its intended depth profile without drifting off course during retrieval.
+
+**FAQ: What line strength works best?** Use ten to fourteen pound fluorocarbon. Ten pound allows maximum diving depth by reducing drag, while twelve to fourteen pound provides better abrasion resistance around rocky cover. The heavier line helps keep the bait on target when bouncing off hard structures without sacrificing too much depth penetration.
+
+**FAQ: How should I tie it?** Use a free-swinging knot like a Palomar or non-slip loop knot. These knots allow the lure to rotate freely, preserving its natural wobble and action. A fixed knot can restrict movement, altering the bait's presentation and reducing its effectiveness in triggering strikes from bass holding near structure.
+
+**summer.** Target shad schools and bluegill near ledges or chunk-rock. Use fluorocarbon line to reach maximum depth quickly. Crank fast initially, then slow the retrieve so the bait grinds the bottom. Bounce off rock structures and pause occasionally to trigger strikes from bass holding in deeper water during warm months.
+
+**fall.** Focus on points and rocky cover where crawfish congregate. Maintain a steady retrieve that allows the lure to deflect off hard structure without snagging. The broad wobble helps locate fish in stained or clear water. Keep tension consistent while bouncing off rock to mimic natural forage movement.
+
+**When not to throw it.** Avoid using this deep-diver in very weedy lakes where the bill will foul on vegetation. It is also ineffective when bass hold above ten feet, as the lure requires long casts to achieve depth and may crash into the bottom unnecessarily. Skip it in shallow water or heavy cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

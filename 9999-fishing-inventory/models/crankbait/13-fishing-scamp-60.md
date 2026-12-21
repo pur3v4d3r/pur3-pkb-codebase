@@ -101,6 +101,34 @@ Retailers disagree on the stock hooks (black nickel trebles vs Mustad Triple Gri
 
 Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Jabber Jaw adds a metal blade and louder vibration. Versus the Scamp 1.5 in the inventory: likely the same bait; check the bill stamp (1-3FT) when sorting. Versus the Cliff Banger: the Scamp is the shallow bait; the Cliff Banger is for 12 to 15 feet.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook Snags.** Squarebills deflect off wood and rock by design, but heavy use can stress the bill. Check for cracks after bumping chunk-rock or riprap. If the bait hangs up frequently, ensure the rear hook is not blocked by the tapered body. Replace rusted trebles immediately to maintain sharpness and prevent lost fish.
+
+**Problem: Line Twist.** Steady cranking with deflections can introduce twist into fluorocarbon lines. Use a non-slip loop knot to allow the lure to swim naturally without binding. If the line feels stiff or kinked, replace it. A moderate tip rod helps absorb shock when the bait kicks off cover, reducing sudden tension spikes.
+
+**Problem: Tracking Issues.** If the lure pulls to one side, bend the line tie slightly opposite to the direction it drifts. This simple tuning adjustment corrects the wobble path. Ensure split rings are tight to prevent hardware shift during heavy retrieves. A balanced run ensures consistent vibration transmission through the carbon bill.
+
+**FAQ: When to pause?** Pause the retrieve when the bait hits cover or after a deflection. The high-float design causes it to rise quickly, triggering strikes from bass holding near wood, stumps, or docks. This stop-and-go action mimics injured forage like shad or bluegill, making it effective in clear, stained, or muddy water conditions.
+
+**FAQ: Best line type?** Use twelve to fifteen pound fluorocarbon. This line strength balances abrasion resistance against rock and wood with enough sensitivity to feel vibrations through the rod. The moderate tip of a medium-heavy rod complements this setup, allowing you to detect subtle bites while maintaining control during steady cranks.
+
+**pre-spawn.** Target bass holding near wood, laydowns, or riprap. Crank steadily through cover to trigger strikes from fish guarding shad or crawfish. The squarebill deflects off structure rather than snagging. Use a moderate tip rod to feel vibrations through the line. Deflections often provoke reaction bites in clear or stained water.
+
+**spawn.** Fish shallow grass edges and docks where bass guard nests. Retrieve slowly along chunk-rock or stumps to avoid spooking fish. The high-float design allows quick pauses that mimic injured forage like bluegill. Keep tension steady but allow the bait to kick off cover naturally. This finish works well in varying clarity.
+
+**post-spawn.** Bass move deeper after spawning. Crank through laydowns and wood piles where shad congregate. Maintain a steady retrieve with occasional pauses to let the bait rise. The wide wobble attracts attention in muddy or stained conditions. Deflecting off stumps keeps the lure moving without hanging up on submerged debris.
+
+**fall.** As water cools, bass feed aggressively on crawfish and shad. Target riprap and chunk-rock along banks. Steady cranking with deflections off structure triggers strikes from larger largemouth bass. The erratic action mimics fleeing prey. Use fluorocarbon line for better sensitivity and abrasion resistance against rocky bottoms.
+
+**When not to throw it.** *(general practice)* Avoid using this squarebill in heavy weed beds or thick vegetation where it will hang up frequently. It is less effective in deep, open water without cover since the shallow-running design cannot reach deeper zones. Do not use when targeting species other than largemouth bass as the action and size are optimized for them.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

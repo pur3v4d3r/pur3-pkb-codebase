@@ -106,6 +106,30 @@ The standard Spook is fished with two treble hooks and the retailer chart cited 
 
 Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller forage and pressured water, with a tighter walk; the Spook is a casting-gear bait with a bigger wake. Versus the Chug'N Spook: the Chug'N has a cupped face that pops and spits water; the Spook only glides, and is quieter. Versus the Super Spook: the Super is longer and has a deeper swing and a bigger body but needs a heavier rod; its stamps would distinguish it from this model.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: One-sided walk.** If the lure only glides to one side, the line tie eye is likely bent. Switch to a loop knot at the nose to restore neutral balance. This adjustment ensures the bait kicks evenly left and right during the twitch-slack retrieve.
+
+**Problem: Hook fouling.** Feather-dressed rear trebles increase motion but snag easily on the hook hanger. If the rear hook rests against the body, bend it slightly outward or swap for a lighter hook. This prevents tangling while maintaining the surface profile needed for bass strikes.
+
+**Problem: Heavy hooks sink tail.** Replacing dull trebles with heavier ones sinks the tail, altering the walk. Always use same-size, same-weight replacements to preserve the high-floating action. A sinking tail disrupts the side-to-side glide and reduces the bow wave that attracts bass from below.
+
+**FAQ: Best retrieve rhythm?** Use a twitch-slack cadence of about one beat per second for wide, lazy swings. Speeding up shortens the glide into a frantic skitter. Pause occasionally to let fish commit. Rhythm matters more than force, allowing the bait to throw a small bow wave on every movement.
+
+**FAQ: Line and rod setup?** Pair this topwater with braid thirty to fifty pound or monofilament twelve to seventeen pound. Use a six-foot-six to seven-foot medium-heavy fast-action rod with a softer tip. This combination provides the sensitivity needed to feel subtle strikes while controlling the walking action effectively.
+
+**post-spawn.** Target bass holding near flats, submerged grass, docks, laydowns, stumps, lily pads, or points. Mimic shad, herring, or bluegill by using a twitch-slack cadence. Pause to let fish commit before striking. This finish works in clear, stained, or muddy water when temperatures range from 65 to 85 degrees.
+
+**summer.** Fish this lure over cover like grass, docks, or stumps during warm months. Use a medium-heavy rod with a soft tip and braid or monofilament line. Retrieve with short twitches followed by slack to create side-to-side glides. Adjust speed based on water clarity and bass activity levels.
+
+**When not to throw it.** Avoid using this topwater walking bait when water temperatures drop below 65 degrees or rise above 85 degrees. It is less effective in deep, open water without cover. Do not use if bass are not actively feeding near the surface or if conditions favor slower, deeper presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -102,6 +102,36 @@ Manufacturer spec: #2 trebles and a faint rattle chamber (do not expect a loud k
 
 The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are the smaller versions; the 100X is the power size. Versus the Curve 55 (5-9 ft, round bill) it is shallower and more cover-oriented, and versus the Cloud 9 divers it is a cover bait rather than a structure bait.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook dullness.** Squarebills pound their hooks on wood and rock with every cast. This constant impact dulls the points quickly, reducing hook-up rates. Inspect the trebles frequently after fishing heavy cover like stumps or riprap. Replace or sharpen them immediately if they feel rounded to ensure solid penetration when bass strike.
+
+**Problem: Tracking drift.** If the lure veers left or right instead of running straight, bend the line tie slightly at the eyelet. Adjust in small increments until it tracks true. A drifting squarebill wastes energy and misses cover edges. Proper tuning ensures the boxy lip deflects correctly off structure without pulling the rod tip.
+
+**Problem: Wind drift.** At five-eighths of an ounce, this bait is light enough for good casting but susceptible to wind push on long casts. Use a medium-heavy glass or composite rod with moderate action to absorb the load. Keep retrieves tight and direct to maintain control over the lure's path through the water column.
+
+**FAQ: Best line type?** Use twelve to fifteen pound fluorocarbon or twelve pound monofilament. Fluorocarbon offers better abrasion resistance against rock and wood, while mono provides more stretch to absorb sudden impacts from hard structures. Avoid braided line directly tied to the lure; use a Rapala loop knot or small round snap instead.
+
+**FAQ: How to fish cover?** Crank at a medium-fast pace, ticking wood or rock on every cast. When the lure hits structure, it will stall and float upward due to its buoyant body. Let it rise and back away from the obstacle before resuming the retrieve. This technique minimizes snags while keeping the bait in the strike zone.
+
+**pre-spawn.** Target bass holding near wood or rock as water warms. Crank the lure medium-fast to tick cover, then stall it after contact with structure. The buoyant body rises away from snags, allowing repeated presentations on stumps and laydowns without losing bait.
+
+**spawn.** Fish docks and riprap where bass guard nests. Use a medium-fast retrieve to keep the squarebill shallow and erratic near cover edges. Stall the lure after it hits structure to let it float back, triggering reaction strikes from aggressive fish.
+
+**post-spawn.** Bass move to forage on shad and crawfish near laydowns. Maintain a steady medium-fast crank speed while ticking over wood and rock. Pause the retrieve after contact with cover to let the bait rise and wobble, imitating injured prey.
+
+**fall.** As water cools, target bass feeding on bluegill near stumps. Crank steadily through stained or clear water, using the faint rattle to locate fish. Stall the lure after hitting cover to let it float back into strike zones.
+
+**winter.** In colder water, slow down slightly but maintain contact with structure. The squarebill deflects off rock and wood, reducing snags. Stall after each cast to let the buoyant body rise, presenting a vulnerable profile to lethargic bass.
+
+**When not to throw it.** *(general practice)* Avoid this lure in heavy weeds or thick vegetation where the squarebill lip cannot deflect effectively. It is also less effective in deep, open water beyond its maximum depth rating, as it lacks the diving capability to reach bottom quickly.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

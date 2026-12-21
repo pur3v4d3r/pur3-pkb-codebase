@@ -100,6 +100,32 @@ Retailer says premium trebles and a rattle; the sizes of the hooks are not docum
 
 Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is for slow retrieves above shallow grass. Versus a Hammer Trap or Super Natural Trap: those are other Bill Lewis lipless models. Versus other brands' lipless crankbaits: the Rat-L-Trap has a tight, high-frequency wobble.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Side-to-side rolling.** If the bait pulls hard to one side, bend the rear line tie slightly toward the opposite direction. This adjustment centers the vibration and stabilizes the run. The basis for this fix is derived from the hardware tuning notes which specify bending the tie to correct lateral drift.
+
+**Problem: Rust on split rings.** Inspect the belly and tail split rings regularly for corrosion. Saltwater exposure or humidity can degrade these components, leading to hook loss. Replace any compromised rings immediately to maintain retention strength. This maintenance step is derived from the hardware inspection guidelines provided in the input data.
+
+**Problem: Inconsistent depth control.** Use the multiple line tie holes available on some versions to adjust running depth and speed. Tying higher or lower changes the angle of attack. This allows precise placement without changing retrieve speed. The basis for this technique is derived from the existing notes regarding line tie versatility.
+
+**FAQ: How does it fall?** The bait drops nearly vertically with a head-down attitude and minimal shimmy. Unlike newer lipless designs that flutter, this model maintains a tight, direct descent. This vertical drop is effective for triggering strikes during the pause phase of a retrieve. The basis for this description is derived from the action mechanics section.
+
+**FAQ: What line works best?** Fluorocarbon or mono in the ten to seventeen pound range works well for general use. When ripping through heavy grass, braid with a fluorocarbon leader provides necessary abrasion resistance and sensitivity. The basis for these recommendations is derived from the specific line suggestions listed in the tactics section.
+
+**pre-spawn.** Fish this sinking lipless crankbait over flats and points as bass move shallow. Use a steady retrieve to mimic shad or herring, letting the internal rattles attract attention in clear to muddy water. The tight wobble works well in temperatures between fifty and seventy degrees.
+
+**summer.** Target bass hiding in shallow grass or near rock cover during warmer months. Rip the bait through vegetation then let it fall vertically to trigger strikes on the drop. Adjust retrieve speed based on water clarity, using braid with a leader for heavy cover penetration.
+
+**fall.** As baitfish school up, yo-yo or burn this lure over points and flats to imitate fleeing shad. The high-frequency vibration helps locate active bass in stained water. Count down the sinking bait to various depths before initiating a fast retrieve to trigger reaction strikes.
+
+**When not to throw it.** *(general practice)* Avoid using this loud, rattling lure in extremely cold water below fifty degrees when bass are lethargic and less likely to chase fast-moving targets. It is also ineffective in deep, open water without structure where the vertical fall cannot be utilized effectively near cover or bottom features.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

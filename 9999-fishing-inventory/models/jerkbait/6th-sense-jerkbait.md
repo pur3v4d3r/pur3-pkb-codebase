@@ -88,6 +88,30 @@ General practice; hooks not verified for this bait. Tune by bending the line tie
 
 The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper and the 106SK is slow-sinking; the HyperJerk 70 (2.76 in, 3/8 oz) is smaller. Settle the identity by comparing lip shape and weight in hand.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Tracking Drift.** If the lure veers left or right during twitches, the line tie is likely twisted. Untwist the knot and bend the eyelet slightly to correct the path. A straight track ensures the bait hovers nose-level during pauses, which is critical for triggering strikes in this suspending style.
+
+**Problem: Hook Dullness.** Stock treble hooks often lack the sharpness needed for hard-hitting bass in rocky cover. Upgrade to sharper aftermarket trebles to improve hook-up ratios. Ensure the new hooks fit within the bail without binding, maintaining the natural side-to-side action described for this bait family.
+
+**Problem: Buoyancy Mismatch.** Water temperature changes can alter how deeply the lure suspends. If it rises too fast or sinks too slow, add lead tape to the belly or use suspend strips. This fine-tuning keeps the bait in the strike zone during the critical pause phase of the retrieve.
+
+**FAQ: Which line works best?** Use eight to twelve pound fluorocarbon for its low stretch and sensitivity. Braid is a poor choice because it transmits too much vibration and lacks the necessary abrasion resistance near rocks. A loop knot helps preserve the natural swimming action of the jerkbait during twitches.
+
+**FAQ: When do bites happen?** Most strikes occur during the pause after a twitch-twitch sequence. Keep the line slack while the bait hovers nose-level. This mimics an injured shad or minnow, triggering reaction strikes from bass holding near bluff walls, points, or submerged grass edges in cooler water.
+
+**pre-spawn.** Target bass holding near bluff-walls, points, or rock as water warms toward sixty-five degrees. Use a medium-power fast-action rod to twitch the lure along grass-edges and submerged vegetation. The suspending action keeps it in the strike zone during pauses, mimicking shad or minnows. Fluorocarbon line ensures better sensitivity for detecting subtle bites on the slack.
+
+**fall.** As temperatures drop toward forty degrees, focus on docks and points where bass feed on herring or shiners. Retrieve with short twitches followed by extended pauses, allowing the bait to hover near cover. The side-to-side darting motion triggers strikes from lethargic fish. Avoid braid due to poor sensitivity; use eight to twelve pound fluorocarbon for accurate presentation.
+
+**When not to throw it.** Avoid this suspending jerkbait in warm water above sixty-five degrees, as bass often prefer faster-moving lures. It is also ineffective in heavy current or deep open water without structure, where the bait may drift out of the strike zone. Do not use braid line, as its stretchiness reduces sensitivity needed to detect bites during pauses.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

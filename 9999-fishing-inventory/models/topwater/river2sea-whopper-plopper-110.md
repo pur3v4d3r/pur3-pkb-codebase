@@ -93,6 +93,36 @@ Retail text lists two #2 trebles (another source says #4; verify on your own bai
 
 Versus the 90 and 75: the 110 is bigger and heavier (1 oz vs about 1/2 oz) and casts farther with a deeper, louder note and a larger bow wave; best on big water, heavy cover and big bass. The 90 is the everyday size and the 75 the finesse option on pressured water. In this inventory the 110 set leans toward bone/white and chrome finishes for shad forage, with Loon and Perch for contrast.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Nose-diving.** The heavy body may run nose-down during slow retrieves. Lift the rod tip to keep the lure on the surface. If it persists, check the line tie alignment.
+
+**Problem: Crooked running.** If the bait rolls or leans, bend the nose line tie slightly away from the lean direction. Straighten the rear tail shaft if it stalls during the retrieve. Test adjustments in calm water before casting.
+
+**Problem: Hook penetration.** Stock trebles may bend on large bass. Upgrading to sturdier hooks improves hooking efficiency but can slow the tail action slightly. Verify hook size compatibility and test boatside for balance changes.
+
+**FAQ: Retrieve speed?** Use a steady burn with pauses during blowups. The heavy body requires moderate speed to plane initially but holds surface position across a wide range, including slow crawls. Adjust pace based on water clarity and fish activity.
+
+**FAQ: Line choice?** Pair with thirty to fifty pound braid for long casts and durability. Use a loop knot or Palomar with a snap to maintain action. Braid helps transmit subtle vibrations and supports the heavy lure weight effectively.
+
+**pre-spawn.** Target bass holding near points and flats as they move shallow. Cast long to cover water quickly. Use a steady burn with pauses on blowups to trigger reaction strikes. The heavy body pushes a large bow wave, drawing attention from fish in clear or stained water.
+
+**spawn.** Fish around docks and laydowns where bass guard nests. Keep the lure moving with a steady retrieve to avoid snagging grass. Pause briefly on blowups to let fish commit. The loud surface disturbance can spook wary fish, so cast beyond cover and work back slowly.
+
+**post-spawn.** Bass feed aggressively on shad and bluegill near shallow grass and lily pads. Throw long casts to open water or edges of cover. Maintain a steady burn with occasional pauses. The lure’s size mimics large forage, appealing to hungry post-spawn bass in muddy or tannic conditions.
+
+**summer.** Focus on submerged grass and open water during low-light hours. Retrieve steadily with pauses on blowups to trigger strikes from lethargic bass. The heavy body holds surface plane even at slower speeds. Lift the rod tip if it runs nose-down in calm water.
+
+**fall.** Target schools of bass feeding on gizzard shad and large shiners near points and flats. Cast long to cover water efficiently. Use a steady burn with pauses on blowups. The loud gurgle draws fish from deeper water, especially in stained or muddy conditions.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in very clear water during midday when bass are pressured. The loud surface noise can spook fish rather than attract them. Also skip it in heavy cover where the large tail may snag easily. Stick to slower, quieter presentations if fish are wary.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

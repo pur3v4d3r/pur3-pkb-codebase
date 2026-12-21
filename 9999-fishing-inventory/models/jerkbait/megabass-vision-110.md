@@ -102,6 +102,34 @@ Factory hooks are light-wire Katsuage out-barb trebles per the Megabass page; th
 
 Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is the traditional-style version; the FX Tour Premium is a separate retailer listing at the same 4-3/8 inch and 1/2 oz with a distinct finish line, so use their records separately.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook Bending.** The factory light-wire Katsuage trebles bend or dull sooner than heavy hooks during hard strikes. Check them often after each catch. Replace with the same size and weight to maintain suspending balance. Using heavier hooks may alter buoyancy, causing the bait to sink or float instead of hanging at depth.
+
+**Problem: Buoyancy Drift.** If the lure floats or sinks too much, add suspend strips or lead tape to the belly. This adjusts neutral buoyancy without changing hook weight. Ensure the bait hangs level when paused. Incorrect balance ruins the strike trigger, as bass expect the lure to stay at depth during the pause phase.
+
+**Problem: Crooked Running.** If the jerkbait runs crooked, tune the line tie slightly. Adjust the knot position on the eyelet until the bill tracks straight. A skewed run reduces action efficiency and makes the bait look unnatural. Proper tuning ensures the body kicks side to side correctly during twitches.
+
+**FAQ: When to Pause?** *(general practice)* Pause after every twitch or series of jerks. The pause is the primary strike trigger because the suspending bait stays at depth while motionless. Bass often attack when the lure hangs still, mimicking injured baitfish. Keep the line slack during the hang to allow natural movement.
+
+**FAQ: Best Water Conditions?** Use this suspending jerkbait in clear or stained water between thirty-eight and sixty-five degrees Fahrenheit. It works well around points, bluff walls, docks, and submerged grass. Target largemouth, smallmouth, or spotted bass during pre-spawn, fall, winter, or post-spawn seasons.
+
+**pre-spawn.** Target bass holding near points and bluff-walls as they move shallow. Retrieve through clear or stained water using sharp twitches followed by long pauses. The suspending action keeps the lure in the strike zone while mimicking injured shad. Watch for strikes during the hang phase when fish commit to the bait.
+
+**fall.** Fish open-water and submerged grass areas where baitfish schools gather. Use a steady retrieve with intermittent pauses to trigger reaction strikes from largemouth or smallmouth bass. The side-to-side kick imitates fleeing prey. Adjust pause duration based on water temperature and fish activity levels.
+
+**winter.** Slow down the retrieve significantly in cold water near docks or deep structure. Long pauses are critical as bass metabolism drops. The suspending nature allows the lure to hang motionless at depth, enticing lethargic fish. Keep movements subtle and avoid erratic actions that might spook cautious winter bass.
+
+**post-spawn.** Target scattered bass feeding on remaining shad in open water or near cover edges. Use a stop-and-go retrieve to mimic disoriented prey. The light-wire hooks require careful handling to avoid bending. Check hook sharpness frequently as post-spawn fish may be less aggressive but still strike hard.
+
+**When not to throw it.** *(general practice)* Avoid using this suspending jerkbait in heavy cover like thick timber or dense weed beds where light-wire hooks will snag and break. It is ineffective in very warm water above sixty-five degrees when bass prefer faster, more aggressive lures. Do not use in muddy water with low visibility if fish are not reacting to vibration.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

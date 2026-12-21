@@ -105,6 +105,34 @@ Retailers list either black nickel trebles or Mustad Triple Grip trebles, so che
 
 Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a retailer) is the larger, deeper sibling not in this inventory. Versus the Jabber Jaw 60: this is the quiet plastic-lip squarebill; the Jabber Jaw is the louder bladed hybrid.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bill Damage.** Squarebills strike wood and rock frequently. Inspect the thin carbon bill for bends after every cast. A bent bill alters the wobble pattern and reduces vibration transfer to the rod. Check paint at the bill edge for cracks that weaken structural integrity. Replace damaged bills immediately to maintain erratic action.
+
+**Problem: Hook Integrity.** Retailers list either black nickel or Mustad Triple Grip trebles. Verify the hook type on each individual bait before fishing. Rust weakens steel and dulls points. Inspect trebles for corrosion after use in stained or muddy water. Replace hooks if they show signs of wear to ensure solid hooksets.
+
+**Problem: Running Depth.** If the lure runs too deep or shallow, tune it by bending the line tie opposite to the direction the bait runs. This adjustment changes the angle of attack. The bill is tied so the line contacts it directly, making this tuning method effective for dialing in the one to three foot range.
+
+**FAQ: How do I retrieve it?** Use a steady crank with deflection and pauses. The bait kicks off cover like wood or stumps. On a pause, the body floats up rather than hanging. This rise reshapes the cadence of a bump-and-pause retrieve. It works well in clear, stained, or muddy water across multiple seasons.
+
+**FAQ: What line should I use?** Recommendations suggest twelve to fifteen pound fluorocarbon. Tie the lure using a non-slip loop knot. This setup allows the bill to articulate freely while providing abrasion resistance against chunk-rock and riprap. The moderate tip rod helps transmit vibration from the direct line tie contact.
+
+**pre-spawn.** Target bass holding near wood or riprap as they move shallow. The squarebill design deflects off stumps and laydowns, triggering strikes from fish guarding cover. Use a steady retrieve with pauses to let the bait rise slightly, mimicking injured forage like shad or crawfish in clear to muddy water.
+
+**spawn.** Fish along chunk-rock beds and shallow grass edges where bass are nesting. The erratic wobble attracts aggressive defenders without spooking them too early. Deflect off docks and stumps, then pause to let the bait float up, enticing strikes from fish protecting their territory in stained or clear conditions.
+
+**post-spawn.** Bass feed actively on bluegill and shad near cover. Crank steadily through laydowns and riprap, using the bill to kick off structure. Pauses allow the bait to rise, creating a natural presentation. The wide wobble draws attention in muddy or stained water, making it effective for post-spawn feeding patterns.
+
+**fall.** As water cools, bass target shad and crawfish near wood and docks. Retrieve steadily with occasional deflections off stumps and riprap. The erratic action mimics fleeing prey, triggering strikes in clear or stained water. Pauses enhance the bait's rise, appealing to less active fish during cooler temperatures.
+
+**When not to throw it.** Avoid using this lure in deep water beyond three feet, as its shallow-running design limits effectiveness. It is also unsuitable for open-water scenarios lacking cover, where bass rely on structure. In extremely clear water with pressured fish, the bright finish may spook them rather than attract strikes.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

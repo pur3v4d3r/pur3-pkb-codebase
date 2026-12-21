@@ -108,6 +108,32 @@ Stock trebles are decent but dull quickly on rock; upgrading to a sharper treble
 
 Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same shallow depth band. Against the 2.5 it is smaller, lighter (3/8 versus 5/8 oz) and more natural in clear water. The Hard Knock adds rattles (and TW lists it 2-3/4 inch), while the Flat Side is a deeper (8-10 ft) variant of the same shape.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bent Split Rings.** Horsing snagged baits often bends split rings, compromising hook security. Replace stock rings with heavier gauge wire to withstand impact with rock or wood. This hardware upgrade prevents failure during aggressive retrieves near cover like riprap or stumps.
+
+**Problem: Dull Treble Hooks.** Stock trebles dull quickly on rocky bottoms, reducing hook-up ratios. Upgrading to sharper aftermarket hooks is the single best modification for this lure type. Sharp points penetrate bass mouths more effectively, especially when targeting fish holding near hard structure or laydowns where quick strikes are common.
+
+**Problem: Off-Track Running.** If the bait veers consistently, tune by bending the line-tie in small increments toward the opposite side of the drift. Test beside the boat to verify correction. Chipped lip edges on clear-billed models also cause erratic tracking; retire damaged lures to maintain consistent depth and action near cover.
+
+**FAQ: Why use a loop knot?** A loop knot or small snap allows the lure to articulate naturally. This specific squarebill rolls and wanders rather than tracking straight. Restricting movement with a rigid knot dampens the lively deflections that trigger strikes, especially when the lip ticks bottom near rocks or docks.
+
+**FAQ: Does line weight affect depth?** Yes, lighter line allows the bait to run deeper due to reduced drag and buoyancy support. A lure running three to five feet on twelve-pound fluorocarbon will dig deeper on thinner lines. Adjust line diameter based on desired depth when targeting bass in varying water conditions or cover types.
+
+**pre-spawn.** Target bass holding near rock or riprap as water warms. Crank steadily until the lip ticks bottom, then pause to let the bait deflect off structure. The silent profile works well in clear conditions where fish are pressured. Aim for cover edges to trigger reaction strikes from wary pre-spawn bass.
+
+**summer.** Fish shallow grass, docks, or flats during low-light periods. The squarebill lip deflects off laydowns and stumps without snagging deeply. Maintain a medium pace to keep the bait in the strike zone. The rolling action mimics injured shad or bluegill, enticing bass hiding in heavy cover.
+
+**fall.** Retrieve along creek channels or near stumps as fish feed on crawfish and shad. The bait’s wandering action covers water efficiently. Pause after hitting bottom to let the lure settle, triggering strikes from bass following forage into deeper structure. Effective in stained or muddy water.
+
+**When not to throw it.** *(general practice)* Avoid using this silent crankbait in very dirty water where bass rely on sound to locate prey. It is less effective than noisy lures in low-visibility conditions. Also skip it if you need a deep-diving bait for open-water schooling fish, as its shallow running depth limits vertical reach.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

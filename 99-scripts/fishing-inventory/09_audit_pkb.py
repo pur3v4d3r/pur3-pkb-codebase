@@ -244,6 +244,44 @@ def main():
         n_it = sum(1 for i in items.values() if i["model_slug"] == s)
         thin.append((s, words, no_tac, no_spec, no_rv, n_it))
 
+    # ---- depth block (Phase 2, local-LLM text): schema, render drift, number/leak firewall
+    NUMRE = re.compile(r"\d+(?:\.\d+)?")
+    for kind, recs, notes_by in (("model", models, model_notes), ("item", items, item_notes)):
+        for slug, rec in recs.items():
+            d = rec.get("depth")
+            note = notes_by.get(slug)
+            body = note[1]["body"] if note else ""
+            has_markers = "<!-- AI-DEPTH-START -->" in body
+            if not d:
+                if has_markers:
+                    add("ERROR", "depth", slug, "AI-DEPTH markers in note but no depth block in JSON")
+                continue
+            ents = d.get("entries") or []
+            meta = d.get("meta") or {}
+            if not ents or not all(isinstance(e, dict) and e.get("heading") and e.get("text")
+                                   and e.get("basis") in ("derived", "general-practice", "sourced") for e in ents):
+                add("ERROR", "depth", slug, "depth.entries invalid (need heading, text, basis)")
+                continue
+            if not (meta.get("writer") and meta.get("judge") and meta.get("prompt_version") and meta.get("input_hash")):
+                add("ERROR", "depth", slug, "depth.meta missing writer/judge/prompt_version/input_hash")
+            if note and (body.count("<!-- AI-DEPTH-START -->") != 1 or body.count("<!-- AI-DEPTH-END -->") != 1):
+                add("ERROR", "depth", slug, "note must contain exactly one AI-DEPTH block")
+            src = json.dumps({k: v for k, v in rec.items() if k != "depth"}).lower()
+            nums_in = set(NUMRE.findall(src))
+            for e in ents:
+                for n_ in NUMRE.findall(e["text"]):
+                    if n_ not in nums_in:
+                        add("ERROR", "depth-firewall", slug, "number %s in '%s' not found in record" % (n_, e["heading"]))
+                if re.search(r"basis\s*=|\*\*|^#", e["text"], re.I | re.M):
+                    add("ERROR", "depth-firewall", slug, "markup/meta leak in '%s'" % e["heading"])
+                if e["basis"] == "general-practice" and NUMRE.search(e["text"]):
+                    add("WARN", "depth-firewall", slug, "number in general-practice entry '%s'" % e["heading"])
+            if note:
+                flat = re.sub(r"\s+", " ", body)
+                for e in ents:
+                    if re.sub(r"\s+", " ", e["text"].replace("]", ")")) not in flat:
+                        add("ERROR", "depth-drift", slug, "note text differs from JSON for '%s' (regenerate)" % e["heading"])
+
     # ---- report
     lv = defaultdict(int)
     for f in findings:

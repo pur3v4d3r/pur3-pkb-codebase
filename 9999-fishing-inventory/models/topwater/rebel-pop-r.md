@@ -93,6 +93,36 @@ Hook size and count were not confirmed from a cited source in this research, so 
 
 Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, lighter, concave-mouth chugger with a classic discrete pop, while the Whopper Ploppers are prop baits that burn across the surface and cover water. Use the Pop-R when you can target a specific piece of cover with deliberate cadence; use a Plopper when you need to cover water quickly.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Side-rolling action.** If the lure lists to one side or fails to pop correctly, inspect the face for cracks that disrupt water flow. Also check the line tie point; a bent eyelet can cause uneven tracking. Swapping in premium treble hooks of similar weight often restores balance.
+
+**Problem: Feather fouling.** The trailing feather can tangle around the rear hook during erratic retrieves. Trim the feather length slightly to reduce drag and prevent snags. This adjustment helps maintain the visual lift without compromising the fluttering action on pauses.
+
+**Problem: Hook replacement.** *(general practice)* When upgrading trebles, ensure the new hooks match the original weight closely. Heavier replacements can cause the nose to dive, while lighter ones may make the tail sink. Proper balance keeps the concave mouth level for consistent popping action.
+
+**FAQ: Best line setup?** Use twelve to seventeen pound mono for direct connection, or twenty pound braid with a mono leader. The braided main line offers sensitivity and casting distance, while the mono leader provides stretch and invisibility. Tie using a non-slip loop knot or Palomar for secure attachment.
+
+**FAQ: How to retrieve?** Work the bait with a pop-pause cadence, incorporating deliberate pauses. A steady rhythm produces a high-pitched pop, while a hard rip creates a louder splash. The feather flutters during stops, adding visual appeal that triggers strikes from bass holding near cover.
+
+**pre-spawn.** Target bass holding near points and flats in clear or stained water. Use a pop-pause cadence to mimic shad or small baitfish. The deliberate pauses allow the feather to flutter, triggering strikes from fish moving into shallower zones before spawning.
+
+**spawn.** Work docks and shallow grass where bass guard nests. A slow chug or fast skittering retrieve provokes defensive strikes. Keep the bait away from fish to avoid spooking them, using the concave mouth to create subtle splashes that irritate territorial largemouth.
+
+**post-spawn.** Focus on laydowns and stumps as bass feed aggressively. Imitate bluegill or frogs with a steady cadence for high-pitched pops. The light body rides head-up, making it effective in open water or near cover where fish are actively hunting post-spawn.
+
+**summer.** Fish lily pads and shaded docks during low-light periods. Use a hard rip for louder splashes to attract bass in stained water. The pop-pause technique works well around cover, allowing the bait to settle and flutter before the next strike.
+
+**fall.** Target schools of shad near open water or points. A fast skittering retrieve mimics fleeing baitfish, triggering reaction strikes. The feather adds visual lift, keeping the bait visible in clearer conditions as bass prepare for winter.
+
+**When not to throw it.** *(general practice)* Avoid using this popper in heavy current or deep water where its light weight prevents proper action. It is less effective when bass are suspended deep or inactive due to extreme weather. Do not use if the face is cracked, as this disrupts the pop and splash pattern.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -95,6 +95,34 @@ The rattle is internal, so there is nothing to tune; verify that it still clacks
 
 Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longer 2-3/4 inch body and slightly shallower 3-5 ft depth. Choose it for stained or windy water; choose the silent 1.5 for clear or pressured water.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Silent Rattle.** The internal rattle may become stuck or fill with debris, rendering the lure silent. Verify the clacking sound before casting. If it fails to knock, the bait loses its primary advantage in stained water. This issue is specific to this model's design and requires inspection rather than tuning.
+
+**Problem: Hook Snags.** *(general practice)* Squarebills are designed to deflect off cover like rocks and stumps, but hooks still snag on heavy laydowns or docks. Use a loop knot for better action and check split rings regularly. If the bait hangs up, jerk sharply to free it rather than pulling steadily.
+
+**Problem: Line Wear.** Contact with rocks and docks abrades line quickly. Use ten to twelve pound fluorocarbon as recommended for durability and sensitivity. Inspect the leader after each session for nicks. Replace worn sections immediately to prevent break-offs during hard strikes from bass.
+
+**FAQ: When to use this lure?** Use it in stained or muddy water where sound travels farther than sight. The knocker adds noise on deflection, helping locate bass near cover like stumps and docks. It works well when fish are pressured and need a louder signature to trigger strikes.
+
+**FAQ: How to retrieve it?** Reel steadily so the bait contacts cover and the knocker clacks. Pause after a deflection to let bass strike. Use a seven-foot medium-power rod for control. The wandering action mimics baitfish searching for food, making pauses effective triggers.
+
+**Spring.** Target shallow cover like docks and laydowns where bass hold during spawning. Reel steadily to let the squarebill deflect off structure, triggering the internal knocker. Pause after each deflection to let the bait settle. The noise attracts fish in stained water without spooking them in clear conditions.
+
+**Summer.** Fish around rock piles and stumps in deeper zones. Maintain a steady retrieve to keep the bait within its operating depth range. The clacking sound helps locate fish in muddy water. Use a loop knot for natural action. Pause briefly after hitting cover to trigger strikes from wary bass.
+
+**Fall.** Focus on shallow grass edges and stump fields as bass feed aggressively. The wandering action mimics fleeing baitfish. Reel steadily, allowing the squarebill to bump into cover. The added noise from the knocker draws attention in stained conditions. Pause after deflections to let the bait hover.
+
+**Winter.** *(general practice)* Slow down the retrieve significantly near deep rock structures and docks. Bass are lethargic, so let the bait drift slightly after each pause. The sound signature helps locate inactive fish in cold, stained water. Keep tension light to feel subtle bites through the fluorocarbon line.
+
+**When not to throw it.** Avoid using this lure in heavily pressured clear water where noise may deter cautious fish. Do not cast into tight spaces where the squarebill lip might snag excessively. Skip it if the internal rattle is stuck or silent, as the sound signature is key to its effectiveness in stained conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

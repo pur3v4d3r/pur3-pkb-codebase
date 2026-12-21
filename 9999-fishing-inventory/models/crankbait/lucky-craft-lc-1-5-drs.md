@@ -89,6 +89,32 @@ Check that the rattle moves freely before fishing; the item shows a clear remova
 
 Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventory squarebills it is the small, loud option.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Rattle Silence.** *(general practice)* The rattle chamber may become loose or silent over time, reducing effectiveness in stained water. Check that the internal components move freely before casting. If the sound is muted, inspect the seal and ensure no debris blocks the movement. This fix relies on general maintenance practice for rattling baits.
+
+**Problem: Tracking Drift.** *(general practice)* Squarebill crankbaits often track off-center due to line twist or improper tie. Adjust the line tie position on the eyelet to correct the wobble path. Ensure the bill is not bent and that the split rings allow free rotation. This adjustment follows standard tuning methods for hard baits.
+
+**Problem: Hook Snags.** *(general practice)* Fishing near wood, riprap, or chunk-rock increases snag risk on treble hooks. Replace bent hooks immediately to maintain hook-up ratio. Consider using split rings that allow the bait to pivot away from cover. This hardware check is standard for squarebill use in heavy cover.
+
+**FAQ: Best Line Type?** Use fluorocarbon line between twelve and fifteen pounds test. This provides abrasion resistance against rock and wood while maintaining sensitivity for detecting pauses. The general recommendation supports the lure's action in both clear and stained water conditions.
+
+**FAQ: When to Use?** Deploy during pre-spawn, post-spawn, and summer seasons. Target structure like docks, wood, and riprap. The floating design allows pauses that trigger strikes when bass hold near cover. This timing aligns with typical bass activity patterns for squarebill crankbaits.
+
+**pre-spawn.** Target bass holding near wood or riprap as water warms. The squarebill deflects off cover effectively, allowing you to work docks and chunk-rock without snagging. Use a steady retrieve with pauses to let the bait sink slightly into strikes. This finish works in both stained and clear conditions.
+
+**post-spawn.** Fish move toward cover after spawning. Throw this lure along chunk-rock and wood edges. The compact hull provides a wide wobble that triggers reaction strikes. Pause the retrieve to mimic injured prey. Fluorocarbon line helps maintain sensitivity when detecting subtle bites near structure.
+
+**summer.** Bass often seek shade under docks or around deep wood. The floating action allows you to pause the bait in these shaded areas. Steady retrieves with intermittent stops keep the lure in the strike zone. This finish remains visible in clear water while the rattle aids detection in stained conditions.
+
+**When not to throw it.** *(general practice)* Avoid using this squarebill in extremely shallow, weed-heavy flats where the bill will constantly snag. It is less effective for targeting suspended fish in open water without nearby cover. Do not use if you need a deep-diving lure for bottom-hugging bass far from structure.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

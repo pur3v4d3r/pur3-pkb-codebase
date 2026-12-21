@@ -98,6 +98,34 @@ Tackle Warehouse recommends upgrading treble hooks. Photos show a mix of silver 
 
 Versus the full-size Hybrid Hunter (3.5 in, 1 oz, 3-5 ft per Tackle Warehouse): the Jr. is half the weight and 1 ft shallower, quieter and easier to fish on lighter gear. Pick the Jr. for clear water and pressured fish; the full-size when you need distance, depth, and a bigger bite.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook Failure.** Stock trebles often lack holding power on hard strikes. Upgrade to heavier-duty replacements as recommended by tackle retailers. Ensure the new hooks match the original size to maintain proper action and balance. This prevents lost fish when bass slam into cover like laydowns or docks.
+
+**Problem: Bill Misalignment.** The L-bill may shift after impacts with wood or rock. Check alignment before each cast. If the lure walks sideways, adjust line-tie bends in small increments. Proper tuning ensures the medium-diver tracks straight and maintains its intended depth range of two to four feet.
+
+**Problem: Depth Limitations.** This bait cannot reach fish below four feet. It fails in deep water or strong wind that pushes it off course. Use it strictly for shallow flats, grass edges, and docks. If targets are deeper, switch to a larger crankbait with a longer bill designed for greater diving capability.
+
+**FAQ: Best Line Type?** Use ten to fourteen pound fluorocarbon line. This strength handles the deflection off cover while remaining sensitive enough to feel subtle bites. Fluorocarbon sinks slightly, helping maintain depth control in clear or stained water. It also offers better abrasion resistance against rock and wood structures.
+
+**FAQ: How to Retrieve?** Crank at a steady medium pace with the rod tip up. Bump cover like laydowns or docks, then pause for a second before resuming. This technique triggers strikes from bass hiding near structure. The smaller body creates a faster wobble than full-size models, keeping it active even on slower retrieves.
+
+**Spring.** Target bass holding near laydowns and docks as water warms. Use a steady medium-pace retrieve with the rod tip up to keep the lure shallow. Bump cover, pause briefly, then resume. This finish works well in clear or stained water when fish are feeding on juvenile bluegill or crawfish.
+
+**Summer.** Fish flats and grass-edges during early morning or late evening. The medium-diver action stays active even on a slow retrieve, mimicking shad or crawfish. Keep the rod tip up to maintain shallow depth. Avoid windy conditions as the small body struggles with long casts.
+
+**Fall.** As water cools toward fifty-five degrees, focus on rock and wood cover. Bass follow forage like shad into shallower zones. Use a non-slip loop knot with fluorocarbon line to allow natural wobble. Bump structure gently and pause to trigger strikes from holding fish.
+
+**Winter.** This lure is not suitable for winter fishing when water temperatures drop below fifty-five degrees. Bass retreat to deeper water beyond the four-foot maximum depth of this medium-diver. Switch to slower, deeper-running baits or vertical presentations during cold months.
+
+**When not to throw it.** Avoid using this bait in windy conditions due to its small size and light weight. Do not attempt to reach fish holding below four feet, as the bill design limits depth. It also performs poorly in heavy current or when targeting deep-water structures that require faster sinking lures.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

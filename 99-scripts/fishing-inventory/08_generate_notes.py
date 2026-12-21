@@ -119,6 +119,29 @@ def span(color, txt):
     return f"<span style='color: {color};'>{txt}</span>"
 
 
+DEPTH_START, DEPTH_END = "<!-- AI-DEPTH-START -->", "<!-- AI-DEPTH-END -->"
+
+
+def render_depth(rec, heading):
+    """Render the optional Phase-2 `depth` block (local-LLM, grounded-only). Empty if absent."""
+    d = rec.get("depth")
+    if not d or not d.get("entries"):
+        return []
+    out = [f"## {heading}\n", DEPTH_START]
+    for e in d["entries"]:
+        tag = " *(general practice)*" if e.get("basis") == "general-practice" else ""
+        h = clean(e["heading"]).rstrip(" .:;")
+        h += "" if h.endswith(("?", "!")) else "."
+        out.append(f"**{h}**{tag} {clean(e['text'])}\n")
+    meta = d.get("meta", {})
+    out.append("> [!methodology-and-sources]- How this section was made\n"
+               f"> Drafted by a local model ({meta.get('writer', '?')}) from this note's own recorded fields, "
+               f"then fact-checked by a second model ({meta.get('judge', '?')}). Entries marked general practice "
+               "are generic technique, not facts about this specific lure.\n")
+    out.append(DEPTH_END + "\n")
+    return out
+
+
 def main():
     models = {}
     for f in sorted((WORK / "models").glob("*.json")):
@@ -243,6 +266,7 @@ def main():
         b.append("## Using this color\n")
         b.append(f"> [!helpful-tip] {FAM_LABEL[i['color_family']]} at a glance\n> Best in: {fam_cond}. Full notes: {wl(moc_color(i['color_family']))}. "
                  f"Retrieve, cover and gear tactics for this bait are on {wl(i['model_slug'], model_title(m))}.\n")
+        b.extend(render_depth(i, "Color guidance"))
         if alts:
             b.append("> [!example]- Alternate photo views\n" + "\n".join(f"> ![[{a}]]" for a in alts) + "\n")
         b.append("## My notes\n")
@@ -333,6 +357,7 @@ def main():
         if body.get("comparisons"):
             b.append("## Compared with other models in this inventory\n")
             b.append(body["comparisons"] + "\n")
+        b.extend(render_depth(m, "Field notes"))
         b.append("## Colorways in inventory\n")
         if its:
             b.append("| Colorway | Qty | Confidence |\n|---|---|---|")

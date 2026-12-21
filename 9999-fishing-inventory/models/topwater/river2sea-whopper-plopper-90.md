@@ -98,6 +98,32 @@ Retailers list two #4 long-shank X-strong black nickel trebles; another retailer
 
 Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast; the 75 is the finesse choice. Versus the 110: the 110 is one ounce and 4 3/8 in with a bigger bloop and better for big bass and thicker cover. The 90 is the everyday compromise, and in this inventory it carries the broadest color spread, including translucent finishes that lean toward clear water.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Tail won't spin.** The rear tail spins on a wire shaft during the retrieve. If it fails to rotate, the shaft is likely bent from impact or storage. Straighten the wire carefully to restore the wobbling action. This ensures the lure tracks straight and maintains its surface disturbance pattern.
+
+**Problem: Lure leans sideways.** If the bait lies on its side in the water, the line tie point is off-center. Bend the knot or snap slightly opposite the direction of the lean. This adjustment balances the body so it rides level. A level ride ensures consistent sound production and proper hook presentation for striking bass.
+
+**Problem: Hook points dull.** This lure targets cover like laydowns, docks, and submerged grass. Contact with rocks or wood dulls the black nickel treble hooks quickly. Check points before every cast. Replace bent or dull hooks immediately to ensure penetration. Heavy trebles provide power but can slow tail action if too large.
+
+**FAQ: What retrieve works best?** Use a steady medium retrieve with pauses when boils occur. Vary the speed to match bass activity. The lure has enough length to track straight but lacks the mass of larger models, so maintaining momentum keeps the head up and tail biting. Avoid slow retrieves that cause it to dive slightly off surface.
+
+**FAQ: Which line should I use?** Recommended lines include fifteen to twenty-five pound braid or fourteen to seventeen pound mono. Braid offers sensitivity and casting distance, while mono provides stretch for shock absorption. Use a loop knot or snap to allow natural action. Adjust line weight based on wind conditions and cover density encountered during the session.
+
+**post-spawn.** Target bass holding near shallow-grass, docks, and laydowns as they transition from spawning beds. Use a steady medium retrieve to mimic shad or bluegill moving through cover. Pause briefly when boils occur to let the bait settle before resuming. The silent sound profile works well in clear water where fish are wary.
+
+**summer.** Fish this lure around lily-pads, points, and flats during low-light periods. Bass often ambush forage like small perch in stained or tannic water. Maintain a variable speed retrieve to keep the tail spinning and create surface disturbance. Use braid line for better sensitivity and hook-setting power in heavy cover.
+
+**fall.** As bass feed aggressively before winter, target submerged-grass and laydowns where shad congregate. A medium-heavy rod helps control the lure through wind and chop. Keep retrieves steady but vary speed to trigger strikes from largemouth or spotted bass. The roll-resistant body performs well in changing conditions.
+
+**When not to throw it.** *(general practice)* Avoid using this topwater bait in deep, open water without cover since bass rarely hold there during non-feeding times. It is ineffective in heavy current or when fish are suspended below the surface layer. Do not use if wind pushes the lure off line consistently, reducing control and presentation accuracy.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

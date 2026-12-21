@@ -99,6 +99,34 @@ Manufacturer spec: #1 black nickel trebles, which are stout and rarely need upgr
 
 The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 oz, 16-22 ft) and C25 (95mm, 1.9 oz, 23-27 ft) go deeper. The C15 is the first in the line that needs a stout rod because of the weight, and next to the lipped squarebills in this inventory it is not a cover bait at all but a bottom-contact structure crank.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook fouling.** Weeds or debris on the trebles kills the wide wobble action. Check hooks after every snag to restore proper movement. The heavy body stresses cheap split rings, so replace them with equally strong hardware if you swap out the black nickel trebles.
+
+**Problem: Veering or rolling.** If the bait rolls or veers off track, bend the line tie back with pliers to correct the path. The mass gives it momentum, so a misaligned nose causes significant deviation. Ensure the loop knot at the nose is secure and centered to maintain straight tracking through clear water.
+
+**Problem: Dull hooks.** Black nickel trebles are stout but lose sharpness after rocky contact. Sharpen them regularly to ensure solid hooksets when dragging along ledges or bluff-walls. The heavy kick upon recovery helps feel bottom structure, so keep points keen for maximum retention on bass hiding near rock cover.
+
+**FAQ: How deep does it run?** The long bill sets a running depth between thirteen and seventeen feet. The one-ounce body gets down with less line out, allowing you to load the rod and feel vibration clearly. This makes it effective for reaching past ledges and bringing the bait up slopes without excessive line stretch.
+
+**FAQ: What line should I use?** Use twelve to fifteen pound fluorocarbon or lighter line for best performance. A loop knot at the nose is recommended to allow natural wobble. Pair this with a seven-foot-six-inch to eight-foot heavy crankbait rod in glass or composite to feel the bill's vibration clearly through the water column.
+
+**pre-spawn.** Target bass holding near ledges and points before they move shallow. Cast past the break and retrieve slowly along the bottom contour. The heavy body maintains momentum through the wobble, allowing you to cover water efficiently while keeping the bill in contact with structure.
+
+**summer.** Fish deep bluff-walls and rock piles where bass seek cooler temperatures. Use a slow drag retrieve to keep the lure near the bottom without spooking fish in clear water. Pause briefly when the bill hits hard structure to trigger reaction strikes from lethargic predators hiding in cover.
+
+**fall.** Focus on stumps and rocky points as bass follow shad and bluegill into deeper channels. Maintain a steady retrieve speed that keeps the crankbait within its maximum depth range. The wide wobble imitates injured forage, attracting attention from fish feeding aggressively before winter dormancy sets in.
+
+**winter.** Slow down the retrieve significantly to match sluggish bass metabolism. Target deep ledges and rock structures where fish hold tight to cover. Let the lure sink fully before beginning a minimal drag along the bottom. The heavy kick upon recovery helps detect subtle bites in cold, clear water conditions.
+
+**When not to throw it.** Avoid using this deep-diver in shallow weed beds or around heavy timber where the long bill will snag frequently. The heavy body and stout hooks make it unsuitable for finesse presentations in tight quarters. Do not cast into dense vegetation as debris on the trebles will ruin the action and require constant cleaning.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

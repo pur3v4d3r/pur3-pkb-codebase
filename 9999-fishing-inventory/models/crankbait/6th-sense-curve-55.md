@@ -101,6 +101,28 @@ Manufacturer spec: #4 short-shank black nickel trebles. Tune by bending the line
 
 Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rounder lip and more erratic action. Versus the Crush 50X squarebill (2-5 ft, 3/8 oz) it runs deeper and is a subtler, rock-friendly bait rather than a wood-crasher.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Off-center running.** The U-shaped weight chamber makes this lure sensitive to minor manufacturing variances. If the bait pulls left or right, bend the line tie at the nose slightly opposite the drift. This simple adjustment centers the action without altering the internal mechanics.
+
+**Problem: Hook fouling in grass.** While the rounded lip deflects rock, the trebles can snag heavy vegetation. If you modified a bait with a willow blade for flash, expect more tangles in grass edges. Stick to standard hooks when fishing thick cover to maintain depth and reduce snags.
+
+**Problem: Shallow diving.** Using heavier line than recommended can restrict the lip, keeping the bait shallower than intended. Stick to eight to twelve pound fluorocarbon for proper depth performance. A loop knot at the nose also helps maintain the natural wiggle and dive angle.
+
+**FAQ: How do I trigger strikes?** This lure responds well to rod-tip manipulation because of its light weight. A steady medium-speed retrieve works, but adding pauses or twitches makes the bait hunt and dart. This erratic movement often triggers reaction strikes from bass holding near rock or points.
+
+**FAQ: What line should I use?** Fluorocarbon in the eight to twelve pound range is ideal. It provides enough abrasion resistance for rocky cover while allowing the lip to function correctly for depth control. Heavier lines may restrict action, while lighter lines might not handle the bass size targeted in fall conditions.
+
+**fall.** Target bass holding near chunk-rock, rock, flats, grass-edges, and points. Use a steady medium-speed wandering retrieve, deflecting the bait off cover and pausing to trigger strikes. This lure hunts shad, small bluegill, and crawfish in clear water between fifty-five and sixty-five degrees.
+
+**When not to throw it.** Avoid this medium-diver when water temperatures fall below fifty-five or rise above sixty-five degrees. It performs poorly in stained or muddy conditions where bass rely on vibration over sight. Do not use in heavy, thick vegetation that will snag the trebles or impede the lip's deflection.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -106,6 +106,30 @@ The treble hooks hang from split rings on a solid-body bait. Several of the bait
 
 The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-3/4 inch, 5/8 oz, 3-6 ft) in this inventory. Pick it for pressured, clear, shallow water; move to the 1.5 for the all-round bait and the 2.5 for dirty water and heavier cover.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Veering off course.** If this squarebill pulls to one side, adjust the line tie. Bend it slightly toward the direction opposite the drift. Make tiny increments and test in a bucket before casting. This mechanical tweak corrects the wobble without altering the lure's inherent action or depth profile.
+
+**Problem: Dull factory hooks.** The original trebles lose sharpness over time, reducing hook-up ratios on bass hiding in wood or riprap. Replace them with stronger, sharper aftermarket hooks to ensure penetration when the bait deflects off cover. This maintains the high strike conversion rate expected from a tight-wobbling squarebill.
+
+**Problem: Snagging in heavy cover.** The short lip allows quick depth recovery, but the bait can still hang up on stumps or docks. A slight snap of the rod tip often frees it due to the low inertia of the quarter-ounce body. Avoid jerking hard, which bends hooks or breaks line. Let the deflection work naturally.
+
+**FAQ: What line works best?** Ten to fourteen pound fluorocarbon is recommended for this lure. It provides enough abrasion resistance for wood and rock while maintaining sensitivity to feel deflections. The non-slip loop knot preserves the erratic wobble action better than a fixed knot, allowing the lip to move freely in the water.
+
+**FAQ: When should I fish this?** Target post-spawn and fall seasons when water temperatures range from fifty to seventy degrees. Use it in clear or stained water near flats, stumps, docks, and shallow grass. The silent profile relies on visual attraction, making it effective when bass are holding close to cover structures.
+
+**post-spawn.** Target bass holding near flats, stumps, or docks as they transition from spawning beds. Retrieve steadily along the cover edges, allowing the squarebill lip to deflect off wood or rock. The silent profile works well in clear water where fish are pressured. Let the bait bump bottom to trigger reaction strikes.
+
+**fall.** Fish shallow grass, riprap, and wood as bass feed on small bluegill and crawfish before winter. Maintain a steady retrieve that keeps the lure in the strike zone without spooking wary fish. The tight wobble mimics injured forage. Deflections off cover often produce more hits than straight-line retrieves.
+
+**When not to throw it.** Avoid this lure in heavy wind or when long casting distance is required, as the light body lacks inertia. It is less effective in deep water beyond four feet or in extremely murky conditions where visual attraction fails. Do not use if you need a loud rattling sound to locate scattered fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

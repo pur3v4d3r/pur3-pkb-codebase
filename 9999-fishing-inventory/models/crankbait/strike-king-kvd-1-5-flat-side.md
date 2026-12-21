@@ -99,6 +99,34 @@ Retailer reviews cited on the TW page mention eyes coming loose and so-so hooks;
 
 Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a slimmer body and silent action. Against the Deep Diver in this inventory (listed at 10 ft, bigger body) it is the smaller, more subtle bait.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Veering.** The long lip makes this bait sensitive to minor asymmetries. If it pulls left or right, bend the line-tie eye in small increments toward the opposite side. Do not overcorrect at once. This adjustment restores a straight track without altering the wobble pattern.
+
+**Problem: Loose Eyes.** Reviewer feedback indicates the three-dimensional eyes may detach during heavy use. Inspect them before each outing and secure any loose pieces with a drop of cyanoacrylate or epoxy. This prevents loss of visual appeal and avoids snagging on debris.
+
+**Problem: Hook Sharpness.** Stock trebles are reported as average quality. Upgrade to sharper, heavier-duty hooks for better penetration in wood or rock cover. Ensure the split rings are tight and corrosion-free to prevent bait loss on hard strikes.
+
+**FAQ: How deep does it run?** This model reaches depths between eight and ten feet. The long lip drives it down quickly after the cast. Maintain a steady retrieve with the rod tip pointed down to keep the lip engaged with the bottom structure for maximum vibration.
+
+**FAQ: What line should I use?** Ten to twelve pound fluorocarbon is recommended. This line weight provides sufficient strength for bass while allowing the flat-sided body to slice through water with minimal resistance. Use a loop knot or small snap to preserve natural action.
+
+**Spring.** Target points and ledges where bass follow shad. Cast far with fluorocarbon, keeping the rod tip down to maintain contact. Reel steadily until the lip ticks bottom, letting the silent vibration draw strikes from wood or rock cover.
+
+**Summer.** Fish grass edges and deep structure in stained water. The flat profile slices through current with less push, helping it track straight near cover. Use a steady retrieve to keep the bait at maximum depth, relying on thumping action rather than sound to trigger bluegill-feeding bass.
+
+**Fall.** Locate bass holding near rock or wood as they transition. The erratic wobble mimics injured craws or shad. Maintain a consistent reel speed to keep the bait running deep, using the narrow body to navigate tight spaces without snagging.
+
+**Winter.** Slow down the retrieve in cold water. The flat sides track well in current, allowing precise placement near ledges. Keep the rod pointed down to feel bottom contact through the line. The silent body relies on vibration, which travels efficiently in dense, cold conditions.
+
+**When not to throw it.** Avoid heavy timber where the long lip snags easily. Do not use in shallow water less than eight feet deep, as the bait will not reach its intended running depth. Skip this lure if you need loud rattling action, since the solid body is silent and relies solely on vibration.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -108,6 +108,34 @@ Retailer copy lists high-quality VMC treble hooks. The blade pivots on a ring ag
 
 Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for clean deflection, while the Jabber Jaw adds the bladed-jig thump and a metal lip that self-clears light weeds. Use the Scamp when fish are pressured or the water is clear and still, and the Jabber Jaw when you need vibration or have scattered weeds. Versus the Cliff Banger: the Jabber Jaw is a four-foot-and-shallower bait; the Cliff Banger is a deep crank.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bait runs off course.** If the lure pulls to one side, check the line tie for bends. The metal lip attaches via a ring, so a deformed eyelet causes tracking issues. Gently bend the hook eye opposite the pull direction to correct it.
+
+**Problem: Blade stops clicking.** Debris can gum up the pivot ring, silencing the metallic tick against the cheeks. This vibration is key for triggering strikes in stained water. Rinse the lure after use and ensure the blade moves freely. Do not file the contact points smooth, as the rough interaction creates the intended sound.
+
+**Problem: Hook rust or wear.** Inspect VMC treble hooks for corrosion before each trip. Rust weakens the steel and reduces hook-up ratios. Replace any compromised hooks immediately. Since the design relies on blade-to-cheek contact, avoid modifying those surfaces, but keep the hardware sharp and clean for reliable performance in heavy cover like wood or riprap.
+
+**FAQ: How to retrieve effectively?** Use a steady medium retrieve with deflections off cover. The squarebill action deflects well off stumps and laydowns. Slow rolling through grass edges works too. If the bait rolls over, slow down; fast retrieves can blow it out of the water column. Pausing lets it float up, stopping the blade thump to trigger strikes.
+
+**FAQ: Best line and knot?** Pair this floating crankbait with twelve to fifteen pound fluorocarbon or fifteen to seventeen pound mono. Use a non-slip loop knot or a tight knot with a lock-free snap. This setup allows the blade to pivot freely against the cheeks, maintaining the hard metallic tick essential for attracting largemouth bass in various water clarities.
+
+**pre-spawn.** Target bass holding near wood or riprap as they move shallow. The squarebill action deflects off cover, allowing you to work the bait right up to stumps and laydowns without snagging. Use a steady retrieve with occasional pauses to let the floating body rise, triggering strikes from fish guarding their pre-spawn beds.
+
+**spawn.** Fish flats and shallow grass edges where bass are actively spawning. The wide wobble and body roll mimic injured forage like shad or bluegill, attracting aggressive strikes. Keep the retrieve slow enough to maintain depth but fast enough to keep the blade clicking. Deflect off docks and chunk-rock to present the lure directly in front of guarding males.
+
+**post-spawn.** After spawning, bass feed heavily on crawfish and shad near cover. Work the bait through shallow grass and around stumps using a slow-roll technique. The metal blade’s thumping vibration helps locate fish in stained or muddy water. Pause occasionally to let the lure rise slowly, imitating a dying prey item that triggers reaction strikes.
+
+**fall.** As water cools, bass follow shad into shallower areas. Retrieve the crankbait steadily along riprap and wood cover, using deflections to navigate obstacles. The clicking sound from the metal cheeks draws attention in clear or stained conditions. Slow down if the bait rolls over, ensuring consistent depth control while covering water efficiently.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in extremely heavy vegetation where even its self-clearing design may fail. It is less effective in deep, open water beyond four feet due to its shallow-running profile. In very clear water with pressured fish, the loud metallic tick might spook bass rather than attract them. Skip it when targeting species other than largemouth bass.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

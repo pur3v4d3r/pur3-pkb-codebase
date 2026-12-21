@@ -97,6 +97,30 @@ Tackle Warehouse lists the 6XD with the standard trebles and recommends the hook
 
 Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tackle Warehouse: the 6XD is the deepest and heaviest, the pick for 17 ft+ fish and for heavy vibration. It is also the hardest to fish all day. In this inventory it has the widest color spread after the 3XD, mostly natural shad, chrome, and craw patterns.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bill Stress Cracks.** The bill flexes significantly on this deep-diver design. Inspect it for stress cracks before every trip, as a compromised bill will fail to reach the maximum depth or maintain proper action. This is standard maintenance for any large crankbait that dives into heavy cover or rock structures.
+
+**Problem: Hook Identification.** Factory silver and replaced bronze-tinted trebles look similar in photos. Verify hook condition by physical inspection rather than visual assumption. Upgrade to stronger hooks if fishing heavy cover like rock ledges, as standard trebles may bend under pressure from large bass.
+
+**Problem: Rod Tip Pull.** The bait's weight and diving force pull the rod tip down aggressively. Using a short or stiff rod can cause fatigue or loss of control. A longer glass or composite rod absorbs this pressure better, allowing you to feel bottom structure without snapping the line.
+
+**FAQ: How do I tune it?** *(general practice)* Adjust the line-tie bend slightly left or right to correct any lateral drift. This ensures the bait tracks straight during a steady grind retrieve. Proper tuning is essential for maintaining consistent depth and vibration, especially when fishing clear water where fish are more pressured.
+
+**FAQ: What line works best?** Use ten to twelve pound fluorocarbon. This diameter balances strength with minimal stretch, helping the bill dig deeper and transmit vibration better than braided line. Thinner lines may not provide enough resistance for maximum depth in windy conditions.
+
+**summer.** Target bass holding near ledges and rock in water between seventy and eighty-five degrees. Cast long over the deepest structure and retrieve steadily so the bill digs deep enough to rub stone. Pause occasionally to trigger strikes from shad or crawfish imitators.
+
+**fall.** Fish this lure in clear or stained water as temperatures remain within the effective range. Focus on rocky cover where bass ambush forage like big bluegill. Use a steady grind with pauses to let the bait settle near the bottom structure.
+
+**When not to throw it.** Avoid this heavy deep-diver when wind makes long casts difficult or when using short rods that cannot handle the pull. It is also ineffective if bass are targeting smaller prey, as the large profile and wide wobble may be too conspicuous for finicky fish.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

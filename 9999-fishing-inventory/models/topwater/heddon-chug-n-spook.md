@@ -94,6 +94,32 @@ The retailer lists #6 hooks on the Jr. and #4 on the standard size. Hook size fo
 
 Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes noise and spit. Versus a popper: the Chug'N has a smoother glide and can be walked; a popper only pops.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bait rolls sideways.** If the lure drifts off course or rolls during the retrieve, inspect the line tie at the nose. An uneven knot can pull the cupped face to one side, ruining the straight track. Re-tie using a loop knot to allow the nose to pivot freely. This adjustment restores stability and ensures the chug action remains consistent across the water surface.
+
+**Problem: Tail sinks too fast.** Replacing treble hooks with heavier aftermarket versions can upset the balance. The rear hook must match the original weight to prevent the tail from diving. If the bait sits nose-up or sinks during pauses, swap back to lighter hardware. Maintaining the factory weight distribution is critical for proper floating and surface action.
+
+**Problem: Inconsistent walk pattern.** A tight knot restricts nose movement, narrowing the side-to-side motion. Switch to a loop knot at the eyelet to widen the walk. This allows the concave face to pivot freely, creating a more pronounced zigzag. Combine this with softer twitches to transition from chugging to walking effectively.
+
+**FAQ: When should I pause?** Pause after three or four sharp pops. This silence lets the bait settle and triggers reaction strikes from bass hiding near wood, docks, or grass edges. In stained or muddy water, the pause allows the vibration to dissipate, making the sudden movement of the next twitch more enticing to wary fish.
+
+**FAQ: Is braid better than mono?** *(general practice)* Braid offers sensitivity and strength for heavy cover like wood or thick grass edges. Mono provides stretch that can absorb sudden strikes and is less visible in clear conditions. Choose based on water clarity and cover density. Both line types work well within the recommended poundage ranges for this lure type.
+
+**Spring.** Target bass near wood or docks when water warms into the mid-sixties. Use sharp twitches to trigger the chug, mimicking shad in stained conditions. Pause after three pops before walking it. The loud noise draws strikes from cover, but switch to softer twitches if fish seem pressured by the splash.
+
+**Summer.** Fish grass edges and muddy water as temperatures climb toward eighty-five degrees. Cast near docks where bass ambush bluegill. Retrieve with a mix of chugs and walks, using braid for sensitivity. The cupped face helps maintain a straight track in choppy surface conditions common during hot afternoons.
+
+**Fall.** As water cools from the upper range, focus on stained areas around wood cover. Bass feed heavily on shad and bluegill here. Use a fast-action rod to deliver sharp twitches that create loud chugs. Pause frequently to let the bait settle, triggering reaction strikes from lurking predators.
+
+**When not to throw it.** Avoid this lure in glass-calm, clear water where the loud chug can spook wary bass. The noise advantage disappears when visibility is high and conditions are still. In such scenarios, a quieter walking bait or subsurface option often yields better results without alarming fish hiding near cover.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

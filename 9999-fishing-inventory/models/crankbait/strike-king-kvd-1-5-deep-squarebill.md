@@ -96,6 +96,28 @@ Several baits in the inventory have red or black-nickel trebles, a feathered rea
 
 Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against the Flat Side (8-10 ft) it has a larger body and longer overall length according to retailer listings.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Squirrelly Action.** Reeling too fast can make this squarebill run erratically. If the bait starts dancing or skipping, slow your retrieve speed immediately. The tight wobble is designed for cover deflection, not high-speed running. Adjusting the reel ratio to six point four to one or lower helps maintain a steady path through grass edges and submerged wood without losing control.
+
+**Problem: Shallow Running Depth.** If the lure fails to reach its maximum depth, check your line diameter. Heavier fluorocarbon creates drag that lifts the bait. Switching to ten or twelve pound test helps it sink deeper. Also, ensure you are cranking down firmly until the lip hits cover, then pausing. This technique forces the extended squarebill lip to drive the body toward the bottom.
+
+**Problem: Hook Snagging.** Squarebills are prone to snagging on stumps and rock. Using a loop knot at the line tie allows the bait to pivot freely, reducing hang-ups. If you have modified trebles with feathers or long split rings, remove them. These additions increase drag and shorten depth while catching more debris. Keep hardware minimal for better performance in heavy cover.
+
+**FAQ: Best Line Type?** Use fluorocarbon line for this crankbait. It is less visible in clear or stained water and has a higher density than monofilament, which helps the lure sink faster to reach its target depth. Ten to twelve pound test is recommended to balance strength with minimal drag, ensuring the extended lip can drive the bait effectively toward cover.
+
+**FAQ: How to Retrieve?** Cast long and crank down steadily until the squarebill lip contacts cover. Pause briefly on contact to let the bait settle, then resume reeling. This method utilizes the tight wobble to deflect off grass edges, wood, and rock. Avoid fast retrieves, as they can cause erratic action and prevent the lure from reaching its full depth potential.
+
+**fall.** Target bass holding near grass edges, submerged vegetation, wood, stumps, or rock. Cast long and crank down until the lip contacts cover. Pause immediately upon contact to let the bait settle. This finish works in clear or stained water when shad, bluegill, or craw are present.
+
+**When not to throw it.** *(general practice)* Avoid this lure if you need consistent depth beyond ten feet, as line weight and retrieve speed reduce penetration. Do not use in open water without nearby cover for deflection. Skip it if bass are ignoring squarebill wobbles or if water clarity demands a more subtle presentation than this bait provides.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

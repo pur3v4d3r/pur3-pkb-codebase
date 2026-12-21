@@ -86,6 +86,34 @@ The items carry black or nickel trebles with some tarnish on the pearl item. Rep
 
 Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are similar sizes but the MirrOlure has a stamped body and red-eye finish. If the stamps are absent, these items may be a different walking bait.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bait refuses to walk.** If the lure swims straight instead of sliding side to side, inspect the nose line tie for bends that restrict movement. Also check the hook hangers; rust or uneven weight distribution can throw off the balance. Replacing trebles with ones of identical weight often restores the proper walking action without altering the sink rate.
+
+**Problem: Tangled lines on docks.** Walking baits near docks and grass edges snag easily. Using a loop knot or small split ring at the tie allows the lure to pivot freely, reducing twist buildup in your line. This hardware adjustment helps maintain the twitch-slack rhythm essential for the walk-the-dog retrieve without fouling the trebles.
+
+**Problem: Inconsistent action in stained water.** In stained conditions, bass rely heavily on vibration. The low-frequency sonic rattles inside this lure help attract strikes when visibility is low. If the action feels sluggish, shorten your twitches to create a tighter walk. Longer pulls widen the slide but may reduce the erratic movement that triggers reaction strikes.
+
+**FAQ: What line should I use?** The manufacturer recommends thirty-pound braid or fifteen-pound monofilament. Braid offers sensitivity for detecting subtle bites in flats and points, while mono provides stretch that can prevent hook pulls during explosive surface strikes. Choose based on your cover density and target bass size.
+
+**FAQ: How do I retrieve this lure?** Keep the rod tip down and use a twitch-slack-twitch rhythm. This walk-the-dog technique makes the lip-free body slide side to side. Adjust the length of your twitches to control the width of the slide; shorter pulls create a tighter path, while longer retrieves produce wider movements.
+
+**Spring.** Target bass holding near flats and grass edges as water warms. Use a medium-heavy rod to execute tight twitches, keeping the line slack between pulls. The side-to-side action mimics injured shad or mullet in stained conditions. Cast near docks and points where fish ambush prey.
+
+**Summer.** Fish early morning or late evening when bass are active on the surface. Retrieve slowly over grass edges and around docks to trigger strikes in stained water. Maintain a steady walk-the-dog rhythm with short rod tip movements. Use braid for direct connection to feel subtle bites.
+
+**Fall.** Bass feed heavily on shad and mullet before winter. Cast near points and flats, using a loop knot to allow natural movement. Twitch the rod tip down, let slack line settle, then repeat. The low-frequency rattle attracts fish in murky water. Keep retrieves steady to mimic fleeing baitfish.
+
+**Winter.** *(general practice)* Limit use to warmer days when bass may rise to the surface. Slow down the retrieve significantly, allowing longer pauses between twitches. Focus on deeper flats and near cover like docks. The walking action remains effective in stained water, but fish are less aggressive, requiring precise presentation.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in clear water where bass can easily spot unnatural movement. Do not cast near heavy cover that may snag the treble hooks. Skip topwater retrieves during high winds or rough water, as surface disturbance masks the bait's action. Also avoid if fish are holding deep and inactive.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

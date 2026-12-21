@@ -94,6 +94,32 @@ The retailer lists two #4 premium black nickel trebles. If the prop is slow to s
 
 Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and gets on top with less speed; the 90 is the everyday size with a longer cast and more bulk. Versus the 110: the 110 is a one-ounce 4 3/8 in bait with a bigger wake and lower tone for big fish and heavier cover; the 75 is the pressure-bait and small-forage answer. If you own all three, treat 75 for subtle, 90 for everyday, 110 for big water and big fish.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bent Tail Shaft.** A bent wire shaft kills the sound and stops the prop rotation. Inspect the rear tail after hitting stumps or rocks. Use pliers to straighten it carefully. If the metal is fatigued, replace the lure. General practice: a straight shaft ensures consistent gurgling action.
+
+**Problem: Hook Fouling.** The black nickel treble may foul the rotating tail on drops. Check clearance before casting. Swapping to a slightly heavier hook improves penetration but can slow the tail spin. General practice: ensure hooks do not touch the body during retrieve.
+
+**Problem: Wind Drift.** This light lure is sensitive to line angle and wind. Long casts into crosswinds pull it sideways, killing prop rotation. Keep retrieves shorter or adjust rod tip height. General practice: maintain steady medium-fast speed to keep the tail spinning.
+
+**FAQ: Which line works best?** Use fifteen to twenty pound braid or twelve to fifteen pound mono. Avoid tying a tight cinch directly to the lure. Use a loop knot or small snap instead. This preserves action and prevents breakage at the tie point.
+
+**FAQ: How do I fix squeaks?** Apply a drop of lubricant to the tail shaft if it squeaks. Check that the shaft is straight and hooks are not fouling the tail. General practice: replace hooks each season and inspect split rings after rock contact.
+
+**post-spawn.** Target bass guarding shallow flats or points where small shad and bluegill fry gather. Cast near docks or open water edges. Use a steady medium-fast retrieve to keep the lure on top, pausing only if it misses a strike. The gurgling sound attracts fish in clear or stained water without needing aggressive action.
+
+**summer.** Fish early morning or late evening when bass are active near shallow grass or open-water points. Retrieve steadily to mimic minnows, avoiding pauses that might let the prop settle too long. In stained water, the surface commotion helps locate fish. Keep line tight to maintain proper tail rotation and sound.
+
+**fall.** Focus on flats and points where bass feed heavily before winter. Cast into open water or near docks, retrieving at a medium-fast pace to imitate fleeing forage like small shad. The continuous plopping noise draws strikes from largemouth, smallmouth, or spotted bass in both clear and stained conditions.
+
+**When not to throw it.** Avoid using this lure in heavy cover where the prop can snag or bend. Do not cast into strong crosswinds, as they pull the light body sideways and kill rotation. Skip it if fish are deep and inactive, since topwater action won't reach them. Also avoid tight cinch knots that restrict movement.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

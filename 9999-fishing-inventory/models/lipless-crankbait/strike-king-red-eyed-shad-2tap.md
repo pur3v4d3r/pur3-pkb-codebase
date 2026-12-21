@@ -96,6 +96,32 @@ Tackle Warehouse lists VMC vanadium cone-cut trebles and recommends upgrading. P
 
 Within this inventory, the Red Eyed Shad is the only lipless; the others in this batch (3XD/5XD/6XD, Hybrid Hunter) are lipped crankbaits. Use the lipless for covering open water quickly and for grass tops, and the lipped baits for deflecting cover at set depths.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Rolling Over.** This lipless crankbait may roll to one side during the retrieve, causing erratic action and reduced vibration. The fix is simple tuning: gently bend the line tie point on the back of the body in the opposite direction of the roll. This adjustment restores the tight, high-frequency shimmy essential for attracting bass in clear or stained water.
+
+**Problem: Hook Dulling.** The VMC vanadium cone-cut trebles can dull quickly when fishing around riprap or points. Check each hook point regularly for nicks or wear. If the hooks feel smooth rather than sharp, replace them immediately to ensure solid hooksets. Dull hooks lead to missed strikes, especially when bass are holding tight to cover like submerged grass edges.
+
+**Problem: Weed Fouling.** This sinking bait fouls easily in heavy weed mats because the treble hooks collect grass. While it can be ripped free from lighter vegetation, thick cover often results in lost lures. Avoid casting directly into dense mats. Instead, target grass edges or flats where bass ambush forage like shad and crawfish without getting tangled.
+
+**FAQ: How deep can I fish this?** Since the lure is sinking and lacks a diving lip, you control depth by counting down after the cast. Let it sink to the desired level before reeling steadily. You can also use a yo-yo technique or free-fall method to reach deeper bass. This versatility allows effective fishing across various depths in pre-spawn, summer, or fall conditions.
+
+**FAQ: What line should I use?** Use twelve to seventeen pound fluorocarbon for better sensitivity and invisibility, or fifteen to twenty pound braid with a fluorocarbon leader for added strength. Tie the lure using a snap or loop knot to allow full swing and proper vibration. This setup handles the moderate action rod recommendations well while protecting against abrasion from rock cover.
+
+**pre-spawn.** Fish this sinking lipless crankbait over points and riprap where bass hold in water between forty-five and eighty-five degrees. Cast, count down to the desired depth, then reel steadily. The high-frequency vibration attracts fish in clear or stained water. Use a loop knot for full action.
+
+**summer.** Target bass near submerged grass and flats during warm months. Rip and pause the bait to mimic shad or crawfish. If fish are deeper, yo-yo or let it free fall. The rattles hit on the drop. Avoid heavy weed mats where hooks foul easily.
+
+**fall.** Retrieve steadily along grass edges as water cools. This finish imitates bluegill and shad, triggering strikes from bass feeding aggressively. Count down to depth before reeling. The bait sinks, allowing precise depth control without a lip.
+
+**When not to throw it.** Avoid this lure in very cold water where bass ignore fast, noisy baits. Do not cast into heavy weed mats; the treble hooks will collect grass and foul frequently. It also fails if retrieved too quickly, causing the bait to roll over instead of shimmying.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

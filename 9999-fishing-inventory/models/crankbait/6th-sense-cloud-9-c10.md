@@ -100,6 +100,34 @@ Manufacturer spec: #2 black nickel trebles. Out of the pack the bait should run 
 
 The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 13-17 ft) runs deeper and heavier; the C10 sits where most day-to-day crankbait fishing happens. Versus the Crush squarebills in this inventory it is a structure tool rather than a cover tool; versus the Curve 55 (5-9 ft) it is deeper, bigger-billed and wobbles wider and more rhythmically.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Veering Action.** If the lure pulls left or right in the water, adjust the line tie. Use pliers to nudge the eyelet slightly opposite the drift direction. This simple tuning ensures a straight run, which is critical for maintaining consistent depth and wobble pattern during steady retrieves.
+
+**Problem: Dull Hooks.** Bottom contact on rock or wood dulls treble points quickly. Check sharpness frequently by dragging a hook across your thumbnail; it should catch, not slide. Replace or sharpen hooks as needed to ensure proper penetration when bass strike during the stall-and-recover phase.
+
+**Problem: Heavy Hardware.** Avoid upgrading to heavier treble hooks. On this light body, extra weight slows the roll and deadens the wobble action. Stick with the specified hook size to preserve the moderately wide, steady vibration that triggers strikes from bass holding near cover.
+
+**FAQ: How do I tie this lure?** Use a loop knot such as a Non-Slip or Rapala loop to allow the bill to articulate freely. If you must use a snap, choose a small round snap to minimize interference with the diving angle and action mechanics.
+
+**FAQ: What line should I use?** Ten to fourteen pound fluorocarbon is recommended. This line type offers good abrasion resistance against rock and wood while providing sufficient sensitivity to feel the bill contact bottom structure through a medium-heavy glass or composite rod.
+
+**pre-spawn.** Target bass holding near rock or chunk-rock on points and flats. Crank the lure to full depth using a steady retrieve. When the bill contacts structure, pause briefly to let the body kick up, triggering strikes from fish guarding their pre-nesting sites. Use fluorocarbon line to feel bottom contact clearly through the rod tip.
+
+**post-spawn.** Fish along riprap and wood cover where bass follow shad or bluegill. Maintain a consistent deep run, slowing the retrieve to a crawl if water remains cool. The stop-and-go technique near structure mimics injured forage. Keep hooks sharp as bottom contact dulls points quickly during heavy use.
+
+**summer.** Focus on deep flats and rock ledges where bass seek cooler water. Crank steadily to maximum depth, allowing the long bill to hold position. Use a stop-and-go retrieve when hitting cover to create pauses that trigger reaction strikes. The wide wobble appeals to lethargic fish holding tight to structure.
+
+**fall.** Target bass feeding on perch and craws near points and wood. Retrieve steadily to full depth, then slow to a crawl as water cools. The stall-and-recover action when hitting bottom or rock is key. Use a medium-heavy rod to feel the bill navigate through heavy cover without snagging.
+
+**When not to throw it.** *(general practice)* Avoid this deep-diver in shallow water where the long bill will hit bottom prematurely, causing unnecessary snags. Do not use it when bass are holding tight to heavy vegetation that a crankbait cannot penetrate effectively. Skip it if fish are ignoring hard baits and preferring soft plastics or live bait presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

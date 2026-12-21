@@ -96,6 +96,32 @@ Stock bait ships with a split-ring attached clear bill. If it runs off line, ben
 
 Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus the larger LC 2.5 and the bigger inventory squarebills (e.g. 1.5 class models from other brands) it is a finesse-size option: smaller profile, shallower reach, better in clear or pressured water.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Running off line.** If the lure veers left or right, adjust the line tie. Use pliers to bend it slightly in the opposite direction of the drift. Always tune while the bait is submerged and moving at your typical boat speed to ensure accuracy.
+
+**Problem: Snagged hooks.** Contact with wood or rock dulls treble hooks. Sharpen them immediately after a snag to maintain hook-up ratios. Consider upgrading to stronger trebles if you frequently fish heavy cover like laydowns or chunk-rock, as stock hardware may bend under pressure.
+
+**Problem: Lost in debris.** This floating squarebill backs out of snags when you stop reeling. If it gets hung up, pause your retrieve rather than jerking hard. The shallow bill design helps it escape wood and stumps quickly, preserving the lure for future casts.
+
+**FAQ: Best line type?** *(general practice)* Use twelve to fifteen pound fluorocarbon or ten to twelve pound monofilament. Fluorocarbon offers better abrasion resistance around rock and wood, while mono provides more stretch for shock absorption when bass strike hard near cover.
+
+**FAQ: When to use it?** Deploy this silent crankbait during pre-spawn, post-spawn, and fall seasons. It works well in clear or stained water around wood, stumps, and riprap. The lack of rattle makes it effective when fish are pressured and wary of noisy lures.
+
+**pre-spawn.** Target bass holding near wood, laydowns, or chunk-rock as they move shallow. The tight wobble and silent profile work well in clear or stained water. Use a steady retrieve with deflection pauses to mimic prey navigating cover. The floating action helps it back out of snags instantly.
+
+**post-spawn.** Fish riprap and stumps where bass feed after spawning. The shallow running depth keeps the bait in the strike zone without diving too deep. Maintain a steady retrieve, pausing when it deflects off structure to trigger reaction strikes from wary fish.
+
+**fall.** As water cools, bass often hold near cover like wood and stumps. The silent build reduces spooking pressured fish in clear or stained conditions. Retrieve steadily through chunk-rock areas, using pauses to let the bait settle slightly before moving again.
+
+**When not to throw it.** *(general practice)* Avoid this lure in deep water beyond its maximum depth range or when targeting fish that require loud rattling sounds. It is less effective in open water without cover, as bass rely on structure for ambush points. Do not use if you need a diving crankbait.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -97,6 +97,32 @@ Our sample carries black-nickel trebles at the front, middle and tail. Replace t
 
 Against the standard Vision 110 in this inventory, it shares the length, weight and depth on the retailer pages, so the difference lies in the FX finish and body print, which I could not source in detail. Against the Lucky Craft Pointer in this inventory, the Vision is the more darty, bill-driven bait.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Crooked Run.** If the lure tracks sideways during retrieval, adjust the line tie position on the eyelet. Shifting the knot slightly left or right corrects the tracking path. This tuning ensures the bill loads evenly and the bait dives straight without veering off course.
+
+**Problem: Buoyancy Drift.** Temperature changes can cause the lure to float or sink instead of suspending. Add small pieces of lead tape or remove suspend strips to restore neutral buoyancy. Keep replacement treble hooks identical in weight to maintain the original balance point.
+
+**Problem: Hook Replacement.** When swapping out the black-nickel trebles, select hooks of the exact same size and weight. Mismatched hardware alters the center of gravity, causing the bait to tilt or sink. This preserves the neutral suspension characteristic of this suspending jerkbait design.
+
+**FAQ: How deep does it run?** This suspending jerkbait operates effectively between four and six feet deep. It dives on the twitch and hangs at that depth during pauses. This range suits clear or stained water conditions where bass hold near points, bluff walls, or submerged grass structures.
+
+**FAQ: What retrieve works best?** Use a twitch-and-pause technique. The lure darts sharply on the rod tip movement and kicks side to side as the bill loads. During the pause, it hangs neutrally with a slight roll, imitating injured shad or perch for bass in pre-spawn or winter conditions.
+
+**pre-spawn.** Target bass holding near points and bluff walls as they move into shallower staging areas. Retrieve through stained or clear water by twitching to dive the lure, then pausing to let it suspend. This mimics shad or perch, triggering strikes from largemouth or smallmouth bass that are actively feeding before spawning.
+
+**fall.** Fish docks and open water where baitfish congregate for winter. Use a slow retrieve with intermittent pauses to imitate injured shad or perch. The suspending action keeps the lure in the strike zone longer, appealing to spotted bass and other species that are feeding heavily before temperatures drop significantly.
+
+**winter.** In cold water, bass hold near submerged grass or deep structure. Retrieve slowly with long pauses between twitches to match lethargic forage like baitfish. The neutral buoyancy allows the lure to hang motionless, enticing sluggish largemouth or smallmouth bass that are less likely to chase fast-moving prey.
+
+**post-spawn.** After spawning, bass often retreat to cover like docks or points. Work the lure along these structures with a steady retrieve punctuated by sharp twitches. The side-to-side kick on the pause mimics fleeing perch or shad, attracting post-spawn bass that are recovering and feeding in clear or stained water.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

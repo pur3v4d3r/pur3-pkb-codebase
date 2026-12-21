@@ -99,6 +99,28 @@ Stock hooks on the retail listing are described only as upgradeable trebles; Tac
 
 Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same retailer's pages: the 3XD is about half the weight of the 5XD and trades 3-5 feet of depth for a smaller profile and an easier retrieve. Choose 3XD at 8-12 ft in clear water, 5XD for the 12-15 ft ledge, 6XD only when fish are truly deep, since it requires heavier gear and more arm to fish all day.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Side-tracking.** If the lure pulls left or right out of the box, adjust the line tie. Bend it slightly in the opposite direction using tiny increments until it runs straight. This ensures the bill digs correctly and the bait reaches its rated depth without wasting cast distance fighting lateral drift.
+
+**Problem: Hook dullness.** Stock trebles are often soft or dull from manufacturing. Upgrade to sharper, stronger hooks one size up in gauge if the bait's balance allows. This improves hook-up ratios when bass strike hard near rock or stumps, ensuring penetration rather than deflection.
+
+**Problem: Corrosion.** Inspect split rings for rust before fishing brackish or saltwater-adjacent areas. Replace any corroded hardware immediately to prevent failure during a fight. Fresh connections maintain structural integrity when the bait deflects off bottom cover like chunk-rock or ledges.
+
+**FAQ: Why use lighter line?** Heavier line increases drag and prevents the bill from reaching rated depth. Use ten to twelve pound fluorocarbon for maximum penetration. The small body reaches depth faster on light line, allowing you to fish more of the cast rather than just the tail end.
+
+**FAQ: How to handle cover?** The long bill deflects off bottom contact. Use a steady slow-roll or stop-and-go retrieve through rock and stumps. The bait kicks up over obstacles rather than hanging. This action keeps it active near points, ledges, and grass-edges where bass hold.
+
+**fall.** Target points, ledges, and rock structures where bass hold during cooling water. Use a steady slow-roll or stop-and-go retrieve to mimic bluegill or shad moving along chunk-rock and stump edges. The bait deflects off bottom contact rather than hanging. Pair with fluorocarbon line for depth penetration in clear or stained water.
+
+**When not to throw it.** Avoid this lure in heavy current, as the small body gets pushed off its intended path. Do not use heavy line if you need maximum depth, as it restricts diving ability. Skip high-rod-angle retrieves that prevent the bill from reaching rated depth. It is less effective when bass are targeting forage outside the bluegill, shad, perch, or crawfish profile.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

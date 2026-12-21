@@ -96,6 +96,32 @@ Tackle Warehouse lists VMC vanadium cone-cut trebles and recommends upgrading. P
 
 Within this inventory, the Red Eyed Shad is the only lipless; the others in this batch (3XD/5XD/6XD, Hybrid Hunter) are lipped crankbaits. Use the lipless for covering open water quickly and for grass tops, and the lipped baits for deflecting cover at set depths.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Rolling Over.** If the lure rolls to one side during the retrieve, the line tie is likely bent. This issue arises because the bait lacks a lip to stabilize it. To fix this, gently bend the eyelet back into alignment using pliers. A straight tie ensures the body creates that tight, high-frequency vibration essential for attracting bass in clear or stained water.
+
+**Problem: Hook Fouling.** The VMC vanadium cone-cut trebles can collect grass when fishing submerged vegetation or edges. This happens because the bait is designed to be ripped through cover rather than pulled slowly. If hooks foul, give a sharp jerk of the rod tip to dislodge weeds. Check for dulling after hitting rock or riprap.
+
+**Problem: Dead Vibration.** A lack of vibration often indicates a damaged eye or bent line tie, not just loose rattles. Since the action comes from the body shape and line tension, inspect the hardware closely. If the bait feels sluggish or silent despite correct speed, replace the trebles or straighten the tie to restore the tight shimmy.
+
+**FAQ: Best Line Setup?** Use twelve to seventeen pound fluorocarbon for sensitivity and invisibility, or fifteen to twenty pound braid with a fluorocarbon leader for distance. Tie the lure directly to the line using a loop knot or snap to allow full swing. This setup handles the vibration well and provides enough strength for bass in cover.
+
+**FAQ: When to Fish It?** This sinking lipless crankbait works from forty-five to eighty-five degrees Fahrenheit. Target pre-spawn, summer, and fall periods. Cast near flats, points, or riprap. Count it down to depth then reel steadily. Use rip-and-pause retrieves over grass or free-fall techniques for deeper holding fish.
+
+**pre-spawn.** Fish this sinking lipless crankbait over points and riprap where bass hold before spawning. Cast out, count the descent to target depth, then retrieve steadily. The high-frequency vibration attracts fish in clear or stained water. Use a medium-heavy rod for control around structure.
+
+**summer.** Target bass hiding in submerged grass or along edges during hot months. Rip the bait through vegetation to trigger strikes, then pause to let it sink and rattle. Free-falling techniques work well for deeper holding fish. The sinking action allows precise depth control without a lip.
+
+**fall.** As water cools, bass follow shad and bluegill to flats and grass lines. Yo-yo the lure or let it free-fall to mimic fleeing prey. The rattles activate on the drop, enticing strikes from lethargic fish. Adjust retrieve speed based on water clarity and temperature changes.
+
+**When not to throw it.** Avoid heavy weed mats where treble hooks will foul repeatedly despite ripping potential. Skip this loud, fast-moving bait in very cold water when bass ignore aggressive presentations. Do not crank too quickly, as the body shape causes rolling rather than stable vibration.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

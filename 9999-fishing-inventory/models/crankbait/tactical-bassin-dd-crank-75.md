@@ -102,6 +102,30 @@ Retailer lists an R2S Short Shank #2 hook; inventory photos show a red front tre
 
 Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger. Versus a 6th Sense Cloud 9 C10 or C15: those are larger deep-diving cranks from other brands; this DD 75 is a 3 in, 3/4 oz option.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Tracking Drift.** If the lure swims in circles or pulls hard to one side, adjust the line tie. Gently bend the eyelet where the line attaches until the bait runs straight. This simple tuning fix corrects minor manufacturing variances without altering the internal weight transfer system that drives the action.
+
+**Problem: Hook Replacement Balance.** When swapping out bent or dull trebles, ensure the new hooks match the original size and weight exactly. Using heavier or lighter replacements disrupts the delicate balance of this floating crankbait. An unbalanced lure may dive erratically or fail to maintain its intended depth profile during the retrieve.
+
+**Problem: Shallow Diving Depth.** If the bait refuses to reach its maximum depth, check your line diameter. Thicker lines create more drag and prevent deep-diving bills from penetrating fully. Switching to a thinner fluorocarbon leader reduces resistance, allowing the long bill to drive the lure down effectively into deeper water columns.
+
+**FAQ: How do I reach depth quickly?** Cast far and crank hard for the first ten turns. This aggressive initial retrieve forces the long bill to drive the bait down rapidly. Once it hits the target zone, slow to a medium pace. This technique ensures you present the lure at the correct depth before bass have time to react.
+
+**FAQ: Can I use this around rocks?** Yes, this bait is designed for deflective retrieves off hard structure. The wide profile and low-angle bill allow it to bounce off ledges and points without getting hung up easily. Maintain a steady retrieve to let the wobble action trigger strikes from bass hiding near rocky cover.
+
+**summer.** Target bass holding near ledges, points, or rock structures during hot months. Cast long to reach deep water quickly. Crank hard initially to get the bait down, then switch to a medium retrieve. Deflect off rocks to trigger strikes from shy fish hiding in cover.
+
+**fall.** As water cools, bass follow shad and bluegill into deeper zones. Use this deep-diving crankbait along rocky points and ledges. Maintain a steady medium speed after the initial hard crank to reach depth. The broad wobble imitates injured forage effectively in clear water.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in shallow, weedy flats where the long bill will snag or fail to reach optimal depth. It is less effective in heavy cover like timber or thick vegetation. Do not use when bass are strictly feeding on surface prey or in extremely murky water where visibility is poor.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

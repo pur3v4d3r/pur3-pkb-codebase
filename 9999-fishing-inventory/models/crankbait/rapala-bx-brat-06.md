@@ -101,6 +101,34 @@ Stock hooks are two No. 6 VMC black nickel round bend trebles (manufacturer). Ge
 
 Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a squarebill with a hard-hitting kick-out while the OG Slim is a flat-sided, slimmer-bodied crank with a tighter wobble. The BX Brat is for cover contact, the OG Slim for open rock and wood edges where you want a quieter, tighter action.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bill snagging in heavy cover.** The squarebill deflects off wood and rock with a sideways dart rather than stopping dead. If the lure gets hung up, pause immediately. The balsa core provides buoyancy that helps the bait back out of snags naturally. Keep the bill clear of weeds to maintain proper tracking and prevent unnecessary hang-ups during retrieval.
+
+**Problem: Lure running off course.** Check for lean by observing the retrieve in a bucket or shallow water. If it drifts sideways, bend the line tie slightly opposite the direction of the lean. Make tiny adjustments only. Ensure the lip is not damaged or misaligned, as this affects depth and wobble. Do not file down the clear bill to fix tracking issues.
+
+**Problem: Hook failure on large bass.** Stock hooks are size six trebles which may bend or pull free from bigger fish. Swapping to a larger premium treble, such as a number five, improves hook-up ratios for larger targets. Be aware that heavier hooks can slightly alter the bait's action and swimming depth. Ensure new hardware matches the original balance.
+
+**FAQ: What line should I use?** Use twelve to fifteen pound test fluorocarbon for best results. This line strength balances abrasion resistance against cover with enough sensitivity to feel the lure's action. Tie using a non-slip loop knot or a Palomar knot to a snap. The loop allows the bait to swim naturally while the snap aids in quick changes.
+
+**FAQ: How do I retrieve this bait?** Retrieve with a slow roll to medium speed, allowing the lure to deflect off cover. The wide square bill digs shallow but stays in the top few feet with a quick pace. Use stop-and-go techniques since the buoyant body rises quickly on pauses. Adjust speed based on water clarity and fish activity.
+
+**pre-spawn.** Target bass holding near wood or rock as they move into shallower water. Retrieve slowly to medium speed, allowing the squarebill to deflect off cover rather than hang up. The shallow running depth keeps the bait in the strike zone while the wide wobble attracts fish from a distance.
+
+**spawn.** Fish around docks and laydowns where bass guard nests. Use a steady retrieve with occasional pauses to let the floating bait rise slightly, triggering reaction strikes. The hard flash and wild tracking mimic injured shad or bluegill, drawing attention from aggressive territorial fish.
+
+**post-spawn.** Focus on chunk-rock and riprap where bass feed on crawfish. Maintain a medium retrieve speed to keep the lure within its effective depth range. Deflect off structure to avoid snags while presenting the bait naturally. The buoyant design helps it back out of minor hang-ups.
+
+**fall.** As water cools, bass follow shad into clearer or stained water. Retrieve at a slow to medium pace, allowing the bait’s natural action to draw strikes. Target stumps and wood cover where fish ambush prey. The wide wobble remains effective even in lower light conditions.
+
+**When not to throw it.** *(general practice)* Avoid using this squarebill crankbait in deep, open water beyond its maximum depth rating. It is not suited for heavy weed beds or thick vegetation where the bill will clog. Also skip it when targeting species that prefer deeper-diving lures or slower-moving baits.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

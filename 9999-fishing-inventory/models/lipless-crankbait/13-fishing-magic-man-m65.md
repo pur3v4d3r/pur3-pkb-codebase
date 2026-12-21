@@ -103,6 +103,36 @@ Retailer copy says VMC trebles are pre-rigged on the Multi-Pitch version; this i
 
 Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, and is a search bait you can fish at any depth by counting it down; the crankbaits in this inventory float and run at a set depth. Use the Magic Man over grass, fall shad and open points; use a squarebill when you need a floating bait that deflects off wood and rock.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bent Line Tie.** A misaligned top-mounted line tie causes the bait to roll instead of shimmying. Inspect the eyelet before casting. If it is bent, replace the hardware or straighten it carefully. This ensures the lure runs level and maintains its stable nose-down action in clear or stained water.
+
+**Problem: Hook Fouling.** Lipless crankbaits snag easily in submerged grass. Upgrade to larger, round-bend trebles for better penetration and self-cleaning ability. Sharpen hooks regularly as they dull quickly against vegetation. Using a fluorocarbon leader can also reduce friction when ripping through heavy cover.
+
+**Problem: Split Ring Failure.** Avoid using snaps with this lure. Tie directly to a split ring using a loop or Palomar knot. Snaps can interfere with the tight shimmy action and may fail under heavy loads when ripping through grass edges or ledges. Direct tying preserves the intended vibration and stability.
+
+**FAQ: Best Retrieve Technique?** Cast and rip through grass, yo-yo vertically, or slow-roll along the bottom. Most strikes occur during the fluttering fall of a yo-yo retrieve. The nose-down angle creates this enticing action. Adjust speed based on water clarity and bass activity levels for optimal results.
+
+**FAQ: Recommended Line Setup?** Use fifteen to seventeen pound fluorocarbon or thirty pound braid with a leader. Braid offers sensitivity and casting distance, while fluorocarbon provides abrasion resistance. Pair with a seven-foot medium-heavy rod featuring a moderate-fast action for proper hook sets.
+
+**pre-spawn.** Target bass holding on flats or points near submerged grass. Cast the lure and rip it through vegetation to mimic shad or bluegill. The nose-down shimmy stays stable at speed, allowing you to cover water efficiently while the mixed-pitch click attracts fish in clear or stained conditions.
+
+**post-spawn.** Fish ledges and open water where bass follow forage. Use a slow-roll retrieve along the bottom to trigger strikes from wary fish. The streamlined body slides off grass edges, while the vertical drop action creates a fluttering fall that often provokes reaction bites.
+
+**summer.** Retrieve quickly through submerged grass or yo-yo the bait to create erratic movement. The tight shimmy remains stable at high speeds, making it effective for covering large areas of open water or grass edges where bass ambush shad and bluegill.
+
+**fall.** Focus on points and ledges as bass feed heavily. Cast and rip through grass or use a yo-yo technique to imitate fleeing forage. The varying tones from the rattle chamber help locate fish in muddy or stained water during this active feeding period.
+
+**winter.** Slow down your retrieve along the bottom near cover. Use a gentle yo-yo motion to let the nose-down angle flutter on the fall. This subtle presentation works well in clear water when bass are less active and holding near submerged grass or open-water structures.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in heavy timber or thick brush where the treble hooks will foul frequently. It is also less effective in extremely shallow water with rocky bottoms, as the lipless design can skip and bounce unpredictably, reducing control over depth and presentation.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -89,6 +89,32 @@ Items show black nickel trebles and a clear plastic bill. Suspension varies with
 
 Versus the squarebills in this set it is a finesse suspending search bait; versus the Pointer 100SP (standard) the deep-diver variant gets deeper but is less neutral.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Inconsistent Suspension.** Temperature shifts alter buoyancy, causing the lure to sink or float instead of hanging neutral. Apply weighted stick-on strips to fine-tune the balance until it suspends correctly in your water column. This adjustment ensures the bait remains motionless during pauses, which is critical for triggering strikes from hesitant bass.
+
+**Problem: Hook Snags on Cover.** *(general practice)* Black nickel trebles can catch on bluff walls or ledges. Ensure split rings are tight and hooks move freely without binding against the body. If snagging persists, consider trimming the bill slightly to reduce depth penetration near heavy structure, though this sacrifices some diving capability for better clearance around obstacles.
+
+**Problem: Line Twist Accumulation.** The darting action creates significant line twist over time. Use an 8 to 12 lb fluorocarbon leader as recommended for general practice to reduce visibility and abrasion. If using braided main line, add a swivel above the lure to prevent twisting from reaching your reel, maintaining smooth retrieves through stained or clear water conditions.
+
+**FAQ: When should I pause?** Pause immediately after each jerk sequence. The suspending nature of this lure means it hangs neutral when motionless. Bass often strike during this stillness, mistaking the bait for an injured or dying minnow. Keep pauses longer in winter or pre-spawn periods when fish are less active and require more time to commit to the presentation.
+
+**FAQ: How deep does it dive?** The deep-diver bill propels this slender minnow past standard four to five foot depths. It reaches deeper water columns effectively, making it suitable for targeting bass holding near ledges or open-water structures. Adjust your retrieve speed to control exact depth, but expect it to run significantly deeper than shallow-running jerkbaits in similar conditions.
+
+**pre-spawn.** Target bluff walls and points where bass hold before moving shallow. Use the jerk-jerk-pause retrieve to mimic a dying baitfish. The suspending action keeps the lure in the strike zone during pauses, triggering strikes from hesitant fish holding near ledges.
+
+**fall.** Fish open water and deep structure as bass follow migrating baitfish. The deep-diving bill reaches necessary depths quickly. Maintain a steady jerk-pause rhythm to cover water efficiently while allowing the lure to hang motionless, inviting reaction strikes from active predators.
+
+**winter.** Slow down the retrieve significantly in cold water. Target deep ledges and open-water humps. The suspending nature allows extended pauses that match lethargic bass metabolism. Let the lure hang motionless longer between twitches to entice sluggish strikes.
+
+**When not to throw it.** *(general practice)* Avoid this lure in heavy cover like thick weeds or timber where hooks snag easily. It is also ineffective for topwater feeding frenzies or shallow grass flats requiring surface action. Do not use when bass are strictly targeting bottom-dwelling prey in muddy conditions.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

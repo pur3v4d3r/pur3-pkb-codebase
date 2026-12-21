@@ -101,6 +101,34 @@ Two No. 3 trebles per Rapala UK; US retailers list VMC black nickel 1X strong hy
 
 Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobble and quiet profile, ideal for clear water and finesse crank fishing; the BX Brat is a squarebill with a wider kick and sturdier shell for cover. They are rated similarly (about 6 ft by US sources), so choose on cover density and water clarity.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Hook fouling.** *(general practice)* The slim profile allows trebles to wrap around the body during erratic strikes. Use a small snap at the line tie to create distance between the lure and knot, reducing tangles. If hooks still foul, trim the split ring slightly or switch to a smaller diameter ring to keep hardware tight against the belly.
+
+**Problem: Lip damage.** The thin circuit-board lip is sensitive but fragile. It deflects off cover quickly, yet repeated impacts with chunk rock or wood can crack it. Do not attempt to bend or adjust this lip for tuning. If the wobble becomes erratic or the lip chips, replace the entire lure rather than repairing the plastic.
+
+**Problem: Line twist.** Steady retrieves with periodic pauses can accumulate line twist in fluorocarbon. Use a loop knot or Palomar with a small snap to allow the lure to swing freely. This reduces torque on the main line and prevents kinking, especially when burning the lure for reaction strikes near ledges.
+
+**FAQ: How do I tune the wobble?** Gently bend the line tie opposite the direction of the lean. The circuit-board lip is not adjustable, so never bend it. Test the action in a bucket before fishing. If the lure leans too far, correct the tie point incrementally to restore the medium side-to-side motion.
+
+**FAQ: When should I replace hooks?** Replace trebles with sharp hybrids after a few seasons. Sharpen points immediately after every contact with rock or wood. The slim body tolerates only slightly larger hooks, so test the action before committing to new hardware to ensure the wobble remains true.
+
+**pre-spawn.** Target bass holding near rock ledges and points. Use the steady medium retrieve with pauses to let the bait rise from crevices. The slim profile tracks true when burned for reaction strikes on shallow structure. Contact cover gently; the stiff lip deflects off rocks without snagging.
+
+**post-spawn.** Fish wood and stumps where bass follow shad or bluegill. The silent action works in clear water while stained conditions allow a wider search pattern. Pause the retrieve to trigger strikes as the lure floats up. Keep contact with cover edges for best results.
+
+**summer.** Burn this bait faster over chunk-rock and riprap during low-light periods. The thin lip provides sensitive bottom feel without getting hung up easily. Use fluorocarbon line for invisibility in clear water. Periodic pauses help locate suspended fish near ledges.
+
+**fall.** Retrieve steadily along points and ledges as bass feed on crawfish and shad. The medium wobble attracts spotted and smallmouth bass in stained water. Contact cover to trigger defensive strikes. Adjust speed based on fish activity; faster retrieves often work better here.
+
+**When not to throw it.** *(general practice)* Avoid heavy vegetation or thick brush where the slim body cannot penetrate effectively. Do not use in extremely murky water where visual attraction is critical; the silent profile lacks rattling noise to draw fish from a distance. Skip deep-water scenarios beyond its maximum depth rating.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

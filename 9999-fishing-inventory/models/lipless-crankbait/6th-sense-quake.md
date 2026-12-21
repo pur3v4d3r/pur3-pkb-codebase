@@ -93,6 +93,36 @@ Manufacturer: black nickel trebles, 3D eyes, detailed gill plates and durable ha
 
 The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 oz, high-pitched rattle) and Duke (55/65mm) are other lipless options in the brand's lineup. Versus the billed crankbaits here it covers water faster and works at any depth, but is less snag-resistant in wood and rock.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Rolling Action.** Lipless cranks roll if the line tie is misaligned. Check that the back-mounted tie sits straight relative to the flat face. If it wobbles excessively, adjust the knot or snap position until the vibration feels tight and consistent through the rod.
+
+**Problem: Hook Failure.** Black nickel trebles can dull quickly when ripping through submerged grass. Keep hooks razor-sharp to ensure solid hooksets, as this bait type relies on immediate penetration. Consider upgrading to heavier trebles if targeting large bass in heavy cover for added durability.
+
+**Problem: Line Abrasion.** Ripping through grass edges or ledges wears down standard lines fast. Use fluorocarbon leaders when fishing braid to prevent cutting the line on submerged structure. This setup maintains strength while allowing the bait to reach deeper flats and points without snapping.
+
+**FAQ: Best Retrieve Style.** Vary your speed based on conditions. Use steady retrieves for searching, rip-and-fall motions through grass, or yo-yo techniques on ledges. The belly-heavy design ensures a headfirst fall during pauses, creating strike opportunities every time you stop the retrieve.
+
+**FAQ: When to Fish It.** This lure works year-round in clear or stained water. Target pre-spawn and post-spawn periods, summer flats, fall points, and winter ledges. Match the retrieve speed to the forage activity, focusing on shad patterns near grass edges and submerged structure.
+
+**pre-spawn.** Target bass holding near points and ledges as they move toward spawning flats. Use a steady retrieve or burn the bait to cover water quickly. The high-frequency vibration attracts fish in clear or stained conditions. Pause occasionally to let the belly-heavy body fall headfirst, triggering strikes from hesitant predators.
+
+**post-spawn.** Fish follow shad along grass edges and submerged vegetation. Rip the bait through cover using a moderate-fast rod to absorb shock. A yo-yo retrieve on ledges mimics injured prey. Keep hooks sharp for solid hooksets, as lipless baits rely heavily on penetration power when bass strike aggressively.
+
+**summer.** Bass often hold deeper near ledges or in stained water. Burn the bait fast to trigger reaction strikes from lethargic fish. Use a steady retrieve through grass edges, pausing briefly to let the lure sink. The tight vibration helps locate scattered bass without needing precise depth control.
+
+**fall.** As water cools, target shad congregating near flats and points. A rip-and-fall retrieve through grass imitates fleeing baitfish. Yo-yo the lure on ledges to keep it in the strike zone longer. The black nickel trebles provide durability when fishing heavy cover during this active feeding period.
+
+**winter.** Slow down retrieves significantly in cold water. Use a suspending model if available to hold depth near ledges or points. A subtle yo-yo motion keeps the bait moving without spooking pressured fish. The headfirst fall during pauses is critical for triggering bites when bass are less active.
+
+**When not to throw it.** *(general practice)* Avoid using this lure in extremely shallow, clear water where its vibration and flash may spook wary bass. It is less effective in heavy timber or thick brush where snagging is frequent. Do not use when targeting species other than bass, as the action and size are optimized specifically for largemouth behavior.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

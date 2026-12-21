@@ -100,6 +100,32 @@ Factory hooks are three Gamakatsu SP-MH #5 trebles per retailer spec. Our sample
 
 Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied walker with a rattle option and a wider range of holographic finishes; the Spook's body is a bit more laid-back and gives a different sound. Against the smaller Pop-X in this inventory, the Dog-X targets suspended or schooling bass further from the boat rather than short, loud pops over cover.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Crooked Walk.** If the lure refuses to glide evenly, check the split ring for binding. A stuck ring prevents free rotation, causing one-sided movement. Adjust the line tie angle slightly to correct bias. Ensure the hook hangers are not twisted against each other. This adjustment restores the pivot action needed for a proper side-to-side walk.
+
+**Problem: Dull Trebles.** Factory Gamakatsu SP-MH hooks may dull after striking rocky cover or heavy structure. Replace them immediately to prevent missed strikes. When swapping, match the original number five size and weight profile. Heavier replacements can sink the tail, ruining the surface action and reducing strike efficiency.
+
+**Problem: Tight Line Drag.** *(general practice)* Keep the line semi-tight rather than fully taut. Excessive tension restricts the head kick, killing the glide width. Slack line allows a wider arc but risks tangling. Find the balance where the bait pivots freely without dragging the tail down into the water column.
+
+**FAQ: Does weight affect action?** Yes. The three-quarter ounce body creates a wide, slow swing that fish can track easily. If you speed up your twitch cadence, the bait recovers quickly and tightens its arc. Heavier hook modifications can drag the tail down, altering this balance and reducing surface visibility.
+
+**FAQ: Best water conditions?** This walking bait performs well in clear or stained water during summer, fall, and post-spawn periods. Target open water, points, flats, and grass edges where bass hunt shad or baitfish. The internal rattle provides a clicking cue on each turn, aiding detection in varying clarity.
+
+**summer.** Target bass holding near grass edges or open water points during low-light hours. Retrieve the lure with sharp twitches to mimic fleeing shad or baitfish. The internal rattle provides acoustic cues in stained water, while the wide walk triggers strikes from wary fish. Keep tension moderate to maintain the erratic glide pattern without drowning the bait.
+
+**fall.** Fish flats and points where bass ambush schooling forage. Use a steady retrieve with occasional pauses to let the bait sink slightly before twitching again. The heavy body helps maintain depth in current or wind. Adjust cadence based on water clarity; faster walks suit stained conditions, while slower glides work better in clear lakes.
+
+**post-spawn.** Focus on open-water areas and shallow flats as bass transition to feeding patterns. The lure’s action imitates injured baitfish, attracting aggressive strikes from largemouth, smallmouth, or spotted bass. Vary your retrieve speed to match fish activity levels. If bites are tentative, slow the walk and allow longer pauses between twitches.
+
+**When not to throw it.** *(general practice)* Avoid using this topwater bait in heavy cover like thick weeds or submerged timber, as hooks snag easily. It is also ineffective in very deep water since the lure stays near the surface. Do not use during midday when bass retreat to deeper zones. In extremely murky conditions, consider switching to a louder or more visible option.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

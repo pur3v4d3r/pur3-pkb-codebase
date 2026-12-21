@@ -102,6 +102,28 @@ Two treble hooks are specified by the retailer; hook sizes are not listed on the
 
 Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning gear, makes a smaller wake and swing, and gets more strikes from smaller or finicky fish; the Spook is a casting-gear bait with more water displacement. Versus the Chug'N Spook Jr.: the Jr. has a cupped face that pops and chugs; the Puppy just glides.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: One-sided walk.** If the lure only moves in one direction, inspect the nose eye for bending. A bent eye restricts pivot movement. Loosening the knot or switching to a small split ring can also restore balance.
+
+**Problem: Tail sinks.** A heavy rear treble hook pulls the tail down, killing the surface action. Replace it with a lighter treble of the same size to maintain buoyancy. The bait must stay level to zig-zag effectively across the water.
+
+**Problem: Poor casting distance.** The light weight reduces cast distance, especially in wind. Use a fast-tip rod and ensure the line tie is secure. A loop knot or small snap at the nose helps preserve the walking action without adding excessive drag.
+
+**FAQ: How to retrieve?** Use a finesse walk with light twitches on a slack line. Pause every few steps to let the bait settle. This mimics injured forage and triggers strikes from bass holding near cover like docks or submerged grass.
+
+**FAQ: Best line setup?** Pair eight to twelve pound mono with a medium-power spinning rod. Alternatively, use ten to fifteen pound braid with a fluorocarbon leader. This combination offers sensitivity and abrasion resistance for walking baits in clear water.
+
+**post-spawn.** Target bass holding near points, submerged grass, flats, or docks in clear water above sixty degrees. Use a finesse walk with light twitches on slack line, pausing every few steps to mimic juvenile shad or minnows. The lighter weight allows quick restarts and precise placement around cover without spooking fish.
+
+**When not to throw it.** *(general practice)* Avoid this lure in water below sixty degrees, as bass metabolism slows and they ignore surface commotion. It is also ineffective in heavy cover where the two treble hooks will snag frequently. Do not use in extremely murky water where visual strikes are unlikely, or when wind makes casting a light three-inch bait difficult.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

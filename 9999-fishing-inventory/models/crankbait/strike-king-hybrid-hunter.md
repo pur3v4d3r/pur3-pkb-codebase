@@ -99,6 +99,32 @@ Tackle Warehouse recommends upgrading trebles on this bait. Inventory shows a re
 
 Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the full-size is double the weight and 1 ft deeper, throws farther, and pushes more water. Choose the full-size for stained water, heavy cover, and big fish; the Jr for clear water and pressured fish. Versus a standard squarebill, the Hybrid Hunter is wider with a different bill and runs a few inches deeper.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Bill Deflection.** The L-bill is designed to deflect off cover rather than dig in. If the lure runs erratically or fails to reach depth, check for a bent bill first. Do not assume the action is faulty; straighten the metal carefully. This deflection trait allows bumping docks and rock without snagging, provided the hardware remains true.
+
+**Problem: Line Failure in Grass.** Casting through grass-edges or laydowns requires abrasion resistance. The heavy body drives through vegetation, but monofilament may cut. Use fluorocarbon leaders when targeting cover like docks or riprap. This prevents line failure during the slow-roll retrieve where the bait rips free from submerged obstacles.
+
+**Problem: Tracking Issues.** If the lure pulls to one side, adjust the line-tie bend on the front treble hook. Do not blame the bill shape immediately. The wide wobble and body roll can exaggerate minor hardware misalignments. Correcting the tie point restores neutral buoyancy and ensures the flat sides generate consistent vibration in stained water.
+
+**FAQ: Depth Limitations.** This medium-diver operates between three and five feet. It will not reach deeper structures regardless of retrieve speed. Use it for pre-spawn or summer fishing near shallow cover like grass-edges. If bass hold deeper, switch to a low-bouncer or lipless crankbait instead of forcing this lure beyond its design range.
+
+**FAQ: Hook Upgrades.** Stock trebles may lack holding power for large bass targeting bluegill or crawfish. Upgrading to heavier gauge hooks improves hooksets, especially when bumping hard cover like rock. Ensure new hardware matches the original spacing to maintain the lure's balance and deflection characteristics during the pause-and-twitch retrieve.
+
+**pre-spawn.** Target bass holding near grass edges or laydowns as water warms. Crank down until the bait contacts cover, then stop to let it rise. This pause triggers strikes from fish guarding bluegill or crawfish. Use a medium-heavy rod to drive through vegetation and maintain control during deflections.
+
+**summer.** Fish docks and riprap where bass seek shade. Slow-roll through grass, ripping the lure free when it touches structure. The heavy body casts far, reaching distant cover. Retrieve steadily in clear or stained water, keeping tension to feel subtle bites from wary fish.
+
+**fall.** Locate bass feeding on big shad near rock piles. Crank down to contact cover, then twitch the line to mimic injured prey. The wide wobble attracts attention in cooler water. Pause after each deflection to allow the bait to suspend and trigger reaction strikes.
+
+**When not to throw it.** Avoid deep water beyond five feet, as the bill limits depth. Do not use light line; the heavy body requires strength to reach target zones and prevent rod fatigue. Skip this lure in open water without cover, where its deflection-based action offers little advantage over other presentations.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

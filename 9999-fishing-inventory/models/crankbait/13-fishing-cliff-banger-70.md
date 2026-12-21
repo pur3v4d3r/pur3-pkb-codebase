@@ -99,6 +99,32 @@ The retailer line lists Mustad KVD Elite Triple Grip trebles; this inventory's b
 
 Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are shallow-water squarebill-style baits (1-4 ft), while the Cliff Banger lives from roughly 12 to 15 ft depending on the bill stamp. Choose it when a Scamp or Jabber Jaw will not reach the fish; choose the Magic Man lipless when the fish are over grass or suspended and you need a fast sinking cast-and-rip instead of a diving crank.
 
+## Field notes
+
+<!-- AI-DEPTH-START -->
+**Problem: Tracking Drift.** If the lure pulls left or right during retrieval, adjust the line tie on the bill. Bend it slightly opposite the drift direction to center the action. This tuning ensures the deep-diver maintains its intended depth and wobble pattern without fighting the rod tip.
+
+**Problem: Hook Integrity.** Inspect treble hooks for rust or dullness before each trip. The inventory notes mixed front and rear hook colors, so verify sharpness individually. Replace worn Mustad KVD Elite Triple Grip trebles to ensure secure hooksets when bass strike during the pause phase.
+
+**Problem: Split Ring Stress.** Check split rings for bends or deformation after hitting chunk-rock or bluff-walls. A compromised ring can cause line failure or lure loss. Ensure the tie is centered on the bill to prevent uneven stress distribution during high-speed cranking retrieves.
+
+**FAQ: How deep does it run?** The exact depth depends on line diameter and retrieve speed. Lighter fluorocarbon allows the carbon-style bill to dig deeper, while heavier line restricts depth slightly. Adjust your reel ratio and rod tip position to hold the lure near ledges or submerged grass.
+
+**FAQ: Is it noisy?** Rattle specifications are not confirmed for this specific inventory. Shake each bait individually before casting to determine its internal noise level. The wide wobble action works in clear or stained water regardless of sound, but knowing the rattle helps match forage behavior.
+
+**pre-spawn.** Target ledges and points where bass hold before moving shallow. Cast long and crank down to depth, then stall and deflect off bottom cover like chunk-rock or bluff-walls. The wide wobble imitates shad or bluegill in clear or stained water. Use a moderate tip rod to absorb deflections.
+
+**summer.** Fish deep structure such as submerged-grass edges or steep walls during low-light periods. Retrieve steadily then pause to let the lure float back up slowly, creating a fleeing hesitation. This stop-and-go action triggers strikes from largemouth or smallmouth bass holding near cover in stained water.
+
+**fall.** Focus on bluff-walls and points where forage like crawfish and shad concentrate. Cast long, crank down to depth, then stall and deflect off bottom cover. The tight wobble and carbon-style bill maintain stability at speed. Adjust retrieve pace based on water clarity and bass activity.
+
+**When not to throw it.** *(general practice)* Avoid using this deep-diver in shallow, weedy flats where the long bill will snag immediately. Do not cast into heavy timber or thick brush without a clear path to the bottom structure. Skip it if bass are strictly holding in very shallow water less than three feet deep.
+
+> [!methodology-and-sources]- How this section was made
+> Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
+
+<!-- AI-DEPTH-END -->
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |
