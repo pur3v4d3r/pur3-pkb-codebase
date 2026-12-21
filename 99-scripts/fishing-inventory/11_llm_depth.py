@@ -34,7 +34,7 @@ DATA = os.path.join(PIPE, "data")
 STAGE = os.path.join(DATA, "depth_staging")
 WRITER = "qwen3.6:27b"
 JUDGE = "gemma3:27b-it-qat"
-PROMPT_VERSION = "depth-v1"
+PROMPT_VERSION = "depth-v2"
 MIN_KEEP = 0.6
 
 SYSTEM = bake.SYSTEM + (
@@ -43,6 +43,18 @@ SYSTEM = bake.SYSTEM + (
     "placeholder as an official name. Vary sentence structure; do not reuse stock phrases."
 )
 TASKS = dict(bake.TASKS)
+TASKS["item_color"] = (
+    "Write exactly 3 entries for this specific colorway, 25-60 words each, headings exactly: "
+    "'Best conditions', 'Forage it imitates', 'When to pick another color'. "
+    "STYLE RULES: open every entry with a concrete visual detail taken from color_description "
+    "(for example a back color, belly, flash, eye or marking) -- never open with 'This finish', "
+    "'This color', 'Switch to' or 'The lure'. Each entry must mention at least one specific detail "
+    "from color_description that no other colorway would share. Vary sentence length. "
+    "CONTENT RULES: use model_tactics only where it is not null. If model_tactics or its forage is "
+    "null, write 'Forage it imitates' only from the visible colors (what natural prey those colors "
+    "resemble in general) and set basis to general-practice; do not claim what this lure targets. "
+    "Never mention seasons or cover unless model_tactics lists them."
+)
 _ONES = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split())}
 _TENS = {w: 10 * i for i, w in enumerate("x x twenty thirty forty fifty sixty seventy eighty ninety".split()) if w != "x"}
 SPELLED = re.compile(r"\b((?:twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[- ](?:one|two|three|four|five|six|seven|eight|nine))?"
