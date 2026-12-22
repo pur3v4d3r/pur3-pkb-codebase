@@ -192,6 +192,26 @@ The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are 
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 6 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-6th-sense-crush-100x-01-25x-silent.webp\|110]]<br>25X (Silent) | ![[catalog-6th-sense-crush-100x-02-50s-silent.webp\|110]]<br>50S (Silent) | ![[catalog-6th-sense-crush-100x-03-50x-faint-rattle.webp\|110]]<br>50X (Faint Rattle) | ![[catalog-6th-sense-crush-100x-04-50xr-extra-rattle.webp\|110]]<br>50XR (Extra Rattle) |
+> | ![[catalog-6th-sense-crush-100x-05-100s-silent.webp\|110]]<br>100S (Silent) | ![[catalog-6th-sense-crush-100x-06-100x-faint-rattle.webp\|110]]<br>100X (Faint Rattle) |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | - |
+| stained | - |
+| clear | - |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://6thsensefishing.com/products/crush-series).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

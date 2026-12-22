@@ -171,6 +171,33 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 34 colorways listed by the retailer (9 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-6xd-01-sexy-shad.webp\|110]]<br>Sexy Shad (mine) | ![[catalog-strike-king-6xd-02-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-6xd-03-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-6xd-04-chart-spring-craw.webp\|110]]<br>Chart Spring Craw |
+> | ![[catalog-strike-king-6xd-05-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-6xd-06-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-6xd-07-barfish.webp\|110]]<br>Barfish | ![[catalog-strike-king-6xd-08-black-back-chart.webp\|110]]<br>Black Back/Chart |
+> | ![[catalog-strike-king-6xd-09-blue-gizzard-shad.webp\|110]]<br>Blue Gizzard Shad | ![[catalog-strike-king-6xd-10-chart-blue-black-splatterback.webp\|110]]<br>Chart Blue Black Splatterback | ![[catalog-strike-king-6xd-11-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-6xd-12-chart-belly-craw.webp\|110]]<br>Chart Belly Craw |
+> | ![[catalog-strike-king-6xd-13-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-6xd-14-chartreuse-shad.webp\|110]]<br>Chartreuse Shad | ![[catalog-strike-king-6xd-15-crystal-shad.webp\|110]]<br>Crystal Shad | ![[catalog-strike-king-6xd-16-gizzard-shad.webp\|110]]<br>Gizzard Shad (mine) |
+> | ![[catalog-strike-king-6xd-17-green-back-chart.webp\|110]]<br>Green Back/Chart (mine) | ![[catalog-strike-king-6xd-18-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-6xd-19-natural-bream.webp\|110]]<br>Natural Bream (mine) | ![[catalog-strike-king-6xd-20-natural-shad.webp\|110]]<br>Natural Shad (mine) |
+> | ![[catalog-strike-king-6xd-21-nude.webp\|110]]<br>Nude | ![[catalog-strike-king-6xd-22-olive-shad.webp\|110]]<br>Olive Shad | ![[catalog-strike-king-6xd-23-oyster.webp\|110]]<br>Oyster | ![[catalog-strike-king-6xd-24-pearl-black-splatter-w-char.webp\|110]]<br>Pearl/Black Splatter w/Char |
+> | ![[catalog-strike-king-6xd-25-pro-blue.webp\|110]]<br>Pro Blue | ![[catalog-strike-king-6xd-26-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad | ![[catalog-strike-king-6xd-27-tennessee-shad.webp\|110]]<br>Tennessee Shad | ![[catalog-strike-king-6xd-28-the-shizzle.webp\|110]]<br>The Shizzle |
+> | ![[catalog-strike-king-6xd-29-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 (mine) | ![[catalog-strike-king-6xd-30-yellow-perch.webp\|110]]<br>Yellow Perch | ![[catalog-strike-king-6xd-31-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-6xd-32-citrus-shad.webp\|110]]<br>Citrus Shad (mine) |
+> | ![[catalog-strike-king-6xd-33-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-6xd-34-sexy-blue-back-herring.webp\|110]]<br>Sexy Blue Back Herring |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chili Craw (mine), Citrus Shad (mine), Green Back/Chart (mine), Powder Blue Back Char (mine), Black Back/Chart, Blue Gizzard Shad |
+| stained | Chili Craw (mine), Citrus Shad (mine), Green Back/Chart (mine), Powder Blue Back Char (mine), Black Back/Chart, Blue Gizzard Shad |
+| clear | Gizzard Shad (mine), Natural Bream (mine), Natural Shad (mine), Sexy Shad (mine), TN Shad 2.0 (mine), Crystal Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/descpage-SK6XD.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -172,6 +172,30 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 22 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-lucky-craft-lv-500-01-american-shad.webp\|110]]<br>American Shad | ![[catalog-lucky-craft-lv-500-02-chartreuse-shad.webp\|110]]<br>Chartreuse Shad (mine) | ![[catalog-lucky-craft-lv-500-03-ghost-minnow.webp\|110]]<br>Ghost Minnow | ![[catalog-lucky-craft-lv-500-04-spring-craw.webp\|110]]<br>Spring Craw |
+> | ![[catalog-lucky-craft-lv-500-05-aurora-gold.webp\|110]]<br>Aurora Gold | ![[catalog-lucky-craft-lv-500-06-french-pearl-ob.webp\|110]]<br>French Pearl OB | ![[catalog-lucky-craft-lv-500-07-golden-ghost-minnow.webp\|110]]<br>Golden Ghost Minnow | ![[catalog-lucky-craft-lv-500-08-mh-ghost-minnow.webp\|110]]<br>MH Ghost Minnow |
+> | ![[catalog-lucky-craft-lv-500-09-nc-french-pearl-sakura.webp\|110]]<br>NC French Pearl Sakura | ![[catalog-lucky-craft-lv-500-10-silver-side-ghost-minnow.webp\|110]]<br>Silver Side Ghost Minnow | ![[catalog-lucky-craft-lv-500-11-aurora-black.webp\|110]]<br>Aurora Black | ![[catalog-lucky-craft-lv-500-12-aurora-ghost-wakasagi.webp\|110]]<br>Aurora Ghost Wakasagi |
+> | ![[catalog-lucky-craft-lv-500-13-be-gill.webp\|110]]<br>BE Gill | ![[catalog-lucky-craft-lv-500-14-clear-water-shad.webp\|110]]<br>Clear Water Shad | ![[catalog-lucky-craft-lv-500-15-live-threadfin-shad.webp\|110]]<br>Live Threadfin Shad | ![[catalog-lucky-craft-lv-500-16-ms-ghost-chart-shad.webp\|110]]<br>MS Ghost Chart Shad |
+> | ![[catalog-lucky-craft-lv-500-17-ms-ghost-minnow.webp\|110]]<br>MS Ghost Minnow | ![[catalog-lucky-craft-lv-500-18-pearl-threadfin.webp\|110]]<br>Pearl Threadfin | ![[catalog-lucky-craft-lv-500-19-phantom-chartreuse-shad.webp\|110]]<br>Phantom Chartreuse Shad | ![[catalog-lucky-craft-lv-500-20-silver-cheek-ghost-minnow.webp\|110]]<br>Silver Cheek Ghost Minnow |
+> | ![[catalog-lucky-craft-lv-500-21-striped-shad.webp\|110]]<br>Striped Shad | ![[catalog-lucky-craft-lv-500-22-to-craw.webp\|110]]<br>TO Craw |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chartreuse Shad (mine), Aurora Black, MS Ghost Chart Shad, Phantom Chartreuse Shad, Spring Craw, TO Craw |
+| stained | Chartreuse Shad (mine), Aurora Black, MS Ghost Chart Shad, Phantom Chartreuse Shad, Spring Craw, TO Craw |
+| clear | American Shad, Aurora Ghost Wakasagi, Clear Water Shad, French Pearl OB, Ghost Minnow, Golden Ghost Minnow |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

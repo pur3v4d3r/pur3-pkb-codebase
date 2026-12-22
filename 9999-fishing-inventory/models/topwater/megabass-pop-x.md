@@ -177,6 +177,28 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 14 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-megabass-pop-x-01-aurora-reaction.webp\|110]]<br>Aurora Reaction | ![[catalog-megabass-pop-x-02-bahama-milk-pearl.webp\|110]]<br>Bahama Milk Pearl | ![[catalog-megabass-pop-x-03-black-orochi.webp\|110]]<br>Black Orochi | ![[catalog-megabass-pop-x-04-gg-bass.webp\|110]]<br>GG Bass |
+> | ![[catalog-megabass-pop-x-05-gg-deadly-black-shad.webp\|110]]<br>GG Deadly Black Shad | ![[catalog-megabass-pop-x-06-gg-wild-gill.webp\|110]]<br>GG Wild Gill | ![[catalog-megabass-pop-x-07-gill.webp\|110]]<br>Gill | ![[catalog-megabass-pop-x-08-glxs-spawn-cherry.webp\|110]]<br>GLXS Spawn Cherry |
+> | ![[catalog-megabass-pop-x-09-mat-shad.webp\|110]]<br>Mat Shad | ![[catalog-megabass-pop-x-10-megabass-sexy-shad.webp\|110]]<br>Megabass Sexy Shad | ![[catalog-megabass-pop-x-11-pumpkinseed.webp\|110]]<br>Pumpkinseed | ![[catalog-megabass-pop-x-12-secret-gill.webp\|110]]<br>Secret Gill |
+> | ![[catalog-megabass-pop-x-13-sexy-french-pearl.webp\|110]]<br>Sexy French Pearl | ![[catalog-megabass-pop-x-14-white-python.webp\|110]]<br>White Python |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Orochi, GG Deadly Black Shad, Pumpkinseed |
+| stained | Black Orochi, GG Deadly Black Shad, Pumpkinseed |
+| clear | Bahama Milk Pearl, Mat Shad, Megabass Sexy Shad, Sexy French Pearl, White Python |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Megabass_Pop_X/descpage-MBPOPX.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

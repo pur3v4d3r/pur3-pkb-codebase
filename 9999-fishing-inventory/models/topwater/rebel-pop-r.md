@@ -178,6 +178,27 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 10 colorways listed by the retailer (4 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-rebel-pop-r-01-foxy-momma.webp\|110]]<br>Foxy Momma | ![[catalog-rebel-pop-r-02-foxy-shad.webp\|110]]<br>Foxy Shad | ![[catalog-rebel-pop-r-03-ole-bass.webp\|110]]<br>Ole' Bass (mine) | ![[catalog-rebel-pop-r-04-silver-black.webp\|110]]<br>Silver/Black |
+> | ![[catalog-rebel-pop-r-05-tennessee-shad.webp\|110]]<br>Tennessee Shad | ![[catalog-rebel-pop-r-06-bone.webp\|110]]<br>Bone (mine) | ![[catalog-rebel-pop-r-07-clear.webp\|110]]<br>Clear | ![[catalog-rebel-pop-r-08-fire-tiger.webp\|110]]<br>Fire Tiger (mine) |
+> | ![[catalog-rebel-pop-r-09-pearl-black.webp\|110]]<br>Pearl Black (mine) | ![[catalog-rebel-pop-r-10-silver-blue.webp\|110]]<br>Silver/Blue |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Fire Tiger (mine) |
+| stained | Fire Tiger (mine) |
+| clear | Bone (mine), Pearl Black (mine), Clear, Foxy Shad, Silver/Black, Silver/Blue |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

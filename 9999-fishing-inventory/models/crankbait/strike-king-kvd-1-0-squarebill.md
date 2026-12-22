@@ -184,6 +184,32 @@ The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 30 colorways listed by the retailer (4 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-1-0-squarebill-01-black-back-chart.webp\|110]]<br>Black Back/Chart (mine) | ![[catalog-strike-king-kvd-1-0-squarebill-02-blue-craw.webp\|110]]<br>Blue Craw | ![[catalog-strike-king-kvd-1-0-squarebill-03-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-kvd-1-0-squarebill-04-brown-gourd.webp\|110]]<br>Brown Gourd |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-05-chart-perch.webp\|110]]<br>Chart Perch (mine) | ![[catalog-strike-king-kvd-1-0-squarebill-06-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-kvd-1-0-squarebill-07-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-kvd-1-0-squarebill-08-chili-craw.webp\|110]]<br>Chili Craw |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-09-chrome-sexy-shad.webp\|110]]<br>Chrome Sexy Shad | ![[catalog-strike-king-kvd-1-0-squarebill-10-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-kvd-1-0-squarebill-11-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-kvd-1-0-squarebill-12-fire-craw.webp\|110]]<br>Fire Craw |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-13-gizzard-shad.webp\|110]]<br>Gizzard Shad (mine) | ![[catalog-strike-king-kvd-1-0-squarebill-14-green-gourd.webp\|110]]<br>Green Gourd | ![[catalog-strike-king-kvd-1-0-squarebill-15-green-pump-craw.webp\|110]]<br>Green Pump Craw | ![[catalog-strike-king-kvd-1-0-squarebill-16-natural-bream.webp\|110]]<br>Natural Bream |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-17-natural-shad.webp\|110]]<br>Natural Shad | ![[catalog-strike-king-kvd-1-0-squarebill-18-neon-bluegill.webp\|110]]<br>Neon Bluegill | ![[catalog-strike-king-kvd-1-0-squarebill-19-orange-bream.webp\|110]]<br>Orange Bream | ![[catalog-strike-king-kvd-1-0-squarebill-20-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-21-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-kvd-1-0-squarebill-22-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw | ![[catalog-strike-king-kvd-1-0-squarebill-23-sexy-shad.webp\|110]]<br>Sexy Shad | ![[catalog-strike-king-kvd-1-0-squarebill-24-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-25-table-rock-craw.webp\|110]]<br>Table Rock Craw | ![[catalog-strike-king-kvd-1-0-squarebill-26-tennessee-shad.webp\|110]]<br>Tennessee Shad (mine) | ![[catalog-strike-king-kvd-1-0-squarebill-27-the-shizzle.webp\|110]]<br>The Shizzle | ![[catalog-strike-king-kvd-1-0-squarebill-28-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 |
+> | ![[catalog-strike-king-kvd-1-0-squarebill-29-wicked-firetiger.webp\|110]]<br>Wicked Firetiger | ![[catalog-strike-king-kvd-1-0-squarebill-30-yellow-perch.webp\|110]]<br>Yellow Perch |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Back/Chart (mine), Chart Perch (mine), Blue Craw, Bone Craw, Brown Gourd, Brown Org Belly Craw |
+| stained | Black Back/Chart (mine), Chart Perch (mine), Blue Craw, Bone Craw, Brown Gourd, Brown Org Belly Craw |
+| clear | Gizzard Shad (mine), Tennessee Shad (mine), Chrome Sexy Shad, Green Gourd, Natural Bream, Natural Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

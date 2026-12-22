@@ -177,6 +177,28 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 16 colorways listed by the retailer (5 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-1-5-flat-side-01-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-kvd-1-5-flat-side-02-brown-gourd.webp\|110]]<br>Brown Gourd | ![[catalog-strike-king-kvd-1-5-flat-side-03-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-kvd-1-5-flat-side-04-demon-craw.webp\|110]]<br>Demon Craw |
+> | ![[catalog-strike-king-kvd-1-5-flat-side-05-green-gourd.webp\|110]]<br>Green Gourd | ![[catalog-strike-king-kvd-1-5-flat-side-06-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-kvd-1-5-flat-side-07-table-rock-craw.webp\|110]]<br>Table Rock Craw | ![[catalog-strike-king-kvd-1-5-flat-side-08-black-back-chart.webp\|110]]<br>Black Back/Chart |
+> | ![[catalog-strike-king-kvd-1-5-flat-side-09-blue-gizzard-shad.webp\|110]]<br>Blue Gizzard Shad (mine) | ![[catalog-strike-king-kvd-1-5-flat-side-10-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad (mine) | ![[catalog-strike-king-kvd-1-5-flat-side-11-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-kvd-1-5-flat-side-12-delta-red.webp\|110]]<br>Delta Red (mine) |
+> | ![[catalog-strike-king-kvd-1-5-flat-side-13-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-kvd-1-5-flat-side-14-natural-shad.webp\|110]]<br>Natural Shad | ![[catalog-strike-king-kvd-1-5-flat-side-15-sexy-ghost-minnow.webp\|110]]<br>Sexy Ghost Minnow | ![[catalog-strike-king-kvd-1-5-flat-side-16-sexy-shad.webp\|110]]<br>Sexy Shad (mine) |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Blue Gizzard Shad (mine), Chartreuse Sexy Shad (mine), Chili Craw (mine), Delta Red (mine), Black Back/Chart, Bone Craw |
+| stained | Blue Gizzard Shad (mine), Chartreuse Sexy Shad (mine), Chili Craw (mine), Delta Red (mine), Black Back/Chart, Bone Craw |
+| clear | Sexy Shad (mine), Green Gourd, Natural Shad, Sexy Ghost Minnow |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -191,6 +191,37 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 51 colorways listed by the retailer (18 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-1-5-squarebill-01-black-back-chart.webp\|110]]<br>Black Back/Chart (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-02-bluegill.webp\|110]]<br>Bluegill | ![[catalog-strike-king-kvd-1-5-squarebill-03-gizzard-shad.webp\|110]]<br>Gizzard Shad (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-04-natural-shad.webp\|110]]<br>Natural Shad |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-05-sexy-shad.webp\|110]]<br>Sexy Shad (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-06-blue-craw.webp\|110]]<br>Blue Craw | ![[catalog-strike-king-kvd-1-5-squarebill-07-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-kvd-1-5-squarebill-08-brown-craw.webp\|110]]<br>Brown Craw |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-09-brown-gourd.webp\|110]]<br>Brown Gourd | ![[catalog-strike-king-kvd-1-5-squarebill-10-bully.webp\|110]]<br>Bully | ![[catalog-strike-king-kvd-1-5-squarebill-11-chart-blue-black-splatterback.webp\|110]]<br>Chart Blue Black Splatterback (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-12-chart-perch.webp\|110]]<br>Chart Perch |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-13-chart-shad.webp\|110]]<br>Chart Shad | ![[catalog-strike-king-kvd-1-5-squarebill-14-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-kvd-1-5-squarebill-15-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-kvd-1-5-squarebill-16-chili-craw.webp\|110]]<br>Chili Craw (mine) |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-17-chrome-sexy-shad.webp\|110]]<br>Chrome Sexy Shad | ![[catalog-strike-king-kvd-1-5-squarebill-18-citrus-shad.webp\|110]]<br>Citrus Shad | ![[catalog-strike-king-kvd-1-5-squarebill-19-db-craw.webp\|110]]<br>DB Craw (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-20-delta-red.webp\|110]]<br>Delta Red (mine) |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-21-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-kvd-1-5-squarebill-22-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-kvd-1-5-squarebill-23-firetiger.webp\|110]]<br>Firetiger (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-24-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-25-green-gourd.webp\|110]]<br>Green Gourd | ![[catalog-strike-king-kvd-1-5-squarebill-26-green-pump-craw.webp\|110]]<br>Green Pump Craw (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-27-green-tomato.webp\|110]]<br>Green Tomato | ![[catalog-strike-king-kvd-1-5-squarebill-28-kvd-cataouatche-special.webp\|110]]<br>KVD Cataouatche Special |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-29-natural-bream.webp\|110]]<br>Natural Bream (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-30-neon-bluegill.webp\|110]]<br>Neon Bluegill (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-31-olive-shad.webp\|110]]<br>Olive Shad | ![[catalog-strike-king-kvd-1-5-squarebill-32-orange-bream.webp\|110]]<br>Orange Bream (mine) |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-33-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-kvd-1-5-squarebill-34-oyster.webp\|110]]<br>Oyster (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-35-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-kvd-1-5-squarebill-36-phantom-perch.webp\|110]]<br>Phantom Perch |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-37-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw | ![[catalog-strike-king-kvd-1-5-squarebill-38-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-39-sam-rayburn-red-craw.webp\|110]]<br>Sam Rayburn Red Craw (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-40-sexy-blue-back-herring.webp\|110]]<br>Sexy Blue Back Herring |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-41-sexy-ghost-minnow.webp\|110]]<br>Sexy Ghost Minnow | ![[catalog-strike-king-kvd-1-5-squarebill-42-sexy-sunfish.webp\|110]]<br>Sexy Sunfish | ![[catalog-strike-king-kvd-1-5-squarebill-43-sugar-daddy.webp\|110]]<br>Sugar Daddy | ![[catalog-strike-king-kvd-1-5-squarebill-44-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-45-table-rock-craw.webp\|110]]<br>Table Rock Craw | ![[catalog-strike-king-kvd-1-5-squarebill-46-tennessee-shad.webp\|110]]<br>Tennessee Shad (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-47-the-shizzle.webp\|110]]<br>The Shizzle | ![[catalog-strike-king-kvd-1-5-squarebill-48-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 |
+> | ![[catalog-strike-king-kvd-1-5-squarebill-49-wicked.webp\|110]]<br>Wicked (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-50-wicked-firetiger.webp\|110]]<br>Wicked Firetiger (mine) | ![[catalog-strike-king-kvd-1-5-squarebill-51-yellow-perch.webp\|110]]<br>Yellow Perch |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Back/Chart (mine), Chart Blue Black Splatterback (mine), Chili Craw (mine), DB Craw (mine), Delta Red (mine), Firetiger (mine) |
+| stained | Black Back/Chart (mine), Chart Blue Black Splatterback (mine), Chili Craw (mine), DB Craw (mine), Delta Red (mine), Firetiger (mine) |
+| clear | Gizzard Shad (mine), Natural Bream (mine), Neon Bluegill (mine), Orange Bream (mine), Oyster (mine), Sexy Shad (mine) |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -179,6 +179,28 @@ Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 14 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-tactical-bassin-dd-crank-75-01-true-shad.webp\|110]]<br>True Shad | ![[catalog-tactical-bassin-dd-crank-75-02-ghost-minnow.webp\|110]]<br>Ghost Minnow | ![[catalog-tactical-bassin-dd-crank-75-03-chartreuse-blue.webp\|110]]<br>Chartreuse Blue | ![[catalog-tactical-bassin-dd-crank-75-04-clearwater-minnow.webp\|110]]<br>Clearwater Minnow |
+> | ![[catalog-tactical-bassin-dd-crank-75-05-summer-minnow.webp\|110]]<br>Summer Minnow | ![[catalog-tactical-bassin-dd-crank-75-06-golden-ghost-minnow.webp\|110]]<br>Golden Ghost Minnow | ![[catalog-tactical-bassin-dd-crank-75-07-northern-special.webp\|110]]<br>Northern Special | ![[catalog-tactical-bassin-dd-crank-75-08-blood-craw.webp\|110]]<br>Blood Craw |
+> | ![[catalog-tactical-bassin-dd-crank-75-09-mirrored-minnow.webp\|110]]<br>Mirrored Minnow | ![[catalog-tactical-bassin-dd-crank-75-10-dd-minnow.webp\|110]]<br>DD Minnow | ![[catalog-tactical-bassin-dd-crank-75-11-glass-minnow.webp\|110]]<br>Glass Minnow | ![[catalog-tactical-bassin-dd-crank-75-12-green-pumpkin-craw.webp\|110]]<br>Green Pumpkin Craw |
+> | ![[catalog-tactical-bassin-dd-crank-75-13-metallic-shad.webp\|110]]<br>Metallic Shad | ![[catalog-tactical-bassin-dd-crank-75-14-natural-gill.webp\|110]]<br>Natural Gill |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Blood Craw, Chartreuse Blue, Green Pumpkin Craw |
+| stained | Blood Craw, Chartreuse Blue, Green Pumpkin Craw |
+| clear | Clearwater Minnow, DD Minnow, Ghost Minnow, Glass Minnow, Golden Ghost Minnow, Metallic Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

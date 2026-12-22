@@ -164,6 +164,27 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 9 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-heddon-chug-n-spook-01-baby-bass.webp\|110]]<br>Baby Bass | ![[catalog-heddon-chug-n-spook-02-black-shiner.webp\|110]]<br>Black Shiner | ![[catalog-heddon-chug-n-spook-03-bone.webp\|110]]<br>Bone | ![[catalog-heddon-chug-n-spook-04-foxy-shad.webp\|110]]<br>Foxy Shad |
+> | ![[catalog-heddon-chug-n-spook-05-g-finish-foxy-shad.webp\|110]]<br>G Finish Foxy Shad | ![[catalog-heddon-chug-n-spook-06-okie-shad.webp\|110]]<br>Okie Shad | ![[catalog-heddon-chug-n-spook-07-wounded-shad.webp\|110]]<br>Wounded Shad | ![[catalog-heddon-chug-n-spook-08-bone-silver.webp\|110]]<br>Bone Silver |
+> | ![[catalog-heddon-chug-n-spook-09-bone-orange-mouth.webp\|110]]<br>Bone-Orange Mouth (mine) |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Bone-Orange Mouth (mine), Black Shiner |
+| stained | Bone-Orange Mouth (mine), Black Shiner |
+| clear | Bone, Bone Silver, Foxy Shad, G Finish Foxy Shad, Okie Shad, Wounded Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Heddon_Chugn_Spook_Walking_Bait/descpage-HCS.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

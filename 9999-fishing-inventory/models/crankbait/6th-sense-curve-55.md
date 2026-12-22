@@ -172,6 +172,29 @@ Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rou
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 17 colorways listed by the retailer (2 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-6th-sense-curve-55-01-4k-shad.webp\|110]]<br>4K Shad | ![[catalog-6th-sense-curve-55-02-black-n-red-craw.webp\|110]]<br>Black N' Red Craw | ![[catalog-6th-sense-curve-55-03-black-magic.webp\|110]]<br>Black Magic | ![[catalog-6th-sense-curve-55-04-bluegill-spawn.webp\|110]]<br>Bluegill Spawn (mine) |
+> | ![[catalog-6th-sense-curve-55-05-blue-treuse-shad.webp\|110]]<br>Blue-Treuse Shad | ![[catalog-6th-sense-curve-55-06-boiled-crawfish.webp\|110]]<br>Boiled Crawfish (mine) | ![[catalog-6th-sense-curve-55-07-crackle-craw.webp\|110]]<br>Crackle Craw | ![[catalog-6th-sense-curve-55-08-crimson-craw.webp\|110]]<br>Crimson Craw |
+> | ![[catalog-6th-sense-curve-55-09-crawfish-nook.webp\|110]]<br>Crawfish Nook | ![[catalog-6th-sense-curve-55-10-ghost-melon-crawfish.webp\|110]]<br>Ghost Melon Crawfish | ![[catalog-6th-sense-curve-55-11-gravel-craw.webp\|110]]<br>Gravel Craw | ![[catalog-6th-sense-curve-55-12-green-pumpkin-blue-craw.webp\|110]]<br>Green Pumpkin Blue Craw |
+> | ![[catalog-6th-sense-curve-55-13-ozark-craw.webp\|110]]<br>Ozark Craw | ![[catalog-6th-sense-curve-55-14-shad-sense.webp\|110]]<br>Shad Sense | ![[catalog-6th-sense-curve-55-15-spanish-bone.webp\|110]]<br>Spanish Bone | ![[catalog-6th-sense-curve-55-16-yellow-perch.webp\|110]]<br>Yellow Perch |
+> | ![[catalog-6th-sense-curve-55-17-jaint-juice.webp\|110]]<br>Jaint Juice |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Boiled Crawfish (mine), Black Magic, Black N' Red Craw, Blue-Treuse Shad, Crackle Craw, Crawfish Nook |
+| stained | Boiled Crawfish (mine), Black Magic, Black N' Red Craw, Blue-Treuse Shad, Crackle Craw, Crawfish Nook |
+| clear | Bluegill Spawn (mine), 4K Shad, Shad Sense, Spanish Bone |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://6thsensefishing.com/products/curve).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

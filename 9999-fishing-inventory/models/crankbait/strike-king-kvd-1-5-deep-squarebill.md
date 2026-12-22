@@ -169,6 +169,29 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 17 colorways listed by the retailer (7 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-1-5-deep-squarebill-01-black-back-chart.webp\|110]]<br>Black Back/Chart | ![[catalog-strike-king-kvd-1-5-deep-squarebill-02-brown-craw.webp\|110]]<br>Brown Craw (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-03-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-kvd-1-5-deep-squarebill-04-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad |
+> | ![[catalog-strike-king-kvd-1-5-deep-squarebill-05-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-06-citrus-shad.webp\|110]]<br>Citrus Shad | ![[catalog-strike-king-kvd-1-5-deep-squarebill-07-delta-red.webp\|110]]<br>Delta Red (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-08-fire-craw.webp\|110]]<br>Fire Craw |
+> | ![[catalog-strike-king-kvd-1-5-deep-squarebill-09-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-kvd-1-5-deep-squarebill-10-green-pump-craw.webp\|110]]<br>Green Pump Craw | ![[catalog-strike-king-kvd-1-5-deep-squarebill-11-natural-bream.webp\|110]]<br>Natural Bream (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-12-natural-shad.webp\|110]]<br>Natural Shad |
+> | ![[catalog-strike-king-kvd-1-5-deep-squarebill-13-neon-bluegill.webp\|110]]<br>Neon Bluegill (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-14-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-kvd-1-5-deep-squarebill-15-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-kvd-1-5-deep-squarebill-16-sexy-shad.webp\|110]]<br>Sexy Shad (mine) |
+> | ![[catalog-strike-king-kvd-1-5-deep-squarebill-17-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Brown Craw (mine), Chili Craw (mine), Delta Red (mine), Powder Blue Back Char (mine), Black Back/Chart, Brown Org Belly Craw |
+| stained | Brown Craw (mine), Chili Craw (mine), Delta Red (mine), Powder Blue Back Char (mine), Black Back/Chart, Brown Org Belly Craw |
+| clear | Natural Bream (mine), Neon Bluegill (mine), Sexy Shad (mine), Green Gizzard Shad, Natural Shad, Summer Sexy Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

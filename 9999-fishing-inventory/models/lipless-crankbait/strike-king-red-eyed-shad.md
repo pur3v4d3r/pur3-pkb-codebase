@@ -176,6 +176,39 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 60 colorways listed by the retailer (4 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-red-eyed-shad-01-natural-shad.webp\|110]]<br>Natural Shad | ![[catalog-strike-king-red-eyed-shad-02-chrome-sexy-shad.webp\|110]]<br>Chrome Sexy Shad | ![[catalog-strike-king-red-eyed-shad-03-green-gourd.webp\|110]]<br>Green Gourd | ![[catalog-strike-king-red-eyed-shad-04-blue-gizzard-shad.webp\|110]]<br>Blue Gizzard Shad |
+> | ![[catalog-strike-king-red-eyed-shad-05-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-red-eyed-shad-06-brown-gourd.webp\|110]]<br>Brown Gourd | ![[catalog-strike-king-red-eyed-shad-07-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-red-eyed-shad-08-chartreuse-baitfish.webp\|110]]<br>Chartreuse Baitfish |
+> | ![[catalog-strike-king-red-eyed-shad-09-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-red-eyed-shad-10-chartreuse-shad.webp\|110]]<br>Chartreuse Shad | ![[catalog-strike-king-red-eyed-shad-11-chili-craw.webp\|110]]<br>Chili Craw | ![[catalog-strike-king-red-eyed-shad-12-chrome-black-back.webp\|110]]<br>Chrome Black Back (mine) |
+> | ![[catalog-strike-king-red-eyed-shad-13-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-red-eyed-shad-14-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-red-eyed-shad-15-gizzard-shad.webp\|110]]<br>Gizzard Shad | ![[catalog-strike-king-red-eyed-shad-16-gold-black.webp\|110]]<br>Gold Black |
+> | ![[catalog-strike-king-red-eyed-shad-17-gold-sexy-shad.webp\|110]]<br>Gold Sexy Shad | ![[catalog-strike-king-red-eyed-shad-18-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-red-eyed-shad-19-orange-craw.webp\|110]]<br>Orange Craw | ![[catalog-strike-king-red-eyed-shad-20-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw |
+> | ![[catalog-strike-king-red-eyed-shad-21-red-craw-chart.webp\|110]]<br>Red Craw Chart. | ![[catalog-strike-king-red-eyed-shad-22-sexy-shad.webp\|110]]<br>Sexy Shad | ![[catalog-strike-king-red-eyed-shad-23-smokey-chrome-blue.webp\|110]]<br>Smokey Chrome Blue | ![[catalog-strike-king-red-eyed-shad-24-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 |
+> | ![[catalog-strike-king-red-eyed-shad-25-baby-carp.webp\|110]]<br>Baby Carp | ![[catalog-strike-king-red-eyed-shad-26-bleeding-chrome-black-back.webp\|110]]<br>Bleeding Chrome Black Back (mine) | ![[catalog-strike-king-red-eyed-shad-27-bleeding-chrome-blue-back.webp\|110]]<br>Bleeding Chrome Blue Back | ![[catalog-strike-king-red-eyed-shad-28-bleeding-fire-tiger.webp\|110]]<br>Bleeding Fire Tiger (mine) |
+> | ![[catalog-strike-king-red-eyed-shad-29-bleeding-gizzard-shad.webp\|110]]<br>Bleeding Gizzard Shad | ![[catalog-strike-king-red-eyed-shad-30-blue-craw.webp\|110]]<br>Blue Craw | ![[catalog-strike-king-red-eyed-shad-31-brown-craw.webp\|110]]<br>Brown Craw | ![[catalog-strike-king-red-eyed-shad-32-bully.webp\|110]]<br>Bully |
+> | ![[catalog-strike-king-red-eyed-shad-33-chart-belly-craw.webp\|110]]<br>Chart Belly Craw | ![[catalog-strike-king-red-eyed-shad-34-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-red-eyed-shad-35-chrome-blue-back.webp\|110]]<br>Chrome Blue Back | ![[catalog-strike-king-red-eyed-shad-36-citrus-shad.webp\|110]]<br>Citrus Shad |
+> | ![[catalog-strike-king-red-eyed-shad-37-clear-sexy-shad.webp\|110]]<br>Clear Sexy Shad | ![[catalog-strike-king-red-eyed-shad-38-db-craw.webp\|110]]<br>DB Craw (mine) | ![[catalog-strike-king-red-eyed-shad-39-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-red-eyed-shad-40-east-texas-special.webp\|110]]<br>East Texas Special |
+> | ![[catalog-strike-king-red-eyed-shad-41-green-pump-craw.webp\|110]]<br>Green Pump Craw | ![[catalog-strike-king-red-eyed-shad-42-natural-bream.webp\|110]]<br>Natural Bream | ![[catalog-strike-king-red-eyed-shad-43-neon-bluegill.webp\|110]]<br>Neon Bluegill | ![[catalog-strike-king-red-eyed-shad-44-olive-shad.webp\|110]]<br>Olive Shad |
+> | ![[catalog-strike-king-red-eyed-shad-45-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-red-eyed-shad-46-pro-blue.webp\|110]]<br>Pro Blue | ![[catalog-strike-king-red-eyed-shad-47-red-blk-back-gold-prl-belly.webp\|110]]<br>Red Blk Back Gold Prl Belly | ![[catalog-strike-king-red-eyed-shad-48-royal-purple.webp\|110]]<br>Royal Purple |
+> | ![[catalog-strike-king-red-eyed-shad-49-royal-red.webp\|110]]<br>Royal Red | ![[catalog-strike-king-red-eyed-shad-50-sam-rayburn-red-craw.webp\|110]]<br>Sam Rayburn Red Craw | ![[catalog-strike-king-red-eyed-shad-51-sexy-blue-back-herring.webp\|110]]<br>Sexy Blue Back Herring | ![[catalog-strike-king-red-eyed-shad-52-sexy-lavender-shad.webp\|110]]<br>Sexy Lavender Shad |
+> | ![[catalog-strike-king-red-eyed-shad-53-sexy-sunfish.webp\|110]]<br>Sexy Sunfish | ![[catalog-strike-king-red-eyed-shad-54-sugar-daddy.webp\|110]]<br>Sugar Daddy | ![[catalog-strike-king-red-eyed-shad-55-wicked.webp\|110]]<br>Wicked | ![[catalog-strike-king-red-eyed-shad-56-blue-gill.webp\|110]]<br>Blue Gill |
+> | ![[catalog-strike-king-red-eyed-shad-57-orange-bream.webp\|110]]<br>Orange Bream | ![[catalog-strike-king-red-eyed-shad-58-oyster.webp\|110]]<br>Oyster | ![[catalog-strike-king-red-eyed-shad-59-pearl.webp\|110]]<br>Pearl | ![[catalog-strike-king-red-eyed-shad-60-the-shizzle.webp\|110]]<br>The Shizzle |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Bleeding Fire Tiger (mine), DB Craw (mine), Blue Craw, Blue Gizzard Shad, Bone Craw, Brown Craw |
+| stained | Bleeding Fire Tiger (mine), DB Craw (mine), Blue Craw, Blue Gizzard Shad, Bone Craw, Brown Craw |
+| clear | Bleeding Chrome Black Back (mine), Chrome Black Back (mine), Bleeding Chrome Blue Back, Bleeding Gizzard Shad, Blue Gill, Chrome Blue Back |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/descpage-SKRES.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

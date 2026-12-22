@@ -179,6 +179,30 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 22 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-01-american-shad.webp\|110]]<br>American Shad (mine) | ![[catalog-lucky-craft-lc-1-5-squarebill-02-be-gill.webp\|110]]<br>BE Gill | ![[catalog-lucky-craft-lc-1-5-squarebill-03-blue-bream.webp\|110]]<br>Blue Bream | ![[catalog-lucky-craft-lc-1-5-squarebill-04-cf-flake-flake-be-gill.webp\|110]]<br>CF Flake Flake BE Gill |
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-05-cf-flake-flake-chartreuse-shad.webp\|110]]<br>CF Flake Flake Chartreuse Shad | ![[catalog-lucky-craft-lc-1-5-squarebill-06-chartreuse-shad.webp\|110]]<br>Chartreuse Shad | ![[catalog-lucky-craft-lc-1-5-squarebill-07-copper-green-shad.webp\|110]]<br>Copper Green Shad | ![[catalog-lucky-craft-lc-1-5-squarebill-08-cowboy-gill.webp\|110]]<br>Cowboy Gill |
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-09-cowgirl-gill.webp\|110]]<br>Cowgirl Gill | ![[catalog-lucky-craft-lc-1-5-squarebill-10-ghost-minnow.webp\|110]]<br>Ghost Minnow | ![[catalog-lucky-craft-lc-1-5-squarebill-11-gold-pumpkin-seed.webp\|110]]<br>Gold Pumpkin Seed | ![[catalog-lucky-craft-lc-1-5-squarebill-12-gold-threadfin-shad.webp\|110]]<br>Gold Threadfin Shad |
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-13-gorgeous-purple-chart-gill.webp\|110]]<br>Gorgeous Purple Chart Gill | ![[catalog-lucky-craft-lc-1-5-squarebill-14-gun-metal-shad.webp\|110]]<br>Gun Metal Shad | ![[catalog-lucky-craft-lc-1-5-squarebill-15-live-brown-craw.webp\|110]]<br>Live Brown Craw | ![[catalog-lucky-craft-lc-1-5-squarebill-16-magma-heat-up-gill.webp\|110]]<br>Magma Heat Up Gill |
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-17-magma-peacock.webp\|110]]<br>Magma Peacock | ![[catalog-lucky-craft-lc-1-5-squarebill-18-ms-impulse-shad.webp\|110]]<br>MS Impulse Shad | ![[catalog-lucky-craft-lc-1-5-squarebill-19-pink-dragon-gill.webp\|110]]<br>Pink Dragon Gill | ![[catalog-lucky-craft-lc-1-5-squarebill-20-sexy-chartreuse-shad.webp\|110]]<br>Sexy Chartreuse Shad |
+> | ![[catalog-lucky-craft-lc-1-5-squarebill-21-to-craw.webp\|110]]<br>TO Craw | ![[catalog-lucky-craft-lc-1-5-squarebill-22-to-green-craw.webp\|110]]<br>TO Green Craw |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | CF Flake Flake Chartreuse Shad, Chartreuse Shad, Copper Green Shad, Gold Pumpkin Seed, Gorgeous Purple Chart Gill, Live Brown Craw |
+| stained | CF Flake Flake Chartreuse Shad, Chartreuse Shad, Copper Green Shad, Gold Pumpkin Seed, Gorgeous Purple Chart Gill, Live Brown Craw |
+| clear | American Shad (mine), Blue Bream, Ghost Minnow, Gold Threadfin Shad, Gun Metal Shad, MS Impulse Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Lucky_Craft_LC_Silent_Squarebill_15__25_/descpage-LC15.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -180,6 +180,30 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 23 colorways listed by the retailer (3 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-hybrid-hunter-01-sweet-shad.webp\|110]]<br>Sweet Shad (mine) | ![[catalog-strike-king-hybrid-hunter-02-chili-craw.webp\|110]]<br>Chili Craw | ![[catalog-strike-king-hybrid-hunter-03-citrus-shad.webp\|110]]<br>Citrus Shad | ![[catalog-strike-king-hybrid-hunter-04-ghost-gill.webp\|110]]<br>Ghost Gill |
+> | ![[catalog-strike-king-hybrid-hunter-05-gold-craw.webp\|110]]<br>Gold Craw | ![[catalog-strike-king-hybrid-hunter-06-muh-knee-shad.webp\|110]]<br>Muh Knee Shad | ![[catalog-strike-king-hybrid-hunter-07-phantom-perch.webp\|110]]<br>Phantom Perch | ![[catalog-strike-king-hybrid-hunter-08-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw |
+> | ![[catalog-strike-king-hybrid-hunter-09-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 | ![[catalog-strike-king-hybrid-hunter-10-tannic-gill.webp\|110]]<br>Tannic Gill | ![[catalog-strike-king-hybrid-hunter-11-ghost-herring.webp\|110]]<br>Ghost Herring | ![[catalog-strike-king-hybrid-hunter-12-blue-craw.webp\|110]]<br>Blue Craw |
+> | ![[catalog-strike-king-hybrid-hunter-13-bully.webp\|110]]<br>Bully | ![[catalog-strike-king-hybrid-hunter-14-chart-black-back.webp\|110]]<br>Chart Black Back (mine) | ![[catalog-strike-king-hybrid-hunter-15-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-hybrid-hunter-16-chrome-blue-back.webp\|110]]<br>Chrome Blue Back |
+> | ![[catalog-strike-king-hybrid-hunter-17-clearwater-minnow.webp\|110]]<br>Clearwater Minnow | ![[catalog-strike-king-hybrid-hunter-18-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-hybrid-hunter-19-gold-black.webp\|110]]<br>Gold Black | ![[catalog-strike-king-hybrid-hunter-20-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad |
+> | ![[catalog-strike-king-hybrid-hunter-21-oyster.webp\|110]]<br>Oyster | ![[catalog-strike-king-hybrid-hunter-22-smooth.webp\|110]]<br>Smooth | ![[catalog-strike-king-hybrid-hunter-23-delta-red.webp\|110]]<br>Delta Red (mine) |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chart Black Back (mine), Delta Red (mine), Blue Craw, Chart Perch, Chili Craw, Citrus Shad |
+| stained | Chart Black Back (mine), Delta Red (mine), Blue Craw, Chart Perch, Chili Craw, Citrus Shad |
+| clear | Sweet Shad (mine), Chrome Blue Back, Clearwater Minnow, Ghost Gill, Ghost Herring, Green Gizzard Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

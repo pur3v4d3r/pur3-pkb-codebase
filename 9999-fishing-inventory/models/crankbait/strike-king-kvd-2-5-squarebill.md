@@ -186,6 +186,33 @@ The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a b
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 34 colorways listed by the retailer (7 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-2-5-squarebill-01-black-back-chart.webp\|110]]<br>Black Back/Chart | ![[catalog-strike-king-kvd-2-5-squarebill-02-bluegill.webp\|110]]<br>Bluegill | ![[catalog-strike-king-kvd-2-5-squarebill-03-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-kvd-2-5-squarebill-04-brown-gourd.webp\|110]]<br>Brown Gourd |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-05-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-kvd-2-5-squarebill-06-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-kvd-2-5-squarebill-07-chart-shad.webp\|110]]<br>Chart Shad | ![[catalog-strike-king-kvd-2-5-squarebill-08-chart-spring-craw.webp\|110]]<br>Chart Spring Craw |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-09-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-kvd-2-5-squarebill-10-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-kvd-2-5-squarebill-11-chrome-sexy-shad.webp\|110]]<br>Chrome Sexy Shad | ![[catalog-strike-king-kvd-2-5-squarebill-12-citrus-shad.webp\|110]]<br>Citrus Shad |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-13-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-kvd-2-5-squarebill-14-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-kvd-2-5-squarebill-15-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-kvd-2-5-squarebill-16-firetiger.webp\|110]]<br>Firetiger (mine) |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-17-gizzard-shad.webp\|110]]<br>Gizzard Shad | ![[catalog-strike-king-kvd-2-5-squarebill-18-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-kvd-2-5-squarebill-19-green-gourd.webp\|110]]<br>Green Gourd | ![[catalog-strike-king-kvd-2-5-squarebill-20-green-pump-craw.webp\|110]]<br>Green Pump Craw |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-21-natural-bream.webp\|110]]<br>Natural Bream | ![[catalog-strike-king-kvd-2-5-squarebill-22-natural-shad.webp\|110]]<br>Natural Shad | ![[catalog-strike-king-kvd-2-5-squarebill-23-neon-bluegill.webp\|110]]<br>Neon Bluegill (mine) | ![[catalog-strike-king-kvd-2-5-squarebill-24-olive-shad.webp\|110]]<br>Olive Shad (mine) |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-25-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-kvd-2-5-squarebill-26-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-kvd-2-5-squarebill-27-sam-rayburn-red-craw.webp\|110]]<br>Sam Rayburn Red Craw | ![[catalog-strike-king-kvd-2-5-squarebill-28-sexy-shad.webp\|110]]<br>Sexy Shad (mine) |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-29-sexy-sunfish.webp\|110]]<br>Sexy Sunfish | ![[catalog-strike-king-kvd-2-5-squarebill-30-table-rock-craw.webp\|110]]<br>Table Rock Craw | ![[catalog-strike-king-kvd-2-5-squarebill-31-tennessee-shad.webp\|110]]<br>Tennessee Shad | ![[catalog-strike-king-kvd-2-5-squarebill-32-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 |
+> | ![[catalog-strike-king-kvd-2-5-squarebill-33-wicked-firetiger.webp\|110]]<br>Wicked Firetiger (mine) | ![[catalog-strike-king-kvd-2-5-squarebill-34-yellow-perch.webp\|110]]<br>Yellow Perch |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chili Craw (mine), Firetiger (mine), Powder Blue Back Char (mine), Wicked Firetiger (mine), Black Back/Chart, Bone Craw |
+| stained | Chili Craw (mine), Firetiger (mine), Powder Blue Back Char (mine), Wicked Firetiger (mine), Black Back/Chart, Bone Craw |
+| clear | Neon Bluegill (mine), Olive Shad (mine), Sexy Shad (mine), Bluegill, Chrome Sexy Shad, Gizzard Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_25_HC_Squarebill_Silent_Crankbait/descpage-SKKVD25.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

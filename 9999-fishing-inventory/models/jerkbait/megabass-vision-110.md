@@ -184,6 +184,38 @@ Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is th
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 54 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-megabass-vision-110-01-elegy-bone.webp\|110]]<br>Elegy Bone | ![[catalog-megabass-vision-110-02-french-pearl-ob.webp\|110]]<br>French Pearl OB | ![[catalog-megabass-vision-110-03-gg-deadly-black-shad-w-o.webp\|110]]<br>GG Deadly Black Shad W/O | ![[catalog-megabass-vision-110-04-gp-pro-blue.webp\|110]]<br>GP Pro Blue |
+> | ![[catalog-megabass-vision-110-05-gp-pro-perch.webp\|110]]<br>GP Pro Perch | ![[catalog-megabass-vision-110-06-ht-ito-wakasagi.webp\|110]]<br>HT-ITO Wakasagi | ![[catalog-megabass-vision-110-07-mat-shad.webp\|110]]<br>Mat Shad | ![[catalog-megabass-vision-110-08-aka-tora.webp\|110]]<br>Aka Tora |
+> | ![[catalog-megabass-vision-110-09-gg-pro-blue.webp\|110]]<br>GG Pro Blue | ![[catalog-megabass-vision-110-10-gillkko.webp\|110]]<br>Gillkko | ![[catalog-megabass-vision-110-11-glxs-spawn-cherry.webp\|110]]<br>GLXS Spawn Cherry | ![[catalog-megabass-vision-110-12-gp-chart-back.webp\|110]]<br>GP Chart Back |
+> | ![[catalog-megabass-vision-110-13-gp-kikyou.webp\|110]]<br>GP Kikyou | ![[catalog-megabass-vision-110-14-gp-saffron.webp\|110]]<br>GP Saffron | ![[catalog-megabass-vision-110-15-northern-secret.webp\|110]]<br>Northern Secret | ![[catalog-megabass-vision-110-16-mikkabi-coach.webp\|110]]<br>Mikkabi Coach |
+> | ![[catalog-megabass-vision-110-17-french-pearl-us.webp\|110]]<br>French Pearl US | ![[catalog-megabass-vision-110-18-gg-deadly-black-shad-il.webp\|110]]<br>GG Deadly Black Shad IL | ![[catalog-megabass-vision-110-19-gg-illusion-tennessee-shad.webp\|110]]<br>GG Illusion Tennessee Shad | ![[catalog-megabass-vision-110-20-gg-megabass-kinkuro.webp\|110]]<br>GG Megabass Kinkuro |
+> | ![[catalog-megabass-vision-110-21-gg-perch-ob.webp\|110]]<br>GG Perch OB | ![[catalog-megabass-vision-110-22-gg-threadfin-shad.webp\|110]]<br>GG Threadfin Shad | ![[catalog-megabass-vision-110-23-gg-trout-ob.webp\|110]]<br>GG Trout OB | ![[catalog-megabass-vision-110-24-gill.webp\|110]]<br>Gill |
+> | ![[catalog-megabass-vision-110-25-gp-crystal-shad.webp\|110]]<br>GP Crystal Shad | ![[catalog-megabass-vision-110-26-gp-pro-blue-2.webp\|110]]<br>GP Pro Blue 2 | ![[catalog-megabass-vision-110-27-gp-sexy-shad.webp\|110]]<br>GP Sexy Shad | ![[catalog-megabass-vision-110-28-gp-skeleton-tenn.webp\|110]]<br>GP Skeleton Tenn. |
+> | ![[catalog-megabass-vision-110-29-gp-stain-reaction.webp\|110]]<br>GP Stain Reaction | ![[catalog-megabass-vision-110-30-gp-stain-reaction-ob.webp\|110]]<br>GP Stain Reaction OB | ![[catalog-megabass-vision-110-31-ht-ito-tennessee-shad.webp\|110]]<br>HT-Ito Tennessee Shad | ![[catalog-megabass-vision-110-32-ito-clear-laker.webp\|110]]<br>Ito Clear Laker |
+> | ![[catalog-megabass-vision-110-33-ito-natural.webp\|110]]<br>Ito Natural | ![[catalog-megabass-vision-110-34-ito-wakasagi.webp\|110]]<br>Ito Wakasagi | ![[catalog-megabass-vision-110-35-killer-kawaguchi.webp\|110]]<br>Killer Kawaguchi | ![[catalog-megabass-vision-110-36-kohoku-reaction.webp\|110]]<br>Kohoku Reaction |
+> | ![[catalog-megabass-vision-110-37-m-shad.webp\|110]]<br>M Shad | ![[catalog-megabass-vision-110-38-mat-ayu.webp\|110]]<br>Mat Ayu | ![[catalog-megabass-vision-110-39-mat-deadly-black.webp\|110]]<br>Mat Deadly Black | ![[catalog-megabass-vision-110-40-mat-emerald-shad.webp\|110]]<br>Mat Emerald Shad |
+> | ![[catalog-megabass-vision-110-41-mat-perch.webp\|110]]<br>Mat Perch | ![[catalog-megabass-vision-110-42-mat-pro-blue.webp\|110]]<br>Mat Pro Blue | ![[catalog-megabass-vision-110-43-mat-skeleton-shad.webp\|110]]<br>Mat Skeleton Shad | ![[catalog-megabass-vision-110-44-mat-stain-shad.webp\|110]]<br>Mat Stain Shad |
+> | ![[catalog-megabass-vision-110-45-mat-tennessee-shad.webp\|110]]<br>Mat Tennessee Shad | ![[catalog-megabass-vision-110-46-mb-gizzard.webp\|110]]<br>MB Gizzard | ![[catalog-megabass-vision-110-47-megabass-sexy-shad.webp\|110]]<br>Megabass Sexy Shad | ![[catalog-megabass-vision-110-48-perch.webp\|110]]<br>Perch |
+> | ![[catalog-megabass-vision-110-49-pm-twilight-chart-back.webp\|110]]<br>PM Twilight Chart Back | ![[catalog-megabass-vision-110-50-sb-ob-shad.webp\|110]]<br>SB OB Shad | ![[catalog-megabass-vision-110-51-secret-grape.webp\|110]]<br>Secret Grape | ![[catalog-megabass-vision-110-52-sexy-french-pearl.webp\|110]]<br>Sexy French Pearl |
+> | ![[catalog-megabass-vision-110-53-table-rock-sp.webp\|110]]<br>Table Rock SP | ![[catalog-megabass-vision-110-54-wakin-react.webp\|110]]<br>Wakin React |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | GG Deadly Black Shad IL, GG Deadly Black Shad W/O, GG Perch OB, GG Pro Blue, GP Chart Back, GP Pro Blue |
+| stained | GG Deadly Black Shad IL, GG Deadly Black Shad W/O, GG Perch OB, GG Pro Blue, GP Chart Back, GP Pro Blue |
+| clear | Elegy Bone, French Pearl OB, French Pearl US, GG Illusion Tennessee Shad, GG Threadfin Shad, GP Crystal Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_Jerkbaits/descpage-MB110.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

@@ -178,6 +178,26 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 5 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-6th-sense-quake-01-70mm-3-8oz.webp\|110]]<br>70mm (3/8oz.) | ![[catalog-6th-sense-quake-02-70mm-5-8oz.webp\|110]]<br>70mm (5/8oz.) | ![[catalog-6th-sense-quake-03-80mm-1-2oz.webp\|110]]<br>80mm (1/2oz.) | ![[catalog-6th-sense-quake-04-80mm-5-8oz.webp\|110]]<br>80mm (5/8oz.) |
+> | ![[catalog-6th-sense-quake-05-80mm-7-8oz.webp\|110]]<br>80mm (7/8oz.) |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | - |
+| stained | - |
+| clear | - |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://6thsensefishing.com/products/quake-series-new-final).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

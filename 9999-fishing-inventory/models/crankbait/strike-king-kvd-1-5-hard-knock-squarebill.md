@@ -175,6 +175,30 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 23 colorways listed by the retailer (2 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-01-chart-black-back.webp\|110]]<br>Chart Black Back (mine) | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-02-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-03-gizzard-shad.webp\|110]]<br>Gizzard Shad | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-04-natural-shad.webp\|110]]<br>Natural Shad |
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-05-sexy-shad.webp\|110]]<br>Sexy Shad | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-06-blue-craw.webp\|110]]<br>Blue Craw | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-07-bluegill.webp\|110]]<br>Bluegill | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-08-chart-blue-black-splatterback.webp\|110]]<br>Chart Blue Black Splatterback |
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-09-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-10-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-11-moon-juice.webp\|110]]<br>Moon Juice | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-12-oyster.webp\|110]]<br>Oyster |
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-13-tennessee-shad.webp\|110]]<br>Tennessee Shad | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-14-the-shizzle.webp\|110]]<br>The Shizzle | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-15-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-16-brown-craw.webp\|110]]<br>Brown Craw |
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-17-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-18-db-craw.webp\|110]]<br>DB Craw | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-19-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-20-fire-craw.webp\|110]]<br>Fire Craw |
+> | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-21-green-tomato.webp\|110]]<br>Green Tomato | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-22-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-kvd-1-5-hard-knock-squarebill-23-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chart Black Back (mine), Chili Craw (mine), Blue Craw, Brown Craw, Brown Org Belly Craw, Chart Blue Black Splatterback |
+| stained | Chart Black Back (mine), Chili Craw (mine), Blue Craw, Brown Craw, Brown Org Belly Craw, Chart Blue Black Splatterback |
+| clear | Bluegill, Gizzard Shad, Green Gizzard Shad, Green Tomato, Natural Shad, Oyster |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

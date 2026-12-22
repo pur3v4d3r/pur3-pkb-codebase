@@ -163,6 +163,27 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 12 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-lucky-craft-pointer-01-golden-ghost-minnow.webp\|110]]<br>Golden Ghost Minnow | ![[catalog-lucky-craft-pointer-02-mh-ghost-minnow.webp\|110]]<br>MH Ghost Minnow | ![[catalog-lucky-craft-pointer-03-ms-ghost-minnow.webp\|110]]<br>MS Ghost Minnow | ![[catalog-lucky-craft-pointer-04-silver-cheek-ghost-minnow.webp\|110]]<br>Silver Cheek Ghost Minnow |
+> | ![[catalog-lucky-craft-pointer-05-ago-northern-perch.webp\|110]]<br>AGO Northern Perch | ![[catalog-lucky-craft-pointer-06-american-shad.webp\|110]]<br>American Shad | ![[catalog-lucky-craft-pointer-07-aurora-black.webp\|110]]<br>Aurora Black | ![[catalog-lucky-craft-pointer-08-aurora-green-perch.webp\|110]]<br>Aurora Green Perch |
+> | ![[catalog-lucky-craft-pointer-09-bone-pro-blue.webp\|110]]<br>Bone Pro Blue | ![[catalog-lucky-craft-pointer-10-chartreuse-shad.webp\|110]]<br>Chartreuse Shad (mine) | ![[catalog-lucky-craft-pointer-11-ghost-minnow.webp\|110]]<br>Ghost Minnow | ![[catalog-lucky-craft-pointer-12-pearl-threadfin.webp\|110]]<br>Pearl Threadfin |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chartreuse Shad (mine), AGO Northern Perch, Aurora Black, Aurora Green Perch |
+| stained | Chartreuse Shad (mine), AGO Northern Perch, Aurora Black, Aurora Green Perch |
+| clear | American Shad, Bone Pro Blue, Ghost Minnow, Golden Ghost Minnow, MH Ghost Minnow, MS Ghost Minnow |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Lucky_Craft_Pointer_Minnow/descpage-LCPT.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

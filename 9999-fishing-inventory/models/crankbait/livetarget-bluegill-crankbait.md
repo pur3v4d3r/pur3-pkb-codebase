@@ -171,6 +171,25 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 2 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-livetarget-bluegill-crankbait-01-metallic-gloss.webp\|110]]<br>Metallic Gloss | ![[catalog-livetarget-bluegill-crankbait-02-natural-matte.webp\|110]]<br>Natural Matte |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | - |
+| stained | - |
+| clear | Natural Matte |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/LIVETARGET_Bluegill_Crankbait/descpage-KLTPUMP.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

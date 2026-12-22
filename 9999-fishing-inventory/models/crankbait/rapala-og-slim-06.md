@@ -187,6 +187,27 @@ Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobb
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 10 colorways listed by the retailer (7 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-rapala-og-slim-06-01-big-shad.webp\|110]]<br>Big Shad (mine) | ![[catalog-rapala-og-slim-06-02-chartreuse-rootbeer-crawdad.webp\|110]]<br>Chartreuse Rootbeer Crawdad (mine) | ![[catalog-rapala-og-slim-06-03-citrus-shad.webp\|110]]<br>Citrus Shad (mine) | ![[catalog-rapala-og-slim-06-04-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad (mine) |
+> | ![[catalog-rapala-og-slim-06-05-silver.webp\|110]]<br>Silver (mine) | ![[catalog-rapala-og-slim-06-06-classic-craw.webp\|110]]<br>Classic Craw | ![[catalog-rapala-og-slim-06-07-dark-brown-crawdad.webp\|110]]<br>Dark Brown Crawdad (mine) | ![[catalog-rapala-og-slim-06-08-helsinki-shad.webp\|110]]<br>Helsinki Shad |
+> | ![[catalog-rapala-og-slim-06-09-red-crawdad.webp\|110]]<br>Red Crawdad (mine) | ![[catalog-rapala-og-slim-06-10-rootbeer-crawdad.webp\|110]]<br>Rootbeer Crawdad |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chartreuse Rootbeer Crawdad (mine), Citrus Shad (mine), Dark Brown Crawdad (mine), Red Crawdad (mine), Classic Craw, Rootbeer Crawdad |
+| stained | Chartreuse Rootbeer Crawdad (mine), Citrus Shad (mine), Dark Brown Crawdad (mine), Red Crawdad (mine), Classic Craw, Rootbeer Crawdad |
+| clear | Big Shad (mine), Green Gizzard Shad (mine), Silver (mine), Helsinki Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Rapala_Otts_Garage_OG_Slim_06_Crankbaits/descpage-OGS6.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

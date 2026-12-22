@@ -172,6 +172,32 @@ Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 32 colorways listed by the retailer (8 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-3xd-01-gizzard-shad.webp\|110]]<br>Gizzard Shad | ![[catalog-strike-king-3xd-02-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-3xd-03-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-3xd-04-black-back-chart.webp\|110]]<br>Black Back/Chart |
+> | ![[catalog-strike-king-3xd-05-blue-gill.webp\|110]]<br>Blue Gill (mine) | ![[catalog-strike-king-3xd-06-blue-gizzard-shad.webp\|110]]<br>Blue Gizzard Shad | ![[catalog-strike-king-3xd-07-bone-craw.webp\|110]]<br>Bone Craw | ![[catalog-strike-king-3xd-08-brown-gourd.webp\|110]]<br>Brown Gourd |
+> | ![[catalog-strike-king-3xd-09-chart-belly-craw.webp\|110]]<br>Chart Belly Craw | ![[catalog-strike-king-3xd-10-chart-perch.webp\|110]]<br>Chart Perch | ![[catalog-strike-king-3xd-11-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-3xd-12-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad |
+> | ![[catalog-strike-king-3xd-13-chartreuse-shad.webp\|110]]<br>Chartreuse Shad (mine) | ![[catalog-strike-king-3xd-14-chili-craw.webp\|110]]<br>Chili Craw (mine) | ![[catalog-strike-king-3xd-15-citrus-shad.webp\|110]]<br>Citrus Shad | ![[catalog-strike-king-3xd-16-delta-red.webp\|110]]<br>Delta Red (mine) |
+> | ![[catalog-strike-king-3xd-17-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-3xd-18-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-strike-king-3xd-19-firetiger.webp\|110]]<br>Firetiger (mine) | ![[catalog-strike-king-3xd-20-green-tomato.webp\|110]]<br>Green Tomato |
+> | ![[catalog-strike-king-3xd-21-brown-org-belly-craw.webp\|110]]<br>Brown Org Belly Craw | ![[catalog-strike-king-3xd-22-pearl-chart-belly.webp\|110]]<br>Pearl Chart Belly (mine) | ![[catalog-strike-king-3xd-23-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-3xd-24-phantom-watermelon-red-craw.webp\|110]]<br>Phantom Watermelon Red Craw |
+> | ![[catalog-strike-king-3xd-25-rootbeer.webp\|110]]<br>Rootbeer | ![[catalog-strike-king-3xd-26-sexy-shad.webp\|110]]<br>Sexy Shad | ![[catalog-strike-king-3xd-27-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad | ![[catalog-strike-king-3xd-28-tennessee-shad.webp\|110]]<br>Tennessee Shad |
+> | ![[catalog-strike-king-3xd-29-the-shizzle.webp\|110]]<br>The Shizzle | ![[catalog-strike-king-3xd-30-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 | ![[catalog-strike-king-3xd-31-wicked-firetiger.webp\|110]]<br>Wicked Firetiger (mine) | ![[catalog-strike-king-3xd-32-yellow-perch.webp\|110]]<br>Yellow Perch |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Chartreuse Shad (mine), Chili Craw (mine), Delta Red (mine), Firetiger (mine), Pearl Chart Belly (mine), Powder Blue Back Char (mine) |
+| stained | Chartreuse Shad (mine), Chili Craw (mine), Delta Red (mine), Firetiger (mine), Pearl Chart Belly (mine), Powder Blue Back Char (mine) |
+| clear | Blue Gill (mine), Gizzard Shad, Green Gizzard Shad, Green Tomato, Sexy Shad, Summer Sexy Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/descpage-SK3XD.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

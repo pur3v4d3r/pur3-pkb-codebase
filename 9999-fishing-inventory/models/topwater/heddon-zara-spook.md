@@ -182,6 +182,27 @@ Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller fo
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 11 colorways listed by the retailer (7 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-heddon-zara-spook-01-baby-bass.webp\|110]]<br>Baby Bass (mine) | ![[catalog-heddon-zara-spook-02-black-shiner.webp\|110]]<br>Black Shiner (mine) | ![[catalog-heddon-zara-spook-03-black-shore-minnow.webp\|110]]<br>Black Shore Minnow (mine) | ![[catalog-heddon-zara-spook-04-bone.webp\|110]]<br>Bone (mine) |
+> | ![[catalog-heddon-zara-spook-05-clear.webp\|110]]<br>Clear (mine) | ![[catalog-heddon-zara-spook-06-flash-bass.webp\|110]]<br>Flash Bass | ![[catalog-heddon-zara-spook-07-flitter-shad.webp\|110]]<br>Flitter Shad (mine) | ![[catalog-heddon-zara-spook-08-g-finish-shad.webp\|110]]<br>G-Finish Shad |
+> | ![[catalog-heddon-zara-spook-09-g-finish-blue-shad.webp\|110]]<br>G-Finish Blue Shad (mine) | ![[catalog-heddon-zara-spook-10-natural-perch.webp\|110]]<br>Natural Perch | ![[catalog-heddon-zara-spook-11-nickel.webp\|110]]<br>Nickel |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Shiner (mine), Black Shore Minnow (mine), G-Finish Blue Shad (mine), Natural Perch |
+| stained | Black Shiner (mine), Black Shore Minnow (mine), G-Finish Blue Shad (mine), Natural Perch |
+| clear | Bone (mine), Clear (mine), Flitter Shad (mine), G-Finish Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

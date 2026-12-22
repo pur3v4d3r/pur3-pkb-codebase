@@ -177,6 +177,27 @@ Against the standard Vision 110 in this inventory, it shares the length, weight 
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 9 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-megabass-vision-110-fx-tour-premium-01-french-pearl-ob.webp\|110]]<br>French Pearl OB | ![[catalog-megabass-vision-110-fx-tour-premium-02-gg-threadfin-shad.webp\|110]]<br>GG Threadfin Shad | ![[catalog-megabass-vision-110-fx-tour-premium-03-gp-elegy-bone.webp\|110]]<br>GP Elegy Bone | ![[catalog-megabass-vision-110-fx-tour-premium-04-gp-pro-blue-2.webp\|110]]<br>GP Pro Blue 2 |
+> | ![[catalog-megabass-vision-110-fx-tour-premium-05-gp-pro-green.webp\|110]]<br>GP Pro Green | ![[catalog-megabass-vision-110-fx-tour-premium-06-gp-pro-table-rock.webp\|110]]<br>GP Pro Table Rock | ![[catalog-megabass-vision-110-fx-tour-premium-07-pumpkinseed.webp\|110]]<br>Pumpkinseed (mine) | ![[catalog-megabass-vision-110-fx-tour-premium-08-sexy-french-pearl.webp\|110]]<br>Sexy French Pearl |
+> | ![[catalog-megabass-vision-110-fx-tour-premium-09-m-cosmic-shad.webp\|110]]<br>M Cosmic Shad |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Pumpkinseed (mine), GP Pro Blue 2 |
+| stained | Pumpkinseed (mine), GP Pro Blue 2 |
+| clear | French Pearl OB, GG Threadfin Shad, GP Elegy Bone, GP Pro Green, M Cosmic Shad, Sexy French Pearl |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_FX_Tour_Premium_Jerkbaits/descpage-MBFXTP.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

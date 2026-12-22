@@ -16,6 +16,7 @@ user-owned frontmatter (quantity, inventory_status, storage_location, confidence
 condition_notes) are read back from an existing note before regeneration. Idempotent.
 ASCII-only prints.
 """
+import importlib.util
 import json
 import re
 from collections import defaultdict
@@ -67,6 +68,27 @@ def jdump_yaml(d):
 
 def wl(slug, label=None):
     return f"[[{slug}|{label}]]" if label else f"[[{slug}]]"
+
+
+_CF_FAMILY_RULES = [  # ordered keyword rules: color NAME -> color_family (general practice, name-based, reviewable)
+    ("perch-firetiger", r"fire ?tiger|perch|tiger"),
+    ("bluegill-green", r"blue ?gill|bream|sunfish"),
+    ("chartreuse-bright", r"chartreuse|\bchart\b|\bchar\b|citrus|lime|neon|yellow"),
+    ("craw-red", r"craw|\bred\b|orange|brown|pumpkin|rust|copper|root ?beer|bama|chili"),
+    ("translucent-ghost", r"ghost|clear|translucent|crystal|phantom|smoke"),
+    ("chrome-flash", r"chrome|silver|holo|foil|mirror|gunmetal|sexy"),
+    ("bone-white", r"bone|white|pearl|ivory|albino|cream"),
+    ("black-blue", r"black|blue|midnight|purple|june|grape|dark"),
+    ("shad-natural", r"shad|herring|baitfish|minnow|shiner|smelt|alewife|natural|green|olive|oyster"),
+]
+
+
+def name_family(name):
+    n = name.lower()
+    for fam, rx in _CF_FAMILY_RULES:
+        if re.search(rx, n):
+            return fam
+    return None
 
 
 def sval(spec, key):
@@ -161,6 +183,10 @@ def main():
         models[m["model_slug"]] = m
     items = [json.loads(f.read_text(encoding="utf8")) for f in sorted((WORK / "items").glob("*.json"))]
     _dp = WORK / "derived"
+    _sp19 = importlib.util.spec_from_file_location("d19", str(Path(__file__).resolve().parent / "19_derive_fields.py"))
+    _d19 = importlib.util.module_from_spec(_sp19); _sp19.loader.exec_module(_d19)
+    CF19 = _d19.CF
+    CATCOL = {f_.stem: json.loads(f_.read_text(encoding="utf8")) for f_ in sorted((WORK / "catalog_colors").glob("*.json"))} if (WORK / "catalog_colors").exists() else {}
     SUBS = json.loads((_dp / "substitutes.json").read_text(encoding="utf8")) if (_dp / "substitutes.json").exists() else {}
     DER_M = json.loads((_dp / "models.json").read_text(encoding="utf8")) if (_dp / "models.json").exists() else {}
     DER_I = json.loads((_dp / "items.json").read_text(encoding="utf8")) if (_dp / "items.json").exists() else {}
@@ -458,6 +484,32 @@ def main():
                 b.append(f"| {wl(x['slug'], model_title(models[x['slug']]))} | {'; '.join(x['reasons']) or 'text similarity only, no shared recorded trait'} | {sum(eff_qty[y['item_slug']] for y in by_model.get(x['slug'], []))} |")
             b.append("\n*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*\n")
         b.extend(render_depth(m, "Field notes"))
+        _cc = CATCOL.get(slug) or {}
+        if _cc.get("colors"):
+            _own = {re.sub(r"[^a-z0-9]", "", dc(x).lower()) for x in its if x.get("color_confirmed")}
+            _cols = []
+            for c_ in _cc["colors"]:
+                fam_ = name_family(c_["name"])
+                _cols.append((c_, fam_, re.sub(r"[^a-z0-9]", "", c_["name"].lower()) in _own))
+            b.append("## All catalog colorways\n")
+            b.append(f"> [!example]- {len(_cols)} colorways listed by the retailer ({sum(1 for _, _, o_ in _cols if o_)} marked as in my box)\n"
+                     "> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). "
+                     "An 'in my box' tag means a confirmed colorway of mine has the same name.\n>")
+            b.append("> | | | | |\n> |---|---|---|---|")
+            for k0_ in range(0, len(_cols), 4):
+                row_ = _cols[k0_:k0_ + 4]
+                row_ += [(None, None, None)] * (4 - len(row_))
+                b.append("> | " + " | ".join((f"![[{c_['file']}\\|110]]<br>{clean(c_['name']).replace('|', '/')}{' (mine)' if o_ else ''}" if c_ else "") for c_, _f, o_ in row_) + " |")
+            b.append("")
+            b.append("### Best fits by water type (name-based, general practice)\n")
+            b.append("| Water | Colorways (strongest first) |\n|---|---|")
+            for wi_, wt_ in enumerate(("tannic", "stained", "clear")):
+                scored = sorted([(CF19[f_][wi_], c_["name"], o_) for c_, f_, o_ in _cols if f_ in CF19], key=lambda z: (-z[0], not z[2], z[1].lower()))
+                top = [f"{clean(n_)}{' (mine)' if o_ else ''}" for sc_, n_, o_ in scored if sc_ >= 3][:6]
+                b.append(f"| {wt_} | {', '.join(top) if top else '-'} |")
+            b.append("\n*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see "
+                     + wl("guide-north-florida-water-types", "North Florida water types") + "). It is not a popularity ranking: no sales or catch data is used. Source: "
+                     + f"[retailer page]({_cc['chart_url']}).*\n")
         b.append("## Colorways in inventory\n")
         if its:
             b.append("| Colorway | Qty | Confidence |\n|---|---|---|")

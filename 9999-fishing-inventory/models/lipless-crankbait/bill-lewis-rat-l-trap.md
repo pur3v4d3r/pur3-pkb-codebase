@@ -180,6 +180,38 @@ Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is 
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 54 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-bill-lewis-rat-l-trap-01-fire-craw.webp\|110]]<br>Fire Craw | ![[catalog-bill-lewis-rat-l-trap-02-chrome-black-back.webp\|110]]<br>Chrome Black Back (mine) | ![[catalog-bill-lewis-rat-l-trap-03-chrome-blue-back.webp\|110]]<br>Chrome Blue Back | ![[catalog-bill-lewis-rat-l-trap-04-chrome-shad.webp\|110]]<br>Chrome Shad |
+> | ![[catalog-bill-lewis-rat-l-trap-05-gold.webp\|110]]<br>Gold | ![[catalog-bill-lewis-rat-l-trap-06-oyster.webp\|110]]<br>Oyster | ![[catalog-bill-lewis-rat-l-trap-07-chartreuse-flash.webp\|110]]<br>Chartreuse Flash | ![[catalog-bill-lewis-rat-l-trap-08-gracie-s-goldfish.webp\|110]]<br>Gracie's Goldfish |
+> | ![[catalog-bill-lewis-rat-l-trap-09-lectric-silver.webp\|110]]<br>Lectric Silver | ![[catalog-bill-lewis-rat-l-trap-10-red-craw.webp\|110]]<br>Red Craw | ![[catalog-bill-lewis-rat-l-trap-11-american-shad.webp\|110]]<br>American Shad | ![[catalog-bill-lewis-rat-l-trap-12-bleeding-shiner-chrome.webp\|110]]<br>Bleeding Shiner Chrome |
+> | ![[catalog-bill-lewis-rat-l-trap-13-bnb-chrome.webp\|110]]<br>BNB Chrome | ![[catalog-bill-lewis-rat-l-trap-14-bnb-minnow.webp\|110]]<br>BNB Minnow | ![[catalog-bill-lewis-rat-l-trap-15-bone-org-belly.webp\|110]]<br>Bone Org Belly | ![[catalog-bill-lewis-rat-l-trap-16-chartreuse-crawdad.webp\|110]]<br>Chartreuse Crawdad |
+> | ![[catalog-bill-lewis-rat-l-trap-17-chartreuse-shad.webp\|110]]<br>Chartreuse Shad | ![[catalog-bill-lewis-rat-l-trap-18-chartreuse-shiner.webp\|110]]<br>Chartreuse Shiner | ![[catalog-bill-lewis-rat-l-trap-19-chrome-half-blk-half-blue.webp\|110]]<br>Chrome/Half Blk Half Blue | ![[catalog-bill-lewis-rat-l-trap-20-chrome-chartreuse.webp\|110]]<br>Chrome Chartreuse |
+> | ![[catalog-bill-lewis-rat-l-trap-21-chrome-side-gold-side.webp\|110]]<br>Chrome Side/Gold Side | ![[catalog-bill-lewis-rat-l-trap-22-emerald-shiner.webp\|110]]<br>Emerald Shiner | ![[catalog-bill-lewis-rat-l-trap-23-firetiger.webp\|110]]<br>Firetiger | ![[catalog-bill-lewis-rat-l-trap-24-guacamole.webp\|110]]<br>Guacamole |
+> | ![[catalog-bill-lewis-rat-l-trap-25-honey-craw.webp\|110]]<br>Honey Craw | ![[catalog-bill-lewis-rat-l-trap-26-liv-n-chrome.webp\|110]]<br>Liv-N-Chrome | ![[catalog-bill-lewis-rat-l-trap-27-natural-craw.webp\|110]]<br>Natural Craw | ![[catalog-bill-lewis-rat-l-trap-28-newberry-craw.webp\|110]]<br>Newberry Craw |
+> | ![[catalog-bill-lewis-rat-l-trap-29-orange-crawfish.webp\|110]]<br>Orange Crawfish | ![[catalog-bill-lewis-rat-l-trap-30-pumpkin-perch.webp\|110]]<br>Pumpkin Perch | ![[catalog-bill-lewis-rat-l-trap-31-purple-nurple.webp\|110]]<br>Purple Nurple | ![[catalog-bill-lewis-rat-l-trap-32-rayburn-red-craw.webp\|110]]<br>Rayburn Red Craw |
+> | ![[catalog-bill-lewis-rat-l-trap-33-red-belly.webp\|110]]<br>Red Belly | ![[catalog-bill-lewis-rat-l-trap-34-red-chrome.webp\|110]]<br>Red Chrome | ![[catalog-bill-lewis-rat-l-trap-35-red-shad.webp\|110]]<br>Red Shad | ![[catalog-bill-lewis-rat-l-trap-36-red-side-gold-side-splatter.webp\|110]]<br>Red Side/Gold Side/Splatter |
+> | ![[catalog-bill-lewis-rat-l-trap-37-retro-red-bones.webp\|110]]<br>Retro Red Bones | ![[catalog-bill-lewis-rat-l-trap-38-royal-red-shad.webp\|110]]<br>Royal Red Shad | ![[catalog-bill-lewis-rat-l-trap-39-sexy-gold.webp\|110]]<br>Sexy Gold | ![[catalog-bill-lewis-rat-l-trap-40-sexy-west.webp\|110]]<br>Sexy West |
+> | ![[catalog-bill-lewis-rat-l-trap-41-silver-shad.webp\|110]]<br>Silver Shad | ![[catalog-bill-lewis-rat-l-trap-42-smallie-magic.webp\|110]]<br>Smallie Magic | ![[catalog-bill-lewis-rat-l-trap-43-strawberry-craw.webp\|110]]<br>Strawberry Craw | ![[catalog-bill-lewis-rat-l-trap-44-sunny-gill.webp\|110]]<br>Sunny Gill |
+> | ![[catalog-bill-lewis-rat-l-trap-45-tennessee-shad-gold.webp\|110]]<br>Tennessee Shad Gold | ![[catalog-bill-lewis-rat-l-trap-46-threadfin-shad.webp\|110]]<br>Threadfin Shad | ![[catalog-bill-lewis-rat-l-trap-47-toledo-gold.webp\|110]]<br>Toledo Gold | ![[catalog-bill-lewis-rat-l-trap-48-transparent.webp\|110]]<br>Transparent |
+> | ![[catalog-bill-lewis-rat-l-trap-49-violet-flash.webp\|110]]<br>Violet Flash | ![[catalog-bill-lewis-rat-l-trap-50-white-zombie.webp\|110]]<br>White Zombie | ![[catalog-bill-lewis-rat-l-trap-51-cali-craw.webp\|110]]<br>Cali Craw | ![[catalog-bill-lewis-rat-l-trap-52-diamond-dust.webp\|110]]<br>Diamond Dust |
+> | ![[catalog-bill-lewis-rat-l-trap-53-rayburn-gold-bones.webp\|110]]<br>Rayburn Gold Bones | ![[catalog-bill-lewis-rat-l-trap-54-swamp-craw.webp\|110]]<br>Swamp Craw |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Cali Craw, Chartreuse Crawdad, Chartreuse Flash, Chartreuse Shad, Chartreuse Shiner, Chrome Chartreuse |
+| stained | Cali Craw, Chartreuse Crawdad, Chartreuse Flash, Chartreuse Shad, Chartreuse Shiner, Chrome Chartreuse |
+| clear | Chrome Black Back (mine), American Shad, Bleeding Shiner Chrome, BNB Chrome, BNB Minnow, Bone Org Belly |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

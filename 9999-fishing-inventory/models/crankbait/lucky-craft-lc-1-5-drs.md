@@ -170,6 +170,26 @@ Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventor
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 5 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-lucky-craft-lc-1-5-drs-01-american-shad.webp\|110]]<br>American Shad | ![[catalog-lucky-craft-lc-1-5-drs-02-be-gill.webp\|110]]<br>BE Gill | ![[catalog-lucky-craft-lc-1-5-drs-03-pearl-threadfin.webp\|110]]<br>Pearl Threadfin | ![[catalog-lucky-craft-lc-1-5-drs-04-to-chart.webp\|110]]<br>TO Chart |
+> | ![[catalog-lucky-craft-lc-1-5-drs-05-to-shad.webp\|110]]<br>TO Shad |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | TO Chart |
+| stained | TO Chart |
+| clear | American Shad, Pearl Threadfin, TO Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Lucky_Craft_LC_15_DRS_Squarebill_Crankbaits/descpage-LCLCDRS.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

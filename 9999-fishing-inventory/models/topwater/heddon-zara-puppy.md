@@ -170,6 +170,26 @@ Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning 
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 7 colorways listed by the retailer (2 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-heddon-zara-puppy-01-baby-bass.webp\|110]]<br>Baby Bass | ![[catalog-heddon-zara-puppy-02-black-shiner.webp\|110]]<br>Black Shiner (mine) | ![[catalog-heddon-zara-puppy-03-black-shore-minnow.webp\|110]]<br>Black Shore Minnow | ![[catalog-heddon-zara-puppy-04-bone.webp\|110]]<br>Bone |
+> | ![[catalog-heddon-zara-puppy-05-clear.webp\|110]]<br>Clear | ![[catalog-heddon-zara-puppy-06-flitter-shad.webp\|110]]<br>Flitter Shad | ![[catalog-heddon-zara-puppy-07-g-finish-shad.webp\|110]]<br>G-Finish Shad (mine) |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Shiner (mine), Black Shore Minnow |
+| stained | Black Shiner (mine), Black Shore Minnow |
+| clear | G-Finish Shad (mine), Bone, Clear, Flitter Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

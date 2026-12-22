@@ -163,6 +163,26 @@ The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper an
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 5 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-6th-sense-jerkbait-01-106x.webp\|110]]<br>106X | ![[catalog-6th-sense-jerkbait-02-106sk.webp\|110]]<br>106SK | ![[catalog-6th-sense-jerkbait-03-106dd.webp\|110]]<br>106DD | ![[catalog-6th-sense-jerkbait-04-106si.webp\|110]]<br>106SI |
+> | ![[catalog-6th-sense-jerkbait-05-106ddsi.webp\|110]]<br>106DDSI |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | - |
+| stained | - |
+| clear | - |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://6thsensefishing.com/products/provoke-106-series).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

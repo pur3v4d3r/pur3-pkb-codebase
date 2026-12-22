@@ -171,6 +171,32 @@ Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackl
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 29 colorways listed by the retailer (1 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-strike-king-5xd-01-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[catalog-strike-king-5xd-02-powder-blue-back-char.webp\|110]]<br>Powder Blue Back Char (mine) | ![[catalog-strike-king-5xd-03-sexy-shad.webp\|110]]<br>Sexy Shad | ![[catalog-strike-king-5xd-04-bone-craw.webp\|110]]<br>Bone Craw |
+> | ![[catalog-strike-king-5xd-05-chart-spring-craw.webp\|110]]<br>Chart Spring Craw | ![[catalog-strike-king-5xd-06-demon-craw.webp\|110]]<br>Demon Craw | ![[catalog-strike-king-5xd-07-phantom-brown-craw.webp\|110]]<br>Phantom Brown Craw | ![[catalog-strike-king-5xd-08-barfish.webp\|110]]<br>Barfish |
+> | ![[catalog-strike-king-5xd-09-black-back-chart.webp\|110]]<br>Black Back/Chart | ![[catalog-strike-king-5xd-10-blue-gizzard-shad.webp\|110]]<br>Blue Gizzard Shad | ![[catalog-strike-king-5xd-11-chart-belly-craw.webp\|110]]<br>Chart Belly Craw | ![[catalog-strike-king-5xd-12-chart-perch.webp\|110]]<br>Chart Perch |
+> | ![[catalog-strike-king-5xd-13-chart-shad.webp\|110]]<br>Chart Shad | ![[catalog-strike-king-5xd-14-citrus-shad.webp\|110]]<br>Citrus Shad | ![[catalog-strike-king-5xd-15-gizzard-shad.webp\|110]]<br>Gizzard Shad | ![[catalog-strike-king-5xd-16-green-back-chart.webp\|110]]<br>Green Back/Chart |
+> | ![[catalog-strike-king-5xd-17-natural-bream.webp\|110]]<br>Natural Bream | ![[catalog-strike-king-5xd-18-natural-shad.webp\|110]]<br>Natural Shad | ![[catalog-strike-king-5xd-19-olive-shad.webp\|110]]<br>Olive Shad | ![[catalog-strike-king-5xd-20-oyster.webp\|110]]<br>Oyster |
+> | ![[catalog-strike-king-5xd-21-pro-blue.webp\|110]]<br>Pro Blue | ![[catalog-strike-king-5xd-22-rootbeer.webp\|110]]<br>Rootbeer | ![[catalog-strike-king-5xd-23-sexy-blue-back-herring.webp\|110]]<br>Sexy Blue Back Herring | ![[catalog-strike-king-5xd-24-summer-sexy-shad.webp\|110]]<br>Summer Sexy Shad |
+> | ![[catalog-strike-king-5xd-25-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad | ![[catalog-strike-king-5xd-26-chili-craw.webp\|110]]<br>Chili Craw | ![[catalog-strike-king-5xd-27-delta-red.webp\|110]]<br>Delta Red | ![[catalog-strike-king-5xd-28-tn-shad-2-0.webp\|110]]<br>TN Shad 2.0 |
+> | ![[catalog-strike-king-5xd-29-yellow-perch.webp\|110]]<br>Yellow Perch |  |  |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Powder Blue Back Char (mine), Black Back/Chart, Blue Gizzard Shad, Bone Craw, Chart Belly Craw, Chart Perch |
+| stained | Powder Blue Back Char (mine), Black Back/Chart, Blue Gizzard Shad, Bone Craw, Chart Belly Craw, Chart Perch |
+| clear | Gizzard Shad, Green Gizzard Shad, Natural Bream, Natural Shad, Olive Shad, Oyster |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/descpage-SK5XD.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |

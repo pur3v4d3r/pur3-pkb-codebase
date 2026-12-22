@@ -178,6 +178,28 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 
 <!-- AI-DEPTH-END -->
 
+## All catalog colorways
+
+> [!example]- 15 colorways listed by the retailer (0 marked as in my box)
+> Reference thumbnails from the retailer's colorway list (private, local files; source page linked below). An 'in my box' tag means a confirmed colorway of mine has the same name.
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[catalog-megabass-dog-x-diamante-01-bahama-milk-pearl.webp\|110]]<br>Bahama Milk Pearl | ![[catalog-megabass-dog-x-diamante-02-biwako-clear-gill.webp\|110]]<br>Biwako Clear Gill | ![[catalog-megabass-dog-x-diamante-03-black-python.webp\|110]]<br>Black Python | ![[catalog-megabass-dog-x-diamante-04-gg-bass.webp\|110]]<br>GG Bass |
+> | ![[catalog-megabass-dog-x-diamante-05-gg-deadly-black-shad.webp\|110]]<br>GG Deadly Black Shad | ![[catalog-megabass-dog-x-diamante-06-gg-perch.webp\|110]]<br>GG Perch | ![[catalog-megabass-dog-x-diamante-07-gg-wild-gill.webp\|110]]<br>GG Wild Gill | ![[catalog-megabass-dog-x-diamante-08-gp-clear-ayu.webp\|110]]<br>GP Clear Ayu |
+> | ![[catalog-megabass-dog-x-diamante-09-ht-kossori-shad.webp\|110]]<br>HT Kossori Shad | ![[catalog-megabass-dog-x-diamante-10-ht-tennessee-shad.webp\|110]]<br>HT Tennessee Shad | ![[catalog-megabass-dog-x-diamante-11-mat-shad.webp\|110]]<br>Mat Shad | ![[catalog-megabass-dog-x-diamante-12-mb-gizzard.webp\|110]]<br>MB Gizzard |
+> | ![[catalog-megabass-dog-x-diamante-13-megabass-sexy-shad.webp\|110]]<br>Megabass Sexy Shad | ![[catalog-megabass-dog-x-diamante-14-pagani-raigyo.webp\|110]]<br>Pagani Raigyo | ![[catalog-megabass-dog-x-diamante-15-sexy-french-pearl.webp\|110]]<br>Sexy French Pearl |  |
+
+### Best fits by water type (name-based, general practice)
+
+| Water | Colorways (strongest first) |
+|---|---|
+| tannic | Black Python, GG Deadly Black Shad, GG Perch |
+| stained | Black Python, GG Deadly Black Shad, GG Perch |
+| clear | Bahama Milk Pearl, Biwako Clear Gill, GP Clear Ayu, HT Kossori Shad, HT Tennessee Shad, Mat Shad |
+
+*Family is inferred from each colorway name by keyword rules, then rated for each water type with the same rule table used for my own lures (see [[guide-north-florida-water-types|North Florida water types]]). It is not a popularity ranking: no sales or catch data is used. Source: [retailer page](https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html).*
+
 ## Colorways in inventory
 
 | Colorway | Qty | Confidence |
