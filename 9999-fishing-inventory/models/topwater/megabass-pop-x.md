@@ -156,9 +156,9 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head|Unconfirmed - black/blue back, gold holographic sides, chartreuse head]] | 1 | medium |
-| [[megabass-pop-x-unconfirmed-largemouth-bass-print|Unconfirmed - largemouth bass print, green/gold sides, black dorsal]] | 1 | medium |
-| [[megabass-pop-x-unconfirmed-translucent-amber-cicada|Unconfirmed - translucent amber/yellow body, brown head, light mark on back]] | 1 | medium |
+| [[megabass-pop-x-blue-black-gold-chartreuse-head|black/blue back, gold holographic sides, chartreuse head]] | 1 | medium |
+| [[megabass-pop-x-largemouth-bass-print|largemouth bass print, green/gold sides, black dorsal]] | 1 | medium |
+| [[megabass-pop-x-translucent-amber-cicada|translucent amber/yellow body, brown head, light mark on back]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Pop_X/descpage-MBPOPX.html

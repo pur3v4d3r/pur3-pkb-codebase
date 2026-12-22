@@ -124,7 +124,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-6xd-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
-- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish (6th Sense Curve 55)]]
 
 ## My notes
@@ -139,5 +139,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

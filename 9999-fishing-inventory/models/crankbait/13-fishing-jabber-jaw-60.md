@@ -170,15 +170,15 @@ Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for cle
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]] | 1 | medium |
+| [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]] | 2 | medium |
 | [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-holographic-olive-shad|dark olive back, holographic rainbow scales, clear belly]] | 2 | medium |
 | [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]] | 1 | high |
 | [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]] | 2 | high |
 | [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]] | 1 | high |
+| [[13-fishing-jabber-jaw-60-brown-craw-orange-spots|red-brown craw back, gold sides, orange dots]] | 2 | medium |
 | [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]] | 2 | high |
-| [[13-fishing-jabber-jaw-60-unconfirmed-black-blue-green-scales|Unconfirmed — black back, blue-green scaled sides, blue belly]] | 1 | medium |
-| [[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head|Unconfirmed — black head, blue barred sides, yellow gill patch]] | 2 | medium |
-| [[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad|Unconfirmed — dark olive back, holographic rainbow scales, clear belly]] | 2 | medium |
-| [[13-fishing-jabber-jaw-60-unconfirmed-brown-craw-orange-spots|Unconfirmed — red-brown craw back, gold sides, orange dots]] | 2 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://ebay.com/itm/335371126292

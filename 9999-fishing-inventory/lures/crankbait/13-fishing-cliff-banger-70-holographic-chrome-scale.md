@@ -112,9 +112,9 @@ Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model no
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holo... (13 Fishing Scamp 60)]]
-- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
-- [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow hologr... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[13-fishing-scamp-60-holographic-chrome-red-belly-treble|silver-chrome with rainbow holographic foil,... (13 Fishing Scamp 60)]]
+- [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-pointer-holographic-scale-silver|chrome body with rainbow holographic scales (Lucky Craft Pointer (SP / Deep Diver))]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]]
 

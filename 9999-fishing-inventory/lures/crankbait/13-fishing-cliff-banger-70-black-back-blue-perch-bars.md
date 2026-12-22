@@ -109,7 +109,7 @@ Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model no
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg (13 Fishing Cliff Banger 70)]]
-- [[13-fishing-cliff-banger-70-unconfirmed-black-purple-back-clear|Unconfirmed — glossy black back with green/pu... (13 Fishing Cliff Banger 70)]]
+- [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, pu... (13 Fishing Cliff Banger 70)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-black-back-blue-perch-bars-actual-alt1.webp]]
@@ -126,5 +126,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]], [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-back-silver-shad-spot|deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye]]
 

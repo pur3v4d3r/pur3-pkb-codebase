@@ -21,15 +21,15 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 1 colorways, 1 lures.
 
-- [[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back|Unconfirmed - black/olive back, gold-olive holographic sides, white belly]] x1 - medium (review)
+- [[megabass-dog-x-diamante-olive-gold-dark-back|black/olive back, gold-olive holographic sides, white belly]] x1 - medium (review)
 
 ## [[megabass-vision-110|Megabass Ito Vision 110]]
 
 3 colorways, 3 lures.
 
-- [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic silver sides, chartreuse belly]] x1 - medium (review)
-- [[megabass-vision-110-unconfirmed-clear-pearl-white-red-eye|Unconfirmed - clear pearl white, red eye]] x1 - medium (review)
-- [[megabass-vision-110-unconfirmed-olive-back-blue-bars-silver|Unconfirmed - olive head, translucent blue/black barred back, silver sides]] x1 - medium (review)
+- [[megabass-vision-110-blue-back-chartreuse-belly|blue/black back, holographic silver sides, chartreuse belly]] x1 - medium (review)
+- [[megabass-vision-110-clear-pearl-white-red-eye|clear pearl white, red eye]] x1 - medium (review)
+- [[megabass-vision-110-olive-back-blue-bars-silver|olive head, translucent blue/black barred back, silver sides]] x1 - medium (review)
 
 ## [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]]
 
@@ -41,6 +41,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 3 colorways, 3 lures.
 
-- [[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head|Unconfirmed - black/blue back, gold holographic sides, chartreuse head]] x1 - medium (review)
-- [[megabass-pop-x-unconfirmed-largemouth-bass-print|Unconfirmed - largemouth bass print, green/gold sides, black dorsal]] x1 - medium (review)
-- [[megabass-pop-x-unconfirmed-translucent-amber-cicada|Unconfirmed - translucent amber/yellow body, brown head, light mark on back]] x1 - medium (review)
+- [[megabass-pop-x-blue-black-gold-chartreuse-head|black/blue back, gold holographic sides, chartreuse head]] x1 - medium (review)
+- [[megabass-pop-x-largemouth-bass-print|largemouth bass print, green/gold sides, black dorsal]] x1 - medium (review)
+- [[megabass-pop-x-translucent-amber-cicada|translucent amber/yellow body, brown head, light mark on back]] x1 - medium (review)

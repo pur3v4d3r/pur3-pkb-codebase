@@ -119,5 +119,5 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]], [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]]
+- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]]
 

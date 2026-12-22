@@ -123,7 +123,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yell... (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-white-black-fleck-red-gill-yellow-belly|white black fleck red gill yellow belly (Strike King Pro Model 3XD)]]
 - [[rebel-pop-r-white-red-gill-line|Bone (Rebel Pop-R (P60) 2.5)]]
 - [[rebel-pop-r-glow-white-yellow-eye|Bone (Rebel Pop-R (P60) 2.5)]]
 

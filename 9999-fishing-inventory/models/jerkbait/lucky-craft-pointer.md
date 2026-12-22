@@ -145,20 +145,20 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[lucky-craft-pointer-chartreuse-back-top-view|bright chartreuse back (top view only)]] | 1 | low |
 | [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]] | 2 | medium |
-| [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]] | 1 | low |
-| [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow holographic scales]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]] | 2 | medium |
-| [[lucky-craft-pointer-unconfirmed-full-chrome-red-eye|Unconfirmed - full chrome, black scale back, red eye]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-olive-perch-orange-throat|Unconfirmed - olive perch bars, pearl belly, orange throat]] | 2 | medium |
-| [[lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear|Unconfirmed - olive-gold back, pink-silver translucent sides]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-olive-black-pike-chrome|Unconfirmed - olive/black back with white drip bars, chrome sides]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only|Unconfirmed - pale pearl-gray (seen from top only)]] | 1 | low |
-| [[lucky-craft-pointer-unconfirmed-white-holographic-scales-chartreuse-head|Unconfirmed - pearl white, holographic scale dots, chartreuse head tint]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-ghost-chrome-chartreuse-belly|Unconfirmed - translucent ghost back, chrome sides, chartreuse belly]] | 1 | medium |
-| [[lucky-craft-pointer-unconfirmed-gold-perch-black-bars-clear|Unconfirmed - translucent gold perch with black bars]] | 1 | medium |
+| [[lucky-craft-pointer-holographic-scale-silver|chrome body with rainbow holographic scales]] | 1 | medium |
+| [[lucky-craft-pointer-chrome-perch-yellow-tail|chrome perch with yellow tail tip]] | 1 | medium |
+| [[lucky-craft-pointer-chrome-red-head-red-spots|chrome with red head and red spots]] | 1 | medium |
+| [[lucky-craft-pointer-blue-back-chrome-holographic|dark blue back, chrome sides, holographic scribble]] | 2 | medium |
+| [[lucky-craft-pointer-full-chrome-red-eye|full chrome, black scale back, red eye]] | 1 | medium |
+| [[lucky-craft-pointer-olive-perch-orange-throat|olive perch bars, pearl belly, orange throat]] | 2 | medium |
+| [[lucky-craft-pointer-olive-gold-back-pink-clear|olive-gold back, pink-silver translucent sides]] | 1 | medium |
+| [[lucky-craft-pointer-olive-black-pike-chrome|olive/black back with white drip bars, chrome sides]] | 1 | medium |
+| [[lucky-craft-pointer-pale-pearl-top-view-only|pale pearl-gray (seen from top only)]] | 1 | low |
+| [[lucky-craft-pointer-white-holographic-scales-chartreuse-head|pearl white, holographic scale dots, chartreuse head tint]] | 1 | medium |
+| [[lucky-craft-pointer-ghost-chrome-chartreuse-belly|translucent ghost back, chrome sides, chartreuse belly]] | 1 | medium |
+| [[lucky-craft-pointer-gold-perch-black-bars-clear|translucent gold perch with black bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_Pointer_Minnow/descpage-LCPT.html

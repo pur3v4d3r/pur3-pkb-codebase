@@ -117,9 +117,9 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly|Unconfirmed — olive craw orange belly (Rapala OG Slim 06 (Ott's Garage Slim))]]
+- [[rapala-og-slim-06-olive-craw-orange-belly|olive craw orange belly (Rapala OG Slim 06 (Ott's Garage Slim))]]
 - [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
-- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-black-gold-orange-scale|black gold orange scale (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rapala|Rapala]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]], [[rapala-og-slim-06-purple-back-chartreuse-pearl|Big Shad]]
+- Other colorways of this model: [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-olive-back-pearl-yellow-fin|olive back pearl yellow fin]], [[rapala-og-slim-06-olive-craw-orange-belly|olive craw orange belly]]
 

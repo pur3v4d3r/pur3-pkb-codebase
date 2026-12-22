@@ -160,7 +160,7 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back|Unconfirmed - black/olive back, gold-olive holographic sides, white belly]] | 1 | medium |
+| [[megabass-dog-x-diamante-olive-gold-dark-back|black/olive back, gold-olive holographic sides, white belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html

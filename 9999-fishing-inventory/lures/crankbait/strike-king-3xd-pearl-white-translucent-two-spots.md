@@ -118,8 +118,8 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body wi... (River2Sea Whopper Plopper 110)]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-... (River2Sea Whopper Plopper 110)]]
+- [[strike-king-kvd-2-5-squarebill-pearl-white-blue-sheen-yellow-stripe|Pearl-white body with blue sheen (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

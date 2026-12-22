@@ -124,7 +124,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-0-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash,... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
@@ -140,5 +140,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]], [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad]], [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch]], [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]]
+- Other colorways of this model: [[strike-king-kvd-1-0-squarebill-blue-gray-back-chartreuse-line-white-belly|blue-gray back, chartreuse lateral line, white belly]], [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly]], [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]], [[strike-king-kvd-1-0-squarebill-green-back-chartreuse-sides-orange-belly|dark green back, chartreuse sides, orange belly]]
 

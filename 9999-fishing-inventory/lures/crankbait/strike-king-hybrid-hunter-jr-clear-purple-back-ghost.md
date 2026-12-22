@@ -121,8 +121,8 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
-- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail|Unconfirmed - Clear/translucent body (River2Sea Whopper Plopper 90)]]
+- [[lucky-craft-lc-1-5-squarebill-clear-ghost-shad|clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[river2sea-whopper-plopper-90-clear-purple-brown-tail|Clear/translucent body (River2Sea Whopper Plopper 90)]]
 
 ## My notes
 

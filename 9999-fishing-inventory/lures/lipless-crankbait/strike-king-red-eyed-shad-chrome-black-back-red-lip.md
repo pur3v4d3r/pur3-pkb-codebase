@@ -107,7 +107,7 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[lucky-craft-pointer-unconfirmed-full-chrome-red-eye|Unconfirmed - full chrome, black scale back,... (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[lucky-craft-pointer-full-chrome-red-eye|full chrome, black scale back, red eye (Lucky Craft Pointer (SP / Deep Diver))]]
 
 ## My notes
 
@@ -121,5 +121,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots|Bleeding Chrome Black Back]], [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]], [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw]], [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly]]
+- Other colorways of this model: [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly]], [[strike-king-red-eyed-shad-blue-head-gold-body|blue head gold body]], [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly|bluegill green scaled yellow belly]], [[strike-king-red-eyed-shad-bluegill-realistic-print|bluegill realistic print]]
 

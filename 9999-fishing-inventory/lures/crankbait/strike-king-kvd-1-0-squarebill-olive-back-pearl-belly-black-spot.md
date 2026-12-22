@@ -125,7 +125,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pear... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot|Olive-green back fading to pearl sides (Strike King KVD 1.5 Deep Diver Squarebill)]]
 
 ## My notes
 
@@ -139,5 +139,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]], [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]], [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch]], [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]]
+- Other colorways of this model: [[strike-king-kvd-1-0-squarebill-blue-gray-back-chartreuse-line-white-belly|blue-gray back, chartreuse lateral line, white belly]], [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]], [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly]], [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]]
 

@@ -121,7 +121,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
 - [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]], [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]], [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]]
+- Other colorways of this model: [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]], [[strike-king-6xd-chrome-holographic-blue-tint|chrome holographic blue tint]]
 

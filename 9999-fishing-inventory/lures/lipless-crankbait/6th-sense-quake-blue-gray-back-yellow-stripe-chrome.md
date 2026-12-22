@@ -108,8 +108,8 @@ Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad (Strike King KVD 1.5 Deep Diver Squarebill)]]
+- [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 
@@ -123,5 +123,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]], [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]]
+- Other colorways of this model: [[6th-sense-quake-black-back-chrome|black back chrome]], [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]], [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]]
 

@@ -117,9 +117,9 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, wh... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white be... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, ora... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-green-back-white-black-head|chartreuse-green back, white belly, black hea... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]], [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]], [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]]
+- Other colorways of this model: [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]], [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]], [[strike-king-6xd-chrome-holographic-blue-tint|chrome holographic blue tint]]
 

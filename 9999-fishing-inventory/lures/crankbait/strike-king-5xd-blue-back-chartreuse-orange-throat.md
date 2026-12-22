@@ -117,7 +117,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
 - [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 6XD)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, ye... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes
 

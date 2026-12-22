@@ -119,8 +119,8 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pear... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-gray-back-pearl-shad-spot|Gray/smoke back (Strike King KVD 1.5 Deep Diver Squarebill)]]
+- [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot|Olive-green back fading to pearl sides (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]], [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]], [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]]
 

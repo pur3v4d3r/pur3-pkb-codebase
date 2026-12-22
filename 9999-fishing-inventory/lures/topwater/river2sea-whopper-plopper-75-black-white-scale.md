@@ -7,8 +7,8 @@ tags:
 - fishing/color/black-blue
 - fishing/id/medium
 aliases:
-- River2Sea Whopper Plopper 75 - Unconfirmed - Gloss black body
-- River2Sea Whopper Plopper 75 Unconfirmed - Gloss black body
+- River2Sea Whopper Plopper 75 - Gloss black body
+- River2Sea Whopper Plopper 75 Gloss black body
 status: seedling
 certainty: provisional
 created: '2026-12-20'
@@ -26,7 +26,7 @@ model: Whopper Plopper 75
 size_label: '75'
 category: topwater
 subcategory: plopper
-color: Unconfirmed - Gloss black body
+color: Gloss black body
 color_confirmed: false
 color_family: black-blue
 quantity: 1
@@ -50,12 +50,12 @@ regional_fit_stained: good
 regional_fit_clear: situational
 depth_mode: surface
 ---
-# River2Sea Whopper Plopper 75 - Unconfirmed - Gloss black body
+# River2Sea Whopper Plopper 75 - Gloss black body
 
 ![[river2sea-whopper-plopper-75-black-white-scale-actual.webp]]
 
 > [!abstract] Overview
-> <span style='color: #FFC700;'>River2Sea Whopper Plopper 75 - Unconfirmed - Gloss black body</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]. Category: [[moc-category-topwater|Topwater Baits]].
+> <span style='color: #FFC700;'>River2Sea Whopper Plopper 75 - Gloss black body</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]. Category: [[moc-category-topwater|Topwater Baits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
 > Colorway name is NOT confirmed; identification is medium.
@@ -64,7 +64,7 @@ depth_mode: surface
 
 ## Identification
 
-[**Colorway**:: Unconfirmed - Gloss black body]
+[**Colorway**:: Gloss black body]
 
 [**Colorway-Confirmed**:: no (descriptive placeholder)]
 
@@ -127,5 +127,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars]], [[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad|Unconfirmed - White body]]
+- Other colorways of this model: [[river2sea-whopper-plopper-75-perch-orange-fin|Olive-gold back with black bars]], [[river2sea-whopper-plopper-75-white-chartreuse-shad|White body]]
 

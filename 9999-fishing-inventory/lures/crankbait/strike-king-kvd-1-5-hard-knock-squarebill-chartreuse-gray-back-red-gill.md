@@ -120,8 +120,8 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash,... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-3xd-yellow-orange-black-fleck|yellow orange black fleck (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
@@ -139,5 +139,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw|Chili Craw]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]]
+- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots|gray/silver body, black bars with blue sheen, copper spots, orange head]], [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line|pearl white with blue glitter, gray back, yellow-chartreuse lateral line]]
 

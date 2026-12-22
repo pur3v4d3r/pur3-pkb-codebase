@@ -75,7 +75,7 @@ def sval(spec, key):
 
 
 def model_title(m):
-    t = f"{m['brand']} {m['model']}"
+    t = f"{m['brand']} {re.sub(r' *[(][^)]*unconfirmed[^)]*[)]', '', m['model'], flags=re.I).strip()}"
     sz = m.get("size_label")
     if sz and str(sz).lower() not in m["model"].lower():
         t += f" {sz}"
@@ -113,6 +113,12 @@ def fm_block(d):
 def clean(v):
     """Make a value safe inside a single-line Dataview inline field."""
     return re.sub(r"\s*\n\s*", " ", str(v)).replace("]", ")")
+
+
+def dc(i):
+    """Display color: strip a leading 'Unconfirmed -' marker (status lives in the color_confirmed frontmatter flag)."""
+    c = i["color"]
+    return re.sub(r"^unconfirmed\W*", "", c, flags=re.I).strip() or c
 
 
 def span(color, txt):
@@ -170,7 +176,7 @@ def main():
     alias_count = defaultdict(int)
     for i in items:
         m_ = models[i["model_slug"]]
-        for a in {f"{model_title(m_)} - {i['color']}", f"{m_['brand']} {m_['model']} {i['color']}"}:
+        for a in {f"{model_title(m_)} - {dc(i)}", f"{m_['brand']} {m_['model']} {dc(i)}"}:
             alias_count[a.lower()] += 1
     for m_ in models.values():
         for a in {model_title(m_), f"{m_['brand']} {m_['model']}"}:
@@ -187,7 +193,7 @@ def main():
             warnings.append(f"skipped (unparseable frontmatter, fix it by hand): {path.name}")
             continue
         sp = m["specs"]
-        title = f"{model_title(m)} - {i['color']}"
+        title = f"{model_title(m)} - {dc(i)}"
         imgs = i.get("images", {})
         actual = imgs.get("actual")
         if actual and not (ATT / actual).exists():
@@ -200,7 +206,7 @@ def main():
             "tags": ["fishing/lure", f"fishing/{cat}/{m.get('subcategory', 'other')}",
                      f"fishing/brand/{brand_slug(m['brand'])}", f"fishing/color/{i['color_family']}",
                      f"fishing/id/{conf}"],
-            "aliases": uniq(dict.fromkeys([title, f"{m['brand']} {m['model']} {i['color']}"])) or [i["item_slug"]],
+            "aliases": uniq(dict.fromkeys([title, f"{m['brand']} {m['model']} {dc(i)}"])) or [i["item_slug"]],
             "status": "seedling",
             "certainty": {"high": "established", "medium": "provisional", "low": "speculative"}[conf],
             "created": own.get("_created", TODAY), "modified": TODAY,
@@ -211,7 +217,7 @@ def main():
             "model_slug": i["model_slug"],
             "brand": m["brand"], "model": m["model"], "size_label": m.get("size_label"),
             "category": cat, "subcategory": m.get("subcategory"),
-            "color": i["color"], "color_confirmed": i["color_confirmed"], "color_family": i["color_family"],
+            "color": dc(i), "color_confirmed": i["color_confirmed"], "color_family": i["color_family"],
             "quantity": own.get("quantity", i["quantity"]),
             "inventory_status": own.get("inventory_status", i["inventory_status"]),
             "storage_location": own.get("storage_location", ""),
@@ -260,7 +266,7 @@ def main():
             rs = "\n".join(f"> - {r}" for r in i["review_reasons"])
             b.append(f"> [!attention] Verification notes\n{rs}\n")
         b.append("## Identification\n")
-        b.append(f"[**Colorway**:: {i['color']}]\n")
+        b.append(f"[**Colorway**:: {dc(i)}]\n")
         b.append(f"[**Colorway-Confirmed**:: {'yes' if i['color_confirmed'] else 'no (descriptive placeholder)'}]\n")
         b.append(f"[**Color-Family**:: {wl(moc_color(i['color_family']), FAM_LABEL[i['color_family']])}]\n")
         b.append(f"[**Appearance**:: {clean(i['color_description'])}]\n")
@@ -290,7 +296,7 @@ def main():
         if sim:
             b.append("## Similar finishes in my box\n")
             b.append("Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):\n")
-            b.extend(f"- {wl(x_['slug'], (lambda c_: c_ if len(c_) <= 48 else c_[:45].rstrip() + '...')(by_slug[x_['slug']]['color']) + ' (' + model_title(models[by_slug[x_['slug']]['model_slug']]) + ')')}" for x_ in sim)
+            b.extend(f"- {wl(x_['slug'], (lambda c_: c_ if len(c_) <= 48 else c_[:45].rstrip() + '...')(dc(by_slug[x_['slug']])) + ' (' + model_title(models[by_slug[x_['slug']]['model_slug']]) + ')')}" for x_ in sim)
             b.append("")
         if alts:
             b.append("> [!example]- Alternate photo views\n" + "\n".join(f"> ![[{a}]]" for a in alts) + "\n")
@@ -301,7 +307,7 @@ def main():
         b.append(f"- Model: {wl(i['model_slug'], model_title(m))}\n- Brand: {wl(moc_brand(m['brand']), m['brand'])}\n"
                  f"- Category: {wl(moc_cat(cat), CAT_LABEL[cat])}\n- Color family: {wl(moc_color(i['color_family']), FAM_LABEL[i['color_family']])}")
         if sibs:
-            b.append("- Other colorways of this model: " + ", ".join(wl(s["item_slug"], s["color"]) for s in sibs))
+            b.append("- Other colorways of this model: " + ", ".join(wl(s["item_slug"], dc(s)) for s in sibs))
         b.append("")
         write(path, fm_block(fm) + "\n".join(b) + "\n")
         n_item += 1
@@ -427,8 +433,8 @@ def main():
         b.append("## Colorways in inventory\n")
         if its:
             b.append("| Colorway | Qty | Confidence |\n|---|---|---|")
-            for x in sorted(its, key=lambda z: z["color"].lower()):
-                b.append(f"| {wl(x['item_slug'], x['color'])} | {eff_qty[x['item_slug']]} | {x['id_confidence']} |")
+            for x in sorted(its, key=lambda z: dc(z).lower()):
+                b.append(f"| {wl(x['item_slug'], dc(x))} | {eff_qty[x['item_slug']]} | {x['id_confidence']} |")
             b.append("")
         else:
             b.append("No colorways recorded.\n")
@@ -460,7 +466,7 @@ def main():
     # ------------------------------------------------------------------ MOCs
     def item_line(x):
         flag = " (review)" if x["needs_human_review"] else ""
-        return f"- {wl(x['item_slug'], x['color'])} x{eff_qty[x['item_slug']]} - {x['id_confidence']}{flag}"
+        return f"- {wl(x['item_slug'], dc(x))} x{eff_qty[x['item_slug']]} - {x['id_confidence']}{flag}"
 
     def moc_fm(title, tags, up):
         return fm_block({"type": "moc", "tags": ["moc", "fishing"] + tags, "aliases": [title], "status": "seedling",
@@ -469,7 +475,7 @@ def main():
     def models_section(slugs):
         out = []
         for s in sorted(slugs, key=lambda z: model_title(models[z]).lower()):
-            its = sorted(by_model.get(s, []), key=lambda z: z["color"].lower())
+            its = sorted(by_model.get(s, []), key=lambda z: dc(z).lower())
             out.append(f"## {wl(s, model_title(models[s]))}\n\n{len(its)} colorways, {sum(eff_qty[x['item_slug']] for x in its)} lures.\n")
             out.extend(item_line(x) for x in its)
             out.append("")
@@ -501,7 +507,7 @@ def main():
         for x in its:
             grp[x["model_slug"]].append(x)
         for s in sorted(grp, key=lambda z: model_title(models[z]).lower()):
-            txt += f"### {wl(s, model_title(models[s]))}\n\n" + "\n".join(item_line(x) for x in sorted(grp[s], key=lambda z: z["color"].lower())) + "\n\n"
+            txt += f"### {wl(s, model_title(models[s]))}\n\n" + "\n".join(item_line(x) for x in sorted(grp[s], key=lambda z: dc(z).lower())) + "\n\n"
         write(VAULT / "mocs" / f"{moc_color(f)}.md", txt)
 
     # ------------------------------------------------------------------ field guides (deterministic, no LLM)

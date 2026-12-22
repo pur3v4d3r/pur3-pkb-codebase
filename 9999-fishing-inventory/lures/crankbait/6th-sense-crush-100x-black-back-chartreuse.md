@@ -116,8 +116,8 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
-- [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly (Strike King Red Eyed Shad)]]
+- [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly (Strike King Red Eyed Shad)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]], [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]], [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad]], [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble]]
+- Other colorways of this model: [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly]], [[6th-sense-crush-100x-black-chrome-holo-shad|black chrome holo shad]], [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]], [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble]]
 

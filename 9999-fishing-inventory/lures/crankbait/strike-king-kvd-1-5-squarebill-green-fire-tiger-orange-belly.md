@@ -122,7 +122,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-1-5-squarebill-green-orange-tiger|Green Pump Craw (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly (6th Sense Crush 100X Squarebill)]]
 
 ## My notes
 
@@ -136,5 +136,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]], [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]], [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]]
 

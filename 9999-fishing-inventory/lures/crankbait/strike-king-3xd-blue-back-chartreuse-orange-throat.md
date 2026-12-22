@@ -124,7 +124,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
 - [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 6XD)]]
-- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-chartreuse-yellow-red-gill|chartreuse yellow red gill (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]], [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

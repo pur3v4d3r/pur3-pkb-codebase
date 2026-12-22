@@ -7,7 +7,7 @@ tags:
 - fishing/color/black-blue
 - fishing/id/medium
 aliases:
-- Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw
+- Strike King KVD 1.5 Deep Diver Squarebill - Brown Craw
 - Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) Brown Craw
 status: seedling
 certainty: provisional
@@ -50,7 +50,7 @@ regional_fit_stained: good
 regional_fit_clear: situational
 depth_mode: fixed-dive
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw
+# Strike King KVD 1.5 Deep Diver Squarebill - Brown Craw
 
 ![[strike-king-kvd-1-5-deep-squarebill-solid-black-dark-actual.webp]]
 
@@ -60,7 +60,7 @@ depth_mode: fixed-dive
 > Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
 
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Brown Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill - Brown Craw</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
 > Colorway name is confirmed; identification is medium.
@@ -96,7 +96,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 ## Using this color
 
 > [!helpful-tip] Black / Blue at a glance
-> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
+> Best in: muddy, stained or dark water; low light, night, and heavy cover. Full notes: [[moc-color-black-blue]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]].
 
 ## Color guidance
 
@@ -120,9 +120,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 
 ## Related
 
-- Model: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
+- Model: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle|Bright lime/green back fading to chartreuse yellow sides and belly]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw|Chartreuse yellow body with brown/orange tiger-barred back]]
 

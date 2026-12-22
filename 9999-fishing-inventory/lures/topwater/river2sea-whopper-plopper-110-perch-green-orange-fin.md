@@ -108,9 +108,9 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars (River2Sea Whopper Plopper 75)]]
-- [[lucky-craft-pointer-unconfirmed-olive-perch-orange-throat|Unconfirmed - olive perch bars, pearl belly,... (Lucky Craft Pointer (SP / Deep Diver))]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark ver... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[river2sea-whopper-plopper-75-perch-orange-fin|Olive-gold back with black bars (River2Sea Whopper Plopper 75)]]
+- [[lucky-craft-pointer-olive-perch-orange-throat|olive perch bars, pearl belly, orange throat (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[strike-king-kvd-2-5-squarebill-yellow-perch-orange-spot|Yellow-olive back with dark vertical perch ba... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -124,5 +124,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-solid-white|Powder]], [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]]
+- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]], [[river2sea-whopper-plopper-110-solid-white|Powder]]
 

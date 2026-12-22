@@ -25,28 +25,28 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]] x1 - high
 - [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It]] x1 - high
 - [[river2sea-whopper-plopper-110-black-white-scale|Loon]] x1 - high
+- [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]] x1 - medium (review)
 - [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]] x1 - high
 - [[river2sea-whopper-plopper-110-solid-white|Powder]] x1 - high
-- [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]] x1 - medium (review)
 
 ## [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]
 
 3 colorways, 3 lures.
 
-- [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body]] x1 - medium (review)
-- [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars]] x1 - medium (review)
-- [[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad|Unconfirmed - White body]] x1 - medium (review)
+- [[river2sea-whopper-plopper-75-black-white-scale|Gloss black body]] x1 - medium (review)
+- [[river2sea-whopper-plopper-75-perch-orange-fin|Olive-gold back with black bars]] x1 - medium (review)
+- [[river2sea-whopper-plopper-75-white-chartreuse-shad|White body]] x1 - medium (review)
 
 ## [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]]
 
 9 colorways, 9 lures.
 
+- [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]] x1 - medium (review)
 - [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]] x1 - high
+- [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]] x1 - medium (review)
+- [[river2sea-whopper-plopper-90-clear-purple-holo-glitter|Clear body with purple iridescent sheen]] x1 - medium (review)
+- [[river2sea-whopper-plopper-90-clear-purple-brown-tail|Clear/translucent body]] x1 - medium (review)
 - [[river2sea-whopper-plopper-90-black-white-scale|Loon]] x1 - high
-- [[river2sea-whopper-plopper-90-unconfirmed-black-spotted-holo-clear-belly|Unconfirmed - Black spotted silver-holographic back]] x1 - medium (review)
-- [[river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail|Unconfirmed - Chartreuse back fading to clear/silver sides]] x1 - medium (review)
-- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter|Unconfirmed - Clear body with purple iridescent sheen]] x1 - medium (review)
-- [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail|Unconfirmed - Clear/translucent body]] x1 - medium (review)
-- [[river2sea-whopper-plopper-90-unconfirmed-matte-yellow-brown-olive|Unconfirmed - Matte translucent yellow-amber belly with olive-brown back a]] x1 - medium (review)
-- [[river2sea-whopper-plopper-90-unconfirmed-green-back-black-bars-clear-belly|Unconfirmed - Olive-green back with black vertical bars]] x1 - medium (review)
+- [[river2sea-whopper-plopper-90-matte-yellow-brown-olive|Matte translucent yellow-amber belly with olive-brown back a]] x1 - medium (review)
+- [[river2sea-whopper-plopper-90-green-back-black-bars-clear-belly|Olive-green back with black vertical bars]] x1 - medium (review)
 - [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]] x1 - high

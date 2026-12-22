@@ -154,13 +154,13 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[rebel-pop-r-chrome-black-back-crosshatch|black back, chrome cross-hatch sides, yellow eye]] | 2 | medium |
 | [[rebel-pop-r-glow-white-yellow-eye|Bone]] | 1 | medium |
 | [[rebel-pop-r-white-red-gill-line|Bone]] | 1 | medium |
 | [[rebel-pop-r-fire-tiger|Fire Tiger]] | 1 | high |
 | [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]] | 2 | high |
 | [[rebel-pop-r-smooth-silver-black-back|Pearl Black]] | 1 | medium |
-| [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]] | 2 | medium |
-| [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth]] | 1 | low |
+| [[rebel-pop-r-white-back-chrome-crosshatch|pearl white back, chrome cross-hatch sides, red mouth]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html

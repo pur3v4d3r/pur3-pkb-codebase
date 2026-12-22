@@ -164,8 +164,8 @@ The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill|Unconfirmed — blue back pearl pink gill]] | 1 | low |
-| [[6th-sense-cloud-9-c15-unconfirmed-green-back-orange-perch|Unconfirmed — green back orange perch]] | 1 | medium |
+| [[6th-sense-cloud-9-c15-blue-back-pearl-pink-gill|blue back pearl pink gill]] | 1 | low |
+| [[6th-sense-cloud-9-c15-green-back-orange-perch|green back orange perch]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/cloud-series

@@ -120,9 +120,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-hard-knock-squarebi
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
-- [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-bright-red-craw-orange-belly|bright red craw orange belly (Strike King Red Eyed Shad)]]
 
 > [!example]- Alternate photo views
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw-actual-alt1.webp]]
@@ -139,5 +139,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]]
+- Other colorways of this model: [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]], [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly]], [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown scale print, black spot]], [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots|gray/silver body, black bars with blue sheen, copper spots, orange head]]
 

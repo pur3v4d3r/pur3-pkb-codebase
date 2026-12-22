@@ -122,9 +122,9 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic|Unconfirmed — metallic gold-olive body (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver s... (13 Fishing Scamp 60)]]
+- [[strike-king-kvd-1-5-squarebill-gold-olive-metallic|metallic gold-olive body (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

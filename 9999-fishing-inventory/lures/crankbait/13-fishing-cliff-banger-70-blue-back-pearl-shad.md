@@ -110,9 +110,9 @@ Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model no
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver... (Heddon Zara Spook 4.5)]]
-- [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides (Heddon Zara Spook 4.5)]]
-- [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, c... (13 Fishing Scamp 60)]]
+- [[heddon-zara-spook-red-head-chartreuse-back-silver-sides|red head chartreuse back silver sides (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-pink-back-silver-sides|pink back silver sides (Heddon Zara Spook 4.5)]]
+- [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver s... (13 Fishing Scamp 60)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual-alt1.webp]]
@@ -129,5 +129,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]], [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]], [[13-fishing-cliff-banger-70-blue-back-silver-shad-spot|deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye]]
 

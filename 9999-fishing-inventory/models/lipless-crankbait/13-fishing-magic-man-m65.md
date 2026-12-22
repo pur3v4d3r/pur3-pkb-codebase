@@ -164,9 +164,9 @@ Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, an
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly]] | 1 | medium |
-| [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides]] | 1 | medium |
-| [[13-fishing-magic-man-m65-unconfirmed-silver-holographic-shad|Unconfirmed - silver holographic]] | 1 | medium |
+| [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly]] | 1 | medium |
+| [[13-fishing-magic-man-m65-olive-back-silver-sides|olive back, silver sides]] | 1 | medium |
+| [[13-fishing-magic-man-m65-silver-holographic-shad|silver holographic]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/collections/lipless-crankbaits/products/13-fishing-magic-man-multi-pitch-lipless-crankbait

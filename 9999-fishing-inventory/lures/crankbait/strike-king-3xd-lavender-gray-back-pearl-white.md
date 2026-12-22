@@ -123,9 +123,9 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -139,5 +139,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

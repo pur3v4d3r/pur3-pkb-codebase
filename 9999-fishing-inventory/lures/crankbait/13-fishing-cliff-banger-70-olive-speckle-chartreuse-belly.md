@@ -108,9 +108,9 @@ Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model no
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+- [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 - [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
-- [[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars|Unconfirmed — translucent olive-green body, b... (Tactical Bassin DD Crank 75)]]
+- [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars|translucent olive-green body, black bars (Tactical Bassin DD Crank 75)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual-alt1.webp]]
@@ -127,5 +127,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]]
 

@@ -158,9 +158,9 @@ Versus the 90 and 75: the 110 is bigger and heavier (1 oz vs about 1/2 oz) and c
 | [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]] | 1 | high |
 | [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It]] | 1 | high |
 | [[river2sea-whopper-plopper-110-black-white-scale|Loon]] | 1 | high |
+| [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]] | 1 | medium |
 | [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]] | 1 | high |
 | [[river2sea-whopper-plopper-110-solid-white|Powder]] | 1 | high |
-| [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.fishermanswarehouse.com/www/site/web/product/river2sea-whopper-plopper-110/127513

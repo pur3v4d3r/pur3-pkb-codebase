@@ -116,7 +116,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[strike-king-6xd-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
 - [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
@@ -132,5 +132,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-black-green-ribs|Wicked Firetiger]], [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad]], [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill]], [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char]]
+- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-black-back-gold-chrome|Black back with scale pattern]], [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back]], [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back]], [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back]]
 

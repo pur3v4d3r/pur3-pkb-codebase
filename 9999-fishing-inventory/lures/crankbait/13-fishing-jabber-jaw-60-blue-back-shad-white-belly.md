@@ -112,9 +112,9 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-back-tan-belly|Unconfirmed — Black head/back fading to blue-... (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
+- [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt1.webp]]
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]], [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]], [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]], [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]]
 

@@ -166,7 +166,7 @@ Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-scamp-1-5-unconfirmed-olive-speckle-white-belly|Unconfirmed — olive-yellow back with black speckle, white belly, black spot and gold eye]] | 1 | medium |
+| [[13-fishing-scamp-1-5-olive-speckle-white-belly|olive-yellow back with black speckle, white belly, black spot and gold eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/products/13-fishing-scamp-1-5-2-5-squarebill-crankbait

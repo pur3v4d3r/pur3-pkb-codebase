@@ -33,8 +33,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 **9 to 14 ft**
 
-- Clear water: [[6th-sense-curve-55|6th Sense Curve 55]] x4, [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] x20, [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19, [[strike-king-3xd|Strike King Pro Model 3XD]] x28
-- Stained water: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] x20, [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19, [[strike-king-3xd|Strike King Pro Model 3XD]] x28
+- Clear water: [[6th-sense-curve-55|6th Sense Curve 55]] x4, [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] x20, [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19, [[strike-king-3xd|Strike King Pro Model 3XD]] x28
+- Stained water: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] x20, [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19, [[strike-king-3xd|Strike King Pro Model 3XD]] x28
 
 **15 ft and deeper**
 

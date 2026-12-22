@@ -152,7 +152,7 @@ Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventor
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lc-1-5-drs-unconfirmed-gold-black-hologram|Unconfirmed — gold black hologram]] | 1 | medium |
+| [[lucky-craft-lc-1-5-drs-gold-black-hologram|gold black hologram]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LC_15_DRS_Squarebill_Crankbaits/descpage-LCLCDRS.html

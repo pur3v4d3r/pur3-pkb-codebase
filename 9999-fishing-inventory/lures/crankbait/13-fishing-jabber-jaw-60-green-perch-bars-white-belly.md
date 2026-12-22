@@ -112,7 +112,7 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+- [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 - [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
 - [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
 
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]], [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]]
 

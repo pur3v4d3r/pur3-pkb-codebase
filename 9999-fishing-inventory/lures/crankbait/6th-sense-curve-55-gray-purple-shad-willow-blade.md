@@ -124,9 +124,9 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[strike-king-3xd-lavender-gray-back-pearl-white|Chartreuse Shad (Strike King Pro Model 3XD)]]
-- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
+- [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
 
 ## My notes
 
@@ -140,5 +140,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]]
+- Other colorways of this model: [[6th-sense-curve-55-black-gold-sheen-top-gray-shad|black gold sheen top gray shad]], [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]]
 

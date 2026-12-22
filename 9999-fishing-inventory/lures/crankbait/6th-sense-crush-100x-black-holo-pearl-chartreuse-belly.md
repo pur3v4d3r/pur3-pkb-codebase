@@ -121,9 +121,9 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic si... (Megabass Ito Vision 110)]]
-- [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad (6th Sense Crush 100X Squarebill)]]
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[megabass-vision-110-blue-back-chartreuse-belly|blue/black back, holographic silver sides, ch... (Megabass Ito Vision 110)]]
+- [[6th-sense-crush-100x-black-chrome-holo-shad|black chrome holo shad (6th Sense Crush 100X Squarebill)]]
+- [[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill|chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly-actual-alt1.webp]]
@@ -140,5 +140,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]], [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]], [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad]], [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble]]
+- Other colorways of this model: [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]], [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly]], [[6th-sense-crush-100x-black-chrome-holo-shad|black chrome holo shad]], [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble]]
 

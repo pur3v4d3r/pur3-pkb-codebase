@@ -121,7 +121,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[rebel-pop-r-fire-tiger|Fire Tiger (Rebel Pop-R (P60) 2.5)]]
-- [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars,... (13 Fishing Scamp 60)]]
+- [[13-fishing-scamp-60-green-perch-orange-belly|lime-green back with grey bars, white-pearl s... (13 Fishing Scamp 60)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

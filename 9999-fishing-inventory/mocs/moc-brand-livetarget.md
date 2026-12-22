@@ -21,4 +21,4 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 1 colorways, 1 lures.
 
-- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly]] x1 - low (review)
+- [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly]] x1 - low (review)

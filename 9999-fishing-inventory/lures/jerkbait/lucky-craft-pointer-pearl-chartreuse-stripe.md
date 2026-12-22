@@ -119,7 +119,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
 - [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
-- [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-pearl-white-tan-back-spot|pearl white tan back spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-jerkbait|Jerkbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
+- Other colorways of this model: [[lucky-craft-pointer-blue-back-chrome-holographic|dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-chartreuse-back-top-view|bright chartreuse back (top view only)]], [[lucky-craft-pointer-chrome-perch-yellow-tail|chrome perch with yellow tail tip]], [[lucky-craft-pointer-chrome-red-head-red-spots|chrome with red head and red spots]]
 

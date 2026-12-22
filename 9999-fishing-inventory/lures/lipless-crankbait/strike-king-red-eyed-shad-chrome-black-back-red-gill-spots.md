@@ -115,5 +115,5 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back]], [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]], [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw]], [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly]]
+- Other colorways of this model: [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly]], [[strike-king-red-eyed-shad-blue-head-gold-body|blue head gold body]], [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly|bluegill green scaled yellow belly]], [[strike-king-red-eyed-shad-bluegill-realistic-print|bluegill realistic print]]
 

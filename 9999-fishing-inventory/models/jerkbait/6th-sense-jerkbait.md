@@ -144,8 +144,8 @@ The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper an
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-jerkbait-unconfirmed-olive-back-chrome-dark-eye|Unconfirmed - olive back, chrome-white sides, dark eye]] | 1 | medium |
-| [[6th-sense-jerkbait-unconfirmed-black-olive-back-red-eye|Unconfirmed - olive-black back, chrome-white sides, red eye]] | 1 | medium |
+| [[6th-sense-jerkbait-olive-back-chrome-dark-eye|olive back, chrome-white sides, dark eye]] | 1 | medium |
+| [[6th-sense-jerkbait-black-olive-back-red-eye|olive-black back, chrome-white sides, red eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/provoke-106-series

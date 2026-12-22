@@ -39,38 +39,38 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 8 colorways, 11 lures.
 
 - [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]] x2 - high
+- [[strike-king-kvd-1-0-squarebill-blue-gray-back-chartreuse-line-white-belly|blue-gray back, chartreuse lateral line, white belly]] x1 - medium (review)
 - [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch]] x1 - medium (review)
+- [[strike-king-kvd-1-0-squarebill-green-back-chartreuse-sides-orange-belly|dark green back, chartreuse sides, orange belly]] x1 - medium (review)
+- [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly]] x2 - medium (review)
 - [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] x1 - high
+- [[strike-king-kvd-1-0-squarebill-orange-tiger-black-bars-olive-back|olive/yellow back, black tiger bars, orange belly and throat]] x2 - medium (review)
 - [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad]] x1 - medium (review)
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]] x1 - medium (review)
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-green-back-chartreuse-sides-orange-belly|Unconfirmed — dark green back, chartreuse sides, orange belly]] x1 - medium (review)
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black bars, orange belly]] x2 - medium (review)
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-orange-tiger-black-bars-olive-back|Unconfirmed — olive/yellow back, black tiger bars, orange belly and throat]] x2 - medium (review)
 
-## [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
+## [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]
 
 20 colorways, 20 lures.
 
+- [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle|Bright lime/green back fading to chartreuse yellow sides and belly]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-solid-black-dark|Brown Craw]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw|Chartreuse yellow body with brown/orange tiger-barred back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] x1 - high
 - [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-gray-back-pearl-shad-spot|Gray/smoke back]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint|Green-olive back]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-lime-speckled|Lime-chartreuse body]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-olive-bluegill-red-hooks|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] x1 - high
+- [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot|Olive-green back fading to pearl sides]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-orange-yellow-honeycomb|Orange-amber back fading to yellow belly]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-pearl-white-olive-back-speckle|Pearl/off-white sides]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] x1 - high
 - [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pearl sides]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-orange-yellow-honeycomb|Unconfirmed — Orange-amber back fading to yellow belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-pearl-white-olive-back-speckle|Unconfirmed — Pearl/off-white sides]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-pearl-white|Unconfirmed — Solid pearl white body with faint iridescent blue/lilac sheen]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body with honeycomb scale pattern]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-olive-back-black-spot|Unconfirmed — White/pearl sides and belly]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-solid-pearl-white|Solid pearl white body with faint iridescent blue/lilac sheen]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-yellow-honeycomb-red-gill|Solid yellow-chartreuse body with honeycomb scale pattern]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill|White/pearl body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-white-olive-back-black-spot|White/pearl sides and belly]] x1 - medium (review)
 
 ## [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]
 
@@ -78,81 +78,81 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 - [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw|Chili Craw]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] x1 - medium (review)
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back, black spot]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots|gray/silver body, black bars with blue sheen, copper spots, orange head]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown scale print, black spot]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line|pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot|pearl white, gray scaled back, black spot]] x1 - medium (review)
 
 ## [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
 19 colorways, 19 lures.
 
+- [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome|black back, chrome/pearl sides with purple sheen]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome|black scaled back, green stripe, chrome/silver sides]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, orange throat]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-green-back-white-black-head|chartreuse-green back, white belly, black head patch]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-dark-red-black-top-view-only|dark red/black back (top view only)]] x1 - low (review)
 - [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and gill slash]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-blue-gray-bluegill-purple-tail|gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-olive-back-pearl-white|olive back, pearl white sides, light orange throat]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-orange-red-line-art-craw|orange-red body with black line-art craw print]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-pale-blue-pearl-green-line|pale blue pearl body with green lateral line]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash, black spot]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white belly, black head patch]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-top-view-only|Unconfirmed — dark red/black back (top view only)]] x1 - low (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, black spot and gill slash]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-olive-back-pearl-white|Unconfirmed — olive back, pearl white sides, light orange throat]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-orange-red-line-art-craw|Unconfirmed — orange-red body with black line-art craw print]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-pale-blue-pearl-green-line|Unconfirmed — pale blue pearl body with green lateral line]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-tan-olive-back-white-belly|Unconfirmed — tan/olive back, white belly, black spot, orange throat]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-yellow-orange-scale-back-flake|Unconfirmed — yellow body with orange scaled back and fine flake]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-tan-olive-back-white-belly|tan/olive back, white belly, black spot, orange throat]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-yellow-orange-scale-back-flake|yellow body with orange scaled back and fine flake]] x1 - medium (review)
 
 ## [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
 43 colorways, 52 lures.
 
+- [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill|chartreuse with black back, red gill slash]] x1 - low (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot|chartreuse-yellow body]] x2 - low (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill|chartreuse-yellow body speckled black on back and tail]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-navy-back-blue-white-yellow-belly|dark navy/black scaled back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs|Delta Red]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad]] x3 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad]] x2 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-gold-black-back|gold metallic body with black back and black gill patch]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-green-orange-tiger|Green Pump Craw]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-green-brown-bass-purple-spot|green-brown back with dark vertical bars]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-gold-olive-metallic|metallic gold-olive body]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-dark-bluegill-green-red-eye|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-green-yellow-bluegill-orange-belly|Natural Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] x1 - high
+- [[strike-king-kvd-1-5-squarebill-smoke-olive-back-ghost|olive-brown scaled back]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white|olive-chartreuse back with scale pattern]] x4 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] x1 - high
+- [[strike-king-kvd-1-5-squarebill-purple-back-yellow-belly|purple back and head]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-red-back-chartreuse-belly-craw|red back with black ribs]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-red-black-back-orange-belly|red-brown/black back with black rib marks]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] x3 - high
+- [[strike-king-kvd-1-5-squarebill-silver-smoke-scribble-back|silver-grey translucent body with dark scribble/marble back pattern]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad]] x1 - high
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-ghost|Unconfirmed — black back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-blue-back-chartreuse-scales|Unconfirmed — blue back and sides with chartreuse-green wash on shoulder]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red gill slash]] x1 - low (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot|Unconfirmed — chartreuse-yellow body]] x2 - low (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled black on back and tail]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-navy-back-blue-white-yellow-belly|Unconfirmed — dark navy/black scaled back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-black-back|Unconfirmed — gold metallic body with black back and black gill patch]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vertical bars]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic|Unconfirmed — metallic gold-olive body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-smoke-olive-back-ghost|Unconfirmed — olive-brown scaled back]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scale pattern]] x4 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-purple-back-yellow-belly|Unconfirmed — purple back and head]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-red-back-chartreuse-belly-craw|Unconfirmed — red back with black ribs]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly|Unconfirmed — red-brown/black back with black rib marks]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-smoke-scribble-back|Unconfirmed — silver-grey translucent body with dark scribble/marble back pattern]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-black-speckle-back-red-gill|Unconfirmed — white body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-olive-back-red-gill-blue-tail|Unconfirmed — white body]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-sea-green-back|Unconfirmed — white pearl body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-white-black-speckle-back-red-gill|white body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-white-light-blue-back|white body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-white-olive-back-red-gill-blue-tail|white body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-white-sea-green-back|white pearl body]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger]] x1 - high
 
@@ -160,72 +160,72 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 38 colorways, 44 lures.
 
+- [[strike-king-kvd-2-5-squarebill-black-back-gold-chrome|Black back with scale pattern]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back]] x3 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back]] x2 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-blue-white-black-bars|Blue-gray/pearl body with bold black vertical bars on back and sides]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chartreuse-black-flake|Chartreuse-yellow body with green back and fine black flake speckling]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chartreuse-perch-bars|Chartreuse-yellow body with green perch bars and scale pattern]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-red-craw-black-speckle|Chili Craw]] x2 - high
+- [[strike-king-kvd-2-5-squarebill-clear-shad-back-print|Clear translucent belly with visible rattle chambers]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-brown-orange-dots|Dark brown/chocolate body with copper-orange spots on sides]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chartreuse-green-back-belly-blade|Dark green mottled back over chartreuse-yellow sides and belly]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-copper-craw|Dark red-brown back fading to copper/orange flanks]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-dark-red-craw-black-ribs|Deep burgundy-red back and sides with heavy black rib bars]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger]] x1 - high
+- [[strike-king-kvd-2-5-squarebill-clear-unpainted|Fully clear unpainted translucent body with visible internal rattle chambers]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-gold-orange-yellow|Gold-yellow body with orange-copper scaled back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-ghost-gray-back-pearl-yellow|Gray scaled back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-tan-gray-back-yellow-stripe-pearl|Gray-tan scaled back]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill]] x1 - high
 - [[strike-king-kvd-2-5-squarebill-green-back-yellow-stripe-chartreuse|Olive Shad]] x1 - high
+- [[strike-king-kvd-2-5-squarebill-olive-green-flake|Olive-green back with blue/green flake]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-orange-white-craw|Orange back with black scale-pattern marks and ribs]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chartreuse-olive-spots|Pale chartreuse-yellow body with olive vertical spots/bars on sides]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-white-blue-sheen-yellow-stripe|Pearl-white body with blue sheen]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-olive-back|Pearl-white body with olive-green wash on back and tail]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char]] x1 - high
+- [[strike-king-kvd-2-5-squarebill-realistic-bluegill-print|Realistic printed bluegill finish: olive-brown scaled back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-realistic-green-perch-print|Realistic printed finish: olive-green perch scale pattern with dark vertical bars]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-red-back-chartreuse-belly|Red back with black rib bars and dots]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chrome-red-back-shad-stripe|Red-brown back]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad]] x2 - high
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-gold-chrome|Unconfirmed — Black back with scale pattern]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-ribs|Unconfirmed — Black body with pale blue rib bars on back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back]] x3 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-back-tan-belly|Unconfirmed — Black head/back fading to blue-gray scaled back]] x2 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-blue-white-black-bars|Unconfirmed — Blue-gray/pearl body with bold black vertical bars on back and sides]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with green back and fine black flake speckling]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-perch-bars|Unconfirmed — Chartreuse-yellow body with green perch bars and scale pattern]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-clear-shad-back-print|Unconfirmed — Clear translucent belly with visible rattle chambers]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-brown-orange-dots|Unconfirmed — Dark brown/chocolate body with copper-orange spots on sides]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-green-back-belly-blade|Unconfirmed — Dark green mottled back over chartreuse-yellow sides and belly]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-copper-craw|Unconfirmed — Dark red-brown back fading to copper/orange flanks]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — Deep burgundy-red back and sides with heavy black rib bars]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-clear-unpainted|Unconfirmed — Fully clear unpainted translucent body with visible internal rattle chambers]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-gold-orange-yellow|Unconfirmed — Gold-yellow body with orange-copper scaled back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-gray-back-pearl-yellow|Unconfirmed — Gray scaled back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-tan-gray-back-yellow-stripe-pearl|Unconfirmed — Gray-tan scaled back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/green flake]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw|Unconfirmed — Orange back with black scale-pattern marks and ribs]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-olive-spots|Unconfirmed — Pale chartreuse-yellow body with olive vertical spots/bars on sides]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-olive-back|Unconfirmed — Pearl-white body with olive-green wash on back and tail]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-realistic-bluegill-print|Unconfirmed — Realistic printed bluegill finish: olive-brown scaled back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-realistic-green-perch-print|Unconfirmed — Realistic printed finish: olive-green perch scale pattern with dark vertical bars]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-red-back-chartreuse-belly|Unconfirmed — Red back with black rib bars and dots]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chrome-red-back-shad-stripe|Unconfirmed — Red-brown back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow body with scale pattern]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-pearl-purple-sheen|Unconfirmed — Translucent pearl/gray body with violet sheen and yellow wash near gill]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White body with fine black speckle on back]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/violet sheen]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark vertical perch bars and scale pattern]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-yellow-tiger|Unconfirmed — Yellow-orange body with black tiger-stripe ribs and scale pattern]] x2 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-chartreuse-red-gill|Solid bright chartreuse-yellow body with scale pattern]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-ghost-pearl-purple-sheen|Translucent pearl/gray body with violet sheen and yellow wash near gill]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-white-black-speckle-red-gill|White body with fine black speckle on back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-sheen-yellow-stripe-white|White-pearl body with blue/violet sheen]] x1 - medium (review)
 - [[strike-king-kvd-2-5-squarebill-black-green-ribs|Wicked Firetiger]] x1 - high
+- [[strike-king-kvd-2-5-squarebill-yellow-perch-orange-spot|Yellow-olive back with dark vertical perch bars and scale pattern]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-orange-yellow-tiger|Yellow-orange body with black tiger-stripe ribs and scale pattern]] x2 - medium (review)
 
 ## [[strike-king-3xd|Strike King Pro Model 3XD]]
 
 23 colorways, 28 lures.
 
+- [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]] x1 - medium (review)
+- [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]] x1 - medium (review)
+- [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]] x1 - medium (review)
+- [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]] x2 - medium (review)
 - [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]] x1 - high
+- [[strike-king-3xd-chartreuse-green-back-black-fleck|chartreuse green back black fleck]] x1 - medium (review)
 - [[strike-king-3xd-lavender-gray-back-pearl-white|Chartreuse Shad]] x1 - medium (review)
+- [[strike-king-3xd-chartreuse-yellow-red-gill|chartreuse yellow red gill]] x1 - medium (review)
 - [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]] x1 - medium (review)
+- [[strike-king-3xd-cream-olive-back-red-eye-purple-spot|cream olive back red eye purple spot]] x1 - medium (review)
 - [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]] x1 - medium (review)
 - [[strike-king-3xd-fire-tiger-black-bars|Firetiger]] x4 - high
+- [[strike-king-3xd-gray-back-purple-tail-yellow-belly|gray back purple tail yellow belly]] x1 - medium (review)
+- [[strike-king-3xd-green-back-black-fleck-yellow-belly|green back black fleck yellow belly]] x1 - medium (review)
+- [[strike-king-3xd-lime-back-yellow-belly-spot|lime back yellow belly spot]] x1 - medium (review)
+- [[strike-king-3xd-olive-back-white-belly-red-gill|olive back white belly red gill]] x2 - medium (review)
 - [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly]] x1 - medium (review)
+- [[strike-king-3xd-pearl-white-tan-back-spot|pearl white tan back spot]] x1 - medium (review)
 - [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] x1 - high
-- [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-black-blue-bars-red-eye|Unconfirmed — black blue bars red eye]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale]] x2 - medium (review)
-- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-cream-olive-back-red-eye-purple-spot|Unconfirmed — cream olive back red eye purple spot]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly|Unconfirmed — green back black fleck yellow belly]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill]] x2 - medium (review)
-- [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yellow belly]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-yellow-orange-black-fleck|Unconfirmed — yellow orange black fleck]] x1 - medium (review)
+- [[strike-king-3xd-silver-bluegill-olive-bars-purple-tail|silver bluegill olive bars purple tail]] x1 - medium (review)
+- [[strike-king-3xd-white-black-fleck-red-gill-yellow-belly|white black fleck red gill yellow belly]] x1 - medium (review)
 - [[strike-king-3xd-black-green-bars|Wicked Firetiger]] x1 - high
+- [[strike-king-3xd-yellow-orange-black-fleck|yellow orange black fleck]] x1 - medium (review)
 
 ## [[strike-king-5xd|Strike King Pro Model 5XD]]
 
@@ -237,57 +237,57 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 16 colorways, 18 lures.
 
+- [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]] x1 - low (review)
+- [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]] x1 - medium (review)
 - [[strike-king-6xd-red-black-craw|Chili Craw]] x1 - medium (review)
+- [[strike-king-6xd-chrome-holographic-blue-tint|chrome holographic blue tint]] x1 - medium (review)
 - [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] x1 - high
+- [[strike-king-6xd-clear-belly-gray-back-yellow-line|clear belly gray back yellow line]] x1 - medium (review)
 - [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]] x1 - medium (review)
+- [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot]] x1 - medium (review)
 - [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart]] x1 - medium (review)
 - [[strike-king-6xd-realistic-olive-orange-belly-red-eye|Natural Bream]] x2 - medium (review)
 - [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]] x1 - medium (review)
+- [[strike-king-6xd-olive-tan-back-pearl-white-pink-chin|olive tan back pearl white pink chin]] x1 - medium (review)
 - [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] x2 - high
 - [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]] x1 - medium (review)
+- [[strike-king-6xd-silver-bluegill-olive-bars-purple-tail|silver bluegill olive bars purple tail]] x1 - medium (review)
 - [[strike-king-6xd-tan-orange-back-white-belly|TN Shad 2.0]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]] x1 - low (review)
-- [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-chrome-holographic-blue-tint|Unconfirmed — chrome holographic blue tint]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink chin]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] x1 - medium (review)
 
 ## [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]]
 
 21 colorways, 21 lures.
 
+- [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly]] x1 - medium (review)
 - [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots|Bleeding Chrome Black Back]] x1 - high
 - [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]] x1 - high
+- [[strike-king-red-eyed-shad-blue-head-gold-body|blue head gold body]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly|bluegill green scaled yellow belly]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-bluegill-realistic-print|bluegill realistic print]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-bright-red-craw-orange-belly|bright red craw orange belly]] x1 - medium (review)
 - [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back]] x1 - high
+- [[strike-king-red-eyed-shad-chrome-blue-back-textured|chrome blue back textured]] x1 - low (review)
+- [[strike-king-red-eyed-shad-clear-body-black-back-chartreuse-stripe|clear body black back chartreuse stripe]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-dark-red-craw-black-bars|dark red craw black bars]] x1 - medium (review)
 - [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw]] x1 - high
-- [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-blue-head-gold-body|Unconfirmed - blue head gold body]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-bluegill-green-scaled-yellow-belly|Unconfirmed - bluegill green scaled yellow belly]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-chrome-blue-back-textured|Unconfirmed - chrome blue back textured]] x1 - low (review)
-- [[strike-king-red-eyed-shad-unconfirmed-clear-body-black-back-chartreuse-stripe|Unconfirmed - clear body black back chartreuse stripe]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-dark-red-craw-black-bars|Unconfirmed - dark red craw black bars]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-gold-black-back-orange-nose|Unconfirmed - gold black back orange nose]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-olive-smoke-translucent-green|Unconfirmed - olive smoke translucent green]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-orange-copper-black-back-yellow-marks|Unconfirmed - orange copper black back yellow marks]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-pearl-blue-sheen-sexy-shad-style|Unconfirmed - pearl blue sheen sexy shad style]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-pearl-white-black-purple-back-scales|Unconfirmed - pearl white black purple back scales]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-purple-back-red-body-yellow-belly|Unconfirmed - purple back red body yellow belly]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-red-black-crackle-top-view|Unconfirmed - red black crackle top view]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-red-black-fleck-craw|Unconfirmed - red black fleck craw]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-unconfirmed-white-purple-back-red-gill-gold-spot|Unconfirmed - white purple back red gill gold spot]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-gold-black-back-orange-nose|gold black back orange nose]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-olive-smoke-translucent-green|olive smoke translucent green]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-orange-copper-black-back-yellow-marks|orange copper black back yellow marks]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-pearl-blue-sheen-sexy-shad-style|pearl blue sheen sexy shad style]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-pearl-white-black-purple-back-scales|pearl white black purple back scales]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-purple-back-red-body-yellow-belly|purple back red body yellow belly]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-red-black-crackle-top-view|red black crackle top view]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-red-black-fleck-craw|red black fleck craw]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-white-purple-back-red-gill-gold-spot|white purple back red gill gold spot]] x1 - medium (review)
 
 ## [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]]
 
 7 colorways, 7 lures.
 
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print 2tap]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-chartreuse-shad-pearl-glitter|Unconfirmed - chartreuse shad pearl glitter]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-chrome-black-scaled-back|Unconfirmed - chrome black scaled back 2tap]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-gold-chrome-black-back-holo-eye|Unconfirmed - gold chrome black back holo eye 2tap]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-pearl-black-fleck-pink-dots|Unconfirmed - pearl black fleck pink dots 2tap]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-red-purple-back-glitter|Unconfirmed - red purple back glitter 2tap]] x1 - medium (review)
-- [[strike-king-red-eyed-shad-2tap-unconfirmed-white-purple-back-red-gill-black-spot|Unconfirmed - white purple back red gill black spot 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-bluegill-realistic-print|bluegill realistic print 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-chartreuse-shad-pearl-glitter|chartreuse shad pearl glitter]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-chrome-black-scaled-back|chrome black scaled back 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-gold-chrome-black-back-holo-eye|gold chrome black back holo eye 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-pearl-black-fleck-pink-dots|pearl black fleck pink dots 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-red-purple-back-glitter|red purple back glitter 2tap]] x1 - medium (review)
+- [[strike-king-red-eyed-shad-2tap-white-purple-back-red-gill-black-spot|white purple back red gill black spot 2tap]] x1 - medium (review)

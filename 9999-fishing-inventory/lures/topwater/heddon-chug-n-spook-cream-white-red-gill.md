@@ -125,5 +125,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[heddon-chug-n-spook-unconfirmed-holographic-baitfish|Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye]]
+- Other colorways of this model: [[heddon-chug-n-spook-holographic-baitfish|dark back, holographic silver/blue sides with black dots, 3D eye]]
 

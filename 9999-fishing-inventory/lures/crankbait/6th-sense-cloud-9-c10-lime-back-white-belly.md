@@ -112,9 +112,9 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white be... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-flat-side-green-back-white-black-head|chartreuse-green back, white belly, black hea... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-3xd-chartreuse-green-back-black-fleck|chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-lime-speckled|Lime-chartreuse body (Strike King KVD 1.5 Deep Diver Squarebill)]]
 
 ## My notes
 
@@ -128,5 +128,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[6th-sense-cloud-9-c10-purple-back-chartreuse|Jaint Juice]], [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides]], [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars]], [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail]]
+- Other colorways of this model: [[6th-sense-cloud-9-c10-blue-back-chartreuse-sides|blue back chartreuse sides]], [[6th-sense-cloud-9-c10-olive-gray-back-shad-bars|olive gray back shad bars]], [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail]], [[6th-sense-cloud-9-c10-orange-gold-perch-green-head|orange gold perch green head]]
 

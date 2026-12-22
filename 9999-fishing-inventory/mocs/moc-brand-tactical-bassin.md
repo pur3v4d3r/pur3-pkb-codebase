@@ -21,5 +21,5 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
-- [[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars|Unconfirmed — translucent grey body, dark perch bars, purple sheen]] x1 - medium (review)
-- [[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars|Unconfirmed — translucent olive-green body, black bars]] x1 - medium (review)
+- [[tactical-bassin-dd-crank-75-clear-grey-perch-bars|translucent grey body, dark perch bars, purple sheen]] x1 - medium (review)
+- [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars|translucent olive-green body, black bars]] x1 - medium (review)

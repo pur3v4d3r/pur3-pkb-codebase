@@ -151,9 +151,9 @@ Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body]] | 1 | medium |
-| [[river2sea-whopper-plopper-75-unconfirmed-perch-orange-fin|Unconfirmed - Olive-gold back with black bars]] | 1 | medium |
-| [[river2sea-whopper-plopper-75-unconfirmed-white-chartreuse-shad|Unconfirmed - White body]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-black-white-scale|Gloss black body]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-perch-orange-fin|Olive-gold back with black bars]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-white-chartreuse-shad|White body]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure

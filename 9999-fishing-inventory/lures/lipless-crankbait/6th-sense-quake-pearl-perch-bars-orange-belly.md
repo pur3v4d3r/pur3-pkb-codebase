@@ -107,9 +107,9 @@ Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-olive-back-white-belly-red-gill|Unconfirmed — olive back white belly red gill (Strike King Pro Model 3XD)]]
-- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
-- [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
+- [[strike-king-3xd-olive-back-white-belly-red-gill|olive back white belly red gill (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 
 ## My notes
 
@@ -123,5 +123,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]]
+- Other colorways of this model: [[6th-sense-quake-black-back-chrome|black back chrome]], [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]], [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]]
 

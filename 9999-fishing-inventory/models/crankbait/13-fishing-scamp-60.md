@@ -160,13 +160,13 @@ Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Ja
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[13-fishing-scamp-60-black-back-blue-bars|black-green back, blue sides with dark vertical bars, black eye]] | 1 | medium |
+| [[13-fishing-scamp-60-smoky-shad-red-eye|clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]] | 1 | medium |
+| [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]] | 1 | medium |
+| [[13-fishing-scamp-60-brown-back-pearl-ghost|dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]] | 1 | medium |
+| [[13-fishing-scamp-60-green-perch-orange-belly|lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]] | 1 | medium |
 | [[13-fishing-scamp-60-red-crawfish-black-ribs|Mudbug Punch]] | 1 | high |
-| [[13-fishing-scamp-60-unconfirmed-black-back-blue-bars|Unconfirmed — black-green back, blue sides with dark vertical bars, black eye]] | 1 | medium |
-| [[13-fishing-scamp-60-unconfirmed-smoky-shad-red-eye|Unconfirmed — clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]] | 1 | medium |
-| [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]] | 1 | medium |
-| [[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost|Unconfirmed — dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]] | 1 | medium |
-| [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]] | 1 | medium |
-| [[13-fishing-scamp-60-unconfirmed-holographic-chrome-red-belly-treble|Unconfirmed — silver-chrome with rainbow holographic foil, gold eye, black back]] | 1 | medium |
+| [[13-fishing-scamp-60-holographic-chrome-red-belly-treble|silver-chrome with rainbow holographic foil, gold eye, black back]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://fishandsave.com/products/13-fishing-scamp-60-2-3-8-1-2-oz

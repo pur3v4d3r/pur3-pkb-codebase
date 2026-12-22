@@ -121,9 +121,9 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill|chartreuse with black back, red gill slash (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body wi... (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-yellow-honeycomb-red-gill|Solid yellow-chartreuse body with honeycomb s... (Strike King KVD 1.5 Deep Diver Squarebill)]]
 
 ## My notes
 

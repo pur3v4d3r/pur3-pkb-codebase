@@ -170,22 +170,22 @@ The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly]] | 1 | medium |
+| [[6th-sense-crush-100x-black-chrome-holo-shad|black chrome holo shad]] | 1 | medium |
+| [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-back-holo-white-yellow-throat|blue back holo white yellow throat]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-back-pearl-orange-gill|blue back pearl orange gill]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-bluegill-orange-belly|blue bluegill orange belly]] | 1 | medium |
 | [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]] | 1 | high |
+| [[6th-sense-crush-100x-chartreuse-red-craw-ribs|chartreuse red craw ribs]] | 1 | medium |
+| [[6th-sense-crush-100x-gray-barred-orange-belly-red-treble|gray barred orange belly red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-green-perch-bars-red-treble|green perch bars red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-navy-back-yellow-dot-shad|navy back yellow dot shad]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse|olive black back holo shad chartreuse]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-gold-bluegill|olive gold bluegill]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-green-perch|olive green perch]] | 1 | medium |
 | [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]] | 1 | high |
-| [[6th-sense-crush-100x-unconfirmed-black-back-perch-orange-belly|Unconfirmed — black back perch orange belly]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-black-chrome-holo-shad|Unconfirmed — black chrome holo shad]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-blue-back-holo-white-yellow-throat|Unconfirmed — blue back holo white yellow throat]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-blue-back-pearl-orange-gill|Unconfirmed — blue back pearl orange gill]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly|Unconfirmed — blue bluegill orange belly]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-chartreuse-red-craw-ribs|Unconfirmed — chartreuse red craw ribs]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble|Unconfirmed — gray barred orange belly red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-green-perch-bars-red-treble|Unconfirmed — green perch bars red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-navy-back-yellow-dot-shad|Unconfirmed — navy back yellow dot shad]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-olive-black-back-holo-shad-chartreuse|Unconfirmed — olive black back holo shad chartreuse]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill|Unconfirmed — olive gold bluegill]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-olive-green-perch|Unconfirmed — olive green perch]] | 1 | medium |
-| [[6th-sense-crush-100x-unconfirmed-teal-back-pearl-olive-holo|Unconfirmed — teal back pearl olive holo]] | 1 | medium |
+| [[6th-sense-crush-100x-teal-back-pearl-olive-holo|teal back pearl olive holo]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/crush-series

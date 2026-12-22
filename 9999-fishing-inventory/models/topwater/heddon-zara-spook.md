@@ -164,26 +164,26 @@ Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller fo
 | [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]] | 1 | high |
 | [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]] | 1 | medium |
 | [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]] | 1 | medium |
+| [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot]] | 1 | medium |
 | [[heddon-zara-spook-bone-white-red-gill-line|Bone]] | 1 | medium |
+| [[heddon-zara-spook-chartreuse-edge-clear-silver-foil-red-gill|chartreuse edge clear silver foil red gill]] | 1 | medium |
+| [[heddon-zara-spook-chrome-nickel-plated|chrome nickel plated]] | 1 | medium |
 | [[heddon-zara-spook-clear-ghost-with-feather|Clear]] | 1 | medium |
+| [[heddon-zara-spook-cream-holographic-scales-red-eye|cream holographic scales red eye]] | 1 | medium |
 | [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]] | 1 | medium |
+| [[heddon-zara-spook-frog-green-yellow-black-blotches|frog green yellow black blotches]] | 1 | medium |
 | [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye|Unconfirmed - cream holographic scales red eye]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches|Unconfirmed - frog green yellow black blotches]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-gold-holographic-black-back-orange-belly|Unconfirmed - gold holographic black back orange belly]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-gold-olive-black-spots-baby-bass-style|Unconfirmed - gold olive black spots baby bass style]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-gray-back-yellow-sides-blue-tail-holo|Unconfirmed - gray back yellow sides blue tail holo]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-olive-flake-back-chrome-belly-black-spot|Unconfirmed - olive flake back chrome belly black spot]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-pink-back-silver-sides|Unconfirmed - pink back silver sides]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body|Unconfirmed - pink head clear silver foil body]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-red-head-chartreuse-back-silver-sides|Unconfirmed - red head chartreuse back silver sides]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-red-head-pearl-white-holographic|Unconfirmed - red head pearl white holographic]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-solid-chartreuse-yellow|Unconfirmed - solid chartreuse yellow]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-yellow-head-clear-smoke-body|Unconfirmed - yellow head clear smoke body]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-yellow-head-white-body|Unconfirmed - yellow head white body]] | 1 | medium |
+| [[heddon-zara-spook-gold-holographic-black-back-orange-belly|gold holographic black back orange belly]] | 1 | medium |
+| [[heddon-zara-spook-gold-olive-black-spots-baby-bass-style|gold olive black spots baby bass style]] | 1 | medium |
+| [[heddon-zara-spook-gray-back-yellow-sides-blue-tail-holo|gray back yellow sides blue tail holo]] | 1 | medium |
+| [[heddon-zara-spook-olive-flake-back-chrome-belly-black-spot|olive flake back chrome belly black spot]] | 1 | medium |
+| [[heddon-zara-spook-pink-back-silver-sides|pink back silver sides]] | 1 | medium |
+| [[heddon-zara-spook-pink-head-clear-silver-foil-body|pink head clear silver foil body]] | 1 | medium |
+| [[heddon-zara-spook-red-head-chartreuse-back-silver-sides|red head chartreuse back silver sides]] | 1 | medium |
+| [[heddon-zara-spook-red-head-pearl-white-holographic|red head pearl white holographic]] | 1 | medium |
+| [[heddon-zara-spook-solid-chartreuse-yellow|solid chartreuse yellow]] | 1 | medium |
+| [[heddon-zara-spook-yellow-head-clear-smoke-body|yellow head clear smoke body]] | 1 | medium |
+| [[heddon-zara-spook-yellow-head-white-body|yellow head white body]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Heddon_Zara_Spook_Walking_Bait/descpage-HZS.html

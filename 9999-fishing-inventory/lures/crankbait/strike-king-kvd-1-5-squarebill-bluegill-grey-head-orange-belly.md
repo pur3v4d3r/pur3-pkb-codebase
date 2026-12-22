@@ -128,7 +128,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 - [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-gray-back-purple-tail-yellow-belly|gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -142,5 +142,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]], [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]], [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]], [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]]
 

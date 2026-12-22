@@ -156,22 +156,22 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]] | 1 | low |
+| [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]] | 1 | medium |
 | [[strike-king-6xd-red-black-craw|Chili Craw]] | 1 | medium |
+| [[strike-king-6xd-chrome-holographic-blue-tint|chrome holographic blue tint]] | 1 | medium |
 | [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] | 1 | high |
+| [[strike-king-6xd-clear-belly-gray-back-yellow-line|clear belly gray back yellow line]] | 1 | medium |
 | [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]] | 1 | medium |
+| [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot]] | 1 | medium |
 | [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart]] | 1 | medium |
 | [[strike-king-6xd-realistic-olive-orange-belly-red-eye|Natural Bream]] | 2 | medium |
 | [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]] | 1 | medium |
+| [[strike-king-6xd-olive-tan-back-pearl-white-pink-chin|olive tan back pearl white pink chin]] | 1 | medium |
 | [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 2 | high |
 | [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]] | 1 | medium |
+| [[strike-king-6xd-silver-bluegill-olive-bars-purple-tail|silver bluegill olive bars purple tail]] | 1 | medium |
 | [[strike-king-6xd-tan-orange-back-white-belly|TN Shad 2.0]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]] | 1 | low |
-| [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-chrome-holographic-blue-tint|Unconfirmed — chrome holographic blue tint]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-clear-belly-gray-back-yellow-line|Unconfirmed — clear belly gray back yellow line]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink chin]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purple tail]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK6XD.html

@@ -120,8 +120,8 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
-- [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic... (Lucky Craft LV-500 Max)]]
-- [[heddon-chug-n-spook-unconfirmed-holographic-baitfish|Unconfirmed - dark back, holographic silver/b... (Heddon Chug'N Spook)]]
+- [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales (Lucky Craft LV-500 Max)]]
+- [[heddon-chug-n-spook-holographic-baitfish|dark back, holographic silver/blue sides with... (Heddon Chug'N Spook)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-chrome-black-back-crosshatch|black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]]
 

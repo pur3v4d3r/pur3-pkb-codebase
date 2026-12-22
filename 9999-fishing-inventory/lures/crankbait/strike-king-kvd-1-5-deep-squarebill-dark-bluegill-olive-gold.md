@@ -49,7 +49,7 @@ regional_fit_stained: good
 regional_fit_clear: good
 depth_mode: fixed-dive
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Natural Bream
+# Strike King KVD 1.5 Deep Diver Squarebill - Natural Bream
 
 ![[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold-actual.webp]]
 
@@ -59,7 +59,7 @@ depth_mode: fixed-dive
 > Retailer product photo of this colorway, for comparison with my lure (source: https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html).
 
 > [!abstract] Overview
-> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed) - Natural Bream</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]. Category: [[moc-category-crankbait|Crankbaits]].
+> <span style='color: #FFC700;'>Strike King KVD 1.5 Deep Diver Squarebill - Natural Bream</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
 > [!warning] <span style='color: #FF00DC;'>Needs human review</span>
 > Colorway name is confirmed; identification is medium.
@@ -95,7 +95,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 ## Using this color
 
 > [!helpful-tip] Bluegill / Green at a glance
-> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]].
+> Best in: clear to stained water around docks, grass and spawning flats. Full notes: [[moc-color-bluegill-green]]. Retrieve, cover and gear tactics for this bait are on [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]].
 
 ## Color guidance
 
@@ -115,9 +115,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
 - [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch (Strike King KVD 1.0 HC Squarebill (Silent))]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/gree... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-olive-green-flake|Olive-green back with blue/green flake (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -127,9 +127,9 @@ Closest by visible finish, from a text-similarity match of the color description
 
 ## Related
 
-- Model: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
+- Model: [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle|Bright lime/green back fading to chartreuse yellow sides and belly]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw|Chartreuse yellow body with brown/orange tiger-barred back]]
 

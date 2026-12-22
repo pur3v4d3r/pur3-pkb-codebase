@@ -117,7 +117,7 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
-- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish (6th Sense Curve 55)]]
 
 ## My notes
@@ -132,5 +132,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]], [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]]
+- Other colorways of this model: [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]], [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]]
 

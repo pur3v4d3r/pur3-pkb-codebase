@@ -122,9 +122,9 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — Deep burgundy-red back and side... (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[strike-king-red-eyed-shad-unconfirmed-dark-red-craw-black-bars|Unconfirmed - dark red craw black bars (Strike King Red Eyed Shad)]]
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-2-5-squarebill-dark-red-craw-black-ribs|Deep burgundy-red back and sides with heavy b... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-dark-red-craw-black-bars|dark red craw black bars (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 
@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]], [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]], [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]], [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]]
+- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome|black scaled back, green stripe, chrome/silver sides]], [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome|black back, chrome/pearl sides with purple sheen]], [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly]], [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, orange throat]]
 

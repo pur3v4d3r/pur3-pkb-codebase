@@ -110,9 +110,9 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars (6th Sense Cloud 9 C10)]]
+- [[6th-sense-cloud-9-c10-yellow-green-perch-bars|yellow green perch bars (6th Sense Cloud 9 C10)]]
 - [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill (6th Sense Quake Lipless Crankbait)]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -126,5 +126,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[river2sea-whopper-plopper-90-black-white-scale|Loon]], [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]], [[river2sea-whopper-plopper-90-unconfirmed-black-spotted-holo-clear-belly|Unconfirmed - Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail|Unconfirmed - Chartreuse back fading to clear/silver sides]]
+- Other colorways of this model: [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-black-white-scale|Loon]], [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]], [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]]
 

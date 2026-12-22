@@ -108,7 +108,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-chartreuse-red-gill|Solid bright chartreuse-yellow body with scal... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -122,5 +122,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]]
+- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]]
 

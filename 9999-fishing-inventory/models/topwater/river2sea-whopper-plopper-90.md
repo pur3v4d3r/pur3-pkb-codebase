@@ -156,14 +156,14 @@ Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]] | 1 | medium |
 | [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]] | 1 | high |
+| [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-clear-purple-holo-glitter|Clear body with purple iridescent sheen]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-clear-purple-brown-tail|Clear/translucent body]] | 1 | medium |
 | [[river2sea-whopper-plopper-90-black-white-scale|Loon]] | 1 | high |
-| [[river2sea-whopper-plopper-90-unconfirmed-black-spotted-holo-clear-belly|Unconfirmed - Black spotted silver-holographic back]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail|Unconfirmed - Chartreuse back fading to clear/silver sides]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-holo-glitter|Unconfirmed - Clear body with purple iridescent sheen]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-unconfirmed-clear-purple-brown-tail|Unconfirmed - Clear/translucent body]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-unconfirmed-matte-yellow-brown-olive|Unconfirmed - Matte translucent yellow-amber belly with olive-brown back a]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-unconfirmed-green-back-black-bars-clear-belly|Unconfirmed - Olive-green back with black vertical bars]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-matte-yellow-brown-olive|Matte translucent yellow-amber belly with olive-brown back a]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-green-back-black-bars-clear-belly|Olive-green back with black vertical bars]] | 1 | medium |
 | [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]] | 1 | high |
 
 > [!methodology-and-sources]- Sources

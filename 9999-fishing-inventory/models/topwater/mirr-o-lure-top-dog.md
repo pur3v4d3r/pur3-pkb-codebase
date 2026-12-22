@@ -145,8 +145,8 @@ Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner|Unconfirmed - chartreuse back/belly, silver shiner side with scale print]] | 1 | low |
-| [[mirr-o-lure-top-dog-unconfirmed-pearl-white|Unconfirmed - pearl white, black eye]] | 1 | low |
+| [[mirr-o-lure-top-dog-chartreuse-silver-shiner|chartreuse back/belly, silver shiner side with scale print]] | 1 | low |
+| [[mirr-o-lure-top-dog-pearl-white|pearl white, black eye]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.sportsmans.com/fishing-gear-supplies/hard-baits/mirrolure-top-dog-jr-84mr-topwater-hard-bait/p/p273316

@@ -35,17 +35,17 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ### [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
 - [[heddon-zara-spook-bone-white-red-gill-line|Bone]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye|Unconfirmed - cream holographic scales red eye]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-red-head-pearl-white-holographic|Unconfirmed - red head pearl white holographic]] x1 - medium (review)
+- [[heddon-zara-spook-cream-holographic-scales-red-eye|cream holographic scales red eye]] x1 - medium (review)
+- [[heddon-zara-spook-red-head-pearl-white-holographic|red head pearl white holographic]] x1 - medium (review)
 
 ### [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]
 
-- [[lucky-craft-pointer-unconfirmed-pale-pearl-top-view-only|Unconfirmed - pale pearl-gray (seen from top only)]] x1 - low (review)
-- [[lucky-craft-pointer-unconfirmed-white-holographic-scales-chartreuse-head|Unconfirmed - pearl white, holographic scale dots, chartreuse head tint]] x1 - medium (review)
+- [[lucky-craft-pointer-pale-pearl-top-view-only|pale pearl-gray (seen from top only)]] x1 - low (review)
+- [[lucky-craft-pointer-white-holographic-scales-chartreuse-head|pearl white, holographic scale dots, chartreuse head tint]] x1 - medium (review)
 
 ### [[mirr-o-lure-top-dog|MirrOlure Top Dog]]
 
-- [[mirr-o-lure-top-dog-unconfirmed-pearl-white|Unconfirmed - pearl white, black eye]] x1 - low (review)
+- [[mirr-o-lure-top-dog-pearl-white|pearl white, black eye]] x1 - low (review)
 
 ### [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]
 
@@ -58,27 +58,27 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]]
 
+- [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]] x1 - medium (review)
 - [[river2sea-whopper-plopper-110-solid-white|Powder]] x1 - high
-- [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]] x1 - medium (review)
 
-### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
+### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]
 
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-pearl-white|Unconfirmed — Solid pearl white body with faint iridescent blue/lilac sheen]] x1 - medium (review)
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-solid-pearl-white|Solid pearl white body with faint iridescent blue/lilac sheen]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill|White/pearl body]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
 - [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] x1 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-white-light-blue-back|white body]] x1 - medium (review)
 
 ### [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-olive-back|Unconfirmed — Pearl-white body with olive-green wash on back and tail]] x1 - medium (review)
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White body with fine black speckle on back]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-white-blue-sheen-yellow-stripe|Pearl-white body with blue sheen]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-pearl-olive-back|Pearl-white body with olive-green wash on back and tail]] x1 - medium (review)
+- [[strike-king-kvd-2-5-squarebill-white-black-speckle-red-gill|White body with fine black speckle on back]] x1 - medium (review)
 
 ### [[strike-king-3xd|Strike King Pro Model 3XD]]
 
 - [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly]] x1 - medium (review)
-- [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yellow belly]] x1 - medium (review)
+- [[strike-king-3xd-white-black-fleck-red-gill-yellow-belly|white black fleck red gill yellow belly]] x1 - medium (review)
 

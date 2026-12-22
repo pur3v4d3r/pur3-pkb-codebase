@@ -157,13 +157,13 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-chartreuse-shad-pearl-glitter|Unconfirmed - chartreuse shad pearl glitter]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-chrome-black-scaled-back|Unconfirmed - chrome black scaled back 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-gold-chrome-black-back-holo-eye|Unconfirmed - gold chrome black back holo eye 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-pearl-black-fleck-pink-dots|Unconfirmed - pearl black fleck pink dots 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-red-purple-back-glitter|Unconfirmed - red purple back glitter 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-unconfirmed-white-purple-back-red-gill-black-spot|Unconfirmed - white purple back red gill black spot 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-bluegill-realistic-print|bluegill realistic print 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-chartreuse-shad-pearl-glitter|chartreuse shad pearl glitter]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-chrome-black-scaled-back|chrome black scaled back 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-gold-chrome-black-back-holo-eye|gold chrome black back holo eye 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-pearl-black-fleck-pink-dots|pearl black fleck pink dots 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-red-purple-back-glitter|red purple back glitter 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-white-purple-back-red-gill-black-spot|white purple back red gill black spot 2tap]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SKRES.html

@@ -47,7 +47,7 @@ link-related:
 - [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] x10 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
 - [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
 - [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] x11 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
-- [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] x20 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+- [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] x20 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
 - [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
 - [[strike-king-3xd|Strike King Pro Model 3XD]] x28 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
 - [[strike-king-5xd|Strike King Pro Model 5XD]] x1 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good

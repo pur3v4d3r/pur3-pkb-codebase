@@ -158,17 +158,17 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]] | 7 | high |
+| [[6th-sense-quake-black-back-chrome|black back chrome]] | 5 | medium |
+| [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]] | 1 | medium |
 | [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]] | 3 | high |
+| [[6th-sense-quake-dark-red-craw|dark red craw]] | 1 | medium |
+| [[6th-sense-quake-gold-yellow-perch-bars|gold yellow perch bars]] | 1 | medium |
+| [[6th-sense-quake-holographic-olive-back-chrome|holographic olive back chrome]] | 1 | medium |
 | [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]] | 1 | high |
 | [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]] | 4 | high |
+| [[6th-sense-quake-pearl-shad-gold-back-blue-tail|pearl shad gold back blue tail]] | 4 | medium |
+| [[6th-sense-quake-pink-craw-black-bars|pink craw black bars]] | 1 | medium |
 | [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]] | 1 | high |
-| [[6th-sense-quake-unconfirmed-black-back-chrome|Unconfirmed - black back chrome]] | 5 | medium |
-| [[6th-sense-quake-unconfirmed-blue-back-chrome-hex-scale|Unconfirmed - blue back chrome hex scale]] | 1 | medium |
-| [[6th-sense-quake-unconfirmed-dark-red-craw|Unconfirmed - dark red craw]] | 1 | medium |
-| [[6th-sense-quake-unconfirmed-gold-yellow-perch-bars|Unconfirmed - gold yellow perch bars]] | 1 | medium |
-| [[6th-sense-quake-unconfirmed-holographic-olive-back-chrome|Unconfirmed - holographic olive back chrome]] | 1 | medium |
-| [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail]] | 4 | medium |
-| [[6th-sense-quake-unconfirmed-pink-craw-black-bars|Unconfirmed - pink craw black bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/quake-series-new-final

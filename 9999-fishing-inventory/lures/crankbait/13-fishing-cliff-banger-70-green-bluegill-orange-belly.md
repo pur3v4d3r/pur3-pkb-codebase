@@ -110,7 +110,7 @@ Sources and basis for each spec are on [[13-fishing-cliff-banger-70|the model no
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[6th-sense-crush-100x-unconfirmed-olive-gold-bluegill|Unconfirmed — olive gold bluegill (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-crush-100x-olive-gold-bluegill|olive gold bluegill (6th Sense Crush 100X Squarebill)]]
 - [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill (13 Fishing Jabber Jaw 60)]]
 - [[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly|Olive Crush (13 Fishing Cliff Banger 70)]]
 
@@ -129,5 +129,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]], [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]]
+- Other colorways of this model: [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]], [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]], [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]], [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]]
 

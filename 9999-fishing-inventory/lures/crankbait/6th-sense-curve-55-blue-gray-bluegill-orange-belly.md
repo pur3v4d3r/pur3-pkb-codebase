@@ -119,9 +119,9 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
-- [[6th-sense-crush-100x-unconfirmed-blue-bluegill-orange-belly|Unconfirmed — blue bluegill orange belly (6th Sense Crush 100X Squarebill)]]
-- [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
+- [[strike-king-3xd-gray-back-purple-tail-yellow-belly|gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
+- [[6th-sense-crush-100x-blue-bluegill-orange-belly|blue bluegill orange belly (6th Sense Crush 100X Squarebill)]]
+- [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]], [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]]
+- Other colorways of this model: [[6th-sense-curve-55-black-gold-sheen-top-gray-shad|black gold sheen top gray shad]], [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]], [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]]
 

@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]], [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]]
 

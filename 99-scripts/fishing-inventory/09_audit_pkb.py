@@ -174,7 +174,7 @@ def main():
                           ("buoyancy", "buoyancy"), ("sound_profile", "sound_profile")):
             if key in fm and fm[key] not in enums[enum]:
                 add("ERROR", "enum", k, "%s=%r not in schema enum" % (key, fm[key]))
-        pairs = [("model_slug", js["model_slug"]), ("color", js["color"]), ("color_family", js["color_family"]),
+        pairs = [("model_slug", js["model_slug"]), ("color", re.sub(r"^unconfirmed\W*", "", js["color"], flags=re.I).strip() or js["color"]), ("color_family", js["color_family"]),
                  ("color_confirmed", js["color_confirmed"]), ("id_confidence", js["id_confidence"]),
                  ("needs_human_review", js["needs_human_review"]), ("brand", m["brand"]), ("model", m["model"]),
                  ("category", m["category"]), ("batch_id", js["batch_id"])]

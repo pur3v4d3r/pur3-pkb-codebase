@@ -106,7 +106,7 @@ Retailer reviews cited on the TW page mention eyes coming loose and so-so hooks;
 | Owned | 19 colorways, 19 lures |
 | Cited depth | 8 to 10 ft |
 | Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] |
+| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] |
 | Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -162,25 +162,25 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome|black back, chrome/pearl sides with purple sheen]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome|black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, orange throat]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-green-back-white-black-head|chartreuse-green back, white belly, black head patch]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-dark-red-black-top-view-only|dark red/black back (top view only)]] | 1 | low |
 | [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and gill slash]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-gray-bluegill-purple-tail|gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-olive-back-pearl-white|olive back, pearl white sides, light orange throat]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-orange-red-line-art-craw|orange-red body with black line-art craw print]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-pale-blue-pearl-green-line|pale blue pearl body with green lateral line]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-green-back-white-black-head|Unconfirmed — chartreuse-green back, white belly, black head patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-top-view-only|Unconfirmed — dark red/black back (top view only)]] | 1 | low |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, black spot and gill slash]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-olive-back-pearl-white|Unconfirmed — olive back, pearl white sides, light orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-orange-red-line-art-craw|Unconfirmed — orange-red body with black line-art craw print]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-pale-blue-pearl-green-line|Unconfirmed — pale blue pearl body with green lateral line]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-tan-olive-back-white-belly|Unconfirmed — tan/olive back, white belly, black spot, orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-yellow-orange-scale-back-flake|Unconfirmed — yellow body with orange scaled back and fine flake]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-tan-olive-back-white-belly|tan/olive back, white belly, black spot, orange throat]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-yellow-orange-scale-back-flake|yellow body with orange scaled back and fine flake]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html
@@ -200,7 +200,7 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 1. **[[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]**
    - *Connection*: Sibling model in this inventory; compare action, depth and size.
 
-2. **[[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]**
+2. **[[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]**
    - *Connection*: Sibling model in this inventory; compare action, depth and size.
 
 3. **[[moc-brand-strike-king|Strike King brand map]]**

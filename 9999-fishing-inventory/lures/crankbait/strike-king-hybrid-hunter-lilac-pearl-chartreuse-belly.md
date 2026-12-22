@@ -124,8 +124,8 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light (13 Fishing Jabber Jaw 60)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[13-fishing-magic-man-m65-unconfirmed-blue-purple-back-pearl|Unconfirmed - blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
+- [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
 
 ## My notes
 

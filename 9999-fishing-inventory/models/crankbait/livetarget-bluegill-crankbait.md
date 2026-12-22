@@ -150,7 +150,7 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[livetarget-bluegill-crankbait-unconfirmed-olive-barred-yellow-belly|Unconfirmed — olive barred back, yellow belly]] | 1 | low |
+| [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/LIVETARGET_Bluegill_Crankbait/descpage-KLTPUMP.html

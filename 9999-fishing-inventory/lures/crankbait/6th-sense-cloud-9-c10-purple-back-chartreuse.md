@@ -114,8 +114,8 @@ Sources and basis for each spec are on [[6th-sense-cloud-9-c10|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides (6th Sense Cloud 9 C10)]]
+- [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char (Strike King KVD 1.5 Deep Diver Squarebill)]]
+- [[6th-sense-cloud-9-c10-blue-back-chartreuse-sides|blue back chartreuse sides (6th Sense Cloud 9 C10)]]
 - [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea (13 Fishing Cliff Banger 70)]]
 
 ## My notes
@@ -130,5 +130,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad]], [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides]], [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars]], [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail]]
+- Other colorways of this model: [[6th-sense-cloud-9-c10-blue-back-chartreuse-sides|blue back chartreuse sides]], [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad]], [[6th-sense-cloud-9-c10-olive-gray-back-shad-bars|olive gray back shad bars]], [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail]]
 

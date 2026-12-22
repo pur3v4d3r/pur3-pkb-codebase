@@ -123,5 +123,5 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]], [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]], [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]]
 

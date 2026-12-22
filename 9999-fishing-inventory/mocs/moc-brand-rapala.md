@@ -32,7 +32,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]] x2 - high
 - [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]] x1 - high
 - [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]] x1 - high
+- [[rapala-og-slim-06-olive-back-pearl-yellow-fin|olive back pearl yellow fin]] x1 - medium (review)
+- [[rapala-og-slim-06-olive-craw-orange-belly|olive craw orange belly]] x1 - medium (review)
 - [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad]] x1 - high
 - [[rapala-og-slim-06-silver-black-back-red-throat|Silver]] x1 - high
-- [[rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin|Unconfirmed — olive back pearl yellow fin]] x1 - medium (review)
-- [[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly|Unconfirmed — olive craw orange belly]] x1 - medium (review)

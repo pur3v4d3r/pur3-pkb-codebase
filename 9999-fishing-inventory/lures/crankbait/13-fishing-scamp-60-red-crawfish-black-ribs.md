@@ -108,9 +108,9 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red (Strike King KVD 1.5 Deep Diver Squarebill)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual-alt1.webp]]
@@ -127,5 +127,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[13-fishing-scamp-60-unconfirmed-black-back-blue-bars|Unconfirmed — black-green back, blue sides with dark vertical bars, black eye]], [[13-fishing-scamp-60-unconfirmed-blue-back-chrome-shad|Unconfirmed — dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]], [[13-fishing-scamp-60-unconfirmed-brown-back-pearl-ghost|Unconfirmed — dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]], [[13-fishing-scamp-60-unconfirmed-green-perch-orange-belly|Unconfirmed — lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]]
+- Other colorways of this model: [[13-fishing-scamp-60-black-back-blue-bars|black-green back, blue sides with dark vertical bars, black eye]], [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]], [[13-fishing-scamp-60-brown-back-pearl-ghost|dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]], [[13-fishing-scamp-60-green-perch-orange-belly|lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]]
 

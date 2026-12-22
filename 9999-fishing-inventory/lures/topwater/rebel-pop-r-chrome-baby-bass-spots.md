@@ -118,9 +118,9 @@ Sources and basis for each spec are on [[rebel-pop-r|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
-- [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars (6th Sense Cloud 9 C10)]]
-- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
+- [[6th-sense-cloud-9-c10-olive-gray-back-shad-bars|olive gray back shad bars (6th Sense Cloud 9 C10)]]
+- [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -134,5 +134,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]], [[rebel-pop-r-smooth-silver-black-back|Pearl Black]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]]
+- Other colorways of this model: [[rebel-pop-r-chrome-black-back-crosshatch|black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]], [[rebel-pop-r-smooth-silver-black-back|Pearl Black]]
 

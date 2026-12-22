@@ -117,7 +117,7 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[13-fishing-jabber-jaw-60-unconfirmed-blue-bluegill-black-head|Unconfirmed — black head, blue barred sides,... (13 Fishing Jabber Jaw 60)]]
+- [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch (13 Fishing Jabber Jaw 60)]]
 
 ## My notes
 
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-bill-lewis|Bill Lewis]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]]
+- Other colorways of this model: [[bill-lewis-rat-l-trap-chartreuse-edge-chrome|chrome with chartreuse edge]]
 

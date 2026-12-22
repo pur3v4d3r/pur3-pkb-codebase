@@ -121,7 +121,7 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter|the model not
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-hybrid-hunter-jr-red-craw-black-bars|Delta Red (Strike King Hybrid Hunter Jr. 3)]]
-- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes

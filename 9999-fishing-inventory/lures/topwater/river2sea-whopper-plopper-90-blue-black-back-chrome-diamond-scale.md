@@ -116,5 +116,5 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[river2sea-whopper-plopper-90-black-white-scale|Loon]], [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]], [[river2sea-whopper-plopper-90-unconfirmed-black-spotted-holo-clear-belly|Unconfirmed - Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail|Unconfirmed - Chartreuse back fading to clear/silver sides]]
+- Other colorways of this model: [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-black-white-scale|Loon]], [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]], [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]]
 

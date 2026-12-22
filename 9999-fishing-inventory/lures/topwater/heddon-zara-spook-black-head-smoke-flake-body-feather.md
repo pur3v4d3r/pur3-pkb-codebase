@@ -121,9 +121,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[13-fishing-jabber-jaw-60-unconfirmed-holographic-olive-shad|Unconfirmed — dark olive back, holographic ra... (13 Fishing Jabber Jaw 60)]]
-- [[6th-sense-crush-100x-unconfirmed-black-holo-shad-red-treble|Unconfirmed — black holo shad red treble (6th Sense Crush 100X Squarebill)]]
-- [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides bla... (Heddon Zara Spook 4.5)]]
+- [[13-fishing-jabber-jaw-60-holographic-olive-shad|dark olive back, holographic rainbow scales,... (13 Fishing Jabber Jaw 60)]]
+- [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble (6th Sense Crush 100X Squarebill)]]
+- [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -137,5 +137,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot]]
 

@@ -109,7 +109,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[river2sea-whopper-plopper-90-black-white-scale|Loon (River2Sea Whopper Plopper 90)]]
-- [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body (River2Sea Whopper Plopper 75)]]
+- [[river2sea-whopper-plopper-75-black-white-scale|Gloss black body (River2Sea Whopper Plopper 75)]]
 - [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
@@ -124,5 +124,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]], [[river2sea-whopper-plopper-110-unconfirmed-pearl-cream-white|Unconfirmed - Pearlescent cream-white body with faint pale-yellow tint]]
+- Other colorways of this model: [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]]
 

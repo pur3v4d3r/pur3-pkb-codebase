@@ -124,7 +124,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
 - [[river2sea-whopper-plopper-110-white-blue-back-chartreuse-stripe|I Know It (River2Sea Whopper Plopper 110)]]
-- [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-pearl-white-tan-back-spot|pearl white tan back spot (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]], [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]]
+- Other colorways of this model: [[lucky-craft-lv-500-black-back-chartreuse-belly-holo|blue-black back, chartreuse belly, holographic scales]], [[lucky-craft-lv-500-black-silver-holographic-squiggle|black-silver back, holographic squiggle]], [[lucky-craft-lv-500-blue-back-holographic-squiggle|blue back, holographic squiggle]], [[lucky-craft-lv-500-gray-translucent-holographic|gray translucent holographic]]
 

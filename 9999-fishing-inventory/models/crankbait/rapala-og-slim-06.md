@@ -170,10 +170,10 @@ Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobb
 | [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]] | 2 | high |
 | [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]] | 1 | high |
 | [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]] | 1 | high |
+| [[rapala-og-slim-06-olive-back-pearl-yellow-fin|olive back pearl yellow fin]] | 1 | medium |
+| [[rapala-og-slim-06-olive-craw-orange-belly|olive craw orange belly]] | 1 | medium |
 | [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad]] | 1 | high |
 | [[rapala-og-slim-06-silver-black-back-red-throat|Silver]] | 1 | high |
-| [[rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin|Unconfirmed — olive back pearl yellow fin]] | 1 | medium |
-| [[rapala-og-slim-06-unconfirmed-olive-craw-orange-belly|Unconfirmed — olive craw orange belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.rapala.co.uk/uk_en/ott-s-garage-slim

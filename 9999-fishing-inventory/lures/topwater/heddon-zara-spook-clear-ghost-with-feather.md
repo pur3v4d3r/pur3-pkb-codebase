@@ -121,8 +121,8 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver fo... (Heddon Zara Spook 4.5)]]
-- [[heddon-zara-spook-unconfirmed-pink-head-clear-silver-foil-body|Unconfirmed - pink head clear silver foil body (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-chartreuse-edge-clear-silver-foil-red-gill|chartreuse edge clear silver foil red gill (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-pink-head-clear-silver-foil-body|pink head clear silver foil body (Heddon Zara Spook 4.5)]]
 
 ## My notes
 

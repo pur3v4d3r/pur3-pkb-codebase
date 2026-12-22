@@ -115,5 +115,5 @@ Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]], [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]]
+- Other colorways of this model: [[6th-sense-quake-black-back-chrome|black back chrome]], [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]], [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]]
 

@@ -115,7 +115,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars (6th Sense Cloud 9 C10)]]
+- [[6th-sense-cloud-9-c10-yellow-green-perch-bars|yellow green perch bars (6th Sense Cloud 9 C10)]]
 - [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
@@ -130,5 +130,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-black-green-ribs|Wicked Firetiger]], [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad]], [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill]], [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char]]
+- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-black-back-gold-chrome|Black back with scale pattern]], [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back]], [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back]], [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back]]
 

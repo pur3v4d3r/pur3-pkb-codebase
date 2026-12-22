@@ -112,9 +112,9 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled... (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly (Strike King Red Eyed Shad)]]
+- [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill|chartreuse-yellow body speckled black on back... (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly (Strike King Red Eyed Shad)]]
 
 > [!example]- Alternate photo views
 > ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual-alt1.webp]]
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-13-fishing|13 Fishing]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]], [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]], [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]]
+- Other colorways of this model: [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]], [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]], [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]], [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]]
 

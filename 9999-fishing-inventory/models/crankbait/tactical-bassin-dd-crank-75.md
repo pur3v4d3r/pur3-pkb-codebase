@@ -164,8 +164,8 @@ Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[tactical-bassin-dd-crank-75-unconfirmed-clear-grey-perch-bars|Unconfirmed — translucent grey body, dark perch bars, purple sheen]] | 1 | medium |
-| [[tactical-bassin-dd-crank-75-unconfirmed-olive-green-pumpkin-bars|Unconfirmed — translucent olive-green body, black bars]] | 1 | medium |
+| [[tactical-bassin-dd-crank-75-clear-grey-perch-bars|translucent grey body, dark perch bars, purple sheen]] | 1 | medium |
+| [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars|translucent olive-green body, black bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html

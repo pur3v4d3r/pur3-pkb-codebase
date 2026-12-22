@@ -118,9 +118,9 @@ Sources and basis for each spec are on [[strike-king-6xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
-- [[strike-king-3xd-unconfirmed-green-back-black-fleck-yellow-belly|Unconfirmed — green back black fleck yellow b... (Strike King Pro Model 3XD)]]
-- [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-lime-back-yellow-belly-spot|lime back yellow belly spot (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-green-back-black-fleck-yellow-belly|green back black fleck yellow belly (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-chartreuse-green-back-black-fleck|chartreuse green back black fleck (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -134,5 +134,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]], [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]]
+- Other colorways of this model: [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]], [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]]
 

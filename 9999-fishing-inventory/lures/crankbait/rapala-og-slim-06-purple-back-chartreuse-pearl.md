@@ -119,9 +119,9 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[6th-sense-cloud-9-c15-unconfirmed-blue-back-pearl-pink-gill|Unconfirmed — blue back pearl pink gill (6th Sense Cloud 9 C15)]]
+- [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint|Green-olive back (Strike King KVD 1.5 Deep Diver Squarebill)]]
+- [[6th-sense-cloud-9-c15-blue-back-pearl-pink-gill|blue back pearl pink gill (6th Sense Cloud 9 C15)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rapala|Rapala]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]], [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]]
+- Other colorways of this model: [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]], [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]], [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]], [[rapala-og-slim-06-olive-back-pearl-yellow-fin|olive back pearl yellow fin]]
 

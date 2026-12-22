@@ -162,11 +162,11 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 |---|---|---|
 | [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw|Chili Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots|gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line|pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot|pearl white, gray scaled back, black spot]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html

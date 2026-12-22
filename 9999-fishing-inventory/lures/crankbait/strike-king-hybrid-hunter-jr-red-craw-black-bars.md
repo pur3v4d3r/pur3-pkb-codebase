@@ -121,7 +121,7 @@ Sources and basis for each spec are on [[strike-king-hybrid-hunter-jr|the model 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-hybrid-hunter-red-craw-black-bars|Delta Red (Strike King Hybrid Hunter 3.5)]]
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes

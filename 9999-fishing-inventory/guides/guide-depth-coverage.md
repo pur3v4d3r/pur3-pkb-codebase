@@ -44,7 +44,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 | [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | 3 | 6 | 52 |
 | [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] | 3 | 6 | 44 |
 | [[6th-sense-curve-55|6th Sense Curve 55]] | 5 | 9 | 4 |
-| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]] | ? | 10 | 20 |
+| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] | ? | 10 | 20 |
 | [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] | 8 | 10 | 19 |
 | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] | 8 | 12 | 9 |
 | [[strike-king-3xd|Strike King Pro Model 3XD]] | 10 | 12 | 28 |

@@ -123,7 +123,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[megabass-pop-x-unconfirmed-blue-black-gold-chartreuse-head|Unconfirmed - black/blue back, gold holograph... (Megabass Pop-X 2.5)]]
+- [[megabass-pop-x-blue-black-gold-chartreuse-head|black/blue back, gold holographic sides, char... (Megabass Pop-X 2.5)]]
 
 ## My notes
 
@@ -137,5 +137,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot]]
 

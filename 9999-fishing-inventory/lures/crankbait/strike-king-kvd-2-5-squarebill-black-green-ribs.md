@@ -114,9 +114,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-ribs|Unconfirmed — Black body with pale blue rib b... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
-- [[strike-king-3xd-unconfirmed-black-blue-bars-red-eye|Unconfirmed — black blue bars red eye (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -130,5 +130,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad]], [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill]], [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char]], [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger]]
+- Other colorways of this model: [[strike-king-kvd-2-5-squarebill-black-back-gold-chrome|Black back with scale pattern]], [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back]], [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back]], [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back]]
 

@@ -107,9 +107,9 @@ Sources and basis for each spec are on [[strike-king-red-eyed-shad|the model not
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-copper-craw|Unconfirmed — Dark red-brown back fading to c... (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[strike-king-3xd-unconfirmed-black-gold-orange-scale|Unconfirmed — black gold orange scale (Strike King Pro Model 3XD)]]
-- [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw|Unconfirmed — Orange back with black scale-pa... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-2-5-squarebill-pearl-copper-craw|Dark red-brown back fading to copper/orange f... (Strike King KVD 2.5 HC Squarebill (Silent))]]
+- [[strike-king-3xd-black-gold-orange-scale|black gold orange scale (Strike King Pro Model 3XD)]]
+- [[strike-king-kvd-2-5-squarebill-orange-white-craw|Orange back with black scale-pattern marks an... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -123,5 +123,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots|Bleeding Chrome Black Back]], [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back]], [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]], [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly]]
+- Other colorways of this model: [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly]], [[strike-king-red-eyed-shad-blue-head-gold-body|blue head gold body]], [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly|bluegill green scaled yellow belly]], [[strike-king-red-eyed-shad-bluegill-realistic-print|bluegill realistic print]]
 

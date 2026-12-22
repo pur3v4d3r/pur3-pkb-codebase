@@ -168,44 +168,44 @@ The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a b
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-2-5-squarebill-black-back-gold-chrome|Black back with scale pattern]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-black-blue-ribs|Black body with pale blue rib bars on back]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot|Black head/back]] | 3 | medium |
+| [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back]] | 2 | medium |
+| [[strike-king-kvd-2-5-squarebill-blue-white-black-bars|Blue-gray/pearl body with bold black vertical bars on back and sides]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-chartreuse-black-flake|Chartreuse-yellow body with green back and fine black flake speckling]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-chartreuse-perch-bars|Chartreuse-yellow body with green perch bars and scale pattern]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-red-craw-black-speckle|Chili Craw]] | 2 | high |
+| [[strike-king-kvd-2-5-squarebill-clear-shad-back-print|Clear translucent belly with visible rattle chambers]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-brown-orange-dots|Dark brown/chocolate body with copper-orange spots on sides]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-chartreuse-green-back-belly-blade|Dark green mottled back over chartreuse-yellow sides and belly]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-pearl-copper-craw|Dark red-brown back fading to copper/orange flanks]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-dark-red-craw-black-ribs|Deep burgundy-red back and sides with heavy black rib bars]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger]] | 1 | high |
+| [[strike-king-kvd-2-5-squarebill-clear-unpainted|Fully clear unpainted translucent body with visible internal rattle chambers]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-gold-orange-yellow|Gold-yellow body with orange-copper scaled back]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-ghost-gray-back-pearl-yellow|Gray scaled back]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-tan-gray-back-yellow-stripe-pearl|Gray-tan scaled back]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-bluegill-gray-green-bars|Neon Bluegill]] | 1 | high |
 | [[strike-king-kvd-2-5-squarebill-green-back-yellow-stripe-chartreuse|Olive Shad]] | 1 | high |
+| [[strike-king-kvd-2-5-squarebill-olive-green-flake|Olive-green back with blue/green flake]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-orange-white-craw|Orange back with black scale-pattern marks and ribs]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-chartreuse-olive-spots|Pale chartreuse-yellow body with olive vertical spots/bars on sides]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-pearl-white-blue-sheen-yellow-stripe|Pearl-white body with blue sheen]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-pearl-olive-back|Pearl-white body with olive-green wash on back and tail]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-kvd-2-5-squarebill-realistic-bluegill-print|Realistic printed bluegill finish: olive-brown scaled back]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-realistic-green-perch-print|Realistic printed finish: olive-green perch scale pattern with dark vertical bars]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-red-back-chartreuse-belly|Red back with black rib bars and dots]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-chrome-red-back-shad-stripe|Red-brown back]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad]] | 2 | high |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-gold-chrome|Unconfirmed — Black back with scale pattern]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-ribs|Unconfirmed — Black body with pale blue rib bars on back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-perch-orange-spot|Unconfirmed — Black head/back]] | 3 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-black-blue-back-tan-belly|Unconfirmed — Black head/back fading to blue-gray scaled back]] | 2 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-blue-white-black-bars|Unconfirmed — Blue-gray/pearl body with bold black vertical bars on back and sides]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with green back and fine black flake speckling]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-perch-bars|Unconfirmed — Chartreuse-yellow body with green perch bars and scale pattern]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-clear-shad-back-print|Unconfirmed — Clear translucent belly with visible rattle chambers]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-brown-orange-dots|Unconfirmed — Dark brown/chocolate body with copper-orange spots on sides]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-green-back-belly-blade|Unconfirmed — Dark green mottled back over chartreuse-yellow sides and belly]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-copper-craw|Unconfirmed — Dark red-brown back fading to copper/orange flanks]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Unconfirmed — Deep burgundy-red back and sides with heavy black rib bars]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-clear-unpainted|Unconfirmed — Fully clear unpainted translucent body with visible internal rattle chambers]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-gold-orange-yellow|Unconfirmed — Gold-yellow body with orange-copper scaled back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-gray-back-pearl-yellow|Unconfirmed — Gray scaled back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-tan-gray-back-yellow-stripe-pearl|Unconfirmed — Gray-tan scaled back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-olive-green-flake|Unconfirmed — Olive-green back with blue/green flake]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-white-craw|Unconfirmed — Orange back with black scale-pattern marks and ribs]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-olive-spots|Unconfirmed — Pale chartreuse-yellow body with olive vertical spots/bars on sides]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-olive-back|Unconfirmed — Pearl-white body with olive-green wash on back and tail]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-realistic-bluegill-print|Unconfirmed — Realistic printed bluegill finish: olive-brown scaled back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-realistic-green-perch-print|Unconfirmed — Realistic printed finish: olive-green perch scale pattern with dark vertical bars]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-red-back-chartreuse-belly|Unconfirmed — Red back with black rib bars and dots]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chrome-red-back-shad-stripe|Unconfirmed — Red-brown back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-red-gill|Unconfirmed — Solid bright chartreuse-yellow body with scale pattern]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-ghost-pearl-purple-sheen|Unconfirmed — Translucent pearl/gray body with violet sheen and yellow wash near gill]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White body with fine black speckle on back]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-sheen-yellow-stripe-white|Unconfirmed — White-pearl body with blue/violet sheen]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-yellow-perch-orange-spot|Unconfirmed — Yellow-olive back with dark vertical perch bars and scale pattern]] | 1 | medium |
-| [[strike-king-kvd-2-5-squarebill-unconfirmed-orange-yellow-tiger|Unconfirmed — Yellow-orange body with black tiger-stripe ribs and scale pattern]] | 2 | medium |
+| [[strike-king-kvd-2-5-squarebill-chartreuse-red-gill|Solid bright chartreuse-yellow body with scale pattern]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-ghost-pearl-purple-sheen|Translucent pearl/gray body with violet sheen and yellow wash near gill]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-white-black-speckle-red-gill|White body with fine black speckle on back]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-pearl-sheen-yellow-stripe-white|White-pearl body with blue/violet sheen]] | 1 | medium |
 | [[strike-king-kvd-2-5-squarebill-black-green-ribs|Wicked Firetiger]] | 1 | high |
+| [[strike-king-kvd-2-5-squarebill-yellow-perch-orange-spot|Yellow-olive back with dark vertical perch bars and scale pattern]] | 1 | medium |
+| [[strike-king-kvd-2-5-squarebill-orange-yellow-tiger|Yellow-orange body with black tiger-stripe ribs and scale pattern]] | 2 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_25_HC_Squarebill_Silent_Crankbait/descpage-SKKVD25.html

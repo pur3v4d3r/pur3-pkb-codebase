@@ -122,9 +122,9 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[heddon-zara-spook-unconfirmed-frog-green-yellow-black-blotches|Unconfirmed - frog green yellow black blotches (Heddon Zara Spook 4.5)]]
-- [[megabass-dog-x-diamante-unconfirmed-olive-gold-dark-back|Unconfirmed - black/olive back, gold-olive ho... (Megabass Dog-X Diamante 4-3/4)]]
-- [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly (Lucky Craft LV-500 Max)]]
+- [[heddon-zara-spook-frog-green-yellow-black-blotches|frog green yellow black blotches (Heddon Zara Spook 4.5)]]
+- [[megabass-dog-x-diamante-olive-gold-dark-back|black/olive back, gold-olive holographic side... (Megabass Dog-X Diamante 4-3/4)]]
+- [[lucky-craft-lv-500-olive-back-yellow-belly|olive back, yellow belly (Lucky Craft LV-500 Max)]]
 
 ## My notes
 
@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]]
+- Other colorways of this model: [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot]]
 

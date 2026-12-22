@@ -5,6 +5,7 @@ tags:
 - fishing/crankbait/squarebill
 - fishing/brand/strike-king
 aliases:
+- Strike King KVD 1.5 Deep Diver Squarebill
 - Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
 status: seedling
 certainty: provisional
@@ -31,7 +32,7 @@ regional_fit_tannic: situational
 regional_fit_stained: good
 regional_fit_clear: good
 ---
-# Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)
+# Strike King KVD 1.5 Deep Diver Squarebill
 
 > [!abstract] Overview
 > Catalog caution: Tackle Warehouse lists this as the 'Strike King KVD 1.5 Deep Diver Squarebill Crankbaits', but its own spec row reads 3-3/8 inch, 7/16 ounce and 10 feet, with no model-size label, and other retailers describe it as 'KVD Squarebill 1.5 7/16 oz Deep Silent, dives to 9 ft'. I could not tie these baits to packaging, so the name, the 3-3/8 inch length and the exact depth are retailer-sourced and unverified; the photographed baits are clear-billed with a long lip. Only the retailer values are cited.
@@ -151,26 +152,26 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle|Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-solid-black-dark|Brown Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw|Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] | 1 | high |
 | [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-gray-back-pearl-shad-spot|Gray/smoke back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint|Green-olive back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-lime-speckled|Lime-chartreuse body]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-olive-bluegill-red-hooks|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot|Olive-green back fading to pearl sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-orange-yellow-honeycomb|Orange-amber back fading to yellow belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-pearl-white-olive-back-speckle|Pearl/off-white sides]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] | 1 | high |
 | [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-lime-speckled|Unconfirmed — Lime-chartreuse body]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pearl sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-orange-yellow-honeycomb|Unconfirmed — Orange-amber back fading to yellow belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-pearl-white-olive-back-speckle|Unconfirmed — Pearl/off-white sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-pearl-white|Unconfirmed — Solid pearl white body with faint iridescent blue/lilac sheen]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-yellow-honeycomb-red-gill|Unconfirmed — Solid yellow-chartreuse body with honeycomb scale pattern]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-olive-back-black-spot|Unconfirmed — White/pearl sides and belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-solid-pearl-white|Solid pearl white body with faint iridescent blue/lilac sheen]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-yellow-honeycomb-red-gill|Solid yellow-chartreuse body with honeycomb scale pattern]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill|White/pearl body]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-white-olive-back-black-spot|White/pearl sides and belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html

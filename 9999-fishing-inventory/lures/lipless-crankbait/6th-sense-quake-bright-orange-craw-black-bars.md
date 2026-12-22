@@ -121,5 +121,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]], [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]], [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]]
+- Other colorways of this model: [[6th-sense-quake-black-back-chrome|black back chrome]], [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]], [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]], [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]]
 

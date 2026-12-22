@@ -108,7 +108,7 @@ Manufacturer spec: #4 short-shank black nickel trebles. Tune by bending the line
 | Owned | 4 colorways, 4 lures |
 | Cited depth | 5 to 9 ft |
 | Depth rank in category | 9 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+| Similar depth | [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -156,10 +156,10 @@ Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rou
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[6th-sense-curve-55-black-gold-sheen-top-gray-shad|black gold sheen top gray shad]] | 1 | medium |
 | [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]] | 1 | medium |
 | [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]] | 1 | medium |
 | [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]] | 1 | high |
-| [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/curve

@@ -109,7 +109,7 @@ Manufacturer spec: #2 black nickel trebles. Out of the pack the bait should run 
 | Owned | 9 colorways, 9 lures |
 | Cited depth | 8 to 12 ft |
 | Depth rank in category | 5 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+| Similar depth | [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 | Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -165,15 +165,15 @@ The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[6th-sense-cloud-9-c10-blue-back-chartreuse-sides|blue back chartreuse sides]] | 1 | medium |
 | [[6th-sense-cloud-9-c10-lime-back-white-belly|Candy Citrus Shad]] | 1 | high |
 | [[6th-sense-cloud-9-c10-purple-back-chartreuse|Jaint Juice]] | 1 | high |
-| [[6th-sense-cloud-9-c10-unconfirmed-blue-back-chartreuse-sides|Unconfirmed — blue back chartreuse sides]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-olive-gray-back-shad-bars|Unconfirmed — olive gray back shad bars]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-orange-gold-perch-green-head|Unconfirmed — orange gold perch green head]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-gold-eye|Unconfirmed — pearl holo shad gold eye]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-pearl-holo-shad-red-eye|Unconfirmed — pearl holo shad red eye]] | 1 | medium |
-| [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-olive-gray-back-shad-bars|olive gray back shad bars]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-orange-gold-perch-green-head|orange gold perch green head]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-pearl-holo-shad-gold-eye|pearl holo shad gold eye]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-pearl-holo-shad-red-eye|pearl holo shad red eye]] | 1 | medium |
+| [[6th-sense-cloud-9-c10-yellow-green-perch-bars|yellow green perch bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/cloud-series

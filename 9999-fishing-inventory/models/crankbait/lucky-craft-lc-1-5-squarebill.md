@@ -161,14 +161,14 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill]] | 2 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-clear-ghost-shad|Unconfirmed — clear ghost shad]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-olive-blue-back-bluegill|Unconfirmed — olive blue back bluegill]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-pearl-white-gold-head-hologram|Unconfirmed — pearl white gold head hologram]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-black-crackle-chartreuse-belly|black crackle chartreuse belly]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-blue-back-olive-gold-sides|blue back olive gold sides]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-no-spot|chartreuse black back no spot]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill|chrome black back red gill]] | 2 | low |
+| [[lucky-craft-lc-1-5-squarebill-clear-ghost-shad|clear ghost shad]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-olive-blue-back-bluegill|olive blue back bluegill]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-pearl-white-gold-head-hologram|pearl white gold head hologram]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LC_Silent_Squarebill_15__25_/descpage-LC15.html

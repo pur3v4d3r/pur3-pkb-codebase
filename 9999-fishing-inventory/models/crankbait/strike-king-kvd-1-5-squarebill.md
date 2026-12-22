@@ -169,47 +169,47 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill|chartreuse with black back, red gill slash]] | 1 | low |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot|chartreuse-yellow body]] | 2 | low |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill|chartreuse-yellow body speckled black on back and tail]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-navy-back-blue-white-yellow-belly|dark navy/black scaled back]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs|Delta Red]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad]] | 3 | medium |
 | [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad]] | 2 | medium |
+| [[strike-king-kvd-1-5-squarebill-gold-black-back|gold metallic body with black back and black gill patch]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-green-orange-tiger|Green Pump Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-brown-bass-purple-spot|green-brown back with dark vertical bars]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-gold-olive-metallic|metallic gold-olive body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-dark-bluegill-green-red-eye|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-green-yellow-bluegill-orange-belly|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-smoke-olive-back-ghost|olive-brown scaled back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white|olive-chartreuse back with scale pattern]] | 4 | medium |
 | [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-purple-back-yellow-belly|purple back and head]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-red-back-chartreuse-belly-craw|red back with black ribs]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-red-black-back-orange-belly|red-brown/black back with black rib marks]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] | 3 | high |
+| [[strike-king-kvd-1-5-squarebill-silver-smoke-scribble-back|silver-grey translucent body with dark scribble/marble back pattern]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-ghost|Unconfirmed — black back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-blue-back-chartreuse-scales|Unconfirmed — blue back and sides with chartreuse-green wash on shoulder]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red gill slash]] | 1 | low |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot|Unconfirmed — chartreuse-yellow body]] | 2 | low |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-speckle-red-gill|Unconfirmed — chartreuse-yellow body speckled black on back and tail]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-navy-back-blue-white-yellow-belly|Unconfirmed — dark navy/black scaled back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-black-back|Unconfirmed — gold metallic body with black back and black gill patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vertical bars]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic|Unconfirmed — metallic gold-olive body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-smoke-olive-back-ghost|Unconfirmed — olive-brown scaled back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scale pattern]] | 4 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-purple-back-yellow-belly|Unconfirmed — purple back and head]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-red-back-chartreuse-belly-craw|Unconfirmed — red back with black ribs]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-red-black-back-orange-belly|Unconfirmed — red-brown/black back with black rib marks]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-smoke-scribble-back|Unconfirmed — silver-grey translucent body with dark scribble/marble back pattern]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-white-black-speckle-back-red-gill|Unconfirmed — white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-white-olive-back-red-gill-blue-tail|Unconfirmed — white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-white-sea-green-back|Unconfirmed — white pearl body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-black-speckle-back-red-gill|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-light-blue-back|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-olive-back-red-gill-blue-tail|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-sea-green-back|white pearl body]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger]] | 1 | high |
 

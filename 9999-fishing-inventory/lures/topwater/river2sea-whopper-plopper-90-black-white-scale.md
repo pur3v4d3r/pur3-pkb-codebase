@@ -110,7 +110,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[river2sea-whopper-plopper-75-black-white-scale|Unconfirmed - Gloss black body (River2Sea Whopper Plopper 75)]]
+- [[river2sea-whopper-plopper-75-black-white-scale|Gloss black body (River2Sea Whopper Plopper 75)]]
 - [[river2sea-whopper-plopper-110-black-white-scale|Loon (River2Sea Whopper Plopper 110)]]
 - [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
@@ -126,5 +126,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]], [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]], [[river2sea-whopper-plopper-90-unconfirmed-black-spotted-holo-clear-belly|Unconfirmed - Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-unconfirmed-chartreuse-back-clear-blue-tail|Unconfirmed - Chartreuse back fading to clear/silver sides]]
+- Other colorways of this model: [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]], [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]], [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]], [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]]
 

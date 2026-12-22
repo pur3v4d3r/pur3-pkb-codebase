@@ -110,7 +110,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
 - [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
-- [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
+- [[6th-sense-quake-pearl-shad-gold-back-blue-tail|pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes
 
@@ -124,5 +124,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-river2sea|River2Sea]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]], [[river2sea-whopper-plopper-110-solid-white|Powder]]
+- Other colorways of this model: [[river2sea-whopper-plopper-110-black-white-scale|Loon]], [[river2sea-whopper-plopper-110-chrome-black-back|Chrome Black]], [[river2sea-whopper-plopper-110-pearl-cream-white|Pearlescent cream-white body with faint pale-yellow tint]], [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch]]
 

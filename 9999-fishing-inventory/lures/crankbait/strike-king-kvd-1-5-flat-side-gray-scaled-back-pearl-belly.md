@@ -123,7 +123,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-white-gray-back-black-spot|Unconfirmed — pearl white, gray scaled back,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot|pearl white, gray scaled back, black spot (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]], [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]], [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]], [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]]
+- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome|black scaled back, green stripe, chrome/silver sides]], [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome|black back, chrome/pearl sides with purple sheen]], [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly]], [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, orange throat]]
 

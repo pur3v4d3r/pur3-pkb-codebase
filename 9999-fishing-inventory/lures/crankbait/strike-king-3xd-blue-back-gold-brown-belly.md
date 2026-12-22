@@ -117,9 +117,9 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-6xd-unconfirmed-gold-olive-back-black-spot|Unconfirmed — gold olive back black spot (Strike King Pro Model 6XD)]]
-- [[strike-king-red-eyed-shad-unconfirmed-purple-back-red-body-yellow-belly|Unconfirmed - purple back red body yellow belly (Strike King Red Eyed Shad)]]
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/... (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot (Strike King Pro Model 6XD)]]
+- [[strike-king-red-eyed-shad-purple-back-red-body-yellow-belly|purple back red body yellow belly (Strike King Red Eyed Shad)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown sc... (Strike King KVD 1.5 Hard Knock Squarebill)]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-custom-specialty|Custom / Specialty]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]], [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]]
+- Other colorways of this model: [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]], [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]], [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]], [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]]
 

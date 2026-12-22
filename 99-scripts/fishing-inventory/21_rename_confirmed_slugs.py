@@ -13,13 +13,13 @@ SCAN = ["items", "items_staging", "vision", "chart_verification", "color_match",
 SCAN_FILES = ["image_audit.json", "session4_changes.json"]
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--apply", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--apply", action="store_true"); ap.add_argument("--all", action="store_true", help="also rename still-unconfirmed items (flag lives in frontmatter color_confirmed)"); a = ap.parse_args()
     items = {}
     for f in (DATA / "items").glob("*.json"):
         d = json.loads(f.read_text(encoding="utf-8")); items[d["item_slug"]] = d
     ren = {}
     for s, d in items.items():
-        if d.get("color_confirmed") and "-unconfirmed" in s:
+        if (d.get("color_confirmed") or a.all) and "-unconfirmed" in s:
             ren[s] = s.replace("-unconfirmed", "", 1)
     taken = set(items) | set(ren.values())
     bad = [(o, n) for o, n in ren.items() if n in items]

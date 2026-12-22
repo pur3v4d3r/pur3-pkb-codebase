@@ -21,5 +21,5 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
-- [[mirr-o-lure-top-dog-unconfirmed-chartreuse-silver-shiner|Unconfirmed - chartreuse back/belly, silver shiner side with scale print]] x1 - low (review)
-- [[mirr-o-lure-top-dog-unconfirmed-pearl-white|Unconfirmed - pearl white, black eye]] x1 - low (review)
+- [[mirr-o-lure-top-dog-chartreuse-silver-shiner|chartreuse back/belly, silver shiner side with scale print]] x1 - low (review)
+- [[mirr-o-lure-top-dog-pearl-white|pearl white, black eye]] x1 - low (review)

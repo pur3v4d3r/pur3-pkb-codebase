@@ -164,9 +164,9 @@ Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is th
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-vision-110-unconfirmed-blue-back-chartreuse-belly|Unconfirmed - blue/black back, holographic silver sides, chartreuse belly]] | 1 | medium |
-| [[megabass-vision-110-unconfirmed-clear-pearl-white-red-eye|Unconfirmed - clear pearl white, red eye]] | 1 | medium |
-| [[megabass-vision-110-unconfirmed-olive-back-blue-bars-silver|Unconfirmed - olive head, translucent blue/black barred back, silver sides]] | 1 | medium |
+| [[megabass-vision-110-blue-back-chartreuse-belly|blue/black back, holographic silver sides, chartreuse belly]] | 1 | medium |
+| [[megabass-vision-110-clear-pearl-white-red-eye|clear pearl white, red eye]] | 1 | medium |
+| [[megabass-vision-110-olive-back-blue-bars-silver|olive head, translucent blue/black barred back, silver sides]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_Jerkbaits/descpage-MB110.html

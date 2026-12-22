@@ -153,14 +153,14 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 | Colorway | Qty | Confidence |
 |---|---|---|
+| [[lucky-craft-lv-500-black-silver-holographic-squiggle|black-silver back, holographic squiggle]] | 1 | medium |
+| [[lucky-craft-lv-500-blue-back-holographic-squiggle|blue back, holographic squiggle]] | 1 | medium |
+| [[lucky-craft-lv-500-black-back-chartreuse-belly-holo|blue-black back, chartreuse belly, holographic scales]] | 1 | medium |
 | [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-silver-rainbow-scale-holo|Unconfirmed - silver with rainbow holographic scales]] | 1 | medium |
-| [[lucky-craft-lv-500-unconfirmed-yellow-white-orange-nose|Unconfirmed - yellow back, white sides, orange nose]] | 1 | medium |
+| [[lucky-craft-lv-500-gray-translucent-holographic|gray translucent holographic]] | 1 | medium |
+| [[lucky-craft-lv-500-olive-back-yellow-belly|olive back, yellow belly]] | 1 | medium |
+| [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales]] | 1 | medium |
+| [[lucky-craft-lv-500-yellow-white-orange-nose|yellow back, white sides, orange nose]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html
