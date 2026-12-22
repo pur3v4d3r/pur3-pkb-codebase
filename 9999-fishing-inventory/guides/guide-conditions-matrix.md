@@ -88,6 +88,8 @@ Season and clarity combinations where fewer than 10 lures fit: winter / muddy.
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
 - [[guide-pick-a-bait|Pick a bait]]
+- [[guide-tray-loadouts|Tray loadouts by season and clarity]]
+- [[guide-box-analytics|Box gaps and redundancy]]
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

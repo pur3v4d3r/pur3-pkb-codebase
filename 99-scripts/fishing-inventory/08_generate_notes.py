@@ -524,6 +524,8 @@ def main():
     GUIDES = [("guide-conditions-matrix", "Conditions matrix"), ("guide-depth-coverage", "Depth coverage"),
               ("guide-color-coverage", "Color coverage"), ("guide-sound-and-buoyancy", "Sound and buoyancy"),
               ("guide-pick-a-bait", "Pick a bait"),
+              ("guide-tray-loadouts", "Tray loadouts by season and clarity"),
+              ("guide-box-analytics", "Box gaps and redundancy"),
               ("guide-north-florida-water-types", "North Florida water types"),
               ("glossary-fishing-terms", "Glossary")]
 
@@ -672,6 +674,103 @@ def main():
               "- **variable-countdown**: lipless baits; depth is controlled by how long you let it sink.\n"
               "- **suspending-fixed**: suspending jerkbaits that hold a set depth.\n- **unknown**: no cited depth yet.\n")
         write(VAULT / "guides" / "guide-north-florida-water-types.md", g + see_also("guide-north-florida-water-types"))
+
+    # 6 tray loadouts + 7 box analytics (deterministic, from recorded tactics/specs; no LLM)
+    _CLMAP = {"tannic": {"tannic", "stained", "muddy"}, "stained": {"stained", "muddy"}, "clear": {"clear"}}
+
+    def _best_item(slug, cl):
+        its_ = [x for x in by_model.get(slug, []) if eff_qty[x["item_slug"]] > 0]
+        if not its_:
+            return None
+        return sorted(its_, key=lambda x: (-(DER_I.get(x["item_slug"], {}).get("color_rating", {}).get(cl, 0)), -eff_qty[x["item_slug"]], x["item_slug"]))[0]
+
+    g = guide_fm("Tray loadouts by season and clarity", ["fishing/planning"]) + "# Tray loadouts: what to put in the tray\n\n"
+    g += ("> [!abstract] How these trays are built\n> For each season and water clarity: take the models whose recorded tactics list that season and a matching clarity "
+          "(tannic water also takes stained and muddy profiles; stained also takes muddy), rank them by the regional-fit score for that clarity, "
+          "then take at most two per bait type, up to eight models. For each pick the table names the colorway in my box with the best color rating for that clarity. "
+          "Ratings and fit scores are rule-based general practice (see [[guide-north-florida-water-types]]); they are a starting point, not a prediction.\n\n")
+    g += "> [!warning] Thin seasons\n> Few models list winter or spawn in their tactics, so those trays are short. That is a gap in the box or in the research, not a sign nothing works.\n\n"
+    for se in SEASONS:
+        g += f"## {se.title()}\n\n"
+        for cl in ("tannic", "stained", "clear"):
+            cands = [x for x, m in models.items() if se in (m.get("tactics") or {}).get("season", [])
+                     and _CLMAP[cl] & set((m.get("tactics") or {}).get("water_clarity", [])) and _best_item(x, cl)]
+            cands.sort(key=lambda x: (-DER_M.get(x, {}).get("regional_fit_nefl", {}).get("scores", {}).get(cl, 0), -mqty(x), x))
+            tray, per = [], {}
+            for x in cands:
+                c_ = models[x]["category"]
+                if per.get(c_, 0) >= 2:
+                    continue
+                per[c_] = per.get(c_, 0) + 1
+                tray.append(x)
+                if len(tray) == 8:
+                    break
+            g += f"### {cl.title()} water\n\n"
+            if not tray:
+                g += "No model in the box lists this season and clarity yet.\n\n"
+                continue
+            g += "| Model | Type | Depth (ft) | Colorway to tie on |\n|---|---|---|---|\n"
+            for x in tray:
+                m_ = models[x]
+                dmn, dmx = sval(m_["specs"], "depth_min_ft"), sval(m_["specs"], "depth_max_ft")
+                dep = "unknown" if dmx is None else f"{dmn if dmn is not None else '?'} to {dmx}"
+                bi = _best_item(x, cl)
+                g += f"| {wl(x, model_title(m_))} | {m_['category']} | {dep} | {wl(bi['item_slug'], dc(bi))} |\n"
+            g += "\n"
+    write(VAULT / "guides" / "guide-tray-loadouts.md", g + see_also("guide-tray-loadouts"))
+
+    g = guide_fm("Box gaps and redundancy", ["fishing/maintenance"]) + "# Box gaps and redundancy\n\n"
+    g += ("> [!abstract] What this shows\n> Counts computed from the recorded specs and tactics of every model in the box. Unknown values are counted as unknown, never guessed. "
+          "Use it to decide what to research, what to buy, and what you already own twice.\n\n")
+    bands = [("0 to 3 ft", 0, 3), ("3 to 8 ft", 3, 8), ("8 to 15 ft", 8, 15), ("15 ft and deeper", 15, 99)]
+    known_d = {x: (sval(m["specs"], "depth_min_ft"), sval(m["specs"], "depth_max_ft")) for x, m in models.items()}
+    g += "## Depth coverage\n\nA model counts in every band its recorded depth range overlaps.\n\n| Depth band | Models | Lures |\n|---|---|---|\n"
+    for lab, lo, hi in bands:
+        ms = [x for x, (a, b) in known_d.items() if b is not None and b >= lo and (a if a is not None else 0) <= hi]
+        g += f"| {lab} | {len(ms)} | {sum(mqty(x) for x in ms)} |\n"
+    unk = sorted(x for x, (a, b) in known_d.items() if b is None)
+    surf = [x for x in unk if DER_M.get(x, {}).get("depth_mode") == "surface"]
+    g += f"\n{len(unk)} models have no recorded depth ({len(surf)} of them are topwater, fished on the surface). Research queue: " + ", ".join(wl(x, model_title(models[x])) for x in unk if x not in surf) + "\n\n"
+    g += "## Season and clarity coverage\n\nModels whose tactics list each season or clarity.\n\n| Season | Models |\n|---|---|\n"
+    for se in SEASONS:
+        n_ = sum(1 for m in models.values() if se in (m.get("tactics") or {}).get("season", []))
+        g += f"| {se} | {n_}{' (thin)' if n_ < 10 else ''} |\n"
+    g += "\n| Clarity | Models |\n|---|---|\n"
+    for cl in CLAR:
+        n_ = sum(1 for m in models.values() if cl in (m.get("tactics") or {}).get("water_clarity", []))
+        g += f"| {cl} | {n_}{' (thin)' if n_ < 10 else ''} |\n"
+    g += "\n## Type by buoyancy\n\n| Type | floating | suspending | sinking | unknown |\n|---|---|---|---|---|\n"
+    for c_ in sorted({m["category"] for m in models.values()}):
+        row = [sval(m["specs"], "buoyancy") or "unknown" for m in models.values() if m["category"] == c_]
+        g += f"| {c_} | " + " | ".join(str(sum(1 for r in row if r == b_)) for b_ in ("floating", "suspending", "sinking", "unknown")) + " |\n"
+    g += "\n## Color family stock\n\n| Color family | Colorways | Lures | Models |\n|---|---|---|---|\n"
+    fam = {}
+    for it in items:
+        f_ = fam.setdefault(it.get("color_family") or "unknown", {"c": 0, "q": 0, "m": set()})
+        f_["c"] += 1; f_["q"] += eff_qty[it["item_slug"]]; f_["m"].add(it["model_slug"])
+    for k, v in sorted(fam.items(), key=lambda kv: -kv[1]["q"]):
+        g += f"| {k} | {v['c']} | {v['q']} | {len(v['m'])} |\n"
+    g += "\n## Possible redundancy (3 or more colorways of one model in one color family)\n\n"
+    red = []
+    for x in sorted(models):
+        cnt = {}
+        for it in by_model.get(x, []):
+            cnt.setdefault(it.get("color_family") or "unknown", []).append(it)
+        for f_, l_ in cnt.items():
+            if len(l_) >= 3:
+                red.append((x, f_, l_))
+    if red:
+        g += "These are candidates to review, not duplicates: different finishes in one family can fish differently.\n\n"
+        for x, f_, l_ in red:
+            g += f"- {wl(x, model_title(models[x]))}, {f_}: " + ", ".join(wl(it["item_slug"], dc(it)) for it in l_) + "\n"
+    else:
+        g += "None found.\n"
+    g += "\nSee also the consolidation queue in the pipeline folder (`data/derived/consolidation_queue.md`) for same-name and near-duplicate colorways.\n\n"
+    g += "## Spec gaps to research or confirm\n\n"
+    for key, lab in (("buoyancy", "buoyancy"), ("sound_profile", "sound")):
+        ms = sorted(x for x, m in models.items() if sval(m["specs"], key) in (None, "unknown"))
+        g += f"- No recorded {lab} ({len(ms)}): " + (", ".join(wl(x, model_title(models[x])) for x in ms) or "none") + "\n"
+    write(VAULT / "guides" / "guide-box-analytics.md", g + "\n" + see_also("guide-box-analytics"))
 
     # 5 glossary (hand-written, generic definitions; no lure-specific claims)
     TERMS = [

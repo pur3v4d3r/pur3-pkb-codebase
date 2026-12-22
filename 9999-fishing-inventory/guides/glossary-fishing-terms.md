@@ -77,5 +77,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-color-coverage|Color coverage]]
 - [[guide-sound-and-buoyancy|Sound and buoyancy]]
 - [[guide-pick-a-bait|Pick a bait]]
+- [[guide-tray-loadouts|Tray loadouts by season and clarity]]
+- [[guide-box-analytics|Box gaps and redundancy]]
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]
