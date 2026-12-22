@@ -146,10 +146,10 @@ def build(ctx, caches):
                       "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
                       "system": w.get("system") or "", "counties": w["counties"], "claim_count": len(w["claims"])})
         t += f"# {w['name']}\n\n"
-        t += (f"> [!abstract] Public water, North Florida\n> {len(w['claims'])} cited facts"
+        t += (f"> [!abstract] North Florida water\n> {len(w['claims'])} cited facts"
               + (f"; system: {w['system']}" if w.get("system") else "")
               + (f"; counties: {', '.join(w['counties'])}" if w["counties"] else "")
-              + ". Verbatim source wording sits in the collapsed boxes; anything not listed was not found in a citable source.\n\n")
+              + ". Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.\n\n")
         used = set()
         for title, fields in SECTIONS:
             cl = [c for f in fields for c in by_field.get(f, [])]

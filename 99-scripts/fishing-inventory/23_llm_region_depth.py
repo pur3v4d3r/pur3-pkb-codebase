@@ -20,7 +20,7 @@ import region_notes as rn  # noqa: E402
 DATA = os.path.join(bake.PIPE, "data")
 RC = os.path.join(DATA, "region_cache")
 OUT = os.path.join(DATA, "region_depth")
-WRITER, JUDGE, PV = "qwen3.8:27b", "gemma4:26b", "region-v1"
+WRITER, JUDGE, PV = "qwen3.8:27b", "gemma4:26b", "region-v2"
 
 SCHEMA = {"type": "object", "properties": {"entries": {"type": "array", "items": {"type": "object", "properties": {
     "heading": {"type": "string"}, "text": {"type": "string"},
@@ -41,16 +41,20 @@ SYSTEM = (
     "openers; do not repeat the same sentence frame across entries. (8) Tag each entry basis='derived' if it follows "
     "from INPUT, 'general-practice' if it is generic bass-fishing technique."
 )
-TASK = (
-    "Write exactly 4 entries with these headings, in order: "
-    "'How this water likely fishes' (70-120 words; synthesize the cited facts into a picture of the water), "
-    "'Seasonal approach' (90-160 words; use INPUT.season_claims and the cited water facts; walk through winter, "
-    "pre-spawn, spawn, summer, fall only where INPUT supports it, say which phases lack support), "
-    "'Bait picks from my box' (80-150 words; name 4 to 6 models from INPUT.my_box and say why each fits the "
-    "cited cover/depth/vegetation; mention color only in terms of clarity the sources state, otherwise say clarity is unknown), "
-    "'What to verify on the water' (50-90 words; the facts INPUT lacks and how to check them: observe water color, "
-    "check the cited gauge or ramp page, etc.)."
-)
+TASKS = [  # three calls of three entries each; word counts are minimums to force depth
+    ("A", "Write exactly 3 entries with these headings, in order. Each must be an in-depth analysis, not a summary: "
+          "'How this water likely fishes' (170-240 words: size, depth, vegetation, species and connections combined into a picture of what bass here are doing and why; reason from the cited facts), "
+          "'Structure and cover to focus on' (140-210 words: name each cited cover/vegetation/structure type and explain how a hard bait works around it, e.g. how a lipless or squarebill relates to grass edges, docks, jetties, stumps), "
+          "'Water color and clarity' (110-180 words: what the sources say about clarity/color/chemistry and what that implies for sound, profile and color choice; if clarity is not cited say so and explain how to judge it on arrival)."),
+    ("B", "Write exactly 3 entries with these headings, in order. Each must be an in-depth analysis: "
+          "'Winter and pre-spawn plan' (170-240 words: use INPUT.season_claims and cited water facts; where bass hold, how cold fronts change the bite, pace and bait categories; say what the sources do not cover), "
+          "'Spawn through summer' (130-200 words: only what the sources support plus clearly marked general practice), "
+          "'Fall and forage patterns' (110-180 words: use cited forage species and seasonal claims to explain baitfish-driven patterns)."),
+    ("C", "Write exactly 3 entries with these headings, in order. Each must be an in-depth analysis: "
+          "'Bait picks from my box' (170-260 words: name 5 to 8 models from INPUT.my_box using the exact title; for each give the cover/depth match, how to work that category of bait, and when it fits; do not name colors beyond the clarity the sources state), "
+          "'Hazards, access and etiquette' (90-150 words: use the cited access, hazard and water-level facts; do not invent ramp names), "
+          "'What to verify and how to log it' (90-140 words: facts INPUT lacks, how to check them on the water or on the cited gauge/agency pages, and what to record in the trip log so this note improves)."),
+]
 
 
 def caches():
@@ -96,8 +100,18 @@ def box_for(w, ms, owned, der):
     return rows[:12]
 
 
+def chat(model, system, user, schema, num_ctx=14336, num_predict=2800):
+    import urllib.request
+    body = {"model": model, "stream": False, "format": schema, "think": "low" if model.startswith("gpt-oss") else False,
+            "options": {"temperature": 0.25, "seed": 7, "num_ctx": num_ctx, "num_predict": num_predict},
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    req = urllib.request.Request(bake.OLLAMA, json.dumps(body).encode(), {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=900) as r:
+        return json.loads(r.read())["message"]["content"]
+
+
 def ihash(inp):
-    return hashlib.sha256((PV + TASK + SYSTEM + json.dumps(inp, sort_keys=True)).encode()).hexdigest()[:16]
+    return hashlib.sha256((PV + json.dumps(TASKS) + SYSTEM + json.dumps(inp, sort_keys=True)).encode()).hexdigest()[:16]
 
 
 def gate(entries, inp):
@@ -120,7 +134,7 @@ def judge(entries, inp):
             "(inference marked 'likely' is fine). 'unsupported' = adds a fact not in INPUT (size, depth, ramp, species, "
             "regulation, number, model not in my_box). 'contradicts' = conflicts with INPUT or basic fishing logic. "
             "Return one verdict per entry heading.\n\nINPUT:\n%s\n\nENTRIES:\n%s" % (json.dumps(inp, indent=1), json.dumps(entries, indent=1)))
-    raw, _ = bake.chat(JUDGE, "You are a strict fact-checker.", user, JSCHEMA)
+    raw = chat(JUDGE, "You are a strict fact-checker.", user, JSCHEMA, num_ctx=16384, num_predict=1200)
     return {v["heading"]: v for v in json.loads(raw)["verdicts"]}
 
 
@@ -151,13 +165,16 @@ def main():
         if os.path.exists(fp) and not a.force and json.load(open(fp, encoding="utf-8")).get("meta", {}).get("input_hash") == h:
             print("CACHED", slug); continue
         try:
-            raw, _ = bake.chat(WRITER, SYSTEM, "TASK: %s\n\nINPUT:\n%s" % (TASK, json.dumps(inp, indent=1)), SCHEMA)
-            ents = json.loads(raw)["entries"]
+            ents = []
+            for _g, task in TASKS:
+                raw = chat(WRITER, SYSTEM, "TASK: %s\n\nINPUT:\n%s" % (task, json.dumps(inp, indent=1)), SCHEMA)
+                ents += json.loads(raw)["entries"]
             ok, rej = gate(ents, inp)
             kept = []
-            if ok:
-                v = judge(ok, inp)
-                for e in ok:
+            for k0 in range(0, len(ok), 3):
+                grp = ok[k0:k0 + 3]
+                v = judge(grp, inp)
+                for e in grp:
                     vd = v.get(e["heading"], {})
                     if vd.get("verdict") == "supported":
                         kept.append(e)

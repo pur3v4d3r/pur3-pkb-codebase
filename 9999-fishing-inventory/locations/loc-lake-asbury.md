@@ -18,8 +18,8 @@ claim_count: 3
 ---
 # Lake Asbury
 
-> [!abstract] Public water, North Florida
-> 3 cited facts; system: Community reservoir near Black Creek (tributary of St. Johns River); public access unconfirmed; counties: Clay. Verbatim source wording sits in the collapsed boxes; anything not listed was not found in a citable source.
+> [!abstract] North Florida water
+> 3 cited facts; system: Community reservoir near Black Creek (tributary of St. Johns River); public access unconfirmed; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 ## Overview and size
 
