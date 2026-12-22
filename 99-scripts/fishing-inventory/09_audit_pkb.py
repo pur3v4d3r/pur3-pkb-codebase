@@ -282,6 +282,80 @@ def main():
                     if re.sub(r"\s+", " ", e["text"].replace("]", ")")) not in flat:
                         add("ERROR", "depth-drift", slug, "note text differs from JSON for '%s' (regenerate)" % e["heading"])
 
+    # ---- Phase 3 checks: region caches, AI callouts, privacy, dashboards, substitutes
+    import subprocess
+    # (a) region cache claims must carry quote + https url; claims must have a field and text
+    RC = DATA / "region_cache"
+    nclaims = 0
+    for f in sorted(RC.glob("*.json")):
+        try:
+            d = json.loads(f.read_text(encoding="utf8"))
+        except Exception as e:
+            add("ERROR", "region-cache", f.name, "invalid JSON: %s" % e); continue
+        for w in (d.get("waters") or []):
+            for c in (w.get("claims") or []):
+                nclaims += 1
+                if not (c.get("quote") and str(c.get("url", "")).startswith("http") and c.get("text") and c.get("field")):
+                    add("ERROR", "region-cache", f.name, "%s: claim without quote/url/text/field (%s)" % (w.get("name"), str(c.get("text"))[:40]))
+    # (b) AI callouts: present iff region_depth has entries; every entry body sits inside the caution callout
+    RD = DATA / "region_depth"
+    for f in sorted(RD.glob("loc-*.json")):
+        slug = f.stem
+        d = json.loads(f.read_text(encoding="utf8"))
+        ents = d.get("entries") or []
+        note = VAULT / "locations" / (slug + ".md")
+        if not note.exists():
+            add("ERROR", "ai-callout", slug, "region_depth JSON has no location note"); continue
+        txt = note.read_text(encoding="utf8")
+        if ents and "[!caution] AI-generated analysis - NOT source material" not in txt:
+            add("ERROR", "ai-callout", slug, "AI entries exist but the not-source-material callout is missing"); continue
+        for e in ents:
+            first = e["text"].split(". ")[0][:50]
+            for ln in txt.splitlines():
+                if first in ln and not ln.lstrip().startswith(">"):
+                    add("ERROR", "ai-callout", slug, "AI text outside callout: %s" % e["heading"]); break
+    for note in sorted((VAULT / "locations").glob("loc-*.md")):
+        t = note.read_text(encoding="utf8")
+        if re.search(r"\b(bag limit|size limit|slot limit|daily limit)\b", t, re.I):
+            add("WARN", "regulation-restated", note.stem, "regulation wording present; link FWC regs instead of restating")
+    # (c) privacy: no coordinates in tracked-style notes; private/attachments/webp untracked in git
+    coord = re.compile(r"-?\b\d{1,2}\.\d{4,}\s*,\s*-?\d{2,3}\.\d{4,}\b")
+    for p in VAULT.rglob("*.md"):
+        if "_private" in p.parts:
+            continue
+        if coord.search(p.read_text(encoding="utf8")):
+            add("ERROR", "privacy", p.relative_to(VAULT).as_posix(), "looks like GPS coordinates in a public note")
+    try:
+        tracked = subprocess.run(["git", "ls-files", "9999-fishing-inventory"], cwd=str(VAULT.parent), capture_output=True, text=True, timeout=60).stdout.splitlines()
+        for t_ in tracked:
+            if "/_private/" in t_ or "/_attachments/" in t_ or t_.endswith(".webp"):
+                add("ERROR", "privacy", t_, "private/attachment file is tracked by git")
+    except Exception as e:
+        add("WARN", "privacy", "git", "could not list tracked files: %s" % e)
+    for p in VAULT.rglob("*"):
+        if "unconfirmed" in p.name.lower():
+            add("ERROR", "naming", p.relative_to(VAULT).as_posix(), "filename contains 'unconfirmed'")
+    # (d) Meta-Bind static check
+    chk = Path(__file__).parent / "24_check_metabind.py"
+    if chk.exists():
+        r = subprocess.run([sys.executable, str(chk)], capture_output=True, text=True, timeout=120, env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"})
+        if r.returncode != 0:
+            add("ERROR", "meta-bind", "dashboards", (r.stdout.strip().splitlines() or ["checker failed"])[-1])
+    # (e) substitutes reference real models and are not self-references
+    sf = DATA / "derived" / "substitutes.json"
+    if sf.exists():
+        sub = json.loads(sf.read_text(encoding="utf8"))
+        for a, lst in sub.items():
+            if a not in models:
+                add("WARN", "substitutes", a, "stale model in substitutes.json (re-run 25)")
+            for x in lst:
+                if x["slug"] not in models or x["slug"] == a:
+                    add("ERROR", "substitutes", a, "bad substitute %s" % x["slug"])
+        for m_ in models:
+            if m_ not in sub:
+                add("WARN", "substitutes", m_, "model missing from substitutes.json (re-run 25)")
+    print("phase3 checks: %d region claims scanned" % nclaims)
+
     # ---- report
     lv = defaultdict(int)
     for f in findings:
