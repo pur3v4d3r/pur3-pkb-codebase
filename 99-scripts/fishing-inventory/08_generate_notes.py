@@ -862,6 +862,21 @@ def main():
     loc_slugs = [(k_, {"name": v_["name"]}) for k_, v_ in sorted(_waters.items())]
     _locnotes_names = dict(loc_slugs and {k_: v_["name"] for k_, v_ in _waters.items()})
     HYDRO_G = "guide-north-florida-hydrology"
+    LOC_COUNTY = {k_: ((v_.get("counties") or ["Other"])[0]) for k_, v_ in _waters.items()}
+    LOC_COUNTY["moc-gold-head-branch-state-park"] = "Clay"
+
+    def loc_path(k_):
+        return VAULT / "locations" / (re.sub(r"[^a-z0-9]+", "-", LOC_COUNTY.get(k_, "other").lower()).strip("-") + "-county") / f"{k_}.md"
+
+    def grp_waters(pairs):
+        """Waters grouped under county headings so notes and MOCs stay browsable."""
+        by = {}
+        for a_, b_ in pairs:
+            by.setdefault(LOC_COUNTY.get(a_, "Other"), []).append((a_, b_))
+        out = ""
+        for c_ in sorted(by):
+            out += f"**{c_} County** ({len(by[c_])})\n" + "\n".join(f"- {wl(a_, b_['name'])}" for a_, b_ in by[c_]) + "\n\n"
+        return out.rstrip("\n")
     if (RC / "deep-gold-head-branch.json").exists():
         loc_slugs.append(("moc-gold-head-branch-state-park", {"name": "Mike Roess Gold Head Branch State Park (park hub)"}))
     UNFOUND = sorted({u_ for c_ in _caches for u_ in c_.get("unfound", [])
@@ -869,14 +884,15 @@ def main():
     LOC_MOC_LINK = ""
     if True:
         (VAULT / "locations").mkdir(exist_ok=True); (VAULT / "seasons").mkdir(exist_ok=True)
-        for _old in (VAULT / "locations").glob("loc-*.md"):
-            if _old.stem not in _locnotes:
+        _keep = {loc_path(k_) for k_ in _locnotes} | {loc_path("moc-gold-head-branch-state-park")}
+        for _old in list((VAULT / "locations").rglob("*.md")):
+            if _old not in _keep:
                 _old.unlink()
         _GH = ["loc-little-lake-johnson", "loc-big-lake-johnson", "loc-sheeler-lake", "loc-pebble-lake", "loc-devil-s-washbasin", "loc-gold-head-branch"]
         for k_, t_ in _locnotes.items():
             if k_ in _GH:
                 t_ = t_.rstrip("\n") + "\n- " + wl("moc-gold-head-branch-state-park", "Mike Roess Gold Head Branch State Park (park hub)") + "\n"
-            write(VAULT / "locations" / f"{k_}.md", t_)
+            write(loc_path(k_), t_)
         _ghc = RC / "deep-gold-head-branch.json"
         if _ghc.exists():
             _gj = json.loads(_ghc.read_text(encoding="utf8"))
@@ -896,11 +912,11 @@ def main():
             _hub += "\n## Not found or unverified\n\n" + "".join(f"- {u_}\n" for u_ in _gj.get("unfound", [])) + "\n"
             _hub += f"> [!warning] Source caveats\n> {clean(_gj.get('notes', ''))}\n\n"
             _hub += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(HYDRO_G, 'North Florida hydrology and gauges')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
-            write(VAULT / "locations" / "moc-gold-head-branch-state-park.md", _hub)
+            write(loc_path("moc-gold-head-branch-state-park"), _hub)
         _hg = guide_fm("North Florida hydrology and gauges", ["fishing/planning", "fishing/region/north-florida"]) + "# North Florida hydrology and gauges\n\n"
         _hg += "> [!abstract] What this is\n> Gauge, tide and water-chemistry facts for the St. Johns system, each with its source. Use the stations to check water level, tide stage and temperature before a trip.\n\n"
         _hg += ("".join(_rn_claim(c_) for c_ in _hydro) if _hydro else "_No gauge or tide station has been cited yet._\n") + "\n"
-        _hg += "## Waters\n\n" + "\n".join(f"- {wl(k_, v_['name'])}" for k_, v_ in loc_slugs) + f"\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+        _hg += "## Waters\n\n" + grp_waters(loc_slugs) + f"\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
         write(VAULT / "guides" / "guide-north-florida-hydrology.md", _hg)
         # ---- seasonal playbooks
         sc_by = defaultdict(list)
@@ -924,7 +940,7 @@ def main():
                     for k in ms_ if models[k]["category"] == c_) + "\n\n"
             if not ms_:
                 t += "No model records this phase in its tactics.\n\n"
-            t += "## Where\n\n" + ("\n".join(f"- {wl(a, b['name'])}" for a, b in loc_slugs) or "- no locations yet") + "\n\n"
+            t += "## Where\n\n" + (grp_waters(loc_slugs) or "- no locations yet") + "\n\n"
             t += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n" + "\n".join(f"- {wl(f'moc-season-{a}', b)}" for a, b in PHASES if a != ph) + f"\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
             write(VAULT / "seasons" / f"moc-season-{ph}.md", t)
         # ---- region MOC
@@ -932,7 +948,7 @@ def main():
                       "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
         t += "# North Florida region\n\n> [!abstract] Scope\n> Public waters and seasonal playbooks for North and Northeast Florida. Central Florida, Georgia and the Carolinas are not built yet. Personal spots live in `_private/spots/` (git-ignored).\n\n"
         t += "## Seasonal playbooks\n\n" + "\n".join(f"- {wl(f'moc-season-{a}', b)}" for a, b in PHASES) + "\n\n"
-        t += "## Waters\n\n" + ("\n".join(f"- {wl(a, b['name'])}" for a, b in loc_slugs) or "- none yet") + "\n\n"
+        t += "## Waters\n\n" + (grp_waters(loc_slugs) or "- none yet") + "\n\n"
         if UNFOUND:
             t += "> [!attention] Researched but not found in a citable source\n" + "\n".join(f"> - {u}" for u in UNFOUND) + "\n\n"
         for _ph, _lab in (("tannic", "Tannic (tea-colored) water"), ("tide-wind", "Tide, wind and current"), ("forage", "Forage"), ("hardbait", "Hard baits mentioned for this region")):
@@ -1131,7 +1147,7 @@ dv.table(head, unknown.map(r => r.slice(0, 7)));
     write(VAULT / "dashboards" / "dashboard-tie-on.md", fm_block(_tie_fm) + _TIE.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@CATS@@", _cat_opts))
 
     # ------------------------------------------------------------------ trip log (template public, logs private)
-    _locs = sorted(f.stem for f in (VAULT / "locations").glob("loc-*.md"))
+    _locs = sorted(f.stem for f in (VAULT / "locations").rglob("loc-*.md"))
     _trip_fm = {"type": "fishing-trip", "tags": ["fishing/trip/private"], "date": "", "water": "", "time_of_day": "",
                 "clarity": "", "water_temp_f": None, "wind": "", "front_or_weather": "", "fish_caught": 0, "biggest_lb": None,
                 "lures_used": [], "best_lure": "", "what_worked": "", "what_did_not": "", "verify_next": ""}
@@ -1287,7 +1303,7 @@ if (missing) dv.paragraph(missing + " colorways have no photo file on this devic
                 "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]", **flt}
 
     _locrows = []
-    for f_ in sorted((VAULT / "locations").glob("loc-*.md")):
+    for f_ in sorted((VAULT / "locations").rglob("loc-*.md")):
         _t = f_.read_text(encoding="utf8")
         _m = re.match(r"---\n(.*?)\n---\n", _t, re.S)
         _y = yaml.safe_load(_m.group(1)) if _m else {}
@@ -1424,7 +1440,7 @@ if (view === "hooks") {
     # ---- water explorer
     _wf = dfm("Water explorer", filter_water_county="any", filter_water_cover="any")
     _wf = keep_filters(VAULT / "dashboards" / "dashboard-water-explorer.md", _wf, ["filter_water_county", "filter_water_cover"])
-    _ctags = sorted({t for f_ in (VAULT / "locations").glob("loc-*.md") for t in (yaml.safe_load(re.match(r"---\n(.*?)\n---\n", f_.read_text(encoding="utf8"), re.S).group(1)).get("cover_tags") or [])})
+    _ctags = sorted({t for f_ in (VAULT / "locations").rglob("loc-*.md") for t in (yaml.safe_load(re.match(r"---\n(.*?)\n---\n", f_.read_text(encoding="utf8"), re.S).group(1)).get("cover_tags") or [])})
     _EXP = """# Water explorer
 
 Back to @@ROOT@@. Related: [[moc-region-north-florida]], [[dashboard-trip-planner|Trip planner]], [[guide-north-florida-hydrology]].

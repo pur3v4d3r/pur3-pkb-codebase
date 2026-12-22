@@ -303,7 +303,8 @@ def main():
         slug = f.stem
         d = json.loads(f.read_text(encoding="utf8"))
         ents = d.get("entries") or []
-        note = VAULT / "locations" / (slug + ".md")
+        _hits = list((VAULT / "locations").rglob(slug + ".md"))
+        note = _hits[0] if _hits else VAULT / "locations" / (slug + ".md")
         if not note.exists():
             add("ERROR", "ai-callout", slug, "region_depth JSON has no location note"); continue
         txt = note.read_text(encoding="utf8")
@@ -314,7 +315,7 @@ def main():
             for ln in txt.splitlines():
                 if first in ln and not ln.lstrip().startswith(">"):
                     add("ERROR", "ai-callout", slug, "AI text outside callout: %s" % e["heading"]); break
-    for note in sorted((VAULT / "locations").glob("loc-*.md")):
+    for note in sorted((VAULT / "locations").rglob("loc-*.md")):
         t = note.read_text(encoding="utf8")
         if re.search(r"\b(bag limit|size limit|slot limit|daily limit)\b", t, re.I):
             add("WARN", "regulation-restated", note.stem, "regulation wording present; link FWC regs instead of restating")
