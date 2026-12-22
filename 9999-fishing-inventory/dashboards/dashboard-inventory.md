@@ -13,7 +13,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ---
 # Inventory
 
-Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]].
+Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] and [[dashboard-gallery|Lure gallery]].
 
 ## Totals by category
 

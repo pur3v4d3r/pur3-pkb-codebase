@@ -925,7 +925,7 @@ def main():
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
@@ -935,7 +935,7 @@ def main():
                          "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
     write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
 
-Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]].
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] and [[dashboard-gallery|Lure gallery]].
 
 ## Totals by category
 
@@ -1161,6 +1161,68 @@ else {
     write(VAULT / "dashboards" / "dashboard-trips.md", fm_block({"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": ["Fishing Trip Logs"],
           "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"}) +
           _TRIPS.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
+
+    # ------------------------------------------------------------------ thumbnail gallery (Meta-Bind filters + DataviewJS)
+    _gcats = sorted({it["category"] for it in (models[x] for x in models)})
+    _gfams = sorted({it.get("color_family") for it in items if it.get("color_family")})
+    _gc = ", ".join(f"option({c}, {c.replace('-', ' ').title()})" for c in _gcats)
+    _gf = ", ".join(f"option({c}, {c.replace('-', ' ').title()})" for c in _gfams)
+    _gfm = {"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": ["Lure gallery"], "status": "seedling",
+            "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]",
+            "filter_gallery_category": "any", "filter_gallery_family": "any"}
+    _gold = VAULT / "dashboards" / "dashboard-gallery.md"
+    if _gold.exists():
+        _gt = _gold.read_text(encoding="utf8")
+        for _k in ("filter_gallery_category", "filter_gallery_family"):
+            _mm = re.search(r"^" + _k + r": '?([^'\n]+)'?$", _gt, re.M)
+            if _mm: _gfm[_k] = _mm.group(1)
+    _GAL = """# Lure gallery
+
+Back to @@ROOT@@. See also [[dashboard-tie-on|What should I tie on]] and [[dashboard-inventory|Inventory]].
+
+> [!info] How this works
+> Pick a bait type and color family; thumbnails show my own photo of each colorway. Click a thumbnail to open the lure note. Photos are local files (not in the public repo), so thumbnails only show on a device that has the attachments folder.
+
+```meta-bind
+INPUT[select(option(any, All bait types), @@CATS@@, title(Bait type)):filter_gallery_category]
+```
+
+```meta-bind
+INPUT[select(option(any, All color families), @@FAMS@@, title(Color family)):filter_gallery_family]
+```
+
+```dataviewjs
+const cur = dv.current();
+const cat = cur.filter_gallery_category || "any";
+const fam = cur.filter_gallery_family || "any";
+const pages = dv.pages("#fishing/lure")
+  .where(p => (cat === "any" || p.category === cat) && (fam === "any" || p.color_family === fam))
+  .sort(p => p.file.name);
+dv.paragraph(pages.length + " colorways shown.");
+const grid = dv.el("div", "", { attr: { style: "display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;" } });
+let missing = 0;
+for (const p of pages) {
+  const tf = p.image ? app.metadataCache.getFirstLinkpathDest(String(p.image), p.file.path) : null;
+  if (!tf) { missing++; continue; }
+  const a = document.createElement("a");
+  a.className = "internal-link";
+  a.setAttribute("data-href", p.file.path);
+  a.setAttribute("href", p.file.path);
+  a.style.cssText = "display:block;text-align:center;font-size:0.75em;text-decoration:none;";
+  const img = document.createElement("img");
+  img.src = app.vault.getResourcePath(tf);
+  img.loading = "lazy";
+  img.style.cssText = "width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:4px;";
+  a.appendChild(img);
+  const cap = document.createElement("div");
+  cap.textContent = (p.model || "") + (p.size_label ? " " + p.size_label : "") + " - " + (p.display_title || p.color || "");
+  a.appendChild(cap);
+  grid.appendChild(a);
+}
+if (missing) dv.paragraph(missing + " colorways have no photo file on this device.");
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-gallery.md", fm_block(_gfm) + _GAL.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@CATS@@", _gc).replace("@@FAMS@@", _gf))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"
