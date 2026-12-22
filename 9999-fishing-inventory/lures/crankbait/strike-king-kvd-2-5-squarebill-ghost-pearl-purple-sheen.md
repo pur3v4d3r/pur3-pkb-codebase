@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** *(general practice)* The violet sheen on the translucent pearl body cuts through stained water effectively. This ghost finish works well near wood or riprap where bass hold tight. The subtle flash helps in clear water too, making it versatile for various clarity levels without spooking fish.
+**Best conditions.** The violet sheen on this translucent body cuts through stained water effectively. Bass often key in on squarebills near wood or riprap when visibility drops. The ghost finish provides enough profile without spooking fish in muddy conditions, making it a reliable choice for low-light scenarios where subtle flash matters.
 
-**Forage it imitates.** *(general practice)* A yellow wash near the gill mimics the natural markings of larger shad. The overall gray tone suggests a crawfish silhouette when paused near rock or bluff walls. This combination appeals to bass looking for both baitfish and bottom-dwelling crustaceans.
+**Forage it imitates.** *(general practice)* A yellow wash near the gill mimics the natural markings of shad or crawfish. The pearl and gray tones blend with rocky bottoms, suggesting a foraged meal rather than an artificial object. This coloration works well when bass are feeding on bottom-dwelling prey along bluff walls or dock pilings.
 
-**When to pick another color.** *(general practice)* If the water turns extremely muddy, the black eye might not stand out enough. In such cases, switch to a brighter hue. The current ghost finish relies on some light penetration, so heavy silt may require more contrast for visibility.
+**When to pick another color.** *(general practice)* If the water is crystal clear, the black eye and violet tint may stand out too much. Switch to a more natural shade when bass are wary of high-contrast profiles. In bright sunlight, this ghost finish might lack the necessary definition to trigger strikes from cautious fish holding near grass edges.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

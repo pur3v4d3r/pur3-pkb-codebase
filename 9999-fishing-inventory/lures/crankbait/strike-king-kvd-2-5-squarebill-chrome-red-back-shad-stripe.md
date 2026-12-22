@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chrome-silver sides reflect light effectively in clear water, while the red-brown back provides enough contrast for stained conditions. This finish works well around wood and riprap where bass hold near structure. The black spot adds definition when visibility drops slightly.
+**Best conditions.** The chrome-silver sides reflect light effectively in clear water, while the red-brown back provides a natural silhouette against stained or muddy backgrounds. This finish works well near wood, riprap, and bluff-walls where bass hold tight to structure.
 
-**Forage it imitates.** Olive scaled stripe with yellow lateral line mimics the natural markings of larger shad. The chrome-silver belly suggests a baitfish profile, while the red-brown back hints at crawfish tones. This combination appeals to bass targeting both forage types.
+**Forage it imitates.** The olive scaled stripe with yellow lateral line mimics the profile of shad, while the black spot adds definition. The red-brown back and chrome belly suggest a crawfish moving along rock or grass-edges.
 
-**When to pick another color.** *(general practice)* If water becomes extremely muddy, the subtle olive stripe may lack visibility. In such cases, a brighter or more contrasting finish could be more effective. The chrome-silver sides still offer some flash, but high-contrast colors might outperform this one in heavy silt.
+**When to pick another color.** *(general practice)* If the water is extremely dark, the subtle olive stripe may lack visibility. In such cases, switch to a brighter pattern. The chrome flash helps in stained water but might be too flashy in very clear conditions with pressured fish.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

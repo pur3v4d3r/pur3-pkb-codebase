@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The yellow-green eye stands out against the white-pearl body, making this lure effective in clear to muddy water. It works well around wood, riprap, and bluff-walls where bass hold near structure. The blue-violet sheen adds flash that attracts attention without spooking fish in stained conditions.
+**Best conditions.** The light gray back blends into stained water while the blue violet sheen catches low light. This finish works well near wood or riprap where bass hold tight. The yellow lateral stripe adds definition when visibility drops, making it a solid choice for murky conditions around bluff walls.
 
-**Forage it imitates.** A light gray back and yellow lateral stripe mimic larger shad, while the black spot suggests crawfish movement. This finish blends natural prey characteristics, appealing to bass looking for both baitfish and crustaceans. The color pattern supports versatility across different forage types.
+**Forage it imitates.** A white pearl body with a yellow green eye mimics shad drifting near grass edges. The black spot and subtle sheen suggest movement without flashing too brightly. This color profile resembles natural prey found around docks and points, appealing to bass that prefer subdued presentations.
 
-**When to pick another color.** *(general practice)* If the water is extremely murky or visibility drops significantly, a brighter or more contrasting finish may perform better. In heavy cover like grass-edges or docks, a darker tone might stand out more. Consider switching if bass ignore the subtle blue-violet sheen and yellow-green eye.
+**When to pick another color.** *(general practice)* If the water is crystal clear, the blue violet sheen might stand out too much. In such cases, a more natural tone could be better. The yellow stripe and gray back work best when some tint exists in the water, so switch if clarity exceeds typical stained levels.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

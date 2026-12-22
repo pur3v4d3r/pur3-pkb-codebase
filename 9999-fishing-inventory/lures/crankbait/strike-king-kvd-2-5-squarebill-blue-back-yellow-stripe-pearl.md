@@ -106,11 +106,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The blue-gray scaled back blends into stained water while the yellow lateral stripe catches light in clear conditions. This finish works near wood, riprap, and bluff-walls where bass hold. The orange throat accent draws strikes when visibility drops slightly.
+**Best conditions.** The blue-gray scaled back blends into stained water near wood and riprap. This finish works in clear to muddy conditions around bluff-walls, docks, points, and rock. The yellow lateral stripe adds visibility when bass hold tight to grass-edges or structure.
 
-**Forage it imitates.** A pearl-white belly with glitter flake mimics the flash of larger shad swimming near grass-edges. The black spot behind the gill adds realism to the profile. Bass often mistake this lure for crawfish hiding under docks or along rock points.
+**Forage it imitates.** A pearl-white belly with glitter flake mimics the flash of shad. The black spot behind the gill and orange throat accent suggest a crawfish profile near cover. These markings help bass identify prey in various water clarities.
 
-**When to pick another color.** *(general practice)* If the water turns extremely muddy, the subtle yellow stripe may vanish. Switch to a brighter pattern when bass ignore the natural shad profile. The orange throat helps in stained water but might not stand out enough in heavy silt.
+**When to pick another color.** *(general practice)* If the yellow lateral stripe fails to draw strikes in heavy cover, try a darker hue. The blue-gray back may lack contrast in very murky water. Switch finishes when bass ignore the pearl-white belly and glitter flake presentation.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** *(general practice)* The black spot behind the gill stands out against wood and riprap. This finish works in clear, stained, or muddy water. It targets larger shad and crawfish near bluff walls, grass edges, docks, points, and rock.
+**Best conditions.** The black spot behind the gill stands out against wood and riprap. This finish works in clear, stained, or muddy water. Bass often hold near bluff walls, grass edges, docks, points, and rock when targeting shad or crawfish.
 
-**Forage it imitates.** *(general practice)* Gold chrome sides flash like larger shad scales. The black back with scale pattern mimics crawfish shells. Bass key in on the yellow-ringed eye and orange tag near structure.
+**Forage it imitates.** Gold chrome sides mimic the flash of shad. The scale pattern on the black back adds realism. This colorway resembles natural prey found near structure, helping bass identify targets in various water clarities.
 
-**When to pick another color.** *(general practice)* If the gold sides vanish in heavy stain, switch finishes. The black back may fade in bright sun. Try brighter hues when bass ignore the subtle scale pattern and orange belly tag.
+**When to pick another color.** The yellow-ringed eye draws attention in clear water. If visibility drops significantly, consider a more contrasting option. The orange tag on the belly hook hanger adds subtle movement cues for cautious fish.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

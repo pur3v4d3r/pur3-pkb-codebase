@@ -102,11 +102,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The pale gray-green scaled back blends into stained water near riprap or bluff-walls. This finish works in clear to muddy conditions when bass hold close to wood or docks. The faint yellow lateral stripe adds subtle definition without standing out too much.
+**Best conditions.** The pale gray-green scaled back blends into stained water near riprap and wood. This finish works in clear to muddy conditions around bluff-walls, docks, and grass-edges. The blue sheen catches light without spooking fish near points or rock structures.
 
-**Forage it imitates.** A pearl-white body with blue sheen mimics the flash of larger shad or crawfish. The lack of a black spot keeps the profile natural for these prey types. Bass often mistake this finish for injured baitfish near grass-edges or points.
-
-**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, switch to a more natural bone-white option. The blue sheen might draw unwanted attention in glassy conditions. Choose darker finishes when targeting deep rock or heavy cover where visibility drops.
+**Forage it imitates.** A pearl-white body with a faint yellow lateral stripe mimics shad moving along the bottom. The blue sheen adds flash that attracts attention in low light. This color profile suggests baitfish rather than crawfish, despite the squarebill shape.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

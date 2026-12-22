@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-green perch scale pattern blends into stained water near wood or riprap. This finish works in clear to muddy conditions around bluff walls and docks. The realistic print helps bass ignore the lure when visibility drops, making it effective near rock points and grass edges.
+**Best conditions.** The olive-green perch scale pattern blends into stained water near wood and riprap. Bass often hold along bluff walls or grass edges where this finish mimics natural structure. The dark vertical bars break up the silhouette, making it effective in clear to muddy conditions without spooking wary fish.
 
-**Forage it imitates.** Dark vertical bars mimic the profile of larger shad or crawfish. The copper belly adds flash that attracts attention in low light. This realistic printed finish suggests a natural prey item, triggering strikes from bass hunting near structure like docks and points.
+**Forage it imitates.** Dark vertical bars and an olive-green back resemble crawfish hiding among rocks. The copper belly adds a subtle flash that attracts attention in low light. This realistic printed finish suggests injured bottom-dwelling prey, triggering strikes from bass patrolling points or dock pilings.
 
-**When to pick another color.** *(general practice)* If the red-orange eye fails to draw attention in very clear water, switch to a brighter hue. The olive-green perch scale pattern may vanish in high-visibility conditions. Choose a more contrasting finish when bass are not reacting to this subtle, realistic presentation.
+**When to pick another color.** *(general practice)* If the water is extremely clear and fish are pressured, switch to a more natural shad pattern. The red-orange eye stands out too much in pristine conditions. Choose a less conspicuous finish when bass ignore bold markings, preferring subtle imitations of open-water forage.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

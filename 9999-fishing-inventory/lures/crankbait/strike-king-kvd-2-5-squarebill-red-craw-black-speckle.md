@@ -106,11 +106,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The bright red body stands out against stained or muddy water, making it effective near wood and riprap. The fine black speckled rib marks add texture that catches light in clear water too. Use this finish around bluff walls and docks where bass hold tight to structure.
+**Best conditions.** The bright red body stands out against wood and riprap in clear to muddy water. Bass locate this finish easily near bluff walls or docks where visibility varies. The fine black speckled rib marks add texture that mimics natural prey movement without relying on sound.
 
-**Forage it imitates.** The red-orange belly mimics the underside of crawfish, while the dark eye gives a realistic profile. The bright red body with black speckles suggests injured shad or crustaceans moving along grass edges and points. This color targets larger shad and crawfish effectively.
+**Forage it imitates.** Red-orange belly and dark eye suggest a crawfish hiding in grass edges or rock. The black speckled rib marks over the back resemble shell patterns found on crustaceans. This color profile targets bottom-dwelling prey rather than open-water shad.
 
-**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bright red body may be too bold. In such cases, switch to a more natural shade. The fine black speckled rib marks help in stained water, but less vibrant finishes work better when fish are pressured or visibility is high.
+**When to pick another color.** *(general practice)* If water clarity drops significantly, the bright red body may appear too bold. Switch to a more subdued finish when bass ignore high-contrast profiles near points or docks. The fine black speckled rib marks lose definition in heavy stain.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

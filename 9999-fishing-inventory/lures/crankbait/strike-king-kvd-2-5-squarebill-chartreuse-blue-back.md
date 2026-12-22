@@ -99,11 +99,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The sky-blue scaled back reflects light well in clear water, while the bright chartreuse body stands out in stained or muddy conditions. This finish works near wood, riprap, bluff-walls, grass-edges, docks, points, and rock where bass hold.
+**Best conditions.** The sky-blue scaled back reflects light well in clear water, making it visible near wood or riprap. Bass often key on this finish when targeting bluff-walls or grass-edges where structure defines the strike zone.
 
-**Forage it imitates.** The black spot and yellow eye mimic the profile of larger shad. The bright chartreuse body also suggests crawfish movement near structure. These visual cues trigger strikes from bass hunting in clear, stained, or muddy water.
+**Forage it imitates.** A bright chartreuse body paired with a yellow eye mimics shad moving through stained water. The black spot adds contrast, resembling natural prey patterns that trigger strikes from fish holding near docks or rock points.
 
-**When to pick another color.** *(general practice)* If the sky-blue scaled back appears too subtle in heavy cover, switch to a darker finish. When the bright chartreuse body looks unnatural in very clear water, choose a more natural shade. Adjust based on how bass react to the black spot and yellow eye.
+**When to pick another color.** *(general practice)* If the sky-blue back becomes too conspicuous in muddy water, switch to a darker profile. The chartreuse body may stand out excessively when visibility drops, requiring a more subdued option for better results near cover.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

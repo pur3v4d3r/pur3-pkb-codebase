@@ -100,11 +100,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange eye stands out in stained water, while the white-pearl belly flashes near wood and riprap. This finish works in clear to muddy conditions around bluff-walls and grass-edges. The black scale-pattern marks break up the profile near docks and points.
+**Best conditions.** The orange eye stands out against wood and riprap in stained water. This finish works near bluff-walls and docks where bass hold tight to structure. The black scale-pattern marks provide definition when visibility drops, making it a reliable choice for murky environments around rock and grass-edges.
 
-**Forage it imitates.** Black ribs and scale-pattern marks mimic crawfish shells, while the orange back suggests larger shad. The white-pearl gill area adds realism for both prey types. Bass target these colors near rock and points where natural forage hides.
+**Forage it imitates.** Black ribs mimic the hard shell of crawfish hiding in cover. The white-pearl belly reflects light like shad swimming near points. This combination suggests a crustacean or baitfish profile, appealing to predators looking for easy meals along rocky bottoms and submerged timber.
 
-**When to pick another color.** *(general practice)* If the orange back looks too bright in very clear water, switch to a more natural hue. The black scale-pattern marks may stand out too much in heavy cover. Choose a different finish when bass ignore the white-pearl belly flash near docks.
+**When to pick another color.** *(general practice)* If the water is crystal clear, the bright orange back may look unnatural. Switch to a more natural hue when bass are wary of bold patterns. The high contrast of this finish can spook fish in pristine conditions, so reserve it for stained or muddy scenarios where visibility is limited.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

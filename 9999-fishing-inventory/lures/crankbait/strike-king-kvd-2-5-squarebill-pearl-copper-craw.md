@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** *(general practice)* The dark red eye stands out against the copper flanks in stained water. This finish works well near wood, riprap, and bluff walls where bass hold tight. The squarebill design allows you to deflect off cover without snagging, making it effective around docks and rock piles in clear to muddy conditions.
+**Best conditions.** The dark red eye stands out against murky water, making this finish effective in muddy or stained conditions. The copper flanks provide enough flash to attract attention near wood and riprap without spooking fish in low visibility.
 
-**Forage it imitates.** Gold crescent scale marks mimic the reflective sides of larger shad. The cream-white belly provides a natural profile that matches baitfish swimming near grass edges and points. This color pattern also resembles crawfish, especially when worked slowly along the bottom near structure.
+**Forage it imitates.** Gold crescent scale marks mimic the reflective plates of crawfish, while the cream-white belly suggests a bottom-dwelling crustacean. The dark red-brown back blends with shadowed areas near bluff-walls and rock structures.
 
-**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, a more natural shad pattern might be better. The dark red-brown back can appear too bold in high-visibility conditions. Switch to a lighter finish if fish are not responding to the contrast of this finish against bright sunlight.
+**When to pick another color.** *(general practice)* In crystal clear water, the heavy copper-orange flank tones may appear unnatural compared to more subtle finishes. Switch to a lighter shade if fish are wary of bold markings near docks and grass-edges.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

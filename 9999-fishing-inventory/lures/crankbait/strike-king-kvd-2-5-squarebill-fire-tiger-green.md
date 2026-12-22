@@ -99,11 +99,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** *(general practice)* The bright green back with black tiger bars cuts through stained or muddy water effectively. This finish works well near wood, riprap, and bluff walls where bass hold tight. The dark eye adds a realistic profile that triggers strikes in low visibility without needing extra flash.
+**Best conditions.** The bright green back with black tiger bars stands out in clear water near wood or riprap. This finish works well around bluff walls and docks where bass hold tight. The contrast helps fish spot the lure even when visibility is good.
 
-**Forage it imitates.** Yellow belly with orange throat mimics the underside of larger shad or crawfish. The contrast between the green back and vibrant underbelly creates a natural silhouette. Bass often key in on this profile when foraging along grass edges, docks, or rocky points.
+**Forage it imitates.** Yellow belly with orange throat mimics shad moving along grass edges or points. The dark eye adds realism to the profile. Bass often key on this coloration when targeting baitfish near rock structures.
 
-**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, the bold tiger bars might stand out too much. In such cases, switch to a more subtle finish. The dark eye helps maintain realism, but overly bright patterns can spook fish in pristine conditions.
+**When to pick another color.** *(general practice)* If water turns muddy, switch to a more visible option. The green back and tiger bars may fade in stained conditions. Choose brighter finishes when bass need high contrast to locate prey.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

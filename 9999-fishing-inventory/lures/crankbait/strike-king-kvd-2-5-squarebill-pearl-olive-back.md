@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-green wash on the back blends into stained water while the pearl-white body stands out in clear streams. This finish works near wood, riprap, and bluff-walls where bass hold tight to structure. The light eye adds a subtle flash that triggers strikes without spooking wary fish in variable clarity.
+**Best conditions.** The olive-green wash on the back blends into stained water near wood and riprap. This finish works in clear to muddy conditions around bluff-walls and docks. The pale belly reflects light effectively when bass hold near grass-edges or rock points.
 
-**Forage it imitates.** A pale belly and orange throat mimic the underside of larger shad or crawfish hiding near grass-edges. The pearl-white body reflects light like a school fish, while the olive-green tail suggests a crustacean retreating into cover. This color profile targets bass feeding on bottom-dwelling prey around docks and points.
+**Forage it imitates.** A pearl-white body with an orange throat mimics shad moving along structure. The light eye adds realism for fish inspecting prey near cover. This color profile suggests crawfish activity around hard bottom and submerged timber.
 
-**When to pick another color.** *(general practice)* If the water turns extremely muddy, the pearl-white body may lack enough contrast to be seen. In such cases, switch to a darker or more vibrant finish that cuts through heavy silt. The olive-green wash helps in stained water but might disappear completely in thick mud, requiring a bolder presentation.
+**When to pick another color.** *(general practice)* If the water is extremely clear, a more natural bone-white might be better. The olive-green wash can look too dark in pristine conditions. Switch if bass ignore the orange throat and prefer subtle markings on their forage.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

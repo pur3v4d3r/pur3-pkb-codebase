@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange-copper scaled back catches light in stained water, making the lure visible without spooking fish near wood or riprap. This finish works well around bluff-walls and docks where bass hold tight to structure.
+**Best conditions.** The orange-copper scaled back reflects light effectively in stained water, while the gold-yellow body stands out against muddy bottoms. This finish works near wood and riprap where bass hold tight.
 
-**Forage it imitates.** Black speckles on a gold-yellow body mimic the mottled appearance of larger shad or crawfish hiding in grass-edges. The orange eye adds a realistic focal point that triggers strikes from bass hunting near points or rock beds.
+**Forage it imitates.** Black speckles on a yellow belly mimic the underside of shad, while the orange eye adds realism. The copper tones suggest crawfish shells found near bluff-walls and rock.
 
-**When to pick another color.** *(general practice)* If the water is extremely muddy, the yellow belly may lack enough contrast to stand out against dark bottoms. In such cases, switch to a brighter chartreuse option that cuts through heavy silt better than this gold-yellow finish.
+**When to pick another color.** *(general practice)* If water is crystal clear, the bright gold-yellow body may look unnatural. Switch to a more subtle finish when bass are wary of high-contrast patterns near docks and grass-edges.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

@@ -99,9 +99,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The copper eye catches light in clear water, while lime-green scaled bars stand out against stained or muddy backdrops. This finish works near wood, riprap, and bluff walls where bass hold tight to structure.
+**Best conditions.** The copper eye catches light even when visibility drops. This finish works in clear, stained, or muddy water near wood, riprap, bluff-walls, grass-edges, docks, points, and rock. The gray-black head blends with shadows while the lime-green bars provide contrast against structure.
 
-**Forage it imitates.** Orange-yellow belly and dark vertical bars mimic larger shad moving along grass edges. The gray-black head blends with crawfish hiding under docks or points, offering a dual-profile presentation for wary fish.
+**Forage it imitates.** Lime-green scaled bars mimic the lateral lines of shad, while the orange-yellow belly suggests a crawfish underside. The dark vertical bars break up the profile, resembling injured prey moving near cover. Bass often key in on these high-contrast markings when foraging.
+
+**When to pick another color.** *(general practice)* If the purple tail tint fails to trigger strikes in heavy stain, switch to a more solid hue. The gray-black back may disappear in extremely murky water where silhouette matters most. Consider simpler patterns if bass ignore the complex bar pattern despite proper presentation.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

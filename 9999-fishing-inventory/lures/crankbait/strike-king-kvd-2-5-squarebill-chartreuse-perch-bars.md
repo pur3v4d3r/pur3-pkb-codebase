@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The chartreuse-yellow body stands out in stained or muddy water where visibility drops. This finish works well near wood, riprap, and bluff walls. The green perch bars add definition against dark structures like docks and rock points.
+**Best conditions.** The chartreuse-yellow body stands out in stained water where visibility drops. Green perch bars mimic natural markings near wood or riprap. This finish works well around bluff walls and docks when bass hold tight to structure.
 
-**Forage it imitates.** Green perch bars and a scale pattern mimic the look of larger shad or crawfish. The yellow belly reflects light similarly to natural prey found near grass edges. This visual profile triggers strikes from bass hunting in clear to murky water.
+**Forage it imitates.** Green perch bars and scale patterns suggest crawfish hiding in rock piles. The yellow belly adds flash that attracts attention from a distance. This colorway resembles bottom-dwelling prey near grass edges and points.
 
-**When to pick another color.** *(general practice)* If the black eye and chartreuse tone seem too bright for very clear water, switch options. The green perch bars may stand out too much in pristine conditions. Choose a more subdued finish when bass are wary of high-contrast patterns.
+**When to pick another color.** *(general practice)* If the water is extremely clear, the bright chartreuse might look unnatural. Switch to a more subdued finish when bass are wary. The black eye helps define the profile but may not suffice in high-visibility conditions.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

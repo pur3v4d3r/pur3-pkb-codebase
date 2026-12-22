@@ -110,11 +110,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange gill spot flashes when the lure turns, drawing attention in stained or muddy water where visibility is low. This finish works well near wood, riprap, and bluff walls because the dark vertical perch bars break up the outline against complex backgrounds.
+**Best conditions.** The orange gill spot stands out against dark vertical perch bars when water clarity shifts from clear to muddy. This contrast helps bass locate the lure near wood or riprap structures where visibility is compromised by suspended particles.
 
-**Forage it imitates.** Gold-olive scaled flanks mimic the natural sheen of larger shad, while the white-silver belly reflects light like a fleeing baitfish. The dark vertical perch bars add definition that suggests a crawfish hiding in rock or grass edges.
+**Forage it imitates.** Gold-olive scaled flanks mimic the natural sheen of shad moving along bluff walls. The white-silver belly reflects light similarly to baitfish, while dark vertical markings suggest a perch profile that blends into grass edges.
 
-**When to pick another color.** *(general practice)* If the water is crystal clear, the black head and back may appear too bold and unnatural. In such conditions, a more translucent finish might look less suspicious to wary bass holding near docks or points.
+**When to pick another color.** *(general practice)* If the black head fails to draw attention in extremely stained water, switch to a brighter finish. The subtle gold-olive tones may disappear too quickly near docks or points where bass need high-contrast targets.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

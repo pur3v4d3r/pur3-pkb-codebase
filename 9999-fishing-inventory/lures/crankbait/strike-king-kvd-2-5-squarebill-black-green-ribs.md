@@ -99,11 +99,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The gold-ringed eye stands out against dark wood and riprap. This finish works in clear, stained, or muddy water. Bass often hold near bluff walls, docks, points, and rock when using this squarebill.
+**Best conditions.** The gold-ringed eye stands out against murky water, making this finish effective in muddy or stained conditions. Bass often key on wood, riprap, and bluff-walls where the black body provides a dark silhouette. The bright lime-green curved rib stripes add flash that triggers strikes even when visibility is low.
 
-**Forage it imitates.** Bright lime-green curved rib stripes mimic the flash of larger shad. The black body and dark belly suggest crawfish hiding in grass edges. These visual cues trigger strikes from bass hunting near structure.
+**Forage it imitates.** Bright lime-green curved rib stripes mimic the lateral lines of shad, while the dark belly and black body suggest the profile of crawfish. This combination allows the lure to appeal to bass hunting near grass-edges, docks, and points where these prey species congregate.
 
-**When to pick another color.** *(general practice)* If the water is extremely clear, the high contrast of the green ribs may look unnatural. In such cases, a more subtle finish might be better. The black body can also vanish in very dark, tannin-stained water.
+**When to pick another color.** *(general practice)* In crystal-clear water, the high-contrast black body with bright lime-green curved rib stripes may appear too artificial. If bass are wary, switch to a more natural finish that blends better with the surroundings. The gold-ringed eye can also draw unwanted attention in very clear conditions.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

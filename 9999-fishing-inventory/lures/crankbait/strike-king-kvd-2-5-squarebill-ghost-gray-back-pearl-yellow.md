@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The blue-ringed eye stands out in stained water, guiding bass toward the lure. This finish works well around wood and riprap where visibility is reduced. The gray scaled back blends with shadows near bluff-walls, making it effective in murky conditions.
+**Best conditions.** The gray scaled back blends into stained water where visibility drops. This finish works near wood and riprap because it mimics the low-contrast profile of shad in murky depths. The blue-ringed eye adds a subtle flash that triggers strikes when bass are hesitant to commit.
 
-**Forage it imitates.** Pearl-white sides mimic the reflective quality of larger shad, while the yellow-cream belly sheen adds realism. The black spot near the tail suggests movement, appealing to bass hunting crawfish or baitfish in clear to muddy water.
+**Forage it imitates.** *(general practice)* Pearl-white sides with yellow-cream belly sheen resemble the underside of shad or crawfish. The black spot breaks up the outline, making it look like a distressed prey item. This color profile suggests a natural forage option that bass recognize in clear to muddy water.
 
-**When to pick another color.** *(general practice)* In very clear water, the gray scaled back may lack contrast. A brighter finish could be more effective if bass are keying on high-visibility prey. Consider switching when targeting shallow grass-edges or docks with less structure.
+**When to pick another color.** *(general practice)* If the gray scaled back appears too dull in very clear water, switch to a brighter hue. The translucent-ghost family may lack definition against bright sunlight. Choose a more vibrant finish when bass need higher contrast to locate the lure near bluff-walls or grass-edges.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

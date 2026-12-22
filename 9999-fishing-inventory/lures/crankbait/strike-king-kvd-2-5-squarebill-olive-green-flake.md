@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-green back blends into stained water near wood or riprap. This finish works in clear to muddy conditions around bluff-walls and docks. The blue/green flake adds subtle flash without spooking fish in low-light scenarios.
+**Best conditions.** The olive-green back blends into stained water near wood and riprap. This finish works in clear to muddy conditions around bluff-walls and docks. The blue/green flake adds subtle flash without spooking fish near grass-edges or rock points.
 
-**Forage it imitates.** Lighter olive sides mimic the profile of larger shad or crawfish. The dark gold eye provides a realistic focal point for bass targeting bottom-dwelling prey. This colorway suggests natural forage found near grass-edges and rock structures.
+**Forage it imitates.** Lighter olive sides mimic the profile of shad moving along cover. The dark gold eye and subtle scale pattern suggest a crawfish hiding near structure. This colorway presents a natural silhouette that bass recognize in varied water clarity.
 
-**When to pick another color.** *(general practice)* If water clarity drops significantly, the subtle scale pattern may lack visibility. Switch to a brighter finish when bass ignore the olive-green back in heavy cover. The blue/green flake offers less contrast than solid colors in extremely murky conditions.
+**When to pick another color.** *(general practice)* If the blue/green flake fails to attract attention in very dark water, switch to a brighter hue. The olive tones may disappear in heavy silt where high-visibility colors perform better. Use this finish when natural prey matches the green spectrum.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

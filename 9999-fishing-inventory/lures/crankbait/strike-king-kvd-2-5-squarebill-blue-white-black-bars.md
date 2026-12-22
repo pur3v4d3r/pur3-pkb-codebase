@@ -104,9 +104,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 <!-- AI-DEPTH-START -->
 **Best conditions.** The green-olive head tint helps this finish blend into stained water near wood or riprap. The bold black vertical bars provide contrast against bluff walls and rock, making it effective in clear to muddy conditions where bass hold tight to structure.
 
-**Forage it imitates.** Bold black vertical bars on the sides mimic the segmented look of larger shad. The blue-gray body with a pearl sheen resembles the translucent quality of baitfish, while the overall profile suggests crawfish movement when worked along grass edges or docks.
+**Forage it imitates.** Blue-gray and pearl tones mimic the natural profile of shad. The translucent look combined with dark side markings suggests a crawfish hiding in grass edges or under docks, offering a versatile prey presentation that triggers strikes from wary fish.
 
-**When to pick another color.** *(general practice)* If water becomes extremely murky, the subtle pearl body may lack visibility. In such cases, switch to a brighter finish. The green-olive head tint works well in stained water but might fade too much in heavy silt compared to high-contrast patterns.
+**When to pick another color.** *(general practice)* If the water is extremely murky and visibility drops significantly, the subtle pearl body may lack sufficient contrast. In such cases, switch to a brighter or more solidly colored lure that stands out better against dark backgrounds than this muted finish.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

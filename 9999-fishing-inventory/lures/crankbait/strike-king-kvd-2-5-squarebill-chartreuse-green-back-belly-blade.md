@@ -107,11 +107,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The dark green mottled back blends with submerged wood while the chartreuse-yellow sides flash in stained water. This finish works near riprap and bluff-walls where bass hold tight to structure. The black eye adds a realistic profile that triggers strikes in clear or muddy conditions alike.
+**Best conditions.** The chartreuse-yellow sides glow brightly in stained or muddy water, making this finish visible when clarity drops. Bass often key on wood, riprap, or bluff-walls where they ambush prey. The dark green mottled back provides a natural silhouette against overhead cover, triggering strikes from fish holding near docks or grass-edges.
 
-**Forage it imitates.** Chartreuse-yellow sides mimic the bright flash of larger shad moving through grass-edges. The dark green mottled back suggests the shadowed underside of crawfish hiding near docks or points. This color combination appeals to bass looking for high-contrast prey in various water clarities.
+**Forage it imitates.** A black eye anchors the profile while the chartreuse-yellow belly mimics the reflective underside of shad. The dark green mottled back suggests the armored shell of crawfish hiding among rocks. This combination appeals to bass looking for high-contrast targets in clear water, where detail matters more than sheer visibility.
 
-**When to pick another color.** *(general practice)* If the chartreuse-yellow belly becomes too visible in extremely clear water, switch to a more natural shade. The dark green mottled back may stand out against light sand bottoms, making it less effective than subtle finishes. Choose different colors when bass ignore bright flashes near rock structures.
+**When to pick another color.** *(general practice)* If the water is extremely clear and fish are pressured, the bright chartreuse-yellow sides may appear too artificial. Switch to a more natural hue when bass ignore high-contrast profiles. The dark green mottled back helps blend in, but if strikes cease near points or rock, try a subtler finish that matches local forage more closely.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

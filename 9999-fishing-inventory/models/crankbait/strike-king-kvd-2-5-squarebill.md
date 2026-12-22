@@ -149,25 +149,25 @@ The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a b
 ## Field notes
 
 <!-- AI-DEPTH-START -->
-**Problem: Split Ring Fatigue.** The heavy body stresses hardware more than lighter models. Check split rings after hitting rock or wood, as they can deform under impact. Replace worn rings immediately to prevent losing the lure on a strike. This maintenance is critical for durable squarebills that bull through cover.
+**Problem: Split Ring Fatigue.** The heavy body stresses hardware when bouncing off rock or wood. Check split rings for oval deformation after every session on hard cover. Replace worn rings immediately to prevent hook loss. This silent squarebill relies on momentum, so secure connections are critical for maintaining action and holding fish during power retrieves.
 
-**Problem: Depth Inconsistency.** Added rear blades or feathers increase drag, altering the running depth. If the bait runs too deep or shallow, bend the line-tie eyelet slightly in small increments. Retest after each adjustment to restore the intended three-to-six foot range without changing the lure itself.
+**Problem: Depth Tuning.** Rear attachments like feathers add drag, altering the three to six foot running depth. If the bait runs too deep or shallow, bend the line-tie eyelet in small increments. Test in clear water to verify the wobble pattern remains wide and slow. Adjust until the lure tracks consistently off cover without diving unexpectedly.
 
-**Problem: Hook Sharpness.** Fishing around rock and wood dulls treble hooks quickly. Upgrade to sharper, heavier-duty trebles when targeting large bass in heavy cover. Dull hooks fail to penetrate thick lips or hide behind debris, reducing hook-up ratios significantly during power retrieves.
+**Problem: Hook Sharpness.** Fishing around riprap and docks dulls treble hooks quickly. Dull points fail to penetrate bass mouths, especially when pausing on contact. Upgrade to sharper, heavier-duty trebles when targeting larger fish in heavy cover. Regularly inspect hook hangers for stress fractures caused by the bait's momentum against obstacles.
 
-**FAQ: Why use a loop knot?** *(general practice)* A loop knot allows the squarebill head to pivot and wobble naturally. This freedom of movement creates the wide, slow vibration needed in murky water. Tying directly to the eyelet restricts action, reducing the water displacement that attracts bass when sound is not the primary trigger.
+**FAQ: Line Choice.** Use twelve to fifteen pound fluorocarbon line. This diameter provides enough abrasion resistance for wood and rock while allowing the silent body to displace water effectively. A loop knot preserves the natural wobble action better than a fixed knot, ensuring the lure maintains its wide, slow vibration in stained or muddy conditions.
 
-**FAQ: When to pause?** Pause the retrieve when the bait contacts cover like wood or riprap. Bass often strike during this momentary stillness as the lure bounces off structure. The heavier body recovers slowly from deflections, giving fish time to commit before you resume the steady medium-fast crank.
+**FAQ: Rod Setup.** Pair this crankbait with a seven to seven-foot-six-inch medium-heavy rod featuring a moderate tip. This setup allows the bait to dig and bounce off cover without breaking the line. The moderate action absorbs shocks from deflections, helping maintain control during steady, medium-fast power retrieves through heavy structure.
 
-**Spring.** Target bass holding near wood or riprap as water warms into the fifty-five to eighty-degree range. Use a steady medium-fast retrieve on a longer rod to let the bait dig and bounce off cover. Pause when it contacts structure, allowing the silent body to displace water and attract strikes from fish feeding on crawfish.
+**Spring.** Target bass holding near wood or riprap as water warms into the fifties. Use a medium-heavy rod to power through cover, letting the silent body displace water against structure. Pause when it hits rock or docks to trigger strikes from fish guarding crawfish.
 
-**Summer.** Fish bluff walls or points in clear to muddy water. The heavier body recovers slowly from deflections, making it effective for bulling through twigs. Maintain a medium-fast power crank retrieve with fluorocarbon line. Pause on contact with rock or docks to trigger strikes from bass targeting larger shad.
+**Summer.** Fish bluff walls and grass edges where bass seek shade in warmer water. The wider wobble pattern works well in stained conditions. Maintain a steady retrieve along points, allowing the bait to bounce off cover before pausing for aggressive bites.
 
-**Fall.** As temperatures drop, focus on grass edges and points where bass ambush forage. The wider wobble pattern works well in stained water by creating visible displacement rather than relying on sound. Retrieve steadily with pauses to mimic injured prey. Check hardware after hitting rock or heavy cover.
+**Fall.** As temperatures drop toward fifty-five degrees, focus on shad migration routes near docks. The heavier body recovers slowly from deflections, making it effective around rock piles. Use fluorocarbon line to handle the momentum needed to bull through twigs.
 
-**Winter.** This lure is less effective when water falls below fifty-five degrees, as bass metabolism slows and they rarely chase active baits. Avoid throwing it in cold conditions unless targeting specific warm-water pockets near docks. Switch to slower-moving lures that hold position longer without requiring constant power retrieval.
+**Winter.** *(general practice)* This lure is generally ineffective when water stays below fifty-five degrees. Bass metabolism slows, reducing interest in fast-moving squarebills. Switch to slower presentations or deeper diving baits that match the reduced activity levels of cold-water fish.
 
-**When not to throw it.** *(general practice)* Avoid using this squarebill in open water lacking cover, as it relies on bouncing off structure to trigger strikes. Do not use it when water temperatures drop below fifty-five degrees or exceed eighty degrees significantly, as bass activity declines. Skip it if you need a tight vibration pattern for clear-water finesse fishing.
+**When not to throw it.** *(general practice)* Avoid using this bait in very clear water where its lack of sound becomes a disadvantage compared to rattling crankbaits. It is also unsuitable for open-water fishing without nearby cover, as bass rarely chase squarebills far from structure or hiding spots.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

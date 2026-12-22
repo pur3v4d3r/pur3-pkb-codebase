@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-brown scaled back blends into stained water near wood or riprap. This finish works in clear to muddy conditions around bluff-walls and docks. The realistic bluegill pattern holds up well when bass hold tight to structure like grass-edges or points.
+**Best conditions.** The olive-brown scaled back blends into stained water near wood and riprap. This finish works in clear to muddy conditions around bluff-walls, docks, and rock. Bass often hold near grass-edges and points where this squarebill can be worked effectively.
 
-**Forage it imitates.** An orange belly paired with a dark gill plate marking mimics larger shad. The orange-brown eye adds realism for bass targeting crawfish near rock or points. This bluegill-style presentation appeals to fish holding around docks and grass-edges.
+**Forage it imitates.** *(general practice)* The dark gill plate marking and orange-brown eye mimic a bluegill profile. The orange belly adds contrast that resembles natural prey like crawfish or shad. These visual cues trigger strikes from bass hunting near structure.
 
-**When to pick another color.** *(general practice)* If the orange belly looks too bright in very clear water, switch finishes. The olive-brown scaled back may vanish in heavy mud, requiring a higher-contrast option. Avoid this realistic bluegill pattern when bass ignore natural forage presentations.
+**When to pick another color.** *(general practice)* If the water is extremely clear and fish are wary, a more subtle finish may be better. The realistic printed bluegill pattern stands out in murky conditions but might look too bold in pristine clarity. Adjust based on visibility.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

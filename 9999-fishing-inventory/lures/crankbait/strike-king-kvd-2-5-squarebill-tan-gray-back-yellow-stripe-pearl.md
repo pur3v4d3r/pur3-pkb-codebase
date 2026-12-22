@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The orange throat stands out against dark wood or riprap in stained water. This finish works well near bluff walls and docks where bass hold tight to structure. The gray-tan scaled back blends with rocky points, making it effective when fish are wary of bright colors.
+**Best conditions.** The gray-tan scaled back blends into stained water where visibility drops. This finish works near wood and riprap because the muted tones match shadowed structure. Bass often hold close to bluff-walls in these murky environments, making the subtle profile effective without spooking fish.
 
-**Forage it imitates.** A yellow lateral stripe mimics the flash of larger shad moving along grass edges. The white pearl belly reflects light like a baitfish, while the black spot adds definition. This combination suggests a wounded or fleeing prey item near cover.
+**Forage it imitates.** A yellow lateral stripe runs along the side, mimicking the flash of shad. The white pearl belly and orange throat complete the profile of a baitfish or crawfish. These markings trigger strikes from bass looking for natural prey near grass-edges and docks.
 
-**When to pick another color.** *(general practice)* If the water is extremely muddy, the subtle gray-tan scaled back may lack visibility. In such cases, switch to a brighter hue. The orange throat helps in stained conditions but might not penetrate heavy silt as effectively as high-contrast patterns.
+**When to pick another color.** *(general practice)* The black spot on the back provides definition in clear water but may fade in heavy silt. If visibility is extremely low, a brighter hue might draw more attention. Switch away from this finish when bass ignore subtle presentations in muddy conditions.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

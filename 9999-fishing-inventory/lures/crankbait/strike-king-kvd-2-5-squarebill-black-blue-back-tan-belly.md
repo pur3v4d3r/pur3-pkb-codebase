@@ -107,11 +107,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The black head fading into blue-gray scales works well in clear to muddy water. This finish stands out near wood, riprap, and bluff walls. The thin green-yellow stripe adds definition when bass hold along grass edges or docks.
+**Best conditions.** The black head fading into a blue-gray scaled back works well in clear to muddy water. This finish holds up near wood, riprap, and bluff walls where bass hold tight. The thin green-yellow stripe adds subtle definition without spooking fish in stained conditions.
 
-**Forage it imitates.** A tan-white belly with glitter mimics the flash of larger shad. The black spot and scaled back pattern resemble crawfish hiding near rock or points. This color profile suggests natural prey found in stained water conditions.
+**Forage it imitates.** A tan-white belly with glitter mimics the reflective underside of shad and crawfish. The black spot on the body provides a focal point that triggers strikes from ambush predators. This color pattern blends naturally with rocky points and dock structures.
 
-**When to pick another color.** *(general practice)* If the blue-gray scaled back lacks contrast, switch finishes. The thin green-yellow stripe may vanish in heavy cover like thick grass. Choose brighter options when visibility drops below what this subtle shad-natural tone provides.
+**When to pick another color.** *(general practice)* If the water is extremely murky, the blue-gray scaled back may lack enough contrast. Switch to a brighter finish when bass ignore the subtle green-yellow stripe. In heavy grass edges, a more aggressive hue often outperforms this natural presentation.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

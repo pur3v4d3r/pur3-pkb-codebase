@@ -99,11 +99,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive-green scaled back blends into stained water near wood and riprap. Bass often hold along bluff walls and grass edges where this finish matches the murky light. The yellow lateral stripe provides enough contrast to trigger strikes in muddy conditions without spooking wary fish.
+**Best conditions.** The olive-green scaled back blends into stained water near wood and riprap. Bass often hold around bluff-walls and grass-edges where this natural finish mimics local prey. The yellow lateral stripe adds subtle flash in clear water, making it effective near docks and points without spooking fish.
 
-**Forage it imitates.** A pale chartreuse-white belly mimics the reflective underside of larger shad. The orange throat and black spot suggest a crawfish caught in rock cover. This combination targets bass feeding on both baitfish and crustaceans near docks and points.
+**Forage it imitates.** A pale chartreuse-white belly paired with an orange throat suggests a shad or crawfish. The black spot on the side adds definition, resembling natural markings found on local forage. This combination works well when bass are targeting smaller baitfish hiding near rock structures.
 
-**When to pick another color.** *(general practice)* If the water is crystal clear, the yellow lateral stripe may appear too bright. Switch to a more subdued natural pattern when bass are pressured or visibility is high. The olive back works well in stained water but might stand out too much in pristine conditions.
+**When to pick another color.** *(general practice)* If the water is extremely muddy, the subtle olive tones may not stand out enough. In such cases, a brighter or more contrasting finish could improve visibility. The yellow stripe and pale belly work best in clear to moderately stained conditions, so switch if clarity drops significantly.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

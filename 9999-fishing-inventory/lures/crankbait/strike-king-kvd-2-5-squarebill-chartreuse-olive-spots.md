@@ -102,11 +102,11 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The olive vertical bars on the sides help this finish blend into stained water near wood or riprap. Bass often hold along bluff walls and rock points where visibility is reduced. The pale chartreuse body provides enough contrast to trigger strikes in muddy conditions without spooking wary fish.
+**Best conditions.** The pale chartreuse-yellow body stands out in stained water where visibility drops. Olive vertical bars break up the outline near wood or riprap, making it effective when bass hold tight to cover like bluff-walls or docks.
 
-**Forage it imitates.** A light belly paired with a pale yellow body mimics the profile of larger shad drifting near grass edges. The dark vertical spots suggest the segmented look of crawfish hiding under docks. This combination appeals to bass looking for easy meals in shallow cover.
+**Forage it imitates.** Olive spots on a light belly mimic the shadowed underside of shad. The black eye adds definition, helping the lure resemble injured baitfish that drift near grass-edges or points in clear to muddy water.
 
-**When to pick another color.** *(general practice)* If the water is crystal clear, the bright chartreuse tone may appear too artificial against natural backgrounds. In such clarity, a more subdued finish often works better. The black eye and olive markings lose their stealth advantage when bass can see every detail from a distance.
+**When to pick another color.** *(general practice)* If the water is extremely clear and bass are wary, this bright finish may look unnatural. Switch to a more subdued hue when fish ignore the high-contrast olive bars and pale yellow body near rock structures.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

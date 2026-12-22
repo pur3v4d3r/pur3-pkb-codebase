@@ -102,9 +102,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** The visible internal rattle chambers catch light in clear water, making the lure stand out without flash. This finish works well around wood and riprap where bass hold tight. The holographic eye adds a subtle focal point that triggers strikes in stained or muddy conditions too.
+**Best conditions.** The holographic eye catches light even when the fully clear unpainted translucent body blends into murky water. This finish works in clear, stained, or muddy conditions near wood, riprap, bluff-walls, grass-edges, docks, points, and rock.
 
-**Forage it imitates.** A fully clear unpainted body mimics the translucency of larger shad drifting near bluff-walls. The lack of pigment allows the lure to blend with natural prey, while the holographic eye provides a realistic target for bass hunting along grass-edges and docks.
+**When to pick another color.** *(general practice)* If bass ignore the holographic eye and fully clear unpainted translucent body, try a more opaque finish. This lure’s transparency may not trigger strikes when fish need higher contrast or bold patterns to locate prey.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.

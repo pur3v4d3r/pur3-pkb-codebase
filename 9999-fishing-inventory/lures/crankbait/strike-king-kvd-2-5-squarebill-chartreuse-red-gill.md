@@ -102,11 +102,9 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 ## Color guidance
 
 <!-- AI-DEPTH-START -->
-**Best conditions.** *(general practice)* The red gill crescent stands out against the bright chartreuse-yellow body, making this lure effective in stained or muddy water where visibility is low. The squarebill design allows it to deflect off wood and riprap without snagging, keeping it near cover like bluff-walls and docks.
+**Best conditions.** The red gill crescent stands out against murky water, making this finish effective in muddy or stained conditions. Bass locate the lure by vibration and silhouette when visibility drops. Use it near wood, riprap, or bluff walls where fish hold tight to structure.
 
-**Forage it imitates.** *(general practice)* A black spot on the side mimics the markings of larger shad, while the scale pattern adds realism. The yellow eye draws attention in murky conditions. This finish suggests a healthy baitfish or crawfish, triggering strikes from bass holding near grass-edges and points.
-
-**When to pick another color.** *(general practice)* If the water is extremely clear, the solid bright chartreuse-yellow body may appear too artificial. In such cases, switch to a more natural finish. The red gill crescent and black spot are bold features that work best when bass need high-contrast visuals to locate prey.
+**Forage it imitates.** *(general practice)* A solid bright chartreuse-yellow body with a scale pattern mimics the flash of shad or crawfish. The yellow eye adds realism, triggering strikes from bass hunting near grass edges or docks. This color profile suggests active foraging behavior in various water types.
 
 > [!methodology-and-sources]- How this section was made
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
