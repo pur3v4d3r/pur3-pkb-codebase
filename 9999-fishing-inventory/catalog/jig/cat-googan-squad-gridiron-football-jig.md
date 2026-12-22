@@ -23,6 +23,7 @@ bait_class: football-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - football-jig
 claim_count: 0

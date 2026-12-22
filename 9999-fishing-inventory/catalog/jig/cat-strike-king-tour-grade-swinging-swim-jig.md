@@ -23,6 +23,7 @@ bait_class: swim-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - swim-jig
 claim_count: 3
@@ -48,6 +49,13 @@ unverified_claim_count: 0
 > - Look closely at the Strike King (strikeking.com)
 > - Instead, it has an eye joint that allows the hook to swing freely as the jig moves through the water, creating a supple swimming action beyond that of any other jig. (strikeking.com)
 > - The sleek, perfectly balanced swimming head was designed by the Strike King Pro Staff to slice through the water with ease, causing the Perfect Skirt (strikeking.com)
+
+> [!info]- All catalog colorways (4) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/tgssj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-tour-grade-swinging-swim-jig-01-white.webp\|110]]<br>White | ![[cat-strike-king-tour-grade-swinging-swim-jig-02-bluegill.webp\|110]]<br>Bluegill | ![[cat-strike-king-tour-grade-swinging-swim-jig-03-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-tour-grade-swinging-swim-jig-04-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw |
 
 ## Links
 

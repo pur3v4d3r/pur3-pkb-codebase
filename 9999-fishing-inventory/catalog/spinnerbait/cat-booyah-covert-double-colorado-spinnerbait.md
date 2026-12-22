@@ -23,6 +23,7 @@ bait_class: double-colorado-spinnerbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - spinnerbait
 claim_count: 0

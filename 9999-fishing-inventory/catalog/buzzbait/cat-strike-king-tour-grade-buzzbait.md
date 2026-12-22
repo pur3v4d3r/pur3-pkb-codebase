@@ -23,6 +23,7 @@ bait_class: single-blade-buzzbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - buzzbait
 claim_count: 0

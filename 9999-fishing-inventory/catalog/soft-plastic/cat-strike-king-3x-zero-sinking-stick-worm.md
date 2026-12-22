@@ -25,6 +25,7 @@ bait_class: stick-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - senko-dead-sticking
 - wacky-rig
@@ -48,6 +49,15 @@ unverified_claim_count: 0
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - They're 3 times softer and as much as 30 times stronger than any other plastic bait ever made. (strikeking.com)
+
+> [!info]- All catalog colorways (11) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/3xz5).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-3x-zero-sinking-stick-worm-01-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-3x-zero-sinking-stick-worm-02-dirt.webp\|110]]<br>Dirt | ![[cat-strike-king-3x-zero-sinking-stick-worm-03-pb-j.webp\|110]]<br>PB&J | ![[cat-strike-king-3x-zero-sinking-stick-worm-04-109a-coppertreuse.webp\|110]]<br>109A - Coppertreuse |
+> | ![[cat-strike-king-3x-zero-sinking-stick-worm-05-112a-purple-haze.webp\|110]]<br>112A - Purple Haze | ![[cat-strike-king-3x-zero-sinking-stick-worm-06-watermelon.webp\|110]]<br>Watermelon | ![[cat-strike-king-3x-zero-sinking-stick-worm-07-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-3x-zero-sinking-stick-worm-08-23a-bubblegum.webp\|110]]<br>23A - Bubblegum |
+> | ![[cat-strike-king-3x-zero-sinking-stick-worm-09-junebug.webp\|110]]<br>Junebug | ![[cat-strike-king-3x-zero-sinking-stick-worm-10-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-3x-zero-sinking-stick-worm-11-pearl.webp\|110]]<br>Pearl |  |
 
 ## Links
 

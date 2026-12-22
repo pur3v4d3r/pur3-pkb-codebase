@@ -24,6 +24,7 @@ bait_class: plastic-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - carolina-rig
 - texas-rig
@@ -48,6 +49,14 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Even on a slow retrieve, Strike King (strikeking.com)
 > - Use with the Rage Tail intact, or cut on the molded-in score line to double the tail's flickering action! (strikeking.com)
+
+> [!info]- All catalog colorways (6) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgtw).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-thumper-worm-01-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-rage-thumper-worm-02-red-shad.webp\|110]]<br>Red Shad | ![[cat-strike-king-rage-thumper-worm-03-junebug.webp\|110]]<br>Junebug | ![[cat-strike-king-rage-thumper-worm-04-green-pumpkin.webp\|110]]<br>Green Pumpkin |
+> | ![[cat-strike-king-rage-thumper-worm-05-okeechobee-craw.webp\|110]]<br>Okeechobee Craw | ![[cat-strike-king-rage-thumper-worm-06-plum.webp\|110]]<br>Plum |  |  |
 
 ## Links
 

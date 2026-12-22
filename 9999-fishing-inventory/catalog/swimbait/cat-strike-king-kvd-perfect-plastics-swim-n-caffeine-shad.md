@@ -24,6 +24,7 @@ bait_class: paddle-tail-swimbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - paddle-tail-ewg
 - paddle-tail-jig-head
@@ -48,6 +49,16 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - KVD Perfect Plastics by Strike King (strikeking.com)
 > - Their exclusive blend of ingredients makes them the softest, saltiest plastics ever! (strikeking.com)
+
+> [!info]- All catalog colorways (13) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/scsd).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-01-kvd-magic.webp\|110]]<br>KVD Magic | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-02-ghost-shad.webp\|110]]<br>Ghost Shad | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-03-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-04-pearl-flash.webp\|110]]<br>Pearl Flash |
+> | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-05-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-06-green-pumpkin-pearl-belly.webp\|110]]<br>Green Pumpkin Pearl Belly | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-07-smokey-shad.webp\|110]]<br>Smokey Shad | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-08-pearl.webp\|110]]<br>Pearl |
+> | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-09-green-pumpkin-chartreuse.webp\|110]]<br>Green Pumpkin Chartreuse | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-10-carolina-chrome.webp\|110]]<br>Carolina Chrome | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-11-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-12-watermelon-seed-with-red-and-clear-sparkle.webp\|110]]<br>Watermelon Seed with Red and Clear Sparkle |
+> | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-13-baby-bass.webp\|110]]<br>Baby Bass |  |  |  |
 
 ## Links
 

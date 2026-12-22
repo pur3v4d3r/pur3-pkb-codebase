@@ -24,6 +24,7 @@ bait_class: plastic-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - carolina-rig
 - texas-rig
@@ -48,6 +49,16 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Each is designed with a specific purpose and is made of customized hi-grade plastics for superior action. (strikeking.com)
 > - You won't believe the splash, noise or action is coming from a soft plastic...but the fish will. (strikeking.com)
+
+> [!info]- All catalog colorways (14) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgcut).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-cut-r-worm-01-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-rage-cut-r-worm-02-hard-candy.webp\|110]]<br>Hard Candy | ![[cat-strike-king-rage-cut-r-worm-03-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-rage-cut-r-worm-04-honey-candy.webp\|110]]<br>Honey Candy |
+> | ![[cat-strike-king-rage-cut-r-worm-05-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-rage-cut-r-worm-06-junebug.webp\|110]]<br>Junebug | ![[cat-strike-king-rage-cut-r-worm-07-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-rage-cut-r-worm-08-green-pumpkin-pearl-belly.webp\|110]]<br>Green Pumpkin Pearl Belly |
+> | ![[cat-strike-king-rage-cut-r-worm-09-okeechobee-craw.webp\|110]]<br>Okeechobee Craw | ![[cat-strike-king-rage-cut-r-worm-10-plum.webp\|110]]<br>Plum | ![[cat-strike-king-rage-cut-r-worm-11-blue-craw-red-flake.webp\|110]]<br>Blue Craw Red Flake | ![[cat-strike-king-rage-cut-r-worm-12-tequila-sunrise-orange-flake.webp\|110]]<br>Tequila Sunrise Orange Flake |
+> | ![[cat-strike-king-rage-cut-r-worm-13-red-bug.webp\|110]]<br>Red Bug | ![[cat-strike-king-rage-cut-r-worm-14-moon-juice.webp\|110]]<br>Moon Juice |  |  |
 
 ## Links
 

@@ -23,6 +23,7 @@ bait_class: finesse-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - finesse-jig
 claim_count: 3
@@ -48,6 +49,16 @@ unverified_claim_count: 0
 > - Smallmouths love Strike King (strikeking.com)
 > - In addition to their downsized design, Bitsy Bug Mini Jigs feature premium silicone skirts and fiber weedguards. (strikeking.com)
 > - Inverted line tie on the upper part of head helps keep line from being frayed on rocks. (strikeking.com)
+
+> [!info]- All catalog colorways (13) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/bbj14).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-bitsy-bug-mini-casting-jig-01-black.webp\|110]]<br>Black | ![[cat-strike-king-bitsy-bug-mini-casting-jig-02-white.webp\|110]]<br>White | ![[cat-strike-king-bitsy-bug-mini-casting-jig-03-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-bitsy-bug-mini-casting-jig-04-pumpkin-green-flake.webp\|110]]<br>Pumpkin Green Flake |
+> | ![[cat-strike-king-bitsy-bug-mini-casting-jig-05-green-crawfish.webp\|110]]<br>Green Crawfish | ![[cat-strike-king-bitsy-bug-mini-casting-jig-06-candy-craw.webp\|110]]<br>Candy Craw | ![[cat-strike-king-bitsy-bug-mini-casting-jig-07-cajun-crawfish.webp\|110]]<br>Cajun Crawfish | ![[cat-strike-king-bitsy-bug-mini-casting-jig-08-watermelon-chartreuse-tail.webp\|110]]<br>Watermelon Chartreuse Tail |
+> | ![[cat-strike-king-bitsy-bug-mini-casting-jig-09-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-bitsy-bug-mini-casting-jig-10-20a-pumpkin-craw.webp\|110]]<br>20A - Pumpkin Craw | ![[cat-strike-king-bitsy-bug-mini-casting-jig-11-camouflage.webp\|110]]<br>Camouflage | ![[cat-strike-king-bitsy-bug-mini-casting-jig-12-green-pumpkin.webp\|110]]<br>Green Pumpkin |
+> | ![[cat-strike-king-bitsy-bug-mini-casting-jig-13-okeechobee-craw.webp\|110]]<br>Okeechobee Craw |  |  |  |
 
 ## Links
 

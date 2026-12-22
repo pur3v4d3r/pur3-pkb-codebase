@@ -23,6 +23,7 @@ bait_class: swim-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - swim-jig
 claim_count: 2
@@ -46,6 +47,15 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The best swim jig that money can buy. (strikeking.com)
 > - The greatest swim jig ever made for fishing vegetation. (strikeking.com)
+
+> [!info]- All catalog colorways (9) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/hahcsj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-01-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-02-white.webp\|110]]<br>White | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-03-bluegill.webp\|110]]<br>Bluegill | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-04-smokey-shad.webp\|110]]<br>Smokey Shad |
+> | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-05-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-06-sexy-blue-back-herring.webp\|110]]<br>Sexy Blue Back Herring | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-07-sexy-shad.webp\|110]]<br>Sexy Shad | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-08-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 |
+> | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-09-chartreuse-sexy-shad.webp\|110]]<br>Chartreuse Sexy Shad |  |  |  |
 
 ## Links
 

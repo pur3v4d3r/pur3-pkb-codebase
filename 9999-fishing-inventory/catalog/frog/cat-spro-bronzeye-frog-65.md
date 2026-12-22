@@ -24,6 +24,7 @@ bait_class: hollow-body-frog
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - hollow-body-frog
 - popping-frog

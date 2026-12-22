@@ -25,6 +25,7 @@ bait_class: creature-bait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - carolina-rig
 - creature-baits
@@ -50,6 +51,15 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Strike King Rage Hawg is a versatile and highly effective fishing bait, designed with a slim profile to excel in a variety of techniques, including Carolina rigs and Texas rigs. (strikeking.com)
 > - Its streamlined design allows it to glide effortlessly through heavy cover, making it a reliable choice even in challenging environments. (strikeking.com)
+
+> [!info]- All catalog colorways (9) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rghg).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-hawg-01-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-rage-hawg-02-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-rage-hawg-03-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-rage-hawg-04-california-craw.webp\|110]]<br>California Craw |
+> | ![[cat-strike-king-rage-hawg-05-blue-craw-red-flake.webp\|110]]<br>Blue Craw Red Flake | ![[cat-strike-king-rage-hawg-06-mud-candy.webp\|110]]<br>Mud Candy | ![[cat-strike-king-rage-hawg-07-junebug.webp\|110]]<br>Junebug | ![[cat-strike-king-rage-hawg-08-grape-whiskey.webp\|110]]<br>Grape Whiskey |
+> | ![[cat-strike-king-rage-hawg-09-fire-pumpkin.webp\|110]]<br>Fire Pumpkin |  |  |  |
 
 ## Links
 

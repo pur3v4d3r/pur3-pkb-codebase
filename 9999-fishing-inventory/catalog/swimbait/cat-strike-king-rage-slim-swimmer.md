@@ -24,6 +24,7 @@ bait_class: paddle-tail-swimbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - paddle-tail-ewg
 - paddle-tail-jig-head
@@ -48,6 +49,15 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - For the ultimate setup, pair it with the Rage Swimmer Jighead to maximize performance and secure success on the water. (strikeking.com)
 > - This refined design delivers a distinct and captivating action in the water, setting it apart from the original Rage Swimmer. (strikeking.com)
+
+> [!info]- All catalog colorways (10) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgslmsw).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-slim-swimmer-01-ghost-shad.webp\|110]]<br>Ghost Shad | ![[cat-strike-king-rage-slim-swimmer-02-silver-belly.webp\|110]]<br>Silver Belly | ![[cat-strike-king-rage-slim-swimmer-03-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-rage-slim-swimmer-04-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 |
+> | ![[cat-strike-king-rage-slim-swimmer-05-kvd-magic.webp\|110]]<br>KVD Magic | ![[cat-strike-king-rage-slim-swimmer-06-guacamole.webp\|110]]<br>Guacamole | ![[cat-strike-king-rage-slim-swimmer-07-green-pumpkin-pearl-belly.webp\|110]]<br>Green Pumpkin Pearl Belly | ![[cat-strike-king-rage-slim-swimmer-08-pearl-flash.webp\|110]]<br>Pearl Flash |
+> | ![[cat-strike-king-rage-slim-swimmer-09-blue-bug.webp\|110]]<br>Blue Bug | ![[cat-strike-king-rage-slim-swimmer-10-electric-shad.webp\|110]]<br>Electric Shad |  |  |
 
 ## Links
 

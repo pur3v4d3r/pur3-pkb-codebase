@@ -23,6 +23,7 @@ bait_class: quad-blade-spinnerbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - spinnerbait
 claim_count: 4

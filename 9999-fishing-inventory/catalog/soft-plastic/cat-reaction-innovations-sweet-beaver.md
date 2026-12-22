@@ -25,6 +25,7 @@ bait_class: beaver-style-creature-bait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - beaver-style-baits
 - flipping

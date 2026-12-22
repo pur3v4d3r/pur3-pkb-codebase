@@ -23,6 +23,7 @@ bait_class: soft-jerkbait-fluke
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - weightless-fluke
 claim_count: 4

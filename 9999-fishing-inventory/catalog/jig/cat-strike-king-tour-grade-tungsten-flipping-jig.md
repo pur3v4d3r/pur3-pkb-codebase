@@ -24,6 +24,7 @@ bait_class: flipping-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - flipping
 - pitching
@@ -46,6 +47,15 @@ unverified_claim_count: 0
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Colossal performance with a compact presentation, Strike King (strikeking.com)
+
+> [!info]- All catalog colorways (11) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/tgtcfj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-01-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-02-gator-craw.webp\|110]]<br>Gator Craw | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-03-pro-black-blue.webp\|110]]<br>Pro Black & Blue | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-04-crawdad.webp\|110]]<br>Crawdad |
+> | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-05-shellcracker.webp\|110]]<br>Shellcracker | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-06-brown-craw.webp\|110]]<br>Brown Craw | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-07-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-08-blue-oyster.webp\|110]]<br>Blue Oyster |
+> | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-09-california-craw.webp\|110]]<br>California Craw | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-10-bruiser.webp\|110]]<br>Bruiser | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-11-blue-craw-red-flake.webp\|110]]<br>Blue Craw Red Flake |  |
 
 ## Links
 

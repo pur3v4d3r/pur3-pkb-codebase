@@ -25,6 +25,7 @@ bait_class: structure-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - flipping
 - jig-trailers
@@ -52,6 +53,15 @@ unverified_claim_count: 0
 > - Designed with the help of renowned jig fisherman Denny Brauer, the Strike King Denny Brauer Structure Jig offers an increased strike-to-hookup ratio and decreased hang-ups (strikeking.com)
 > - One of the biggest obstacles to fishing structure is hang-ups. (strikeking.com)
 > - The design of Strike King (strikeking.com)
+
+> [!info]- All catalog colorways (10) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/dbstj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-denny-brauer-structure-casting-jig-01-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-denny-brauer-structure-casting-jig-02-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-denny-brauer-structure-casting-jig-03-gator-craw.webp\|110]]<br>Gator Craw | ![[cat-strike-king-denny-brauer-structure-casting-jig-04-falcon-lake-craw.webp\|110]]<br>Falcon Lake Craw |
+> | ![[cat-strike-king-denny-brauer-structure-casting-jig-05-hard-candy.webp\|110]]<br>Hard Candy | ![[cat-strike-king-denny-brauer-structure-casting-jig-06-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-denny-brauer-structure-casting-jig-07-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-denny-brauer-structure-casting-jig-08-peanut-butter-bug.webp\|110]]<br>Peanut Butter Bug |
+> | ![[cat-strike-king-denny-brauer-structure-casting-jig-09-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-denny-brauer-structure-casting-jig-10-fire-craw.webp\|110]]<br>Fire Craw |  |  |
 
 ## Links
 

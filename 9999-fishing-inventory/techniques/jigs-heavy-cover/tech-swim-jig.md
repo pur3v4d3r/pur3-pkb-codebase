@@ -265,6 +265,15 @@ source_count: 5
 - [[cat-strike-king-hack-attack-heavy-cover-swimming-jig|Strike King Hack Attack Heavy Cover Swimming Jig]]
 - [[cat-strike-king-tour-grade-swinging-swim-jig|Strike King Tour Grade Swinging Swim Jig]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-hack-attack-heavy-cover-swimming-jig-01-black-blue.webp\|140]]<br>[[cat-strike-king-hack-attack-heavy-cover-swimming-jig|Strike King Hack Attack Heavy Cover Swimming Jig]] | ![[cat-strike-king-tour-grade-swinging-swim-jig-01-white.webp\|140]]<br>[[cat-strike-king-tour-grade-swinging-swim-jig|Strike King Tour Grade Swinging Swim Jig]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, lily-pads, shallow-grass, wood)

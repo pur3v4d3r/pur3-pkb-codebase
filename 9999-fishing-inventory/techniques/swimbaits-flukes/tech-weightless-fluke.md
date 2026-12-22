@@ -186,6 +186,15 @@ source_count: 3
 - [[cat-strike-king-kvd-perfect-plastics-caffeine-shad|Strike King KVD Perfect Plastics Caffeine Shad]]
 - [[cat-zoom-super-fluke|Zoom Super Fluke]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-01-kvd-magic.webp\|140]]<br>[[cat-strike-king-kvd-perfect-plastics-caffeine-shad|Strike King KVD Perfect Plastics Caffeine Shad]] |  |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: grass-edges, laydowns, shallow-grass, stumps, wood)

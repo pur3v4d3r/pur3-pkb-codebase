@@ -25,6 +25,7 @@ bait_class: football-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - finesse-jig
 - football-jig
@@ -50,6 +51,14 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The pros' choice for finessing finicky fish. (strikeking.com)
 > - The Strike King Finesse Football Jig features the exclusive Gamakatsu hooks designed to maximize your hookup ratio. (strikeking.com)
+
+> [!info]- All catalog colorways (6) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/tgffj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-tour-grade-football-finesse-jig-01-mizzou-craw.webp\|110]]<br>Mizzou Craw | ![[cat-strike-king-tour-grade-football-finesse-jig-02-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-tour-grade-football-finesse-jig-03-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-tour-grade-football-finesse-jig-04-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw |
+> | ![[cat-strike-king-tour-grade-football-finesse-jig-05-pb-j.webp\|110]]<br>PB&J | ![[cat-strike-king-tour-grade-football-finesse-jig-06-bama-craw.webp\|110]]<br>Bama Craw |  |  |
 
 ## Links
 

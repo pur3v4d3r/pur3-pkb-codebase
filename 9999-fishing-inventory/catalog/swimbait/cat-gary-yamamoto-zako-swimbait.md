@@ -24,6 +24,7 @@ bait_class: paddle-tail-swimbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - jig-trailers
 - paddle-tail-jig-head

@@ -182,6 +182,15 @@ source_count: 5
 - [[cat-strike-king-rage-slim-swimmer|Strike King Rage Slim Swimmer]]
 - [[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad-01-kvd-magic.webp\|140]]<br>[[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad|Strike King KVD Perfect Plastics Swim'n Caffeine Shad]] | ![[cat-strike-king-rage-slim-swimmer-01-ghost-shad.webp\|140]]<br>[[cat-strike-king-rage-slim-swimmer|Strike King Rage Slim Swimmer]] | ![[cat-strike-king-rage-swimmer-01-kvd-magic.webp\|140]]<br>[[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]] |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, shallow-grass, submerged-grass, wood)

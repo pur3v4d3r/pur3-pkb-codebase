@@ -24,6 +24,7 @@ bait_class: football-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - finesse-jig
 - football-jig
@@ -52,6 +53,14 @@ unverified_claim_count: 0
 > - The Bitsy Football Jig delivers serious fish-catching performance in a compact profile built to produce big bites. (strikeking.com)
 > - Its unique head design rolls smoothly through cover and structure, then subtly tips over when it comes to rest to mimic the natural movement of forage along the bottom. (strikeking.com)
 > - Despite its smaller size, this jig features a slightly heavier-gauge 3/0 black nickel hook, giving anglers the strength needed to confidently land larger fish. (strikeking.com)
+
+> [!info]- All catalog colorways (6) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/bfbj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-bitsy-football-jig-01-candy-craw.webp\|110]]<br>Candy Craw | ![[cat-strike-king-bitsy-football-jig-02-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-bitsy-football-jig-03-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw | ![[cat-strike-king-bitsy-football-jig-04-black-blue.webp\|110]]<br>Black & Blue |
+> | ![[cat-strike-king-bitsy-football-jig-05-peanut-butter-bug.webp\|110]]<br>Peanut Butter Bug | ![[cat-strike-king-bitsy-football-jig-06-green-crawfish.webp\|110]]<br>Green Crawfish |  |  |
 
 ## Links
 

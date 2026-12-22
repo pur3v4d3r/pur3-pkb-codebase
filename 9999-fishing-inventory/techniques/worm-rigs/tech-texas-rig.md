@@ -283,6 +283,16 @@ source_count: 7
 - [[cat-strike-king-rage-hawg|Strike King Rage Hawg]]
 - [[cat-strike-king-rage-thumper-worm|Strike King Rage Thumper Worm]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-rage-craw-01-green-pumpkin.webp\|140]]<br>[[cat-strike-king-rage-craw|Strike King Rage Craw]] | ![[cat-strike-king-rage-cut-r-worm-01-blue-craw.webp\|140]]<br>[[cat-strike-king-rage-cut-r-worm|Strike King Rage Cut-R-Worm]] | ![[cat-strike-king-rage-db-craw-01-bama-craw.webp\|140]]<br>[[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]] |
+> | ![[cat-strike-king-rage-hawg-01-green-pumpkin.webp\|140]]<br>[[cat-strike-king-rage-hawg|Strike King Rage Hawg]] | ![[cat-strike-king-rage-thumper-worm-01-watermelon-red-flake.webp\|140]]<br>[[cat-strike-king-rage-thumper-worm|Strike King Rage Thumper Worm]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, lily-pads, shallow-grass, stumps, submerged-grass, wood)

@@ -24,6 +24,7 @@ bait_class: stick-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - wacky-rig
 - weightless-texas-rig
@@ -48,6 +49,18 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - This 8-sided beast takes the concept of the soft jerkbait to another level. (strikeking.com)
 > - a round bead, the Strike King (strikeking.com)
+
+> [!info]- All catalog colorways (23) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/ocho).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-01-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-kvd-perfect-plastics-ocho-02-sweet-tater-pie.webp\|110]]<br>Sweet Tater Pie | ![[cat-strike-king-kvd-perfect-plastics-ocho-03-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-kvd-perfect-plastics-ocho-04-black-blue.webp\|110]]<br>Black & Blue |
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-05-23a-bubblegum.webp\|110]]<br>23A - Bubblegum | ![[cat-strike-king-kvd-perfect-plastics-ocho-06-glacier.webp\|110]]<br>Glacier | ![[cat-strike-king-kvd-perfect-plastics-ocho-07-junebug.webp\|110]]<br>Junebug | ![[cat-strike-king-kvd-perfect-plastics-ocho-08-green-pumpkin.webp\|110]]<br>Green Pumpkin |
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-09-green-pumpkin-candy.webp\|110]]<br>Green Pumpkin Candy | ![[cat-strike-king-kvd-perfect-plastics-ocho-10-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 | ![[cat-strike-king-kvd-perfect-plastics-ocho-11-amistad-special.webp\|110]]<br>Amistad Special | ![[cat-strike-king-kvd-perfect-plastics-ocho-12-big-tex.webp\|110]]<br>Big Tex |
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-13-13a-green-pumpkin-purple-gold.webp\|110]]<br>13A - Green Pumpkin Purple & Gold | ![[cat-strike-king-kvd-perfect-plastics-ocho-14-kvd-magic.webp\|110]]<br>KVD Magic | ![[cat-strike-king-kvd-perfect-plastics-ocho-15-watermelon.webp\|110]]<br>Watermelon | ![[cat-strike-king-kvd-perfect-plastics-ocho-16-honey-candy.webp\|110]]<br>Honey Candy |
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-17-okeechobee-craw.webp\|110]]<br>Okeechobee Craw | ![[cat-strike-king-kvd-perfect-plastics-ocho-18-baby-bass.webp\|110]]<br>Baby Bass | ![[cat-strike-king-kvd-perfect-plastics-ocho-19-blue-craw-red-flake.webp\|110]]<br>Blue Craw Red Flake | ![[cat-strike-king-kvd-perfect-plastics-ocho-20-tequila-sunrise-orange-flake.webp\|110]]<br>Tequila Sunrise Orange Flake |
+> | ![[cat-strike-king-kvd-perfect-plastics-ocho-21-red-bug.webp\|110]]<br>Red Bug | ![[cat-strike-king-kvd-perfect-plastics-ocho-22-moon-juice.webp\|110]]<br>Moon Juice | ![[cat-strike-king-kvd-perfect-plastics-ocho-23-fire-craw.webp\|110]]<br>Fire Craw |  |
 
 ## Links
 

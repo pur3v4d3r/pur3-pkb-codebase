@@ -188,6 +188,15 @@ source_count: 7
 - [[cat-zoom-ultra-vibe-speed-craw|Zoom Ultra-Vibe Speed Craw]]
 - [[cat-zoom-z-craw|Zoom Z-Craw]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-rage-craw-01-green-pumpkin.webp\|140]]<br>[[cat-strike-king-rage-craw|Strike King Rage Craw]] | ![[cat-strike-king-rage-db-craw-01-bama-craw.webp\|140]]<br>[[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, riprap, rock, shallow-grass, submerged-grass)

@@ -25,6 +25,7 @@ bait_class: flipping-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - flipping
 - hack-attack-heavy-jig
@@ -50,6 +51,14 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Braid is the pros' line of choice for many heavy-duty flipping situations, but a different approach may be required in clearer water. (strikeking.com)
 > - Specifically adapted for use with fluoro line, this version of the popular Hack Attack jig features a more compact head molded onto a super-strong custom siwash hook. (strikeking.com)
+
+> [!info]- All catalog colorways (5) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/haffj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-01-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-02-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-03-peanut-butter-bug.webp\|110]]<br>Peanut Butter Bug | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-04-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw |
+> | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-05-okeechobee-craw.webp\|110]]<br>Okeechobee Craw |  |  |  |
 
 ## Links
 

@@ -25,6 +25,7 @@ bait_class: finesse-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - carolina-rig
 - shaky-head

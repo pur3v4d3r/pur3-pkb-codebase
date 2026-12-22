@@ -25,6 +25,7 @@ bait_class: paddle-tail-swimbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - drop-shot
 - jig-trailers
@@ -59,6 +60,17 @@ unverified_claim_count: 0
 > - 9 baits are included in each pack, so you can catch more fish on each trip (strikeking.com)
 > - Whether it is slowly crawled over deep structure on a jig head or burned over submerged grass as a spinnerbait trailer, the Strike King Rage Swimmer delivers superior action (strikeking.com)
 > - Its sleek nose cone and softly ribbed body closely replicate the contours found in nature, and its thin, pancake-like tail pumps out frantic vibrations at any speed. (strikeking.com)
+
+> [!info]- All catalog colorways (18) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgsw).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-swimmer-01-kvd-magic.webp\|110]]<br>KVD Magic | ![[cat-strike-king-rage-swimmer-02-ghost-shad.webp\|110]]<br>Ghost Shad | ![[cat-strike-king-rage-swimmer-03-electric-shad.webp\|110]]<br>Electric Shad | ![[cat-strike-king-rage-swimmer-04-pearl-flash.webp\|110]]<br>Pearl Flash |
+> | ![[cat-strike-king-rage-swimmer-05-pro-blue-red-pearl.webp\|110]]<br>Pro Blue Red Pearl | ![[cat-strike-king-rage-swimmer-06-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-rage-swimmer-07-green-pumpkin-pearl-belly.webp\|110]]<br>Green Pumpkin Pearl Belly | ![[cat-strike-king-rage-swimmer-08-ayu.webp\|110]]<br>AYU |
+> | ![[cat-strike-king-rage-swimmer-09-sexy-shad.webp\|110]]<br>Sexy Shad | ![[cat-strike-king-rage-swimmer-10-tennessee-shad.webp\|110]]<br>Tennessee Shad | ![[cat-strike-king-rage-swimmer-11-lavender-shad.webp\|110]]<br>Lavender Shad | ![[cat-strike-king-rage-swimmer-12-morning-dawn.webp\|110]]<br>Morning Dawn |
+> | ![[cat-strike-king-rage-swimmer-13-silver-shiner.webp\|110]]<br>Silver Shiner | ![[cat-strike-king-rage-swimmer-14-carolina-chrome.webp\|110]]<br>Carolina Chrome | ![[cat-strike-king-rage-swimmer-15-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 | ![[cat-strike-king-rage-swimmer-16-blue-bug.webp\|110]]<br>Blue Bug |
+> | ![[cat-strike-king-rage-swimmer-17-green-gizzard-shad.webp\|110]]<br>Green Gizzard Shad | ![[cat-strike-king-rage-swimmer-18-fire-craw.webp\|110]]<br>Fire Craw |  |  |
 
 ## Links
 

@@ -264,6 +264,15 @@ source_count: 5
 - [[cat-berkley-powerbait-maxscent-flat-worm|Berkley PowerBait MaxScent Flat Worm]]
 - [[cat-strike-king-kvd-perfect-plastics-ned-ocho|Strike King KVD Perfect Plastics Ned Ocho]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-01-summer-craw.webp\|140]]<br>[[cat-strike-king-kvd-perfect-plastics-ned-ocho|Strike King KVD Perfect Plastics Ned Ocho]] |  |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: docks, riprap, rock, shallow-grass)

@@ -187,6 +187,15 @@ source_count: 9
 - [[cat-strike-king-rage-hawg|Strike King Rage Hawg]]
 - [[cat-zoom-brush-hog|Zoom Brush Hog]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-rage-hawg-01-green-pumpkin.webp\|140]]<br>[[cat-strike-king-rage-hawg|Strike King Rage Hawg]] |  |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, lily-pads, submerged-grass)

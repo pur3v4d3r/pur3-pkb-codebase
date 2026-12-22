@@ -187,6 +187,15 @@ source_count: 7
 - [[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]]
 - [[cat-zoom-trick-worm|Zoom Trick Worm]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-3x-zero-sinking-stick-worm-01-bama-craw.webp\|140]]<br>[[cat-strike-king-3x-zero-sinking-stick-worm|Strike King 3X Zero Sinking Stick Worm]] | ![[cat-strike-king-kvd-perfect-plastics-ocho-01-blue-craw.webp\|140]]<br>[[cat-strike-king-kvd-perfect-plastics-ocho|Strike King KVD Perfect Plastics Ocho]] | ![[cat-strike-king-rage-db-craw-01-bama-craw.webp\|140]]<br>[[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]] |
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, lily-pads, shallow-grass, stumps)

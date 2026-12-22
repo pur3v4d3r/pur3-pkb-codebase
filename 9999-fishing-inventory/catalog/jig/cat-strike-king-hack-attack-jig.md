@@ -25,6 +25,7 @@ bait_class: flipping-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - flipping
 - hack-attack-heavy-jig
@@ -52,6 +53,14 @@ unverified_claim_count: 0
 > - The Hack Attack Jig is made for heavy fluorocarbon or braided line and heavy rods. (strikeking.com)
 > - Confidently cast to a big bass holding in the thickest cover with the Strike King (strikeking.com)
 > - Designed to be fished through the nastiest underwater jungles, both shallow and deep, the Hack Attack Jig features an exclusive no-flex Extreme Gamakatsu (strikeking.com)
+
+> [!info]- All catalog colorways (8) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/hahcj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-hack-attack-jig-01-black-blue.webp\|110]]<br>Black & Blue | ![[cat-strike-king-hack-attack-jig-02-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw | ![[cat-strike-king-hack-attack-jig-03-okeechobee-craw.webp\|110]]<br>Okeechobee Craw | ![[cat-strike-king-hack-attack-jig-04-bama-craw.webp\|110]]<br>Bama Craw |
+> | ![[cat-strike-king-hack-attack-jig-05-candy-craw.webp\|110]]<br>Candy Craw | ![[cat-strike-king-hack-attack-jig-06-sexy-craw.webp\|110]]<br>Sexy Craw | ![[cat-strike-king-hack-attack-jig-07-gator-craw.webp\|110]]<br>Gator Craw | ![[cat-strike-king-hack-attack-jig-08-green-pumpkin.webp\|110]]<br>Green Pumpkin |
 
 ## Links
 

@@ -173,6 +173,15 @@ source_count: 5
 - [[cat-strike-king-hack-attack-fluorocarbon-flippin-jig|Strike King Hack Attack Fluorocarbon Flippin Jig]]
 - [[cat-strike-king-hack-attack-jig|Strike King Hack Attack Jig]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-01-blue-craw.webp\|140]]<br>[[cat-strike-king-hack-attack-fluorocarbon-flippin-jig|Strike King Hack Attack Fluorocarbon Flippin Jig]] | ![[cat-strike-king-hack-attack-jig-01-black-blue.webp\|140]]<br>[[cat-strike-king-hack-attack-jig|Strike King Hack Attack Jig]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: laydowns, shallow-grass, stumps, submerged-grass, wood)

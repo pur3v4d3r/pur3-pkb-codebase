@@ -24,6 +24,7 @@ bait_class: soft-jerkbait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - carolina-rig
 - weightless-fluke
@@ -46,6 +47,16 @@ unverified_claim_count: 0
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Strike King Caffeine Shad has a unique bubble tail to give this topwater shad bait an action never seen before in a soft jerk bait. (strikeking.com)
+
+> [!info]- All catalog colorways (15) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/csd).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-01-kvd-magic.webp\|110]]<br>KVD Magic | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-02-ghost-shad.webp\|110]]<br>Ghost Shad | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-03-pearl-blue-glimmer-back.webp\|110]]<br>Pearl Blue Glimmer Back | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-04-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake |
+> | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-05-baby-bass.webp\|110]]<br>Baby Bass | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-06-smokey-shad.webp\|110]]<br>Smokey Shad | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-07-pearl.webp\|110]]<br>Pearl | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-08-carolina-chrome.webp\|110]]<br>Carolina Chrome |
+> | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-09-sexy-shad-2-0.webp\|110]]<br>Sexy Shad 2.0 | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-10-green-pumpkin-sapphire.webp\|110]]<br>Green Pumpkin Sapphire | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-11-23a-bubblegum.webp\|110]]<br>23A - Bubblegum | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-12-glacier.webp\|110]]<br>Glacier |
+> | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-13-pearl-flash.webp\|110]]<br>Pearl Flash | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-14-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-kvd-perfect-plastics-caffeine-shad-15-518a-siren.webp\|110]]<br>518A - Siren |  |
 
 ## Links
 

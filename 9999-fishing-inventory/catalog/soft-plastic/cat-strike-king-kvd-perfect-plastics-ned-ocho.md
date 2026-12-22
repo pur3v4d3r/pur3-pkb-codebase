@@ -23,6 +23,7 @@ bait_class: finesse-worm
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - ned-rig
 claim_count: 1
@@ -44,6 +45,15 @@ unverified_claim_count: 0
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - KVD Perfect Plastics by Strike King (strikeking.com)
+
+> [!info]- All catalog colorways (9) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/nocho).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-01-summer-craw.webp\|110]]<br>Summer Craw | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-02-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-03-dirt.webp\|110]]<br>Dirt | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-04-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake |
+> | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-05-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-06-okeechobee-craw.webp\|110]]<br>Okeechobee Craw | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-07-black-blue-swirl.webp\|110]]<br>Black Blue Swirl | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-08-moon-juice.webp\|110]]<br>Moon Juice |
+> | ![[cat-strike-king-kvd-perfect-plastics-ned-ocho-09-fire-craw.webp\|110]]<br>Fire Craw |  |  |  |
 
 ## Links
 

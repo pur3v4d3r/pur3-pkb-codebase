@@ -24,6 +24,7 @@ bait_class: flipping-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - flipping
 - pitching

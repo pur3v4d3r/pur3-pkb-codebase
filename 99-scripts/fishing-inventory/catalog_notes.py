@@ -24,6 +24,7 @@ def build(ctx):
              "It is an inventory to-do, never a shopping gap.\n")
     for s, r in sorted(cat.items()):
         techs = [t for t in r["technique_slugs"] if t in trec]
+        cc = [c for c in (ctx.get("catcol", {}).get(s) or {}).get("colors", []) if ctx["att_ok"](c["file"])]
         fm = {"type": "fishing-catalog-bait",
               "tags": ["fishing/catalog", f"fishing/{r['category']}", f"fishing/brand/{bslug(r['brand'])}", "fishing/inventory-pending"],
               "aliases": [f"{r['brand']} {r['line']}"], "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY,
@@ -31,7 +32,7 @@ def build(ctx):
               "link-related": [f"[[{HUB}]]"] + [f"[[tech-{t}]]" for t in techs[:3]],
               "catalog_slug": s, "brand": r["brand"], "line": r["line"], "category": r["category"], "bait_class": r.get("bait_class", ""),
               "catalog": True, "owned": r.get("owned", "yes-class"), "inventory_status": r.get("inventory_status", "owned-not-photographed"),
-              "technique_slugs": techs, "claim_count": len(r["claims"]), "unverified_claim_count": len(r.get("unverified_claims", []))}
+              "has_thumbnails": bool(cc), "technique_slugs": techs, "claim_count": len(r["claims"]), "unverified_claim_count": len(r.get("unverified_claims", []))}
         b = [f"# {r['brand']} {r['line']}\n", badge,
              f"[**Brand**:: {r['brand']}]\n[**Line**:: {r['line']}]\n[**Bait-class**:: {r.get('bait_class') or 'unknown'}]\n[**Cited-claims**:: {len(r['claims'])}]\n"]
         b.append("## What the maker says\n")
@@ -46,6 +47,14 @@ def build(ctx):
         if r.get("unverified_claims"):
             uq = "\n".join(f"> - {c['text'].rstrip('.')}. [{host(c['url'])}]({c['url']})" for c in r["unverified_claims"])
             b.append("> [!warning]- Reported by a research agent - NOT independently verified\n> The page blocks automated checking (for example a bot wall), so these could not be re-fetched and matched. Treat as leads and check the product page.\n" + uq + "\n")
+        cc = [c for c in (ctx.get("catcol", {}).get(s) or {}).get("colors", []) if ctx["att_ok"](c["file"])]
+        if cc:
+            b.append(f"> [!info]- All catalog colorways ({len(cc)}) - private reference photos\n> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [{host(r.get('colors_page_url') or r['product_url'])}]({r.get('colors_page_url') or r['product_url']}).\n>")
+            b.append("> | | | | |\n> |---|---|---|---|")
+            for k0 in range(0, len(cc), 4):
+                row = cc[k0:k0 + 4] + [None] * (4 - len(cc[k0:k0 + 4]))
+                b.append("> | " + " | ".join((f"![[{c['file']}\\|110]]<br>{re.sub(r'[|\\[\\]]', '/', c['name'])}" if c else "") for c in row) + " |")
+            b.append("")
         links = [f"- Product page: {r['product_url']}"] if r.get("product_url") else []
         if r.get("colors_page_url"):
             links.append(f"- Colors (retailer page, not copied here): {r['colors_page_url']}")

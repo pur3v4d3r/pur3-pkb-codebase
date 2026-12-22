@@ -25,6 +25,7 @@ bait_class: finesse-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - finesse-jig
 - flipping

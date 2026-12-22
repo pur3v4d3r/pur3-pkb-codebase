@@ -23,6 +23,7 @@ bait_class: swim-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - swim-jig
 claim_count: 0

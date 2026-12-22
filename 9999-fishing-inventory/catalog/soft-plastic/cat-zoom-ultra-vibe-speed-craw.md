@@ -25,6 +25,7 @@ bait_class: craw
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - craw-baits
 - jig-trailers

@@ -149,6 +149,16 @@ source_count: 6
 - [[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]]
 - [[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-denny-brauer-structure-casting-jig-01-bama-craw.webp\|140]]<br>[[cat-strike-king-denny-brauer-structure-casting-jig|Strike King Denny Brauer Structure Casting Jig]] | ![[cat-strike-king-rage-craw-01-green-pumpkin.webp\|140]]<br>[[cat-strike-king-rage-craw|Strike King Rage Craw]] | ![[cat-strike-king-rage-db-craw-01-bama-craw.webp\|140]]<br>[[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]] |
+> | ![[cat-strike-king-rage-swimmer-01-kvd-magic.webp\|140]]<br>[[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]] | ![[cat-strike-king-tour-grade-football-finesse-jig-01-mizzou-craw.webp\|140]]<br>[[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]] |  |
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

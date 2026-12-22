@@ -145,6 +145,20 @@ def build(ctx):
         if cats_:
             b.append("## Catalog baits for this technique (owned class, not yet inventoried)\n\n" +
                      "\n".join(f"- {wl('cat-' + c_['catalog_slug'], c_['brand'] + ' ' + c_['line'])}" for c_ in cats_[:12]) + "\n")
+        pics = []
+        for c_ in cats_:
+            cl_ = [x for x in (ctx.get("catcol", {}).get(c_["catalog_slug"]) or {}).get("colors", []) if ctx["att_ok"](x["file"])]
+            if cl_:
+                pics.append((c_, cl_[0]))
+        if pics:
+            pics = pics[:9]
+            b.append("## Example baits (private reference photos)\n")
+            b.append("> [!info]- Photos of catalog baits fished with this technique\n> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.\n>")
+            b.append("> | | | |\n> |---|---|---|")
+            for k0 in range(0, len(pics), 3):
+                row = pics[k0:k0 + 3] + [None] * (3 - len(pics[k0:k0 + 3]))
+                b.append("> | " + " | ".join((f"![[{x['file']}\\|140]]<br>{wl('cat-' + c_['catalog_slug'], c_['brand'] + ' ' + c_['line'])}" if (c_ := cx[0]) and (x := cx[1]) else "") if cx else "" for cx in row) + " |")
+            b.append("")
         # waters
         if r.get("cover"):
             ws = [w for w in locs if set(w["cover_tags"]) & set(r["cover"])]

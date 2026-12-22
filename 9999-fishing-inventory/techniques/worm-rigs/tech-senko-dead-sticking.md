@@ -164,6 +164,15 @@ source_count: 6
 - [[cat-gary-yamamoto-senko|Gary Yamamoto Senko]]
 - [[cat-strike-king-3x-zero-sinking-stick-worm|Strike King 3X Zero Sinking Stick Worm]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-3x-zero-sinking-stick-worm-01-bama-craw.webp\|140]]<br>[[cat-strike-king-3x-zero-sinking-stick-worm|Strike King 3X Zero Sinking Stick Worm]] |  |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, shallow-grass, wood)

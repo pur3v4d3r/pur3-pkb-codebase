@@ -24,6 +24,7 @@ bait_class: flipping-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - flipping
 - pitching
@@ -50,6 +51,14 @@ unverified_claim_count: 0
 > - Fitted with a quality fiber weedguard, the Strike King Tour Grade Skipping Jig is extremely weedless and can be fished confidently around cover (strikeking.com)
 > - Designed from scratch by pro angler Andy Montgomery, this performance skipping jig is built around a unique flat-sided head shape that glances lightly off the surface, for smooth, controlled skipping into the tight spaces that hold monster bass. (strikeking.com)
 > - The Strike King Tour Grade Skipping Jig turns up the heat at your favorite fishing spot. (strikeking.com)
+
+> [!info]- All catalog colorways (5) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/tgskj).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-tour-grade-skipping-jig-01-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-tour-grade-skipping-jig-02-blue-craw.webp\|110]]<br>Blue Craw | ![[cat-strike-king-tour-grade-skipping-jig-03-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-tour-grade-skipping-jig-04-black-blue.webp\|110]]<br>Black & Blue |
+> | ![[cat-strike-king-tour-grade-skipping-jig-05-46b-green-pumpkin-craw.webp\|110]]<br>46B - Green Pumpkin Craw |  |  |  |
 
 ## Links
 

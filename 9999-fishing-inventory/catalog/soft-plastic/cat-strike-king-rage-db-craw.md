@@ -25,6 +25,7 @@ bait_class: craw-bait
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: true
 technique_slugs:
 - carolina-rig
 - craw-baits
@@ -52,6 +53,14 @@ unverified_claim_count: 0
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Rage DB Craw from Strike King (strikeking.com)
 > - Infused with coffee scent, this natural organic scent is incredibly attractive to fish and masks the scents of humans and plastics. (strikeking.com)
+
+> [!info]- All catalog colorways (6) - private reference photos
+> Thumbnails come from the maker's own page and live in a gitignored local folder; they are not republished. Source: [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgdbc).
+>
+> | | | | |
+> |---|---|---|---|
+> | ![[cat-strike-king-rage-db-craw-01-bama-craw.webp\|110]]<br>Bama Craw | ![[cat-strike-king-rage-db-craw-02-summer-craw.webp\|110]]<br>Summer Craw | ![[cat-strike-king-rage-db-craw-03-watermelon-red-flake.webp\|110]]<br>Watermelon Red Flake | ![[cat-strike-king-rage-db-craw-04-black-blue.webp\|110]]<br>Black & Blue |
+> | ![[cat-strike-king-rage-db-craw-05-green-pumpkin.webp\|110]]<br>Green Pumpkin | ![[cat-strike-king-rage-db-craw-06-crawdaddy.webp\|110]]<br>Crawdaddy |  |  |
 
 ## Links
 

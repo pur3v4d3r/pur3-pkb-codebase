@@ -196,6 +196,8 @@ def main():
     TAX = json.loads((WORK / "techniques" / "_taxonomy.json").read_text(encoding="utf8")) if (WORK / "techniques" / "_taxonomy.json").exists() else {"families": {}, "techniques": []}
     TREC = {t["slug"]: json.loads((WORK / "techniques" / f"{t['slug']}.json").read_text(encoding="utf8")) for t in TAX["techniques"]}
     TFAMS = {k: v["name"] for k, v in TAX["families"].items()}
+    CATCOLC = {f_.stem: json.loads(f_.read_text(encoding="utf8")) for f_ in sorted((WORK / "catalog_colors").glob("*.json")) if f_.stem in {x.stem for x in (WORK / "catalog").glob("*.json")}} if (WORK / "catalog_colors").exists() and (WORK / "catalog").exists() else {}
+    _att_ok = lambda fn_: (VAULT / "_attachments" / "catalog" / fn_).exists()
     CATALOG = {f_.stem: json.loads(f_.read_text(encoding="utf8")) for f_ in sorted((WORK / "catalog").glob("*.json")) if not f_.name.startswith("_")} if (WORK / "catalog").exists() else {}
     TECH_BY_CAT = defaultdict(list)
     for _t in TAX["techniques"]:
@@ -1058,7 +1060,7 @@ def main():
     # ------------------------------------------------------------------ technique layer (Phase 4)
     import catalog_notes as _cn
     _bm = lambda b_: moc_brand(b_) if b_ in brands else None
-    _cout = _cn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, catalog=CATALOG, trec=TREC, brand_moc=_bm))
+    _cout = _cn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, catalog=CATALOG, trec=TREC, brand_moc=_bm, catcol=CATCOLC, att_ok=_att_ok))
     for _old in list((VAULT / "catalog").rglob("*.md")) if (VAULT / "catalog").exists() else []:
         if str(_old.relative_to(VAULT)).replace("\\", "/") not in _cout:
             _old.unlink()
@@ -1073,7 +1075,7 @@ def main():
             continue
         _tlocs.append({"slug": f_.stem, "title": (_y.get("aliases") or [f_.stem])[0], "cover_tags": _y.get("cover_tags") or []})
     _tout = _tn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, models=models, mlink=mlink, model_title=model_title,
-                           tax=TAX, recs=TREC, catalog=CATALOG, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
+                           tax=TAX, recs=TREC, catalog=CATALOG, catcol=CATCOLC, att_ok=_att_ok, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
     for _old in list((VAULT / "techniques").rglob("*.md")) if (VAULT / "techniques").exists() else []:
         if str(_old.relative_to(VAULT)).replace("\\", "/") not in _tout:
             _old.unlink()

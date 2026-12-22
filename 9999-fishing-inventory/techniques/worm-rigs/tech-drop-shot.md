@@ -246,6 +246,15 @@ source_count: 4
 - [[cat-reaction-innovations-smallie-beaver|Reaction Innovations Smallie Beaver]]
 - [[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-rage-swimmer-01-kvd-magic.webp\|140]]<br>[[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]] |  |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: ledges, rock, submerged-grass)

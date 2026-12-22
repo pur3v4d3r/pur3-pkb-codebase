@@ -329,6 +329,15 @@ source_count: 9
 - [[cat-strike-king-bitsy-football-jig|Strike King Bitsy Football Jig]]
 - [[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-bitsy-football-jig-01-candy-craw.webp\|140]]<br>[[cat-strike-king-bitsy-football-jig|Strike King Bitsy Football Jig]] | ![[cat-strike-king-tour-grade-football-finesse-jig-01-mizzou-craw.webp\|140]]<br>[[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, flats, ledges, points)

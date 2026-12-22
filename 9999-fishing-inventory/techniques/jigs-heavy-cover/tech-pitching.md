@@ -183,6 +183,16 @@ source_count: 6
 - [[cat-reaction-innovations-sweet-beaver|Reaction Innovations Sweet Beaver]]
 - [[cat-strike-king-denny-brauer-structure-casting-jig|Strike King Denny Brauer Structure Casting Jig]]
 
+## Example baits (private reference photos)
+
+> [!info]- Photos of catalog baits fished with this technique
+> Retailer or maker thumbnails kept in a gitignored local folder; not republished. Each links to its catalog note.
+>
+> | | | |
+> |---|---|---|
+> | ![[cat-strike-king-denny-brauer-structure-casting-jig-01-bama-craw.webp\|140]]<br>[[cat-strike-king-denny-brauer-structure-casting-jig|Strike King Denny Brauer Structure Casting Jig]] | ![[cat-strike-king-hack-attack-fluorocarbon-flippin-jig-01-blue-craw.webp\|140]]<br>[[cat-strike-king-hack-attack-fluorocarbon-flippin-jig|Strike King Hack Attack Fluorocarbon Flippin Jig]] | ![[cat-strike-king-hack-attack-jig-01-black-blue.webp\|140]]<br>[[cat-strike-king-hack-attack-jig|Strike King Hack Attack Jig]] |
+> | ![[cat-strike-king-tour-grade-skipping-jig-01-bama-craw.webp\|140]]<br>[[cat-strike-king-tour-grade-skipping-jig|Strike King Tour Grade Skipping Jig]] | ![[cat-strike-king-tour-grade-tungsten-flipping-jig-01-bama-craw.webp\|140]]<br>[[cat-strike-king-tour-grade-tungsten-flipping-jig|Strike King Tour Grade Tungsten Flipping Jig]] |  |
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, laydowns, lily-pads, shallow-grass, stumps, submerged-grass, wood)

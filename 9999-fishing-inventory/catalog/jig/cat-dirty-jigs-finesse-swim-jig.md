@@ -24,6 +24,7 @@ bait_class: swim-jig
 catalog: true
 owned: yes-class
 inventory_status: owned-not-photographed
+has_thumbnails: false
 technique_slugs:
 - finesse-jig
 - swim-jig
