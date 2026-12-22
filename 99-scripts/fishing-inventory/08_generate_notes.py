@@ -818,7 +818,7 @@ def main():
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
@@ -828,7 +828,7 @@ def main():
                          "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
     write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
 
-Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] and [[dashboard-tie-on|What should I tie on]].
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]].
 
 ## Totals by category
 
@@ -985,6 +985,75 @@ dv.table(head, unknown.map(r => r.slice(0, 7)));
 > Fit labels are rules over recorded specs plus general practice (see [[guide-north-florida-water-types]]); they are a starting point for a tie-on decision, not a prediction.
 """
     write(VAULT / "dashboards" / "dashboard-tie-on.md", fm_block(_tie_fm) + _TIE.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@CATS@@", _cat_opts))
+
+    # ------------------------------------------------------------------ trip log (template public, logs private)
+    _locs = sorted(f.stem for f in (VAULT / "locations").glob("loc-*.md"))
+    _trip_fm = {"type": "fishing-trip", "tags": ["fishing/trip/private"], "date": "", "water": "", "time_of_day": "",
+                "clarity": "", "water_temp_f": None, "wind": "", "front_or_weather": "", "fish_caught": 0, "biggest_lb": None,
+                "lures_used": [], "best_lure": "", "what_worked": "", "what_did_not": "", "verify_next": ""}
+    _TRIP_BODY = """# Trip: water, date
+
+> Duplicate `_private/trips/_trip-template.md` (same fields as the block above) and rename the copy `YYYY-MM-DD-water.md`. Logs there are gitignored (the repo is public), so spots, times and catches stay on your machine. The [[dashboard-trips|trip dashboard]] reads that folder.
+
+- `water`: a location slug, e.g. @@LOCS@@. Other water: any text.
+- `clarity`: tannic, stained or clear. `time_of_day`: dawn, morning, midday, afternoon, dusk or night.
+- `lures_used`: model slugs from the box, as a YAML list (e.g. `strike-king-kvd-1-5-squarebill`). Use the exact `model_slug` of the model note.
+- `best_lure`: one model slug. Put what you learned about depth, sound or buoyancy in `what_worked` so the model note can be updated.
+
+## Conditions
+
+## What I threw and how it went
+
+## What to update in the box notes
+"""
+    write(VAULT / "guides" / "template-trip-log.md", fm_block({"type": "template", "tags": ["fishing", "template"], "aliases": ["Trip log template"],
+          "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]",
+          "link-related": ["[[dashboard-trips]]", "[[moc-region-north-florida]]"]}) +
+          "```yaml\n" + jdump_yaml(_trip_fm) + "```\n\n" + _TRIP_BODY.replace("@@LOCS@@", ", ".join(f"`{x}`" for x in _locs[:3])))
+    _tp = VAULT / "_private" / "trips"
+    _tp.mkdir(parents=True, exist_ok=True)
+    (_tp / "_trip-template.md").write_text("---\n" + jdump_yaml({**_trip_fm, "type": "fishing-trip-template"}) + "---\n" + _TRIP_BODY.replace("@@LOCS@@", "loc-lake-george"), encoding="utf8", newline="\n")
+    _TRIPS = """# Trip logs
+
+Back to @@ROOT@@. Template: [[template-trip-log]]. Regional context: [[moc-region-north-florida]].
+
+> [!warning] Private data
+> Logs live in `_private/trips/` (gitignored). This dashboard only shows them on your machine; it is empty until you add a log.
+
+```dataviewjs
+const root = dv.current().file.folder.replace(/\\/?dashboards$/, "");
+const dir = (root ? root + "/" : "") + "_private/trips";
+const trips = dv.pages('"' + dir + '"').where(p => p.type === "fishing-trip");
+if (trips.length === 0) { dv.paragraph("No trip logs yet. Copy the template to " + dir + "/."); }
+else {
+  const asList = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+  const tot = trips.length, fish = trips.map(t => Number(t.fish_caught) || 0).reduce((a, b) => a + b, 0);
+  dv.paragraph("Trips: " + tot + ". Fish logged: " + fish + ".");
+  dv.header(3, "By water");
+  const byW = {};
+  for (const t of trips) { const w = String(t.water || "unknown"); (byW[w] = byW[w] || { n: 0, f: 0, big: 0 }); byW[w].n++; byW[w].f += Number(t.fish_caught) || 0; byW[w].big = Math.max(byW[w].big, Number(t.biggest_lb) || 0); }
+  dv.table(["Water", "Trips", "Fish", "Biggest lb"], Object.entries(byW).sort((a, b) => b[1].f - a[1].f).map(([w, v]) => [w, v.n, v.f, v.big || "-"]));
+  dv.header(3, "By clarity");
+  const byC = {};
+  for (const t of trips) { const c = String(t.clarity || "unknown"); (byC[c] = byC[c] || { n: 0, f: 0 }); byC[c].n++; byC[c].f += Number(t.fish_caught) || 0; }
+  dv.table(["Clarity", "Trips", "Fish", "Fish per trip"], Object.entries(byC).map(([c, v]) => [c, v.n, v.f, (v.f / v.n).toFixed(1)]));
+  dv.header(3, "Lures: trips used and trips as best lure");
+  const byL = {};
+  for (const t of trips) {
+    for (const l of asList(t.lures_used)) { const k = String(l); (byL[k] = byL[k] || { used: 0, best: 0 }); byL[k].used++; }
+    if (t.best_lure) { const k = String(t.best_lure); (byL[k] = byL[k] || { used: 0, best: 0 }); byL[k].best++; }
+  }
+  const mp = dv.pages("#fishing/lure-model");
+  const link = (slug) => { const m = mp.find(x => x.model_slug === slug); return m ? m.file.link : slug; };
+  dv.table(["Model", "Used", "Best"], Object.entries(byL).sort((a, b) => b[1].best - a[1].best || b[1].used - a[1].used).map(([k, v]) => [link(k), v.used, v.best]));
+  dv.header(3, "Recent trips");
+  dv.table(["Date", "Water", "Fish", "Best lure", "Verify next"], trips.sort(t => t.date, "desc").slice(0, 15).map(t => [t.date, t.water, t.fish_caught, t.best_lure, t.verify_next]));
+}
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-trips.md", fm_block({"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": ["Fishing Trip Logs"],
+          "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"}) +
+          _TRIPS.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"
