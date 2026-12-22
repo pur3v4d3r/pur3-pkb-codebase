@@ -118,7 +118,7 @@ Stock bait ships with a split-ring attached clear bill. If it runs off line, ben
 | Owned | 9 colorways, 10 lures |
 | Cited depth | 3 to 4 ft |
 | Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 | Sound | silent; 5 other crankbaits share it |
 
@@ -147,9 +147,9 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 1 |
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, laydowns, riprap, stumps; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 7 |
-| [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 2 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 11 |
+| [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 1 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, laydowns, riprap, stumps; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 7 |
+| [[strike-king-kvd-1-0-squarebill\|Strike King KVD 1.0 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 2 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 11 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -183,15 +183,15 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-black-crackle-chartreuse-belly|black crackle chartreuse belly]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-blue-back-olive-gold-sides|blue back olive gold sides]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-no-spot|chartreuse black back no spot]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill|chrome black back red gill]] | 2 | low |
-| [[lucky-craft-lc-1-5-squarebill-clear-ghost-shad|clear ghost shad]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-olive-blue-back-bluegill|olive blue back bluegill]] | 1 | low |
-| [[lucky-craft-lc-1-5-squarebill-pearl-white-gold-head-hologram|pearl white gold head hologram]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash\|American Shad]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-black-crackle-chartreuse-belly\|black crackle chartreuse belly]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-blue-back-olive-gold-sides\|blue back olive gold sides]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-no-spot\|chartreuse black back no spot]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot\|chartreuse black back spot]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill\|chrome black back red gill]] | 2 | low |
+| [[lucky-craft-lc-1-5-squarebill-clear-ghost-shad\|clear ghost shad]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-olive-blue-back-bluegill\|olive blue back bluegill]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-pearl-white-gold-head-hologram\|pearl white gold head hologram]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LC_Silent_Squarebill_15__25_/descpage-LC15.html

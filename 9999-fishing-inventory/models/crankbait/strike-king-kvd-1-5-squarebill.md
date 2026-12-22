@@ -131,7 +131,7 @@ Stock trebles are decent but dull quickly on rock; upgrading to a sharper treble
 | Owned | 43 colorways, 52 lures |
 | Cited depth | 3 to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -159,9 +159,9 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, laydowns, riprap, shallow-grass; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn; shared clarity: clear, muddy, stained | 7 |
-| [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 6 ft vs 3 to 6 ft); both quiet; shared clarity: clear, muddy, stained | 44 |
-| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (3 to 6 ft vs 0 to 6 ft); both quiet; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, laydowns, riprap, shallow-grass; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn; shared clarity: clear, muddy, stained | 7 |
+| [[strike-king-kvd-2-5-squarebill\|Strike King KVD 2.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 6 ft vs 3 to 6 ft); both quiet; shared clarity: clear, muddy, stained | 44 |
+| [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (3 to 6 ft vs 0 to 6 ft); both quiet; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -195,49 +195,49 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost|black back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome|black back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales|blue back and sides with chartreuse-green wash on shoulder]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill|chartreuse with black back, red gill slash]] | 1 | low |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot|chartreuse-yellow body]] | 2 | low |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill|chartreuse-yellow body speckled black on back and tail]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-navy-back-blue-white-yellow-belly|dark navy/black scaled back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad]] | 3 | medium |
-| [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad]] | 2 | medium |
-| [[strike-king-kvd-1-5-squarebill-gold-black-back|gold metallic body with black back and black gill patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-green-orange-tiger|Green Pump Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-green-brown-bass-purple-spot|green-brown back with dark vertical bars]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-gold-olive-metallic|metallic gold-olive body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-dark-bluegill-green-red-eye|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-green-yellow-bluegill-orange-belly|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-smoke-olive-back-ghost|olive-brown scaled back]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white|olive-chartreuse back with scale pattern]] | 4 | medium |
-| [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-purple-back-yellow-belly|purple back and head]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-red-back-chartreuse-belly-craw|red back with black ribs]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-red-black-back-orange-belly|red-brown/black back with black rib marks]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] | 3 | high |
-| [[strike-king-kvd-1-5-squarebill-silver-smoke-scribble-back|silver-grey translucent body with dark scribble/marble back pattern]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-white-black-speckle-back-red-gill|white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-white-light-blue-back|white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-white-olive-back-red-gill-blue-tail|white body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-white-sea-green-back|white pearl body]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-matte-black-green-bars|Wicked Firetiger]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-ghost\|black back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-black-back-yellow-stripe-gold-chrome\|black back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade\|Black Back/Chart]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill\|Black Back/Chart]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-blue-back-chartreuse-scales\|blue back and sides with chartreuse-green wash on shoulder]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back\|Chart Blue Black Splatterback]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back\|Chart Blue Black Splatterback]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill\|chartreuse with black back, red gill slash]] | 1 | low |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot\|chartreuse-yellow body]] | 2 | low |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill\|chartreuse-yellow body speckled black on back and tail]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs\|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-navy-back-blue-white-yellow-belly\|dark navy/black scaled back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly\|DB Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs\|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly\|Firetiger]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back\|Gizzard Shad]] | 3 | medium |
+| [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back\|Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back\|Gizzard Shad]] | 2 | medium |
+| [[strike-king-kvd-1-5-squarebill-gold-black-back\|gold metallic body with black back and black gill patch]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-orange-tiger\|Green Pump Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-brown-bass-purple-spot\|green-brown back with dark vertical bars]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-gold-olive-metallic\|metallic gold-olive body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-dark-bluegill-green-red-eye\|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-yellow-bluegill-orange-belly\|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly\|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-smoke-olive-back-ghost\|olive-brown scaled back]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white\|olive-chartreuse back with scale pattern]] | 4 | medium |
+| [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive\|Orange Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush\|Oyster]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back\|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-purple-back-yellow-belly\|purple back and head]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-red-back-chartreuse-belly-craw\|red back with black ribs]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-red-black-back-orange-belly\|red-brown/black back with black rib marks]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic\|Sam Rayburn Red Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe\|Sexy Shad]] | 3 | high |
+| [[strike-king-kvd-1-5-squarebill-silver-smoke-scribble-back\|silver-grey translucent body with dark scribble/marble back pattern]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl\|Tennessee Shad]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-white-black-speckle-back-red-gill\|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-light-blue-back\|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-olive-back-red-gill-blue-tail\|white body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-white-sea-green-back\|white pearl body]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-black-blue-white-bars\|Wicked]] | 1 | high |
+| [[strike-king-kvd-1-5-squarebill-matte-black-green-bars\|Wicked Firetiger]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_HC_Squarebill_Silent_Crankbait/descpage-SKKVDHC.html

@@ -120,7 +120,7 @@ Retailer lists an R2S Short Shank #2 hook; inventory photos show a red front tre
 | Owned | 2 colorways, 2 lures |
 | Cited depth | ? to 18 ft |
 | Depth rank in category | 1 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
+| Similar depth | [[6th-sense-cloud-9-c15\|6th Sense Cloud 9 C15]], [[strike-king-6xd\|Strike King Pro Model 6XD]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 | Sound | rattle; 3 other crankbaits share it |
 
@@ -149,9 +149,9 @@ Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 18 ft vs 0 to 15 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 1 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 15 |
-| [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+| [[strike-king-5xd\|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 18 ft vs 0 to 15 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 1 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 15 |
+| [[6th-sense-cloud-9-c15\|6th Sense Cloud 9 C15]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -183,8 +183,8 @@ Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[tactical-bassin-dd-crank-75-clear-grey-perch-bars|translucent grey body, dark perch bars, purple sheen]] | 1 | medium |
-| [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars|translucent olive-green body, black bars]] | 1 | medium |
+| [[tactical-bassin-dd-crank-75-clear-grey-perch-bars\|translucent grey body, dark perch bars, purple sheen]] | 1 | medium |
+| [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars\|translucent olive-green body, black bars]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/River2Sea_Tactical_Bassin_DD_Crankbait/descpage-RTTC.html

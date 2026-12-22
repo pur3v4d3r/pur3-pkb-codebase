@@ -144,9 +144,9 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
-| [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 2 |
-| [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 30 |
+| [[strike-king-red-eyed-shad\|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[bill-lewis-rat-l-trap\|Bill Lewis Rat-L-Trap]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 2 |
+| [[6th-sense-quake\|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 30 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -180,13 +180,13 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-red-eyed-shad-2tap-bluegill-realistic-print|bluegill realistic print 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-chartreuse-shad-pearl-glitter|chartreuse shad pearl glitter]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-chrome-black-scaled-back|chrome black scaled back 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-gold-chrome-black-back-holo-eye|gold chrome black back holo eye 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-pearl-black-fleck-pink-dots|pearl black fleck pink dots 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-red-purple-back-glitter|red purple back glitter 2tap]] | 1 | medium |
-| [[strike-king-red-eyed-shad-2tap-white-purple-back-red-gill-black-spot|white purple back red gill black spot 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-bluegill-realistic-print\|bluegill realistic print 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-chartreuse-shad-pearl-glitter\|chartreuse shad pearl glitter]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-chrome-black-scaled-back\|chrome black scaled back 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-gold-chrome-black-back-holo-eye\|gold chrome black back holo eye 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-pearl-black-fleck-pink-dots\|pearl black fleck pink dots 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-red-purple-back-glitter\|red purple back glitter 2tap]] | 1 | medium |
+| [[strike-king-red-eyed-shad-2tap-white-purple-back-red-gill-black-spot\|white purple back red gill black spot 2tap]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SKRES.html

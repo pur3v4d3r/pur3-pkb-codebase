@@ -133,7 +133,7 @@ Retailer copy lists high-quality VMC treble hooks. The blade pivots on a ring ag
 | Owned | 9 colorways, 15 lures |
 | Cited depth | ? to 4 ft |
 | Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -160,9 +160,9 @@ Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for cle
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 7 |
-| [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 1 to 3 ft); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 1 |
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 7 |
+| [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 1 to 3 ft); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 1 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -198,15 +198,15 @@ Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for cle
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-jabber-jaw-60-black-blue-green-scales|black back, blue-green scaled sides, blue belly]] | 1 | medium |
-| [[13-fishing-jabber-jaw-60-blue-bluegill-black-head|black head, blue barred sides, yellow gill patch]] | 2 | medium |
-| [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly|Citrus Shad]] | 2 | high |
-| [[13-fishing-jabber-jaw-60-holographic-olive-shad|dark olive back, holographic rainbow scales, clear belly]] | 2 | medium |
-| [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly|Dream Gill]] | 1 | high |
-| [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly|Natty Light]] | 2 | high |
-| [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back|Old Gregg]] | 1 | high |
-| [[13-fishing-jabber-jaw-60-brown-craw-orange-spots|red-brown craw back, gold sides, orange dots]] | 2 | medium |
-| [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-black-blue-green-scales\|black back, blue-green scaled sides, blue belly]] | 1 | medium |
+| [[13-fishing-jabber-jaw-60-blue-bluegill-black-head\|black head, blue barred sides, yellow gill patch]] | 2 | medium |
+| [[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly\|Citrus Shad]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-holographic-olive-shad\|dark olive back, holographic rainbow scales, clear belly]] | 2 | medium |
+| [[13-fishing-jabber-jaw-60-green-perch-bars-white-belly\|Dream Gill]] | 1 | high |
+| [[13-fishing-jabber-jaw-60-blue-back-shad-white-belly\|Natty Light]] | 2 | high |
+| [[13-fishing-jabber-jaw-60-solid-metallic-blue-black-back\|Old Gregg]] | 1 | high |
+| [[13-fishing-jabber-jaw-60-brown-craw-orange-spots\|red-brown craw back, gold sides, orange dots]] | 2 | medium |
+| [[13-fishing-jabber-jaw-60-black-back-chartreuse\|Tweetie Pie]] | 2 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://ebay.com/itm/335371126292

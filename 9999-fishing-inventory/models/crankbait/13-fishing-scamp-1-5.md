@@ -129,7 +129,7 @@ Retailers list either black nickel trebles or Mustad Triple Grip trebles, so che
 | Owned | 1 colorways, 1 lures |
 | Cited depth | 1 to 3 ft |
 | Depth rank in category | 22 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[strike-king-hybrid-hunter\|Strike King Hybrid Hunter 3.5]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -155,9 +155,9 @@ Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 7 |
-| [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); depth overlap (1 to 3 ft vs 0 to 4 ft); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 15 |
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 7 |
+| [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); depth overlap (1 to 3 ft vs 0 to 4 ft); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 15 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -193,7 +193,7 @@ Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-scamp-1-5-olive-speckle-white-belly|olive-yellow back with black speckle, white belly, black spot and gold eye]] | 1 | medium |
+| [[13-fishing-scamp-1-5-olive-speckle-white-belly\|olive-yellow back with black speckle, white belly, black spot and gold eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/products/13-fishing-scamp-1-5-2-5-squarebill-crankbait

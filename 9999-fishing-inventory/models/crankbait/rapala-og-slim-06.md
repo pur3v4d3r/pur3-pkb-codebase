@@ -124,7 +124,7 @@ Two No. 3 trebles per Rapala UK; US retailers list VMC black nickel 1X strong hy
 | Owned | 9 colorways, 10 lures |
 | Cited depth | ? to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 | Sound | silent; 5 other crankbaits share it |
 
@@ -153,9 +153,9 @@ Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobb
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); depth overlap (0 to 6 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, riprap, rock, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 2 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); both floating; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 15 |
-| [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); depth overlap (0 to 6 ft vs 3 to 6 ft); both quiet; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 52 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); depth overlap (0 to 6 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, riprap, rock, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 2 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); both floating; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 15 |
+| [[strike-king-kvd-1-5-squarebill\|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); depth overlap (0 to 6 ft vs 3 to 6 ft); both quiet; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 52 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -191,15 +191,15 @@ Versus the BX Brat 06: the OG Slim is slimmer and flat-sided with a tighter wobb
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[rapala-og-slim-06-purple-back-chartreuse-pearl|Big Shad]] | 1 | high |
-| [[rapala-og-slim-06-chartreuse-craw-orange-belly|Chartreuse Rootbeer Crawdad]] | 1 | high |
-| [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad]] | 2 | high |
-| [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad]] | 1 | high |
-| [[rapala-og-slim-06-pearl-white-green-tint|Green Gizzard Shad]] | 1 | high |
-| [[rapala-og-slim-06-olive-back-pearl-yellow-fin|olive back pearl yellow fin]] | 1 | medium |
-| [[rapala-og-slim-06-olive-craw-orange-belly|olive craw orange belly]] | 1 | medium |
-| [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad]] | 1 | high |
-| [[rapala-og-slim-06-silver-black-back-red-throat|Silver]] | 1 | high |
+| [[rapala-og-slim-06-purple-back-chartreuse-pearl\|Big Shad]] | 1 | high |
+| [[rapala-og-slim-06-chartreuse-craw-orange-belly\|Chartreuse Rootbeer Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-chartreuse-blue-back-pearl\|Citrus Shad]] | 2 | high |
+| [[rapala-og-slim-06-brown-gold-craw\|Dark Brown Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-pearl-white-green-tint\|Green Gizzard Shad]] | 1 | high |
+| [[rapala-og-slim-06-olive-back-pearl-yellow-fin\|olive back pearl yellow fin]] | 1 | medium |
+| [[rapala-og-slim-06-olive-craw-orange-belly\|olive craw orange belly]] | 1 | medium |
+| [[rapala-og-slim-06-red-craw-black-lines\|Red Crawdad]] | 1 | high |
+| [[rapala-og-slim-06-silver-black-back-red-throat\|Silver]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.rapala.co.uk/uk_en/ott-s-garage-slim

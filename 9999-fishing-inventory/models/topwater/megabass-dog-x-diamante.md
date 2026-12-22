@@ -146,9 +146,9 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); shared cover: flats, grass-edges, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
-| [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] | same type (topwater); shared cover: flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
-| [[heddon-zara-spook|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared season: post-spawn, summer; shared clarity: clear, stained | 23 |
+| [[megabass-pop-x\|Megabass Pop-X 2.5]] | same type (topwater); shared cover: flats, grass-edges, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[river2sea-whopper-plopper-75\|River2Sea Whopper Plopper 75]] | same type (topwater); shared cover: flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[heddon-zara-spook\|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared season: post-spawn, summer; shared clarity: clear, stained | 23 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -182,7 +182,7 @@ Against the Heddon Zara Spook, the Dog-X is a more modern, plastic, heavy-bodied
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-dog-x-diamante-olive-gold-dark-back|black/olive back, gold-olive holographic sides, white belly]] | 1 | medium |
+| [[megabass-dog-x-diamante-olive-gold-dark-back\|black/olive back, gold-olive holographic sides, white belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Dog-X_Diamante/descpage-MBDS.html

@@ -101,7 +101,13 @@ def read_existing(path):
     return own, (mu.group(1) if mu else None)
 
 
+_TBL_LINK = re.compile(r"\[\[([^\]|\\]+)\|([^\]]*)\]\]")
+
+
 def write(path, text):
+    """Inside markdown table rows an unescaped | in [[target|alias]] splits the cell; escape it as \\|."""
+    text = "\n".join(_TBL_LINK.sub(lambda m: "[[%s\\|%s]]" % (m.group(1), m.group(2)), ln) if ln.lstrip().startswith("|") else ln
+                     for ln in text.split("\n"))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf8", newline="\n")
 
@@ -854,6 +860,10 @@ def main():
                 model_title=model_title, mlink=lambda s_: mlink(s_), ROOT_MOC=ROOT_MOC, REGION_MOC=REGION_MOC)
     _waters, _locnotes, _hydro = _rn.build(_ctx, _caches)
     loc_slugs = [(k_, {"name": v_["name"]}) for k_, v_ in sorted(_waters.items())]
+    _locnotes_names = dict(loc_slugs and {k_: v_["name"] for k_, v_ in _waters.items()})
+    HYDRO_G = "guide-north-florida-hydrology"
+    if (RC / "deep-gold-head-branch.json").exists():
+        loc_slugs.append(("moc-gold-head-branch-state-park", {"name": "Mike Roess Gold Head Branch State Park (park hub)"}))
     UNFOUND = sorted({u_ for c_ in _caches for u_ in c_.get("unfound", [])
                       if not any(re.sub(r"[^a-z]", "", u_.lower())[:8] in re.sub(r"[^a-z]", "", n_.lower()) for n_ in [v_["name"] for v_ in _waters.values()])})
     LOC_MOC_LINK = ""
@@ -862,8 +872,31 @@ def main():
         for _old in (VAULT / "locations").glob("loc-*.md"):
             if _old.stem not in _locnotes:
                 _old.unlink()
+        _GH = ["loc-little-lake-johnson", "loc-big-lake-johnson", "loc-sheeler-lake", "loc-pebble-lake", "loc-devil-s-washbasin", "loc-gold-head-branch"]
         for k_, t_ in _locnotes.items():
+            if k_ in _GH:
+                t_ = t_.rstrip("\n") + "\n- " + wl("moc-gold-head-branch-state-park", "Mike Roess Gold Head Branch State Park (park hub)") + "\n"
             write(VAULT / "locations" / f"{k_}.md", t_)
+        _ghc = RC / "deep-gold-head-branch.json"
+        if _ghc.exists():
+            _gj = json.loads(_ghc.read_text(encoding="utf8"))
+            _hub = fm_block({"type": "moc", "tags": ["fishing", "moc", "fishing/region/north-florida"], "aliases": ["Gold Head Branch State Park", "Mike Roess Gold Head Branch"],
+                             "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]"})
+            _hub += "# Mike Roess Gold Head Branch State Park (Clay County)\n\n"
+            _hub += ("> [!abstract] What this park is, for fishing\n> A set of small upland sandhill lakes plus a spring-fed ravine stream. The sources read describe Little Lake Johnson as the park's fishing lake. "
+                     "Clarity, depth and water level behave very differently from the big St. Johns lakes: see the cited facts on each water note. Everything here is cited on the water notes; "
+                     "official park wording, fees and rules were not readable (floridastateparks.org refused automated fetches), so check the park page and the "
+                     "[FWC regulations](https://myfwc.com/fishing/freshwater/regulations/).\n\n")
+            _hub += "## Waters in and around the park\n\n"
+            for _w in _gj["waters"]:
+                _sl = "loc-" + re.sub(r"[^a-z0-9]+", "-", _w["name"].lower().split(" (")[0].split(" / ")[0]).strip("-")
+                _sl = {"loc-gold-head-branch-stream": "loc-gold-head-branch", "loc-devils-washbasin": "loc-devil-s-washbasin"}.get(_sl, _sl)
+                if _sl in _locnotes:
+                    _hub += f"- {wl(_sl, _locnotes_names.get(_sl, _w['name']))}: {len(_w['claims'])} cited facts" + ("; not a sourced fishing water" if _sl in _rn.NON_FISHING else "") + "\n"
+            _hub += "\n## Not found or unverified\n\n" + "".join(f"- {u_}\n" for u_ in _gj.get("unfound", [])) + "\n"
+            _hub += f"> [!warning] Source caveats\n> {clean(_gj.get('notes', ''))}\n\n"
+            _hub += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(HYDRO_G, 'North Florida hydrology and gauges')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+            write(VAULT / "locations" / "moc-gold-head-branch-state-park.md", _hub)
         _hg = guide_fm("North Florida hydrology and gauges", ["fishing/planning", "fishing/region/north-florida"]) + "# North Florida hydrology and gauges\n\n"
         _hg += "> [!abstract] What this is\n> Gauge, tide and water-chemistry facts for the St. Johns system, each with its source. Use the stations to check water level, tide stage and temperature before a trip.\n\n"
         _hg += ("".join(_rn_claim(c_) for c_ in _hydro) if _hydro else "_No gauge or tide station has been cited yet._\n") + "\n"
@@ -929,7 +962,7 @@ def main():
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
@@ -939,7 +972,7 @@ def main():
                          "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
     write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
 
-Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] [[dashboard-gallery|Lure gallery]], [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]] and [[dashboard-box-maintenance|Box maintenance]].
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] [[dashboard-gallery|Lure gallery]], [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]] [[dashboard-box-maintenance|Box maintenance]], [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]] and [[dashboard-hook-checks|Hook and ring checks]].
 
 ## Totals by category
 
@@ -1147,7 +1180,12 @@ else {
   dv.header(3, "By clarity");
   const byC = {};
   for (const t of trips) { const c = String(t.clarity || "unknown"); (byC[c] = byC[c] || { n: 0, f: 0 }); byC[c].n++; byC[c].f += Number(t.fish_caught) || 0; }
-  dv.table(["Clarity", "Trips", "Fish", "Fish per trip"], Object.entries(byC).map(([c, v]) => [c, v.n, v.f, (v.f / v.n).toFixed(1)]));
+  dv.table(["Clarity", "Trips", "Fish", "Fish per trip", ""], Object.entries(byC).map(([c, v]) => [c, v.n, v.f, (v.f / v.n).toFixed(1), "\u2588".repeat(Math.round(v.f / v.n))]));
+  dv.header(3, "Fish by month");
+  const byM = {};
+  for (const t of trips) { const m = String(t.date || "").slice(0, 7) || "unknown"; (byM[m] = byM[m] || { n: 0, f: 0 }); byM[m].n++; byM[m].f += Number(t.fish_caught) || 0; }
+  const maxF = Math.max(1, ...Object.values(byM).map(v => v.f));
+  dv.table(["Month", "Trips", "Fish", ""], Object.entries(byM).sort((a, b) => a[0].localeCompare(b[0])).map(([m, v]) => [m, v.n, v.f, "\u2588".repeat(Math.round(v.f / maxF * 20))]));
   dv.header(3, "Lures: trips used and trips as best lure");
   const byL = {};
   for (const t of trips) {
@@ -1253,6 +1291,8 @@ if (missing) dv.paragraph(missing + " colorways have no photo file on this devic
         _t = f_.read_text(encoding="utf8")
         _m = re.match(r"---\n(.*?)\n---\n", _t, re.S)
         _y = yaml.safe_load(_m.group(1)) if _m else {}
+        if _y.get("fishable") is False:
+            continue
         _locrows.append((f_.stem, (_y.get("aliases") or [f_.stem])[0], _y.get("counties") or []))
     _counties = sorted({c for _, _, cs in _locrows for c in cs})
     _SE = ["winter", "pre-spawn", "spawn", "post-spawn", "summer", "fall"]
@@ -1405,7 +1445,7 @@ const cur = dv.current();
 const county = cur.filter_water_county || "any", cover = cur.filter_water_cover || "any";
 const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
 const rows = dv.pages("#fishing/location")
-  .where(p => (county === "any" || arr(p.counties).includes(county)) && (cover === "any" || arr(p.cover_tags).includes(cover)))
+  .where(p => p.fishable !== false && (county === "any" || arr(p.counties).includes(county)) && (cover === "any" || arr(p.cover_tags).includes(cover)))
   .sort(p => -(p.claim_count || 0));
 dv.paragraph(rows.length + " waters.");
 dv.table(["Water", "System", "Counties", "Cited facts", "Cited cover"], rows.map(p => [p.file.link, p.system || "-", arr(p.counties).join(", "), p.claim_count, arr(p.cover_tags).join(", ") || "-"]));
@@ -1413,6 +1453,125 @@ dv.table(["Water", "System", "Counties", "Cited facts", "Cited cover"], rows.map
 """
     write(VAULT / "dashboards" / "dashboard-water-explorer.md", fm_block(_wf) + _EXP.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory"))
           .replace("@@COUNTIES@@", opts([(c, c) for c in _counties])).replace("@@COVER@@", opts([(c, c.replace('-', ' ')) for c in _ctags])))
+
+    # ---- what's biting now
+    _nf = dfm("What's biting now", filter_now_season="auto", filter_now_clarity="stained")
+    _nf = keep_filters(VAULT / "dashboards" / "dashboard-bite-now.md", _nf, ["filter_now_season", "filter_now_clarity"])
+    _NOW = """# What's biting now
+
+Back to @@ROOT@@. Related: [[dashboard-trip-planner|Trip planner]], [[guide-tray-loadouts]], [[moc-region-north-florida]].
+
+> [!warning] Season is a rough default
+> "Auto" maps today's month to a season with a simple general-practice calendar (Dec-Jan winter, Feb pre-spawn, Mar-Apr spawn, May post-spawn, Jun-Sep summer, Oct-Nov fall). The research found no sourced month calendar for North Florida; cited spawn temperatures (about 60 F and up) are on the season notes. Water temperature beats the calendar, so override the season when the water says otherwise.
+
+```meta-bind
+INPUT[select(option(auto, Auto - from today's month), @@SEASONS@@, title(Season)):filter_now_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic, Tannic or blackwater), option(stained, Stained), option(clear, Clear), title(Expected clarity)):filter_now_clarity]
+```
+
+```dataviewjs
+const cur = dv.current();
+const auto = { 1: "winter", 2: "pre-spawn", 3: "spawn", 4: "spawn", 5: "post-spawn", 6: "summer", 7: "summer", 8: "summer", 9: "summer", 10: "fall", 11: "fall", 12: "winter" };
+let season = cur.filter_now_season || "auto";
+if (season === "auto") season = auto[new Date().getMonth() + 1];
+const clarity = cur.filter_now_clarity || "stained";
+const cmap = { tannic: ["tannic", "stained", "muddy"], stained: ["stained", "muddy"], clear: ["clear"] };
+const rank = { good: 3, situational: 2, poor: 1 };
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+dv.paragraph("Season: **" + season + "** (see [[moc-season-" + season + "]]) | clarity: **" + clarity + "**");
+const lures = dv.pages("#fishing/lure");
+const cands = dv.pages("#fishing/lure-model")
+  .where(m => arr(m.seasons).includes(season) && arr(m.clarities).some(c => cmap[clarity].includes(c)))
+  .map(m => ({ m: m, fit: m["regional_fit_" + clarity] || "situational" }))
+  .sort(x => -(rank[x.fit] || 0) * 1000 - (x.m.total_quantity || 0));
+const per = {}, tray = [];
+for (const x of cands) { const c = x.m.category; if ((per[c] || 0) >= 2) continue; per[c] = (per[c] || 0) + 1; tray.push(x); if (tray.length >= 8) break; }
+const rows = tray.map(x => {
+  const best = lures.where(l => l.model_slug === x.m.model_slug).sort(l => -(rank[l["regional_fit_" + clarity]] || 0) * 1000 - (l.quantity || 0))[0];
+  return [x.m.file.link, x.m.category, x.m.depth_max_ft ? (x.m.depth_min_ft || 0) + " to " + x.m.depth_max_ft + " ft" : "unknown", x.fit, best ? best.file.link : "-"];
+});
+dv.table(["Model", "Type", "Depth", "Fit", "Colorway to tie on"], rows);
+if (rows.length === 0) dv.paragraph("No model in the box lists this season and clarity yet.");
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-bite-now.md", fm_block(_nf) + _NOW.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@SEASONS@@", opts([(x, x.title()) for x in _SE])))
+
+    # ---- gap-based shopping list
+    _gf2 = dfm("Shopping gaps", filter_gap_min=8)
+    _gf2 = keep_filters(VAULT / "dashboards" / "dashboard-shopping-gaps.md", _gf2, ["filter_gap_min"])
+    _gf2["filter_gap_min"] = int(_gf2["filter_gap_min"])
+    _GAP = """# Gap-based shopping list
+
+Back to @@ROOT@@. Related: [[guide-box-analytics]], [[dashboard-box-maintenance|Box maintenance]], [[guide-tray-loadouts]].
+
+> [!info] How this works
+> Counts models in the box by recorded depth, season, clarity and type/buoyancy. A row is flagged when fewer models than the threshold cover it. A gap means few models in the box carry that recorded trait; it does not say a bait is good, and it never names a product. Check the unknown-spec list first: some gaps are research gaps, not box gaps.
+
+Flag rows with fewer than `INPUT[number(minValue(1), maxValue(40)):filter_gap_min]` models.
+
+```dataviewjs
+const min = Number(dv.current().filter_gap_min) || 8;
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const models = dv.pages("#fishing/lure-model");
+const flag = (n) => n < min ? "GAP" : "";
+dv.header(3, "Depth bands (models with a recorded depth)");
+const bands = [["0 to 3 ft", 0, 3], ["3 to 8 ft", 3, 8], ["8 to 15 ft", 8, 15], ["15 ft and deeper", 15, 99]];
+dv.table(["Band", "Models", "Flag"], bands.map(([l, lo, hi]) => { const n = models.where(m => m.depth_max_ft && m.depth_max_ft >= lo && (m.depth_min_ft || 0) <= hi).length; return [l, n, flag(n)]; }));
+dv.header(3, "Seasons");
+dv.table(["Season", "Models", "Flag"], ["winter", "pre-spawn", "spawn", "post-spawn", "summer", "fall"].map(s => { const n = models.where(m => arr(m.seasons).includes(s)).length; return [s, n, flag(n)]; }));
+dv.header(3, "Water clarity");
+dv.table(["Clarity", "Models", "Flag"], ["tannic", "stained", "muddy", "clear"].map(c => { const n = models.where(m => arr(m.clarities).includes(c)).length; return [c, n, flag(n)]; }));
+dv.header(3, "Type by buoyancy (recorded only)");
+const types = [...new Set(models.map(m => m.category))].sort();
+const rows = [];
+for (const t of types) for (const b of ["floating", "suspending", "sinking"]) { const n = models.where(m => m.category === t && m.buoyancy === b).length; rows.push([t, b, n, flag(n)]); }
+dv.table(["Type", "Buoyancy", "Models", "Flag"], rows);
+dv.header(3, "Research before buying: models with no recorded depth, sound or buoyancy");
+const unk = models.where(m => (!m.depth_max_ft && m.category !== "topwater") || !m.sound_profile || !m.buoyancy);
+dv.table(["Model", "Depth", "Sound", "Buoyancy"], unk.sort(m => m.file.name).map(m => [m.file.link, m.depth_max_ft || "unknown", m.sound_profile || "unknown", m.buoyancy || "unknown"]));
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-shopping-gaps.md", fm_block(_gf2) + _GAP.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
+
+    # ---- hook and ring checks (private sidecar, public dashboard)
+    _hk = VAULT / "_private" / "hook_checks.json"
+    _hcur = json.loads(_hk.read_text(encoding="utf8")) if _hk.exists() else {}
+    for _i in items:
+        _hcur.setdefault(_i["item_slug"], {"last_checked": None, "condition": None, "notes": None})
+    _hk.write_text(json.dumps(_hcur, indent=1, ensure_ascii=False), encoding="utf8")
+    _HOOK = """# Hook and ring checks
+
+Back to @@ROOT@@. Related: [[dashboard-box-maintenance|Box maintenance]], [[dashboard-inventory|Inventory]].
+
+> [!warning] Private data
+> Check dates live in `_private/hook_checks.json` (gitignored). For each lure slug set `last_checked` to `YYYY-MM-DD`, `condition` to one of `ok`, `dull`, `rust`, `bent`, `replace`, and put anything else in `notes`. This dashboard only reads that file.
+
+```dataviewjs
+const root = dv.current().file.folder.replace(/\\/?dashboards$/, "");
+const base = root ? root + "/" : "";
+let side = {};
+try { side = JSON.parse(await app.vault.adapter.read(base + "_private/hook_checks.json")); }
+catch (e) { dv.paragraph("Could not read " + base + "_private/hook_checks.json"); }
+const pages = dv.pages("#fishing/lure");
+const rows = [];
+let never = 0;
+for (const p of pages) {
+  const r = side[p.item_slug] || {};
+  if (!r.last_checked) never++;
+  rows.push([p.file.link, p.quantity, r.last_checked || "never", r.condition || "-", (Array.isArray(p.hook_mods) ? p.hook_mods.join("; ") : "") || "-", r.notes || ""]);
+}
+dv.paragraph("Never checked: " + never + " of " + pages.length + ". Attention first: bad condition, then never checked, then oldest.");
+const bad = new Set(["rust", "bent", "replace", "dull"]);
+const score = (r) => (bad.has(r[3]) ? 0 : (r[2] === "never" ? 1 : 2));
+rows.sort((a, b) => score(a) - score(b) || String(a[2]).localeCompare(String(b[2])));
+dv.table(["Lure", "Qty", "Last checked", "Condition", "Hook mods on record", "Notes"], rows.slice(0, 60));
+if (rows.length > 60) dv.paragraph("Showing the 60 needing attention first.");
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-hook-checks.md", fm_block(dfm("Hook and ring checks")) + _HOOK.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"

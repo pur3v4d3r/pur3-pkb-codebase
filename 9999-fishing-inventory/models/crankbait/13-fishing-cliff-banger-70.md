@@ -146,9 +146,9 @@ Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); both floating; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
-| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 1 |
-| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+| [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); both floating; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
+| [[strike-king-5xd\|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 1 |
+| [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -182,18 +182,18 @@ Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly|Chicken of the Sea]] | 2 | high |
-| [[13-fishing-cliff-banger-70-holo-shad-pearl-red-eye|dark blue-grey back with holographic sheen, pearl/tan sides, copper-red eye and orange-brown gill accent]] | 1 | medium |
-| [[13-fishing-cliff-banger-70-brown-olive-back-silver|dark brown/olive back, silver-white sides with faint lavender tint, white belly, grey-purple gill plate]] | 1 | medium |
-| [[13-fishing-cliff-banger-70-blue-back-silver-shad-spot|deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye]] | 1 | medium |
-| [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad]] | 2 | high |
-| [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill]] | 2 | high |
-| [[13-fishing-cliff-banger-70-blue-back-pearl-shad|Fantasy Shad]] | 1 | high |
-| [[13-fishing-cliff-banger-70-black-purple-back-clear|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]] | 1 | medium |
-| [[13-fishing-cliff-banger-70-black-back-blue-crackle|Old Gregg]] | 1 | high |
-| [[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly|Olive Crush]] | 1 | high |
-| [[13-fishing-cliff-banger-70-purple-back-silver-gold-stripe|Purple Nurple]] | 1 | high |
-| [[13-fishing-cliff-banger-70-black-back-blue-perch-bars|Rusty Bream]] | 1 | high |
+| [[13-fishing-cliff-banger-70-blue-speckle-chartreuse-belly\|Chicken of the Sea]] | 2 | high |
+| [[13-fishing-cliff-banger-70-holo-shad-pearl-red-eye\|dark blue-grey back with holographic sheen, pearl/tan sides, copper-red eye and orange-brown gill accent]] | 1 | medium |
+| [[13-fishing-cliff-banger-70-brown-olive-back-silver\|dark brown/olive back, silver-white sides with faint lavender tint, white belly, grey-purple gill plate]] | 1 | medium |
+| [[13-fishing-cliff-banger-70-blue-back-silver-shad-spot\|deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye]] | 1 | medium |
+| [[13-fishing-cliff-banger-70-holographic-chrome-scale\|Disco Shad]] | 2 | high |
+| [[13-fishing-cliff-banger-70-green-bluegill-orange-belly\|Dream Gill]] | 2 | high |
+| [[13-fishing-cliff-banger-70-blue-back-pearl-shad\|Fantasy Shad]] | 1 | high |
+| [[13-fishing-cliff-banger-70-black-purple-back-clear\|glossy black back with green/purple sheen, purple-violet shoulder, clear-pearl belly, silver gill plate, red eye, orange throat]] | 1 | medium |
+| [[13-fishing-cliff-banger-70-black-back-blue-crackle\|Old Gregg]] | 1 | high |
+| [[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly\|Olive Crush]] | 1 | high |
+| [[13-fishing-cliff-banger-70-purple-back-silver-gold-stripe\|Purple Nurple]] | 1 | high |
+| [[13-fishing-cliff-banger-70-black-back-blue-perch-bars\|Rusty Bream]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html

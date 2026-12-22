@@ -137,9 +137,9 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
-| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | same type (crankbait); same subtype (medium-diver); shared cover: docks, grass-edges, laydowns, rock; shared season: pre-spawn, summer; shared clarity: clear, stained | 3 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[strike-king-hybrid-hunter\|Strike King Hybrid Hunter 3.5]] | same type (crankbait); same subtype (medium-diver); shared cover: docks, grass-edges, laydowns, rock; shared season: pre-spawn, summer; shared clarity: clear, stained | 3 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -175,7 +175,7 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly]] | 1 | low |
+| [[livetarget-bluegill-crankbait-olive-barred-yellow-belly\|olive barred back, yellow belly]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/LIVETARGET_Bluegill_Crankbait/descpage-KLTPUMP.html

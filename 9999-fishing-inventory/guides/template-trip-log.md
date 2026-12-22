@@ -38,7 +38,7 @@ verify_next: ''
 
 > Duplicate `_private/trips/_trip-template.md` (same fields as the block above) and rename the copy `YYYY-MM-DD-water.md`. Logs there are gitignored (the repo is public), so spots, times and catches stay on your machine. The [[dashboard-trips|trip dashboard]] reads that folder.
 
-- `water`: a location slug, e.g. `loc-black-creek`, `loc-cedar-river`, `loc-doctors-lake`. Other water: any text.
+- `water`: a location slug, e.g. `loc-big-lake-johnson`, `loc-black-creek`, `loc-cedar-river`. Other water: any text.
 - `clarity`: tannic, stained or clear. `time_of_day`: dawn, morning, midday, afternoon, dusk or night.
 - `lures_used`: model slugs from the box, as a YAML list (e.g. `strike-king-kvd-1-5-squarebill`). Use the exact `model_slug` of the model note.
 - `best_lure`: one model slug. Put what you learned about depth, sound or buoyancy in `what_worked` so the model note can be updated.

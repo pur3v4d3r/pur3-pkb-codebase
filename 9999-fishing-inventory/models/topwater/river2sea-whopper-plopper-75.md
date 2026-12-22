@@ -138,9 +138,9 @@ Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
-| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 7 |
-| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
+| [[river2sea-whopper-plopper-90\|River2Sea Whopper Plopper 90]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+| [[river2sea-whopper-plopper-110\|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 7 |
+| [[megabass-dog-x-diamante\|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -174,9 +174,9 @@ Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[river2sea-whopper-plopper-75-black-white-scale|Gloss black body]] | 1 | medium |
-| [[river2sea-whopper-plopper-75-perch-orange-fin|Olive-gold back with black bars]] | 1 | medium |
-| [[river2sea-whopper-plopper-75-white-chartreuse-shad|White body]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-black-white-scale\|Gloss black body]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-perch-orange-fin\|Olive-gold back with black bars]] | 1 | medium |
+| [[river2sea-whopper-plopper-75-white-chartreuse-shad\|White body]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/products/river2sea-whopper-plopper-75-topwater-lure

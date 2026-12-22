@@ -124,7 +124,7 @@ Stock hooks are two No. 6 VMC black nickel round bend trebles (manufacturer). Ge
 | Owned | 1 colorways, 2 lures |
 | Cited depth | ? to 6 ft |
 | Depth rank in category | 10 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -151,9 +151,9 @@ Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a square
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (0 to 6 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, riprap, rock, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 6 ft vs 2 to 5 ft); both floating; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
+| [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (0 to 6 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, riprap, rock, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 6 ft vs 2 to 5 ft); both floating; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -189,7 +189,7 @@ Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a square
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[rapala-bx-brat-06-chrome-black-back-red-belly|Silver]] | 2 | high |
+| [[rapala-bx-brat-06-chrome-black-back-red-belly\|Silver]] | 2 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.rapala.com/us_en/bx-brat

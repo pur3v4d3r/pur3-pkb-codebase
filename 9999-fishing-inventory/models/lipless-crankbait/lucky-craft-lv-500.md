@@ -140,9 +140,9 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 21 |
-| [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, ledges, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 30 |
-| [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 7 |
+| [[strike-king-red-eyed-shad\|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 21 |
+| [[6th-sense-quake\|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, ledges, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 30 |
+| [[strike-king-red-eyed-shad-2tap\|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 7 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -176,14 +176,14 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lv-500-black-silver-holographic-squiggle|black-silver back, holographic squiggle]] | 1 | medium |
-| [[lucky-craft-lv-500-blue-back-holographic-squiggle|blue back, holographic squiggle]] | 1 | medium |
-| [[lucky-craft-lv-500-black-back-chartreuse-belly-holo|blue-black back, chartreuse belly, holographic scales]] | 1 | medium |
-| [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] | 1 | medium |
-| [[lucky-craft-lv-500-gray-translucent-holographic|gray translucent holographic]] | 1 | medium |
-| [[lucky-craft-lv-500-olive-back-yellow-belly|olive back, yellow belly]] | 1 | medium |
-| [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales]] | 1 | medium |
-| [[lucky-craft-lv-500-yellow-white-orange-nose|yellow back, white sides, orange nose]] | 1 | medium |
+| [[lucky-craft-lv-500-black-silver-holographic-squiggle\|black-silver back, holographic squiggle]] | 1 | medium |
+| [[lucky-craft-lv-500-blue-back-holographic-squiggle\|blue back, holographic squiggle]] | 1 | medium |
+| [[lucky-craft-lv-500-black-back-chartreuse-belly-holo\|blue-black back, chartreuse belly, holographic scales]] | 1 | medium |
+| [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe\|Chartreuse Shad]] | 1 | medium |
+| [[lucky-craft-lv-500-gray-translucent-holographic\|gray translucent holographic]] | 1 | medium |
+| [[lucky-craft-lv-500-olive-back-yellow-belly\|olive back, yellow belly]] | 1 | medium |
+| [[lucky-craft-lv-500-silver-rainbow-scale-holo\|silver with rainbow holographic scales]] | 1 | medium |
+| [[lucky-craft-lv-500-yellow-white-orange-nose\|yellow back, white sides, orange nose]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html

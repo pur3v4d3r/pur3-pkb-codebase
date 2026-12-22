@@ -19,16 +19,16 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 | Family | Crankbaits | Jerkbaits | Lipless Crankbaits | Topwater Baits | Total |
 |---|---|---|---|---|---|
-| [[moc-color-shad-natural|Shad / Natural]] | 70 | 6 | 13 | 10 | 99 |
-| [[moc-color-chartreuse-bright|Chartreuse / Bright]] | 59 | 1 | 3 | 5 | 68 |
-| [[moc-color-bluegill-green|Bluegill / Green]] | 33 | 0 | 11 | 7 | 51 |
-| [[moc-color-craw-red|Craw / Red]] | 40 | 0 | 10 | 0 | 50 |
-| [[moc-color-chrome-flash|Chrome / Flash]] | 24 | 4 | 8 | 9 | 45 |
-| [[moc-color-perch-firetiger|Perch / Fire Tiger]] | 23 | 5 | 7 | 4 | 39 |
-| [[moc-color-black-blue|Black / Blue]] | 16 | 2 | 10 | 8 | 36 |
-| [[moc-color-translucent-ghost|Translucent / Ghost]] | 13 | 2 | 3 | 8 | 26 |
-| [[moc-color-custom-specialty|Custom / Specialty]] | 14 | 1 | 6 | 1 | 22 |
-| [[moc-color-bone-white|Bone / White]] | 10 | 2 | 0 | 9 | 21 |
+| [[moc-color-shad-natural\|Shad / Natural]] | 70 | 6 | 13 | 10 | 99 |
+| [[moc-color-chartreuse-bright\|Chartreuse / Bright]] | 59 | 1 | 3 | 5 | 68 |
+| [[moc-color-bluegill-green\|Bluegill / Green]] | 33 | 0 | 11 | 7 | 51 |
+| [[moc-color-craw-red\|Craw / Red]] | 40 | 0 | 10 | 0 | 50 |
+| [[moc-color-chrome-flash\|Chrome / Flash]] | 24 | 4 | 8 | 9 | 45 |
+| [[moc-color-perch-firetiger\|Perch / Fire Tiger]] | 23 | 5 | 7 | 4 | 39 |
+| [[moc-color-black-blue\|Black / Blue]] | 16 | 2 | 10 | 8 | 36 |
+| [[moc-color-translucent-ghost\|Translucent / Ghost]] | 13 | 2 | 3 | 8 | 26 |
+| [[moc-color-custom-specialty\|Custom / Specialty]] | 14 | 1 | 6 | 1 | 22 |
+| [[moc-color-bone-white\|Bone / White]] | 10 | 2 | 0 | 9 | 21 |
 
 ## Empty cells
 

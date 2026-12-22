@@ -101,7 +101,7 @@ def main():
             continue  # user-authored / non-generated file: reported under yaml, links not audited
         body = strip_code(n["text"])
         for bang, inner in WIKI.findall(body):
-            target = inner.split("|")[0].split("#")[0].strip()
+            target = inner.split("|")[0].rstrip("\\").split("#")[0].strip()
             if "/" in target or "\\" in target or ".." in target or re.match(r"^[A-Za-z]:", target):
                 add("ERROR", "portable", k, "link/embed with a path: [[%s]]" % inner)
             name = target.split("/")[-1]

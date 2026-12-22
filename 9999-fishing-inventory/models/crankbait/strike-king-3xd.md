@@ -118,7 +118,7 @@ Stock hooks on the retail listing are described only as upgradeable trebles; Tac
 | Owned | 23 colorways, 28 lures |
 | Cited depth | 10 to 12 ft |
 | Depth rank in category | 5 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+| Similar depth | [[6th-sense-cloud-9-c10\|6th Sense Cloud 9 C10]], [[strike-king-kvd-1-5-deep-squarebill\|Strike King KVD 1.5 Deep Diver Squarebill]], [[strike-king-kvd-1-5-flat-side\|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -144,9 +144,9 @@ Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 1 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish, shad; shared clarity: clear, stained | 15 |
-| [[strike-king-6xd|Strike King Pro Model 6XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 18 |
+| [[strike-king-5xd\|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 1 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish, shad; shared clarity: clear, stained | 15 |
+| [[strike-king-6xd\|Strike King Pro Model 6XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 18 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -176,29 +176,29 @@ Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line]] | 1 | medium |
-| [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line]] | 1 | medium |
-| [[strike-king-3xd-black-blue-bars-red-eye|black blue bars red eye]] | 1 | medium |
-| [[strike-king-3xd-black-gold-orange-scale|black gold orange scale]] | 2 | medium |
-| [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]] | 1 | high |
-| [[strike-king-3xd-chartreuse-green-back-black-fleck|chartreuse green back black fleck]] | 1 | medium |
-| [[strike-king-3xd-lavender-gray-back-pearl-white|Chartreuse Shad]] | 1 | medium |
-| [[strike-king-3xd-chartreuse-yellow-red-gill|chartreuse yellow red gill]] | 1 | medium |
-| [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]] | 1 | medium |
-| [[strike-king-3xd-cream-olive-back-red-eye-purple-spot|cream olive back red eye purple spot]] | 1 | medium |
-| [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]] | 1 | medium |
-| [[strike-king-3xd-fire-tiger-black-bars|Firetiger]] | 4 | high |
-| [[strike-king-3xd-gray-back-purple-tail-yellow-belly|gray back purple tail yellow belly]] | 1 | medium |
-| [[strike-king-3xd-green-back-black-fleck-yellow-belly|green back black fleck yellow belly]] | 1 | medium |
-| [[strike-king-3xd-lime-back-yellow-belly-spot|lime back yellow belly spot]] | 1 | medium |
-| [[strike-king-3xd-olive-back-white-belly-red-gill|olive back white belly red gill]] | 2 | medium |
-| [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly]] | 1 | medium |
-| [[strike-king-3xd-pearl-white-tan-back-spot|pearl white tan back spot]] | 1 | medium |
-| [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
-| [[strike-king-3xd-silver-bluegill-olive-bars-purple-tail|silver bluegill olive bars purple tail]] | 1 | medium |
-| [[strike-king-3xd-white-black-fleck-red-gill-yellow-belly|white black fleck red gill yellow belly]] | 1 | medium |
-| [[strike-king-3xd-black-green-bars|Wicked Firetiger]] | 1 | high |
-| [[strike-king-3xd-yellow-orange-black-fleck|yellow orange black fleck]] | 1 | medium |
+| [[strike-king-3xd-black-back-chrome-yellow-line\|black back chrome yellow line]] | 1 | medium |
+| [[strike-king-3xd-black-back-pearl-yellow-line\|black back pearl yellow line]] | 1 | medium |
+| [[strike-king-3xd-black-blue-bars-red-eye\|black blue bars red eye]] | 1 | medium |
+| [[strike-king-3xd-black-gold-orange-scale\|black gold orange scale]] | 2 | medium |
+| [[strike-king-3xd-blue-back-gold-brown-belly\|Blue Gill]] | 1 | high |
+| [[strike-king-3xd-chartreuse-green-back-black-fleck\|chartreuse green back black fleck]] | 1 | medium |
+| [[strike-king-3xd-lavender-gray-back-pearl-white\|Chartreuse Shad]] | 1 | medium |
+| [[strike-king-3xd-chartreuse-yellow-red-gill\|chartreuse yellow red gill]] | 1 | medium |
+| [[strike-king-3xd-bright-orange-red-black-craw\|Chili Craw]] | 1 | medium |
+| [[strike-king-3xd-cream-olive-back-red-eye-purple-spot\|cream olive back red eye purple spot]] | 1 | medium |
+| [[strike-king-3xd-dark-red-black-tiger-craw\|Delta Red]] | 1 | medium |
+| [[strike-king-3xd-fire-tiger-black-bars\|Firetiger]] | 4 | high |
+| [[strike-king-3xd-gray-back-purple-tail-yellow-belly\|gray back purple tail yellow belly]] | 1 | medium |
+| [[strike-king-3xd-green-back-black-fleck-yellow-belly\|green back black fleck yellow belly]] | 1 | medium |
+| [[strike-king-3xd-lime-back-yellow-belly-spot\|lime back yellow belly spot]] | 1 | medium |
+| [[strike-king-3xd-olive-back-white-belly-red-gill\|olive back white belly red gill]] | 2 | medium |
+| [[strike-king-3xd-pearl-white-translucent-two-spots\|Pearl Chart Belly]] | 1 | medium |
+| [[strike-king-3xd-pearl-white-tan-back-spot\|pearl white tan back spot]] | 1 | medium |
+| [[strike-king-3xd-blue-back-chartreuse-orange-throat\|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-3xd-silver-bluegill-olive-bars-purple-tail\|silver bluegill olive bars purple tail]] | 1 | medium |
+| [[strike-king-3xd-white-black-fleck-red-gill-yellow-belly\|white black fleck red gill yellow belly]] | 1 | medium |
+| [[strike-king-3xd-black-green-bars\|Wicked Firetiger]] | 1 | high |
+| [[strike-king-3xd-yellow-orange-black-fleck\|yellow orange black fleck]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK3XD.html

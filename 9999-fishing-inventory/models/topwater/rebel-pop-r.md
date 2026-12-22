@@ -142,9 +142,9 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 3 |
-| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
-| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+| [[megabass-pop-x\|Megabass Pop-X 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 3 |
+| [[river2sea-whopper-plopper-110\|River2Sea Whopper Plopper 110]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
+| [[river2sea-whopper-plopper-90\|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -182,13 +182,13 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[rebel-pop-r-chrome-black-back-crosshatch|black back, chrome cross-hatch sides, yellow eye]] | 2 | medium |
-| [[rebel-pop-r-glow-white-yellow-eye|Bone]] | 1 | medium |
-| [[rebel-pop-r-white-red-gill-line|Bone]] | 1 | medium |
-| [[rebel-pop-r-fire-tiger|Fire Tiger]] | 1 | high |
-| [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]] | 2 | high |
-| [[rebel-pop-r-smooth-silver-black-back|Pearl Black]] | 1 | medium |
-| [[rebel-pop-r-white-back-chrome-crosshatch|pearl white back, chrome cross-hatch sides, red mouth]] | 1 | low |
+| [[rebel-pop-r-chrome-black-back-crosshatch\|black back, chrome cross-hatch sides, yellow eye]] | 2 | medium |
+| [[rebel-pop-r-glow-white-yellow-eye\|Bone]] | 1 | medium |
+| [[rebel-pop-r-white-red-gill-line\|Bone]] | 1 | medium |
+| [[rebel-pop-r-fire-tiger\|Fire Tiger]] | 1 | high |
+| [[rebel-pop-r-chrome-baby-bass-spots\|Ole' Bass]] | 2 | high |
+| [[rebel-pop-r-smooth-silver-black-back\|Pearl Black]] | 1 | medium |
+| [[rebel-pop-r-white-back-chrome-crosshatch\|pearl white back, chrome cross-hatch sides, red mouth]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html

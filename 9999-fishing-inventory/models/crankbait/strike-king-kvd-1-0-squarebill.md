@@ -126,7 +126,7 @@ The treble hooks hang from split rings on a solid-body bait. Several of the bait
 | Owned | 8 colorways, 11 lures |
 | Cited depth | 2 to 4 ft |
 | Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] |
 | Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -154,9 +154,9 @@ The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (2 to 4 ft vs 3 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 10 |
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, riprap, shallow-grass, stumps; shared season: fall, post-spawn; shared clarity: clear, stained | 7 |
-| [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); both quiet; shared cover: docks, flats, riprap, shallow-grass; shared clarity: clear, stained | 52 |
+| [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (2 to 4 ft vs 3 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 10 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, riprap, shallow-grass, stumps; shared season: fall, post-spawn; shared clarity: clear, stained | 7 |
+| [[strike-king-kvd-1-5-squarebill\|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); both quiet; shared cover: docks, flats, riprap, shallow-grass; shared clarity: clear, stained | 52 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -188,14 +188,14 @@ The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]] | 2 | high |
-| [[strike-king-kvd-1-0-squarebill-blue-gray-back-chartreuse-line-white-belly|blue-gray back, chartreuse lateral line, white belly]] | 1 | medium |
-| [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch]] | 1 | medium |
-| [[strike-king-kvd-1-0-squarebill-green-back-chartreuse-sides-orange-belly|dark green back, chartreuse sides, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly]] | 2 | medium |
-| [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] | 1 | high |
-| [[strike-king-kvd-1-0-squarebill-orange-tiger-black-bars-olive-back|olive/yellow back, black tiger bars, orange belly and throat]] | 2 | medium |
-| [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill\|Black Back/Chart]] | 2 | high |
+| [[strike-king-kvd-1-0-squarebill-blue-gray-back-chartreuse-line-white-belly\|blue-gray back, chartreuse lateral line, white belly]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars\|Chart Perch]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-green-back-chartreuse-sides-orange-belly\|dark green back, chartreuse sides, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly\|dark red craw back with black bars, orange belly]] | 2 | medium |
+| [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot\|Gizzard Shad]] | 1 | high |
+| [[strike-king-kvd-1-0-squarebill-orange-tiger-black-bars-olive-back\|olive/yellow back, black tiger bars, orange belly and throat]] | 2 | medium |
+| [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot\|Tennessee Shad]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_10_HC_Squarebill_Silent_Crankbait/descpage-SKVD1.html

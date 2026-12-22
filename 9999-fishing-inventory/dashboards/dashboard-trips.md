@@ -34,7 +34,12 @@ else {
   dv.header(3, "By clarity");
   const byC = {};
   for (const t of trips) { const c = String(t.clarity || "unknown"); (byC[c] = byC[c] || { n: 0, f: 0 }); byC[c].n++; byC[c].f += Number(t.fish_caught) || 0; }
-  dv.table(["Clarity", "Trips", "Fish", "Fish per trip"], Object.entries(byC).map(([c, v]) => [c, v.n, v.f, (v.f / v.n).toFixed(1)]));
+  dv.table(["Clarity", "Trips", "Fish", "Fish per trip", ""], Object.entries(byC).map(([c, v]) => [c, v.n, v.f, (v.f / v.n).toFixed(1), "█".repeat(Math.round(v.f / v.n))]));
+  dv.header(3, "Fish by month");
+  const byM = {};
+  for (const t of trips) { const m = String(t.date || "").slice(0, 7) || "unknown"; (byM[m] = byM[m] || { n: 0, f: 0 }); byM[m].n++; byM[m].f += Number(t.fish_caught) || 0; }
+  const maxF = Math.max(1, ...Object.values(byM).map(v => v.f));
+  dv.table(["Month", "Trips", "Fish", ""], Object.entries(byM).sort((a, b) => a[0].localeCompare(b[0])).map(([m, v]) => [m, v.n, v.f, "█".repeat(Math.round(v.f / maxF * 20))]));
   dv.header(3, "Lures: trips used and trips as best lure");
   const byL = {};
   for (const t of trips) {

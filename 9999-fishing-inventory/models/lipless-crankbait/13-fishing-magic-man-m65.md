@@ -151,9 +151,9 @@ Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, an
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 30 |
-| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
-| [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
+| [[6th-sense-quake\|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 30 |
+| [[strike-king-red-eyed-shad\|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[strike-king-red-eyed-shad-2tap\|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -191,9 +191,9 @@ Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, an
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly]] | 1 | medium |
-| [[13-fishing-magic-man-m65-olive-back-silver-sides|olive back, silver sides]] | 1 | medium |
-| [[13-fishing-magic-man-m65-silver-holographic-shad|silver holographic]] | 1 | medium |
+| [[13-fishing-magic-man-m65-blue-purple-back-pearl\|blue-purple back, pearl belly]] | 1 | medium |
+| [[13-fishing-magic-man-m65-olive-back-silver-sides\|olive back, silver sides]] | 1 | medium |
+| [[13-fishing-magic-man-m65-silver-holographic-shad\|silver holographic]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://discounttackle.com/collections/lipless-crankbaits/products/13-fishing-magic-man-multi-pitch-lipless-crankbait

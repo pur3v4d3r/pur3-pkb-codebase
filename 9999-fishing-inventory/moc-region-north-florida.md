@@ -29,9 +29,12 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ## Waters
 
+- [[loc-big-lake-johnson|Big Lake Johnson]]
 - [[loc-black-creek|Black Creek]]
 - [[loc-cedar-river|Cedar River]]
+- [[loc-devil-s-washbasin|Devil's Washbasin]]
 - [[loc-doctors-lake|Doctors Lake]]
+- [[loc-gold-head-branch|Gold Head Branch]]
 - [[loc-jax-community-ponds|Jacksonville-area community ponds]]
 - [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
 - [[loc-kingsley-lake|Kingsley Lake]]
@@ -39,20 +42,29 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[loc-lake-crescent|Lake Crescent]]
 - [[loc-lake-george|Lake George]]
 - [[loc-lake-santa-fe|Lake Santa Fe]]
+- [[loc-little-lake-johnson|Little Lake Johnson]]
 - [[loc-lochloosa-lake|Lochloosa Lake]]
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
+- [[loc-nearby-keystone-heights-lakes|Nearby Keystone Heights lakes]]
 - [[loc-newnans-lake|Newnans Lake]]
 - [[loc-orange-lake|Orange Lake]]
 - [[loc-ortega-river|Ortega River]]
+- [[loc-pebble-lake|Pebble Lake]]
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-sheeler-lake|Sheeler Lake]]
 - [[loc-trout-river|Trout River]]
+- [[moc-gold-head-branch-state-park|Mike Roess Gold Head Branch State Park (park hub)]]
 
 > [!attention] Researched but not found in a citable source
 > - Cross Florida Greenway page not fetched
+> - Current park fishing regulations/fees text and current closure status: floridastateparks.org returned HTTP 403 to every fetch, so URLs are listed in agency_links but not read or quoted
+> - Explicit electric-motor-only or hand-launch wording from the park itself (only third-party 'canoes and small boats welcome; large boats not permitted')
+> - FWC fish attractor pages for any of these lakes
 > - FWC site-forecast pages for Kingsley Lake and Lake Asbury do not exist in results; Asbury size/depth/species unsourced beyond third-party; public access unconfirmed
 > - Fetched pages for Dames Point 8720219, Buckman Bridge 8720357, Racy Point 8720625, Jax Univ 8720245 NOAA IDs were seen only in search snippets, not fetched/quoted
 > - Fishing piers map (jacksonville.gov) returned 404; fwcampblanding.pdf not text-extractable; stockingsummary2024.pdf not directly fetched (stocking claim via search snippet only, treat as provisional)
 > - Hanna Park lake species/depth not stated on city page; Camp Milton, Dutton Island, Baymeadows: nothing found
+> - Lake-specific FWC freshwater forecast page for Gold Head Branch or Lake Johnson (FWC NE region forecast list does not include them)
 > - Lower river Jacksonville vs Palatka reach split: FWC does not distinguish; only Wikipedia salinity gradient
 > - NOAA PORTS 8720218 page content empty via fetch
 > - No depth, clarity, USGS gauge for Newnans, Santa Fe, Lochloosa on FWC pages; Santa Fe lists no ramps
@@ -63,10 +75,12 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > - Quotes were produced by the WebFetch extraction layer (summarized), not raw page text; some quotes may be minor paraphrase
 > - SJRWMD, NOAA station, FWC ramp finder not fetched
 > - SJRWMD, USGS, county park pages not fetched (time budget)
+> - Sweetwater Lake: not mentioned in any page read (park plan lists five lakes: Big/Little Johnson, Sheeler, Devil's Washbasin/Deer, Pebble); likely not part of the park
 > - UF/IFAS Lake George or Crescent specific studies: search returned only generic hydrilla/bass fact sheets, not fetched
 > - USGS OFR pubs (403 Forbidden)
 > - USGS pages do not name measured parameters in fetched text
 > - USGS/NOAA gauge ids: no page read states them for any of the four waters
+> - Water temperature/seasonal bite patterns for the lake
 > - Wikipedia 404s: Ortega_River, Cedar_River; Jacksonville ramp page for Curtis Lee Johnson returned 404 on fetch (ramp quotes came from search-result snippet); Wayne B. Stevens page 404 on fetch (snippet)
 > - lake-link Asbury page returned 403
 

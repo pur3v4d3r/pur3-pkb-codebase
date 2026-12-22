@@ -127,7 +127,7 @@ Manufacturer spec: #2 trebles and a faint rattle chamber (do not expect a loud k
 | Owned | 16 colorways, 16 lures |
 | Cited depth | 2 to 5 ft |
 | Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 | Sound | faint-rattle; 0 other crankbaits share it |
 
@@ -156,9 +156,9 @@ The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); depth overlap (2 to 5 ft vs 0 to 6 ft); both floating; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, laydowns, riprap, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
-| [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); both floating; shared cover: docks, laydowns, riprap, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 15 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); depth overlap (2 to 5 ft vs 0 to 6 ft); both floating; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, laydowns, riprap, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
+| [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); both floating; shared cover: docks, laydowns, riprap, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 15 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -196,22 +196,22 @@ The Crush 50X/50S (60mm, 3/8 oz, 2-5 ft, #4) and 25X (50mm, 1/4 oz, 2-4 ft) are 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly]] | 1 | medium |
-| [[6th-sense-crush-100x-black-chrome-holo-shad|black chrome holo shad]] | 1 | medium |
-| [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-blue-back-holo-white-yellow-throat|blue back holo white yellow throat]] | 1 | medium |
-| [[6th-sense-crush-100x-blue-back-pearl-orange-gill|blue back pearl orange gill]] | 1 | medium |
-| [[6th-sense-crush-100x-blue-bluegill-orange-belly|blue bluegill orange belly]] | 1 | medium |
-| [[6th-sense-crush-100x-black-back-chartreuse|Chartreuse Black-Back]] | 1 | high |
-| [[6th-sense-crush-100x-chartreuse-red-craw-ribs|chartreuse red craw ribs]] | 1 | medium |
-| [[6th-sense-crush-100x-gray-barred-orange-belly-red-treble|gray barred orange belly red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-green-perch-bars-red-treble|green perch bars red treble]] | 1 | medium |
-| [[6th-sense-crush-100x-navy-back-yellow-dot-shad|navy back yellow dot shad]] | 1 | medium |
-| [[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse|olive black back holo shad chartreuse]] | 1 | medium |
-| [[6th-sense-crush-100x-olive-gold-bluegill|olive gold bluegill]] | 1 | medium |
-| [[6th-sense-crush-100x-olive-green-perch|olive green perch]] | 1 | medium |
-| [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales]] | 1 | high |
-| [[6th-sense-crush-100x-teal-back-pearl-olive-holo|teal back pearl olive holo]] | 1 | medium |
+| [[6th-sense-crush-100x-black-back-perch-orange-belly\|black back perch orange belly]] | 1 | medium |
+| [[6th-sense-crush-100x-black-chrome-holo-shad\|black chrome holo shad]] | 1 | medium |
+| [[6th-sense-crush-100x-black-holo-shad-red-treble\|black holo shad red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-back-holo-white-yellow-throat\|blue back holo white yellow throat]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-back-pearl-orange-gill\|blue back pearl orange gill]] | 1 | medium |
+| [[6th-sense-crush-100x-blue-bluegill-orange-belly\|blue bluegill orange belly]] | 1 | medium |
+| [[6th-sense-crush-100x-black-back-chartreuse\|Chartreuse Black-Back]] | 1 | high |
+| [[6th-sense-crush-100x-chartreuse-red-craw-ribs\|chartreuse red craw ribs]] | 1 | medium |
+| [[6th-sense-crush-100x-gray-barred-orange-belly-red-treble\|gray barred orange belly red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-green-perch-bars-red-treble\|green perch bars red treble]] | 1 | medium |
+| [[6th-sense-crush-100x-navy-back-yellow-dot-shad\|navy back yellow dot shad]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse\|olive black back holo shad chartreuse]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-gold-bluegill\|olive gold bluegill]] | 1 | medium |
+| [[6th-sense-crush-100x-olive-green-perch\|olive green perch]] | 1 | medium |
+| [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly\|Shad-Treuse Scales]] | 1 | high |
+| [[6th-sense-crush-100x-teal-back-pearl-olive-holo\|teal back pearl olive holo]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/crush-series

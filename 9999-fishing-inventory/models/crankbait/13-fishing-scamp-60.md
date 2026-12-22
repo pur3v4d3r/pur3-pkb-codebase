@@ -149,9 +149,9 @@ Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Ja
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 1 |
-| [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 15 |
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 1 |
+| [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 15 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -187,13 +187,13 @@ Versus the Jabber Jaw 60: the Scamp is the quiet, plastic-lip squarebill; the Ja
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[13-fishing-scamp-60-black-back-blue-bars|black-green back, blue sides with dark vertical bars, black eye]] | 1 | medium |
-| [[13-fishing-scamp-60-smoky-shad-red-eye|clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]] | 1 | medium |
-| [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]] | 1 | medium |
-| [[13-fishing-scamp-60-brown-back-pearl-ghost|dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]] | 1 | medium |
-| [[13-fishing-scamp-60-green-perch-orange-belly|lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]] | 1 | medium |
-| [[13-fishing-scamp-60-red-crawfish-black-ribs|Mudbug Punch]] | 1 | high |
-| [[13-fishing-scamp-60-holographic-chrome-red-belly-treble|silver-chrome with rainbow holographic foil, gold eye, black back]] | 1 | medium |
+| [[13-fishing-scamp-60-black-back-blue-bars\|black-green back, blue sides with dark vertical bars, black eye]] | 1 | medium |
+| [[13-fishing-scamp-60-smoky-shad-red-eye\|clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]] | 1 | medium |
+| [[13-fishing-scamp-60-blue-back-chrome-shad\|dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye]] | 1 | medium |
+| [[13-fishing-scamp-60-brown-back-pearl-ghost\|dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]] | 1 | medium |
+| [[13-fishing-scamp-60-green-perch-orange-belly\|lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye]] | 1 | medium |
+| [[13-fishing-scamp-60-red-crawfish-black-ribs\|Mudbug Punch]] | 1 | high |
+| [[13-fishing-scamp-60-holographic-chrome-red-belly-treble\|silver-chrome with rainbow holographic foil, gold eye, black back]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://fishandsave.com/products/13-fishing-scamp-60-2-3-8-1-2-oz

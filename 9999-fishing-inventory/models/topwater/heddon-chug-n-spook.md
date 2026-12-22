@@ -132,9 +132,9 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[heddon-zara-spook|Heddon Zara Spook 4.5]] | same type (topwater); shared forage: bluegill, shad; shared clarity: muddy, stained | 23 |
-| [[mirr-o-lure-top-dog|MirrOlure Top Dog]] | same type (topwater); shared cover: docks, grass-edges; shared clarity: stained | 2 |
-| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); shared forage: bluegill, shad | 3 |
+| [[heddon-zara-spook\|Heddon Zara Spook 4.5]] | same type (topwater); shared forage: bluegill, shad; shared clarity: muddy, stained | 23 |
+| [[mirr-o-lure-top-dog\|MirrOlure Top Dog]] | same type (topwater); shared cover: docks, grass-edges; shared clarity: stained | 2 |
+| [[megabass-pop-x\|Megabass Pop-X 2.5]] | same type (topwater); shared forage: bluegill, shad | 3 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -168,8 +168,8 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[heddon-chug-n-spook-cream-white-red-gill|Bone-Orange Mouth]] | 1 | medium |
-| [[heddon-chug-n-spook-holographic-baitfish|dark back, holographic silver/blue sides with black dots, 3D eye]] | 1 | medium |
+| [[heddon-chug-n-spook-cream-white-red-gill\|Bone-Orange Mouth]] | 1 | medium |
+| [[heddon-chug-n-spook-holographic-baitfish\|dark back, holographic silver/blue sides with black dots, 3D eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Heddon_Chugn_Spook_Walking_Bait/descpage-HCS.html

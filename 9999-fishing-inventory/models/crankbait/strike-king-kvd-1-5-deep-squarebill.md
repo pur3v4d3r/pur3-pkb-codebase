@@ -115,7 +115,7 @@ Several baits in the inventory have red or black-nickel trebles, a feathered rea
 | Owned | 20 colorways, 20 lures |
 | Cited depth | ? to 10 ft |
 | Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] |
+| Similar depth | [[6th-sense-cloud-9-c10\|6th Sense Cloud 9 C10]], [[6th-sense-curve-55\|6th Sense Curve 55]], [[strike-king-3xd\|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-flat-side\|Strike King KVD 1.5 HC Flat Side Crankbait]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -141,9 +141,9 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 19 |
-| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); shared cover: grass-edges, rock, stumps; shared forage: bluegill, shad; shared season: fall; shared clarity: clear, stained | 28 |
-| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared forage: bluegill, shad; shared clarity: clear, stained | 7 |
+| [[strike-king-kvd-1-5-flat-side\|Strike King KVD 1.5 HC Flat Side Crankbait]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 19 |
+| [[strike-king-3xd\|Strike King Pro Model 3XD]] | same type (crankbait); shared cover: grass-edges, rock, stumps; shared forage: bluegill, shad; shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-scamp-60\|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared forage: bluegill, shad; shared clarity: clear, stained | 7 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -173,26 +173,26 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle|Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-solid-black-dark|Brown Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw|Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-gray-back-pearl-shad-spot|Gray/smoke back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint|Green-olive back]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-lime-speckled|Lime-chartreuse body]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-olive-bluegill-red-hooks|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot|Olive-green back fading to pearl sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-orange-yellow-honeycomb|Orange-amber back fading to yellow belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-pearl-white-olive-back-speckle|Pearl/off-white sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-solid-pearl-white|Solid pearl white body with faint iridescent blue/lilac sheen]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-yellow-honeycomb-red-gill|Solid yellow-chartreuse body with honeycomb scale pattern]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill|White/pearl body]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-white-olive-back-black-spot|White/pearl sides and belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-bright-green-chartreuse-black-speckle\|Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-solid-black-dark\|Brown Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-brown-craw\|Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-red-black-craw\|Chili Craw]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw\|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-gray-back-pearl-shad-spot\|Gray/smoke back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint\|Green-olive back]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-lime-speckled\|Lime-chartreuse body]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold\|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-olive-bluegill-red-hooks\|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive\|Neon Bluegill]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-olive-green-back-pearl-black-spot\|Olive-green back fading to pearl sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-orange-yellow-honeycomb\|Orange-amber back fading to yellow belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-pearl-white-olive-back-speckle\|Pearl/off-white sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot\|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral\|Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-solid-pearl-white\|Solid pearl white body with faint iridescent blue/lilac sheen]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-chartreuse-yellow-honeycomb-red-gill\|Solid yellow-chartreuse body with honeycomb scale pattern]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill\|White/pearl body]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-white-olive-back-black-spot\|White/pearl sides and belly]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_Deep_Diver_Squarebill_Crankbaits/descpage-SKKVDDD.html

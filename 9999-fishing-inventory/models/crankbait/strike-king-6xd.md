@@ -115,7 +115,7 @@ Tackle Warehouse lists the 6XD with the standard trebles and recommends the hook
 | Owned | 16 colorways, 18 lures |
 | Cited depth | 17 to 17 ft |
 | Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-5xd|Strike King Pro Model 5XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
+| Similar depth | [[6th-sense-cloud-9-c15\|6th Sense Cloud 9 C15]], [[strike-king-5xd\|Strike King Pro Model 5XD]], [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -141,9 +141,9 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: ledges, rock; shared season: fall, summer; shared clarity: clear, stained | 1 |
-| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 28 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared season: fall, summer; shared clarity: clear, stained | 15 |
+| [[strike-king-5xd\|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: ledges, rock; shared season: fall, summer; shared clarity: clear, stained | 1 |
+| [[strike-king-3xd\|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared season: fall, summer; shared clarity: clear, stained | 15 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -175,22 +175,22 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-6xd-black-gold-olive-back-top-view|black gold olive back top view]] | 1 | low |
-| [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill]] | 1 | medium |
-| [[strike-king-6xd-red-black-craw|Chili Craw]] | 1 | medium |
-| [[strike-king-6xd-chrome-holographic-blue-tint|chrome holographic blue tint]] | 1 | medium |
-| [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] | 1 | high |
-| [[strike-king-6xd-clear-belly-gray-back-yellow-line|clear belly gray back yellow line]] | 1 | medium |
-| [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]] | 1 | medium |
-| [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot]] | 1 | medium |
-| [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart]] | 1 | medium |
-| [[strike-king-6xd-realistic-olive-orange-belly-red-eye|Natural Bream]] | 2 | medium |
-| [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]] | 1 | medium |
-| [[strike-king-6xd-olive-tan-back-pearl-white-pink-chin|olive tan back pearl white pink chin]] | 1 | medium |
-| [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 2 | high |
-| [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]] | 1 | medium |
-| [[strike-king-6xd-silver-bluegill-olive-bars-purple-tail|silver bluegill olive bars purple tail]] | 1 | medium |
-| [[strike-king-6xd-tan-orange-back-white-belly|TN Shad 2.0]] | 1 | medium |
+| [[strike-king-6xd-black-gold-olive-back-top-view\|black gold olive back top view]] | 1 | low |
+| [[strike-king-6xd-chartreuse-olive-back-red-gill\|chartreuse olive back red gill]] | 1 | medium |
+| [[strike-king-6xd-red-black-craw\|Chili Craw]] | 1 | medium |
+| [[strike-king-6xd-chrome-holographic-blue-tint\|chrome holographic blue tint]] | 1 | medium |
+| [[strike-king-6xd-blue-back-white-chartreuse-belly\|Citrus Shad]] | 1 | high |
+| [[strike-king-6xd-clear-belly-gray-back-yellow-line\|clear belly gray back yellow line]] | 1 | medium |
+| [[strike-king-6xd-gray-back-pearl-white-spot\|Gizzard Shad]] | 1 | medium |
+| [[strike-king-6xd-gold-olive-back-black-spot\|gold olive back black spot]] | 1 | medium |
+| [[strike-king-6xd-lime-green-back-yellow-belly\|Green Back/Chart]] | 1 | medium |
+| [[strike-king-6xd-realistic-olive-orange-belly-red-eye\|Natural Bream]] | 2 | medium |
+| [[strike-king-6xd-dark-green-back-silver-yellow-line\|Natural Shad]] | 1 | medium |
+| [[strike-king-6xd-olive-tan-back-pearl-white-pink-chin\|olive tan back pearl white pink chin]] | 1 | medium |
+| [[strike-king-6xd-blue-back-chartreuse-orange-throat\|Powder Blue Back Char]] | 2 | high |
+| [[strike-king-6xd-gray-silver-yellow-line-white-belly\|Sexy Shad]] | 1 | medium |
+| [[strike-king-6xd-silver-bluegill-olive-bars-purple-tail\|silver bluegill olive bars purple tail]] | 1 | medium |
+| [[strike-king-6xd-tan-orange-back-white-belly\|TN Shad 2.0]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK6XD.html

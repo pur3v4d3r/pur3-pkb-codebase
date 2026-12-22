@@ -143,9 +143,9 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 9 |
-| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, grass-edges, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
-| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+| [[rebel-pop-r\|Rebel Pop-R (P60) 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 9 |
+| [[megabass-dog-x-diamante\|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, grass-edges, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
+| [[river2sea-whopper-plopper-90\|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -181,9 +181,9 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-pop-x-blue-black-gold-chartreuse-head|black/blue back, gold holographic sides, chartreuse head]] | 1 | medium |
-| [[megabass-pop-x-largemouth-bass-print|largemouth bass print, green/gold sides, black dorsal]] | 1 | medium |
-| [[megabass-pop-x-translucent-amber-cicada|translucent amber/yellow body, brown head, light mark on back]] | 1 | medium |
+| [[megabass-pop-x-blue-black-gold-chartreuse-head\|black/blue back, gold holographic sides, chartreuse head]] | 1 | medium |
+| [[megabass-pop-x-largemouth-bass-print\|largemouth bass print, green/gold sides, black dorsal]] | 1 | medium |
+| [[megabass-pop-x-translucent-amber-cicada\|translucent amber/yellow body, brown head, light mark on back]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Pop_X/descpage-MBPOPX.html

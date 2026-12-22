@@ -142,9 +142,9 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 3 |
-| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
-| [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, ledges, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 8 |
+| [[13-fishing-magic-man-m65\|13 Fishing Magic Man 65]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 3 |
+| [[strike-king-red-eyed-shad\|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[lucky-craft-lv-500\|Lucky Craft LV-500 Max]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, ledges, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 8 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -182,18 +182,18 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill]] | 7 | high |
-| [[6th-sense-quake-black-back-chrome|black back chrome]] | 5 | medium |
-| [[6th-sense-quake-blue-back-chrome-hex-scale|blue back chrome hex scale]] | 1 | medium |
-| [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish]] | 3 | high |
-| [[6th-sense-quake-dark-red-craw|dark red craw]] | 1 | medium |
-| [[6th-sense-quake-gold-yellow-perch-bars|gold yellow perch bars]] | 1 | medium |
-| [[6th-sense-quake-holographic-olive-back-chrome|holographic olive back chrome]] | 1 | medium |
-| [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome|Live Shiner]] | 1 | high |
-| [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill]] | 4 | high |
-| [[6th-sense-quake-pearl-shad-gold-back-blue-tail|pearl shad gold back blue tail]] | 4 | medium |
-| [[6th-sense-quake-pink-craw-black-bars|pink craw black bars]] | 1 | medium |
-| [[6th-sense-quake-blue-back-chrome-orange-belly|Shad Surge]] | 1 | high |
+| [[6th-sense-quake-pearl-perch-bars-orange-belly\|4K Bluegill]] | 7 | high |
+| [[6th-sense-quake-black-back-chrome\|black back chrome]] | 5 | medium |
+| [[6th-sense-quake-blue-back-chrome-hex-scale\|blue back chrome hex scale]] | 1 | medium |
+| [[6th-sense-quake-bright-orange-craw-black-bars\|Boiled Crawfish]] | 3 | high |
+| [[6th-sense-quake-dark-red-craw\|dark red craw]] | 1 | medium |
+| [[6th-sense-quake-gold-yellow-perch-bars\|gold yellow perch bars]] | 1 | medium |
+| [[6th-sense-quake-holographic-olive-back-chrome\|holographic olive back chrome]] | 1 | medium |
+| [[6th-sense-quake-blue-gray-back-yellow-stripe-chrome\|Live Shiner]] | 1 | high |
+| [[6th-sense-quake-green-back-yellow-perch-firetiger\|Mud Gill]] | 4 | high |
+| [[6th-sense-quake-pearl-shad-gold-back-blue-tail\|pearl shad gold back blue tail]] | 4 | medium |
+| [[6th-sense-quake-pink-craw-black-bars\|pink craw black bars]] | 1 | medium |
+| [[6th-sense-quake-blue-back-chrome-orange-belly\|Shad Surge]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/quake-series-new-final

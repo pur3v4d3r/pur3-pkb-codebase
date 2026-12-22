@@ -124,9 +124,9 @@ Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); same subtype (walking-bait); shared cover: flats, grass-edges, points; shared clarity: stained | 1 |
-| [[heddon-chug-n-spook|Heddon Chug'N Spook]] | same type (topwater); shared cover: docks, grass-edges; shared clarity: stained | 2 |
-| [[heddon-zara-spook|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared cover: docks, flats, points | 23 |
+| [[megabass-dog-x-diamante\|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); same subtype (walking-bait); shared cover: flats, grass-edges, points; shared clarity: stained | 1 |
+| [[heddon-chug-n-spook\|Heddon Chug'N Spook]] | same type (topwater); shared cover: docks, grass-edges; shared clarity: stained | 2 |
+| [[heddon-zara-spook\|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared cover: docks, flats, points | 23 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -162,8 +162,8 @@ Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[mirr-o-lure-top-dog-chartreuse-silver-shiner|chartreuse back/belly, silver shiner side with scale print]] | 1 | low |
-| [[mirr-o-lure-top-dog-pearl-white|pearl white, black eye]] | 1 | low |
+| [[mirr-o-lure-top-dog-chartreuse-silver-shiner\|chartreuse back/belly, silver shiner side with scale print]] | 1 | low |
+| [[mirr-o-lure-top-dog-pearl-white\|pearl white, black eye]] | 1 | low |
 
 > [!methodology-and-sources]- Sources
 > - https://www.sportsmans.com/fishing-gear-supplies/hard-baits/mirrolure-top-dog-jr-84mr-topwater-hard-bait/p/p273316

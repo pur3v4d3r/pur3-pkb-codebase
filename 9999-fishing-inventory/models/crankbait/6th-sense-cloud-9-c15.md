@@ -121,7 +121,7 @@ Manufacturer spec: #1 black nickel trebles, which are stout and rarely need upgr
 | Owned | 2 colorways, 2 lures |
 | Cited depth | 13 to 17 ft |
 | Depth rank in category | 2 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[strike-king-5xd|Strike King Pro Model 5XD]], [[strike-king-6xd|Strike King Pro Model 6XD]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] |
+| Similar depth | [[strike-king-5xd\|Strike King Pro Model 5XD]], [[strike-king-6xd\|Strike King Pro Model 6XD]], [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] |
 | Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -149,9 +149,9 @@ The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: bluff-walls, ledges, points; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear | 15 |
-| [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] | same type (crankbait); same subtype (deep-diver); both loud; shared forage: bluegill, perch, shad; shared season: fall, pre-spawn, summer | 9 |
+| [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: bluff-walls, ledges, points; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear | 15 |
+| [[6th-sense-cloud-9-c10\|6th Sense Cloud 9 C10]] | same type (crankbait); same subtype (deep-diver); both loud; shared forage: bluegill, perch, shad; shared season: fall, pre-spawn, summer | 9 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -187,8 +187,8 @@ The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-cloud-9-c15-blue-back-pearl-pink-gill|blue back pearl pink gill]] | 1 | low |
-| [[6th-sense-cloud-9-c15-green-back-orange-perch|green back orange perch]] | 1 | medium |
+| [[6th-sense-cloud-9-c15-blue-back-pearl-pink-gill\|blue back pearl pink gill]] | 1 | low |
+| [[6th-sense-cloud-9-c15-green-back-orange-perch\|green back orange perch]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/cloud-series

@@ -118,7 +118,7 @@ Our sample carries black-nickel trebles at the front, middle and tail. Replace t
 | Owned | 1 colorways, 1 lures |
 | Cited depth | 4 to 6 ft |
 | Depth rank in category | 1 of 2 models with a cited depth (1 = deepest) |
-| Similar depth | [[megabass-vision-110|Megabass Ito Vision 110]] |
+| Similar depth | [[megabass-vision-110\|Megabass Ito Vision 110]] |
 | Buoyancy | suspending; 2 other jerkbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -145,9 +145,9 @@ Against the standard Vision 110 in this inventory, it shares the length, weight 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[megabass-vision-110|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); depth overlap (4 to 6 ft vs 4 to 6 ft); both suspending; shared cover: bluff-walls, docks, open-water, points; shared forage: baitfish, shad; shared season: fall, post-spawn, pre-spawn, winter; shared clarity: clear, stained | 3 |
-| [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 2 |
-| [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); both suspending; shared cover: bluff-walls, open-water, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 17 |
+| [[megabass-vision-110\|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); depth overlap (4 to 6 ft vs 4 to 6 ft); both suspending; shared cover: bluff-walls, docks, open-water, points; shared forage: baitfish, shad; shared season: fall, post-spawn, pre-spawn, winter; shared clarity: clear, stained | 3 |
+| [[6th-sense-jerkbait\|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 2 |
+| [[lucky-craft-pointer\|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); both suspending; shared cover: bluff-walls, open-water, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 17 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -181,7 +181,7 @@ Against the standard Vision 110 in this inventory, it shares the length, weight 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[megabass-vision-110-fx-tour-premium-perch-green-yellow|Pumpkinseed]] | 1 | high |
+| [[megabass-vision-110-fx-tour-premium-perch-green-yellow\|Pumpkinseed]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_FX_Tour_Premium_Jerkbaits/descpage-MBFXTP.html

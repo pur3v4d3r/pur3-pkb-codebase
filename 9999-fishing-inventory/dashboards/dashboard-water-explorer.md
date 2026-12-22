@@ -33,7 +33,7 @@ const cur = dv.current();
 const county = cur.filter_water_county || "any", cover = cur.filter_water_cover || "any";
 const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
 const rows = dv.pages("#fishing/location")
-  .where(p => (county === "any" || arr(p.counties).includes(county)) && (cover === "any" || arr(p.cover_tags).includes(cover)))
+  .where(p => p.fishable !== false && (county === "any" || arr(p.counties).includes(county)) && (cover === "any" || arr(p.cover_tags).includes(cover)))
   .sort(p => -(p.claim_count || 0));
 dv.paragraph(rows.length + " waters.");
 dv.table(["Water", "System", "Counties", "Cited facts", "Cited cover"], rows.map(p => [p.file.link, p.system || "-", arr(p.counties).join(", "), p.claim_count, arr(p.cover_tags).join(", ") || "-"]));

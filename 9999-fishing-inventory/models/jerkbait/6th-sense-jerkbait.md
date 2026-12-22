@@ -133,9 +133,9 @@ The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper an
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[megabass-vision-110|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 3 |
-| [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 1 |
-| [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared season: fall, pre-spawn; shared clarity: clear, stained | 17 |
+| [[megabass-vision-110\|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 3 |
+| [[megabass-vision-110-fx-tour-premium\|Megabass Ito Vision 110 FX Tour Premium]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 1 |
+| [[lucky-craft-pointer\|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared season: fall, pre-spawn; shared clarity: clear, stained | 17 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -167,8 +167,8 @@ The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper an
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-jerkbait-olive-back-chrome-dark-eye|olive back, chrome-white sides, dark eye]] | 1 | medium |
-| [[6th-sense-jerkbait-black-olive-back-red-eye|olive-black back, chrome-white sides, red eye]] | 1 | medium |
+| [[6th-sense-jerkbait-olive-back-chrome-dark-eye\|olive back, chrome-white sides, dark eye]] | 1 | medium |
+| [[6th-sense-jerkbait-black-olive-back-red-eye\|olive-black back, chrome-white sides, red eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://6thsensefishing.com/products/provoke-106-series

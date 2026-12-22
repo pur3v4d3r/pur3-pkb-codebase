@@ -115,7 +115,7 @@ The retailer page recommends upgrading the stock trebles. The inventory item car
 | Owned | 1 colorways, 1 lures |
 | Cited depth | ? to 15 ft |
 | Depth rank in category | 4 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[strike-king-6xd|Strike King Pro Model 6XD]] |
+| Similar depth | [[6th-sense-cloud-9-c15\|6th Sense Cloud 9 C15]], [[strike-king-6xd\|Strike King Pro Model 6XD]] |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
 
@@ -141,9 +141,9 @@ Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackl
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 28 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 15 |
-| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 15 ft vs 0 to 18 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 2 |
+| [[strike-king-3xd\|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 15 |
+| [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 15 ft vs 0 to 18 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 2 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -175,7 +175,7 @@ Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackl
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
+| [[strike-king-5xd-blue-back-chartreuse-orange-throat\|Powder Blue Back Char]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SK5XD.html

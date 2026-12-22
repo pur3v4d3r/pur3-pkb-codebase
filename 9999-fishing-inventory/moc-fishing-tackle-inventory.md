@@ -85,6 +85,7 @@ modified: '2026-12-20'
 - [[dashboard-tie-on|What should I tie on]] (interactive filters)
 - [[dashboard-gallery|Lure gallery]] (photo thumbnails)
 - [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]
+- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]
 - [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])
 
 > [!important] Portability

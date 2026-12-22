@@ -28,31 +28,31 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 | Model | Min ft | Max ft | Lures |
 |---|---|---|---|
-| [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] | 1 | 3 | 1 |
-| [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] | ? | 4 | 15 |
-| [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] | 3 | 4 | 1 |
-| [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] | 3 | 4 | 10 |
-| [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] | 2 | 4 | 4 |
-| [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] | 2 | 4 | 11 |
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | 2 | 5 | 16 |
-| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | 3 | 5 | 3 |
-| [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]] | 3 | 5 | 7 |
-| [[megabass-vision-110|Megabass Ito Vision 110]] | 4 | 6 | 3 |
-| [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] | 4 | 6 | 1 |
-| [[rapala-bx-brat-06|Rapala BX Brat 06]] | ? | 6 | 2 |
-| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | ? | 6 | 10 |
-| [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | 3 | 6 | 52 |
-| [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] | 3 | 6 | 44 |
-| [[6th-sense-curve-55|6th Sense Curve 55]] | 5 | 9 | 4 |
-| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] | ? | 10 | 20 |
-| [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] | 8 | 10 | 19 |
-| [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] | 8 | 12 | 9 |
-| [[strike-king-3xd|Strike King Pro Model 3XD]] | 10 | 12 | 28 |
-| [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] | ? | 15 | 8 |
-| [[strike-king-5xd|Strike King Pro Model 5XD]] | ? | 15 | 1 |
-| [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] | 13 | 17 | 2 |
-| [[strike-king-6xd|Strike King Pro Model 6XD]] | 17 | 17 | 18 |
-| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | ? | 18 | 2 |
+| [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]] | 1 | 3 | 1 |
+| [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]] | ? | 4 | 15 |
+| [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]] | 3 | 4 | 1 |
+| [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] | 3 | 4 | 10 |
+| [[strike-king-hybrid-hunter-jr\|Strike King Hybrid Hunter Jr. 3]] | 2 | 4 | 4 |
+| [[strike-king-kvd-1-0-squarebill\|Strike King KVD 1.0 HC Squarebill (Silent)]] | 2 | 4 | 11 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | 2 | 5 | 16 |
+| [[strike-king-hybrid-hunter\|Strike King Hybrid Hunter 3.5]] | 3 | 5 | 3 |
+| [[strike-king-kvd-1-5-hard-knock-squarebill\|Strike King KVD 1.5 Hard Knock Squarebill]] | 3 | 5 | 7 |
+| [[megabass-vision-110\|Megabass Ito Vision 110]] | 4 | 6 | 3 |
+| [[megabass-vision-110-fx-tour-premium\|Megabass Ito Vision 110 FX Tour Premium]] | 4 | 6 | 1 |
+| [[rapala-bx-brat-06\|Rapala BX Brat 06]] | ? | 6 | 2 |
+| [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] | ? | 6 | 10 |
+| [[strike-king-kvd-1-5-squarebill\|Strike King KVD 1.5 HC Squarebill (Silent)]] | 3 | 6 | 52 |
+| [[strike-king-kvd-2-5-squarebill\|Strike King KVD 2.5 HC Squarebill (Silent)]] | 3 | 6 | 44 |
+| [[6th-sense-curve-55\|6th Sense Curve 55]] | 5 | 9 | 4 |
+| [[strike-king-kvd-1-5-deep-squarebill\|Strike King KVD 1.5 Deep Diver Squarebill]] | ? | 10 | 20 |
+| [[strike-king-kvd-1-5-flat-side\|Strike King KVD 1.5 HC Flat Side Crankbait]] | 8 | 10 | 19 |
+| [[6th-sense-cloud-9-c10\|6th Sense Cloud 9 C10]] | 8 | 12 | 9 |
+| [[strike-king-3xd\|Strike King Pro Model 3XD]] | 10 | 12 | 28 |
+| [[lucky-craft-lv-500\|Lucky Craft LV-500 Max]] | ? | 15 | 8 |
+| [[strike-king-5xd\|Strike King Pro Model 5XD]] | ? | 15 | 1 |
+| [[6th-sense-cloud-9-c15\|6th Sense Cloud 9 C15]] | 13 | 17 | 2 |
+| [[strike-king-6xd\|Strike King Pro Model 6XD]] | 17 | 17 | 18 |
+| [[tactical-bassin-dd-crank-75\|Tactical Bassin DD Crank 75]] | ? | 18 | 2 |
 
 ## No cited depth
 

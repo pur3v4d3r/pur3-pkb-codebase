@@ -110,7 +110,7 @@ Check that the rattle moves freely before fishing; the item shows a clear remova
 | Owned | 1 colorways, 1 lures |
 | Cited depth | 3 to 4 ft |
 | Depth rank in category | 17 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06|Rapala BX Brat 06]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]], [[rapala-bx-brat-06\|Rapala BX Brat 06]] |
 | Buoyancy | floating; 8 other crankbaits share it |
 | Sound | single-knocker; 0 other crankbaits share it |
 
@@ -138,9 +138,9 @@ Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventor
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); both floating; both loud; shared cover: docks, riprap, wood; shared clarity: clear, stained | 16 |
-| [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] | same type (crankbait); both floating; shared season: post-spawn, pre-spawn, summer; shared clarity: clear, stained | 1 |
+| [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); both floating; both loud; shared cover: docks, riprap, wood; shared clarity: clear, stained | 16 |
+| [[livetarget-bluegill-crankbait\|LiveTarget Bluegill Crankbait]] | same type (crankbait); both floating; shared season: post-spawn, pre-spawn, summer; shared clarity: clear, stained | 1 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -174,7 +174,7 @@ Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventor
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lc-1-5-drs-gold-black-hologram|gold black hologram]] | 1 | medium |
+| [[lucky-craft-lc-1-5-drs-gold-black-hologram\|gold black hologram]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Lucky_Craft_LC_15_DRS_Squarebill_Crankbaits/descpage-LCLCDRS.html

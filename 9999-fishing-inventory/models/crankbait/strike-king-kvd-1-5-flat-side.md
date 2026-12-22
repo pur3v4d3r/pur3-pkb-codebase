@@ -115,7 +115,7 @@ Retailer reviews cited on the TW page mention eyes coming loose and so-so hooks;
 | Owned | 19 colorways, 19 lures |
 | Cited depth | 8 to 10 ft |
 | Depth rank in category | 7 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-curve-55|6th Sense Curve 55]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] |
+| Similar depth | [[6th-sense-cloud-9-c10\|6th Sense Cloud 9 C10]], [[6th-sense-curve-55\|6th Sense Curve 55]], [[strike-king-3xd\|Strike King Pro Model 3XD]], [[strike-king-kvd-1-5-deep-squarebill\|Strike King KVD 1.5 Deep Diver Squarebill]] |
 | Sound | silent; 5 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -143,9 +143,9 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 20 |
-| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); same subtype (flat-side); both quiet; shared cover: ledges, points, rock, wood; shared forage: bluegill, shad; shared clarity: clear, stained | 10 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, shad; shared clarity: clear, stained | 15 |
+| [[strike-king-kvd-1-5-deep-squarebill\|Strike King KVD 1.5 Deep Diver Squarebill]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 20 |
+| [[rapala-og-slim-06\|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); same subtype (flat-side); both quiet; shared cover: ledges, points, rock, wood; shared forage: bluegill, shad; shared clarity: clear, stained | 10 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, shad; shared clarity: clear, stained | 15 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -181,25 +181,25 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome|black back, chrome/pearl sides with purple sheen]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome|black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly|blue back, chartreuse sides, yellow belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-green-back-white-black-head|chartreuse-green back, white belly, black head patch]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-dark-red-black-top-view-only|dark red/black back (top view only)]] | 1 | low |
-| [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot|gray-black back, pearl sides, black spot and gill slash]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-blue-gray-bluegill-purple-tail|gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-olive-back-pearl-white|olive back, pearl white sides, light orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-orange-red-line-art-craw|orange-red body with black line-art craw print]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-pale-blue-pearl-green-line|pale blue pearl body with green lateral line]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-tan-olive-back-white-belly|tan/olive back, white belly, black spot, orange throat]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-yellow-orange-scale-back-flake|yellow body with orange scaled back and fine flake]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-black-back-purple-pearl-chrome\|black back, chrome/pearl sides with purple sheen]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-black-back-green-stripe-chrome\|black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-back-chartreuse-yellow-belly\|blue back, chartreuse sides, yellow belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly\|Blue Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly\|blue/chartreuse scaled back, white belly, orange throat]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly\|Chartreuse Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot\|chartreuse with red gill slash, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-green-back-white-black-head\|chartreuse-green back, white belly, black head patch]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs\|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-dark-red-black-top-view-only\|dark red/black back (top view only)]] | 1 | low |
+| [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw\|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-gray-back-pearl-sides-black-spot\|gray-black back, pearl sides, black spot and gill slash]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-blue-gray-bluegill-purple-tail\|gray-blue head, chartreuse flank with black spot, purple tail, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-olive-back-pearl-white\|olive back, pearl white sides, light orange throat]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-orange-red-line-art-craw\|orange-red body with black line-art craw print]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-pale-blue-pearl-green-line\|pale blue pearl body with green lateral line]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line\|Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-tan-olive-back-white-belly\|tan/olive back, white belly, black spot, orange throat]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-yellow-orange-scale-back-flake\|yellow body with orange scaled back and fine flake]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html

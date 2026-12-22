@@ -55,6 +55,14 @@ CANON = [  # (substring in lowercase name, (slug, display name)) - first match w
 ]
 
 
+NON_FISHING = {  # slug -> why no box matching (judged from the cited claims; revisit if a source says otherwise)
+    "loc-sheeler-lake": "The park plan describes recreation access to this sinkhole lake as closed (verify current status on the park page).",
+    "loc-pebble-lake": "No source read describes fishing here, and the lake is cited as drying out.",
+    "loc-devil-s-washbasin": "No source read describes fishing here; it is a roughly 3-acre spring-fed basin.",
+    "loc-gold-head-branch": "This is the seepage stream and ravine that feeds the lake, not a sourced fishing water.",
+}
+
+
 def canon(name):
     low = name.lower()
     for k, v in CANON:
@@ -145,7 +153,8 @@ def build(ctx, caches):
                       "aliases": [w["name"]], "status": "seedling", "certainty": "provisional",
                       "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
                       "system": w.get("system") or "", "counties": w["counties"], "claim_count": len(w["claims"]),
-                      "cover_tags": sorted(box_matches(w)[1])})
+                      "cover_tags": sorted(box_matches(w)[1]),
+                      **({"fishable": False} if slug in NON_FISHING else {})})
         t += f"# {w['name']}\n\n"
         t += (f"> [!abstract] North Florida water\n> {len(w['claims'])} cited facts"
               + (f"; system: {w['system']}" if w.get("system") else "")
@@ -177,7 +186,9 @@ def build(ctx, caches):
             t += "## Not yet sourced\n\n" + "\n".join(f"- {g}" for g in gaps) + "\n\n"
         rows, hit = box_matches(w)
         t += "## What my box offers here\n\n"
-        if rows:
+        if slug in NON_FISHING:
+            t += ("> [!info] Not matched\n> " + NON_FISHING[slug] + " No bait list is built for it; it is kept as context for the nearby fishing water.\n\n")
+        elif rows:
             t += ("> [!info] How this list is made\n> It matches the cover and vegetation words cited above (" + ", ".join(sorted(hit)) +
                   ") to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is "
                   + ("cited above." if have_clarity else "not cited, so check the water color before choosing colors (see " + wl("guide-north-florida-water-types", "North Florida water types") + ").") + "\n\n")

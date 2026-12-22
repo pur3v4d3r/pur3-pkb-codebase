@@ -146,9 +146,9 @@ Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained, tannic | 7 |
-| [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
-| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[river2sea-whopper-plopper-110\|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained, tannic | 7 |
+| [[river2sea-whopper-plopper-75\|River2Sea Whopper Plopper 75]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[megabass-pop-x\|Megabass Pop-X 2.5]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -182,15 +182,15 @@ Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly|Black spotted silver-holographic back]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale|Blue Blood]] | 1 | high |
-| [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail|Chartreuse back fading to clear/silver sides]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-clear-purple-holo-glitter|Clear body with purple iridescent sheen]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-clear-purple-brown-tail|Clear/translucent body]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-black-white-scale|Loon]] | 1 | high |
-| [[river2sea-whopper-plopper-90-matte-yellow-brown-olive|Matte translucent yellow-amber belly with olive-brown back a]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-green-back-black-bars-clear-belly|Olive-green back with black vertical bars]] | 1 | medium |
-| [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head]] | 1 | high |
+| [[river2sea-whopper-plopper-90-black-spotted-holo-clear-belly\|Black spotted silver-holographic back]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-blue-black-back-chrome-diamond-scale\|Blue Blood]] | 1 | high |
+| [[river2sea-whopper-plopper-90-chartreuse-back-clear-blue-tail\|Chartreuse back fading to clear/silver sides]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-clear-purple-holo-glitter\|Clear body with purple iridescent sheen]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-clear-purple-brown-tail\|Clear/translucent body]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-black-white-scale\|Loon]] | 1 | high |
+| [[river2sea-whopper-plopper-90-matte-yellow-brown-olive\|Matte translucent yellow-amber belly with olive-brown back a]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-green-back-black-bars-clear-belly\|Olive-green back with black vertical bars]] | 1 | medium |
+| [[river2sea-whopper-plopper-90-black-yellow-dot-scale\|Yellow Head]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://landbigfish.com/River2Sea/Whopper-Plopper-90

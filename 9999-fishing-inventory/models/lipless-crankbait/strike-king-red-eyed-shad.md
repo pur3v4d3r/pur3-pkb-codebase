@@ -144,9 +144,9 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
-| [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 2 |
-| [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 30 |
+| [[strike-king-red-eyed-shad-2tap\|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared cover: flats, grass-edges, points, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
+| [[bill-lewis-rat-l-trap\|Bill Lewis Rat-L-Trap]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 2 |
+| [[6th-sense-quake\|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 30 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -180,27 +180,27 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly]] | 1 | medium |
-| [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots|Bleeding Chrome Black Back]] | 1 | high |
-| [[strike-king-red-eyed-shad-firetiger-green-chartreuse|Bleeding Fire Tiger]] | 1 | high |
-| [[strike-king-red-eyed-shad-blue-head-gold-body|blue head gold body]] | 1 | medium |
-| [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly|bluegill green scaled yellow belly]] | 1 | medium |
-| [[strike-king-red-eyed-shad-bluegill-realistic-print|bluegill realistic print]] | 1 | medium |
-| [[strike-king-red-eyed-shad-bright-red-craw-orange-belly|bright red craw orange belly]] | 1 | medium |
-| [[strike-king-red-eyed-shad-chrome-black-back-red-lip|Chrome Black Back]] | 1 | high |
-| [[strike-king-red-eyed-shad-chrome-blue-back-textured|chrome blue back textured]] | 1 | low |
-| [[strike-king-red-eyed-shad-clear-body-black-back-chartreuse-stripe|clear body black back chartreuse stripe]] | 1 | medium |
-| [[strike-king-red-eyed-shad-dark-red-craw-black-bars|dark red craw black bars]] | 1 | medium |
-| [[strike-king-red-eyed-shad-orange-craw-cream-belly|DB Craw]] | 1 | high |
-| [[strike-king-red-eyed-shad-gold-black-back-orange-nose|gold black back orange nose]] | 1 | medium |
-| [[strike-king-red-eyed-shad-olive-smoke-translucent-green|olive smoke translucent green]] | 1 | medium |
-| [[strike-king-red-eyed-shad-orange-copper-black-back-yellow-marks|orange copper black back yellow marks]] | 1 | medium |
-| [[strike-king-red-eyed-shad-pearl-blue-sheen-sexy-shad-style|pearl blue sheen sexy shad style]] | 1 | medium |
-| [[strike-king-red-eyed-shad-pearl-white-black-purple-back-scales|pearl white black purple back scales]] | 1 | medium |
-| [[strike-king-red-eyed-shad-purple-back-red-body-yellow-belly|purple back red body yellow belly]] | 1 | medium |
-| [[strike-king-red-eyed-shad-red-black-crackle-top-view|red black crackle top view]] | 1 | medium |
-| [[strike-king-red-eyed-shad-red-black-fleck-craw|red black fleck craw]] | 1 | medium |
-| [[strike-king-red-eyed-shad-white-purple-back-red-gill-gold-spot|white purple back red gill gold spot]] | 1 | medium |
+| [[strike-king-red-eyed-shad-black-back-chartreuse-belly\|black back chartreuse belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-chrome-black-back-red-gill-spots\|Bleeding Chrome Black Back]] | 1 | high |
+| [[strike-king-red-eyed-shad-firetiger-green-chartreuse\|Bleeding Fire Tiger]] | 1 | high |
+| [[strike-king-red-eyed-shad-blue-head-gold-body\|blue head gold body]] | 1 | medium |
+| [[strike-king-red-eyed-shad-bluegill-green-scaled-yellow-belly\|bluegill green scaled yellow belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-bluegill-realistic-print\|bluegill realistic print]] | 1 | medium |
+| [[strike-king-red-eyed-shad-bright-red-craw-orange-belly\|bright red craw orange belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-chrome-black-back-red-lip\|Chrome Black Back]] | 1 | high |
+| [[strike-king-red-eyed-shad-chrome-blue-back-textured\|chrome blue back textured]] | 1 | low |
+| [[strike-king-red-eyed-shad-clear-body-black-back-chartreuse-stripe\|clear body black back chartreuse stripe]] | 1 | medium |
+| [[strike-king-red-eyed-shad-dark-red-craw-black-bars\|dark red craw black bars]] | 1 | medium |
+| [[strike-king-red-eyed-shad-orange-craw-cream-belly\|DB Craw]] | 1 | high |
+| [[strike-king-red-eyed-shad-gold-black-back-orange-nose\|gold black back orange nose]] | 1 | medium |
+| [[strike-king-red-eyed-shad-olive-smoke-translucent-green\|olive smoke translucent green]] | 1 | medium |
+| [[strike-king-red-eyed-shad-orange-copper-black-back-yellow-marks\|orange copper black back yellow marks]] | 1 | medium |
+| [[strike-king-red-eyed-shad-pearl-blue-sheen-sexy-shad-style\|pearl blue sheen sexy shad style]] | 1 | medium |
+| [[strike-king-red-eyed-shad-pearl-white-black-purple-back-scales\|pearl white black purple back scales]] | 1 | medium |
+| [[strike-king-red-eyed-shad-purple-back-red-body-yellow-belly\|purple back red body yellow belly]] | 1 | medium |
+| [[strike-king-red-eyed-shad-red-black-crackle-top-view\|red black crackle top view]] | 1 | medium |
+| [[strike-king-red-eyed-shad-red-black-fleck-craw\|red black fleck craw]] | 1 | medium |
+| [[strike-king-red-eyed-shad-white-purple-back-red-gill-gold-spot\|white purple back red gill gold spot]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/descpage-SKRES.html

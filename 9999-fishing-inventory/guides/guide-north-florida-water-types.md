@@ -28,16 +28,16 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 | Color family | Tannic | Stained | Clear |
 |---|---|---|---|
-| [[moc-color-black-blue|Black / Blue]] | strong | strong | situational |
-| [[moc-color-bluegill-green|Bluegill / Green]] | good | good | strong |
-| [[moc-color-bone-white|Bone / White]] | good | good | strong |
-| [[moc-color-chartreuse-bright|Chartreuse / Bright]] | strong | strong | situational |
-| [[moc-color-chrome-flash|Chrome / Flash]] | situational | good | strong |
-| [[moc-color-craw-red|Craw / Red]] | strong | strong | good |
-| [[moc-color-custom-specialty|Custom / Specialty]] | good | good | good |
-| [[moc-color-perch-firetiger|Perch / Fire Tiger]] | strong | strong | situational |
-| [[moc-color-shad-natural|Shad / Natural]] | good | good | strong |
-| [[moc-color-translucent-ghost|Translucent / Ghost]] | situational | situational | strong |
+| [[moc-color-black-blue\|Black / Blue]] | strong | strong | situational |
+| [[moc-color-bluegill-green\|Bluegill / Green]] | good | good | strong |
+| [[moc-color-bone-white\|Bone / White]] | good | good | strong |
+| [[moc-color-chartreuse-bright\|Chartreuse / Bright]] | strong | strong | situational |
+| [[moc-color-chrome-flash\|Chrome / Flash]] | situational | good | strong |
+| [[moc-color-craw-red\|Craw / Red]] | strong | strong | good |
+| [[moc-color-custom-specialty\|Custom / Specialty]] | good | good | good |
+| [[moc-color-perch-firetiger\|Perch / Fire Tiger]] | strong | strong | situational |
+| [[moc-color-shad-natural\|Shad / Natural]] | good | good | strong |
+| [[moc-color-translucent-ghost\|Translucent / Ghost]] | situational | situational | strong |
 
 ## Models rated strong for tannic water
 

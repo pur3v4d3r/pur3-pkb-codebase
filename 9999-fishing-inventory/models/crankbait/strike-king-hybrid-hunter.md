@@ -121,7 +121,7 @@ Tackle Warehouse recommends upgrading trebles on this bait. Inventory shows a re
 | Owned | 3 colorways, 3 lures |
 | Cited depth | 3 to 5 ft |
 | Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] |
 | Sound | multi-rattle-high; 1 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -148,9 +148,9 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] | same type (crankbait); same subtype (medium-diver); both loud; shared cover: docks, grass-edges, laydowns, rock; shared clarity: clear, stained | 4 |
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish; shared clarity: clear, stained | 16 |
-| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, crawfish; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 15 |
+| [[strike-king-hybrid-hunter-jr\|Strike King Hybrid Hunter Jr. 3]] | same type (crankbait); same subtype (medium-diver); both loud; shared cover: docks, grass-edges, laydowns, rock; shared clarity: clear, stained | 4 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | same type (crankbait); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish; shared clarity: clear, stained | 16 |
+| [[13-fishing-cliff-banger-70\|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, crawfish; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 15 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -184,9 +184,9 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back]] | 1 | high |
-| [[strike-king-hybrid-hunter-red-craw-black-bars|Delta Red]] | 1 | medium |
-| [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]] | 1 | high |
+| [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill\|Chart Black Back]] | 1 | high |
+| [[strike-king-hybrid-hunter-red-craw-black-bars\|Delta Red]] | 1 | medium |
+| [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly\|Sweet Shad]] | 1 | high |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html

@@ -113,7 +113,7 @@ The rattle is internal, so there is nothing to tune; verify that it still clacks
 | Owned | 7 colorways, 7 lures |
 | Cited depth | 3 to 5 ft |
 | Depth rank in category | 14 of 22 models with a cited depth (1 = deepest) |
-| Similar depth | [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] |
+| Similar depth | [[13-fishing-jabber-jaw-60\|13 Fishing Jabber Jaw 60]], [[13-fishing-scamp-1-5\|13 Fishing Scamp 1.5]], [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]], [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill\|Lucky Craft LC 1.5 Silent Squarebill]] |
 | Sound | rattle; 3 other crankbaits share it |
 
 Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[guide-pick-a-bait|Pick a bait]] for the whole box.
@@ -141,9 +141,9 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 
 | Substitute | Why (from recorded specs and tactics) | Lures |
 |---|---|---|
-| [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 3 to 4 ft); both loud | 1 |
-| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, rock, stumps | 16 |
-| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | same type (crankbait); depth overlap (3 to 5 ft vs 3 to 5 ft); both loud; shared cover: docks, laydowns, rock | 3 |
+| [[lucky-craft-lc-1-5-drs\|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 3 to 4 ft); both loud | 1 |
+| [[6th-sense-crush-100x\|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, rock, stumps | 16 |
+| [[strike-king-hybrid-hunter\|Strike King Hybrid Hunter 3.5]] | same type (crankbait); depth overlap (3 to 5 ft vs 3 to 5 ft); both loud; shared cover: docks, laydowns, rock | 3 |
 
 *Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
 
@@ -179,13 +179,13 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw|Chili Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots|gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales|metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line|pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot|pearl white, gray scaled back, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill\|Chart Black Back]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw\|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly\|dark red back with black bars, orange belly]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-gray-silver-black-bars-copper-spots\|gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales\|metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line\|pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot\|pearl white, gray scaled back, black spot]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html
