@@ -1,0 +1,83 @@
+---
+type: moc
+tags:
+- moc
+- fishing
+- fishing/season
+- fishing/region/north-florida
+aliases:
+- Winter playbook (North Florida)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-region-north-florida]]'
+link-related:
+- '[[guide-north-florida-water-types]]'
+- '[[guide-pick-a-bait]]'
+---
+# Winter playbook: North Florida
+
+> [!abstract] How to read this
+> Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
+
+## Sourced regional notes
+
+- Winter: bass isolate slightly deeper around cover, flats, points, creek channels (roughly 8-15 ft per summary). ([source](https://www.aa-fishing.com/fl/st-johns-river-fishing-report.html), guide site)
+  > [!quote]- Source wording
+  > Winter will isolate them slightly deeper around cover on, flats, points and creek channels.
+- FWC lower St. Johns advice: fish deep in colder water for bass. ([source](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes), agency)
+  > [!quote]- Source wording
+  > Fish deep in colder waters for bass and panfish.
+- Fronts affect North Florida bass more than South but don't last as long. ([source](https://www.bassmaster.com/how-to/news/the-ups-and-downs-of-floridas-early-spawns/), pro/angler article)
+  > [!quote]- Source wording
+  > It affects the fish more in Northern Florida, but the cold front doesn't last nearly as long.
+- Fronts drop air temp far more than water temp. ([source](https://www.gameandfishmag.com/editorial/how-to-battle-late-fall-cold-fronts-for-big-chill-bass/386281), pro/angler article)
+  > [!quote]- Source wording
+  > These fronts often drop air temperatures 20 or 30 degrees, and water temps fall with them—though not as drastically.
+- St. Johns cold-front mornings: slower bite; guide advice to slow down. ([source](https://bassonline.com/bass-fishing-cold-front-st-johns-river/), guide site)
+  > [!quote]- Source wording
+  > On cold-front mornings, Capt. Steve Niemoeller found the bass bite noticeably slower until conditions improved.
+- Cold water at the St. Johns Elite event: bass wanted baits moving slowly; cold limited bedding bite. ([source](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river), pro/angler article)
+  > [!quote]- Source wording
+  > In that cold water, they just wanted that bait moving slowly.
+
+## From my box (models whose recorded tactics list this phase)
+
+**Crankbaits**
+
+- [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] x2 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - depth mode fixed-dive; fit tannic/stained/clear: strong/good/good
+
+**Jerkbaits**
+
+- [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] x17 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+- [[megabass-vision-110|Megabass Ito Vision 110]] x3 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+- [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+
+**Lipless Crankbaits**
+
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - depth mode variable-countdown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+
+## Where
+
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
+- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
+- [[loc-lake-george|Lake George (Putnam/Volusia)]]
+- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
+- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
+- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
+- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
+- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+
+## See also
+
+- [[moc-region-north-florida|North Florida region]]
+- [[moc-season-pre-spawn|Pre-spawn]]
+- [[moc-season-spawn|Spawn]]
+- [[moc-season-post-spawn|Post-spawn]]
+- [[moc-season-summer|Summer]]
+- [[moc-season-fall|Fall]]
+- [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

@@ -1,0 +1,89 @@
+---
+type: moc
+tags:
+- moc
+- fishing
+- fishing/season
+- fishing/region/north-florida
+aliases:
+- Pre-spawn playbook (North Florida)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-region-north-florida]]'
+link-related:
+- '[[guide-north-florida-water-types]]'
+- '[[guide-pick-a-bait]]'
+---
+# Pre-spawn playbook: North Florida
+
+> [!abstract] How to read this
+> Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
+
+## Sourced regional notes
+
+- Lake Seminole (N. FL/GA line): bass in prespawn at 58-63F; en masse to bedding at ~62F early morning. ([source](https://www.in-fisherman.com/editorial/quest-for-florida-bass-giants/155314), pro/angler article)
+  > [!quote]- Source wording
+  > 62°F in early morning was typically when bass headed en masse to bedding areas.
+
+## From my box (models whose recorded tactics list this phase)
+
+**Crankbaits**
+
+- [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] x15 - depth mode unknown; fit tannic/stained/clear: good/good/good
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - depth mode unknown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] x9 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] x2 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - depth mode fixed-dive; fit tannic/stained/clear: strong/good/good
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] x10 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+- [[rapala-bx-brat-06|Rapala BX Brat 06]] x2 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] x10 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+
+**Jerkbaits**
+
+- [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/strong
+- [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] x17 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+- [[megabass-vision-110|Megabass Ito Vision 110]] x3 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+- [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+
+**Lipless Crankbaits**
+
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - depth mode variable-countdown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+- [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]] x2 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+- [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] x21 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+- [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] x7 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+
+**Topwater Baits**
+
+- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - depth mode surface; fit tannic/stained/clear: strong/good/good
+
+## Where
+
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
+- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
+- [[loc-lake-george|Lake George (Putnam/Volusia)]]
+- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
+- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
+- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
+- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
+- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+
+## See also
+
+- [[moc-region-north-florida|North Florida region]]
+- [[moc-season-winter|Winter]]
+- [[moc-season-spawn|Spawn]]
+- [[moc-season-post-spawn|Post-spawn]]
+- [[moc-season-summer|Summer]]
+- [[moc-season-fall|Fall]]
+- [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

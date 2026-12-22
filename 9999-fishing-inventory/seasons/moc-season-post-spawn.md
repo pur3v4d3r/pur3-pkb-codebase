@@ -1,0 +1,84 @@
+---
+type: moc
+tags:
+- moc
+- fishing
+- fishing/season
+- fishing/region/north-florida
+aliases:
+- Post-spawn playbook (North Florida)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-region-north-florida]]'
+link-related:
+- '[[guide-north-florida-water-types]]'
+- '[[guide-pick-a-bait]]'
+---
+# Post-spawn playbook: North Florida
+
+> [!abstract] How to read this
+> Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
+
+## Sourced regional notes
+
+_No cited regional note for this phase yet._
+
+## From my box (models whose recorded tactics list this phase)
+
+**Crankbaits**
+
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - depth mode unknown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] x9 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - depth mode fixed-dive; fit tannic/stained/clear: strong/good/good
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] x10 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+- [[rapala-bx-brat-06|Rapala BX Brat 06]] x2 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] x10 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+- [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] x11 - depth mode fixed-dive; fit tannic/stained/clear: situational/good/good
+
+**Jerkbaits**
+
+- [[megabass-vision-110|Megabass Ito Vision 110]] x3 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+- [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1 - depth mode suspending-fixed; fit tannic/stained/clear: situational/good/strong
+
+**Lipless Crankbaits**
+
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - depth mode variable-countdown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - depth mode variable-countdown; fit tannic/stained/clear: strong/good/good
+
+**Topwater Baits**
+
+- [[heddon-zara-puppy|Heddon Zara Puppy 3]] x2 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[heddon-zara-spook|Heddon Zara Spook 4.5]] x23 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] x1 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[megabass-pop-x|Megabass Pop-X 2.5]] x3 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] x3 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] x9 - depth mode surface; fit tannic/stained/clear: strong/good/good
+
+## Where
+
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
+- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
+- [[loc-lake-george|Lake George (Putnam/Volusia)]]
+- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
+- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
+- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
+- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
+- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+
+## See also
+
+- [[moc-region-north-florida|North Florida region]]
+- [[moc-season-winter|Winter]]
+- [[moc-season-pre-spawn|Pre-spawn]]
+- [[moc-season-spawn|Spawn]]
+- [[moc-season-summer|Summer]]
+- [[moc-season-fall|Fall]]
+- [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

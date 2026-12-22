@@ -693,6 +693,103 @@ def main():
     # root MOC
     nq = sum(eff_qty[i["item_slug"]] for i in items)
     hi = sum(1 for i in items if i["id_confidence"] == "high")
+
+    # ------------------------------------------------------------------ region layer (North Florida): locations + season playbooks
+    RC = WORK / "region_cache"
+    def _jl(name):
+        f = RC / name
+        return json.loads(f.read_text(encoding="utf8")) if f.exists() else None
+    SJ, SEAS = _jl("st-johns-system.json"), _jl("nefl-seasonal-cycle.json")
+    REGION_MOC = "moc-region-north-florida"
+    PHASES = [("winter", "Winter"), ("pre-spawn", "Pre-spawn"), ("spawn", "Spawn"), ("post-spawn", "Post-spawn"), ("summer", "Summer"), ("fall", "Fall")]
+    kebab = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    def src_claim(c):
+        qt = c.get("quote", "").replace("\n", " ").strip()
+        _st = {"agency": "agency", "extension": "extension", "pro-article": "pro/angler article", "guide": "guide site"}.get(c.get("source_type"), "")
+        out = f"- {clean(c['text'])} ([source]({c['url']}){', ' + _st if _st else ''})\n"
+        if qt:
+            out += f"  > [!quote]- Source wording\n  > {qt}\n"
+        return out
+    loc_slugs = []
+    if SJ:
+        for w_ in SJ["waters"]:
+            if not w_.get("claims"):
+                continue
+            loc_slugs.append((f"loc-{kebab(re.sub(r' *[(].*', '', w_['name']))}", w_))
+    LOC_MOC_LINK = ""
+    if loc_slugs or SEAS or True:
+        (VAULT / "locations").mkdir(exist_ok=True); (VAULT / "seasons").mkdir(exist_ok=True)
+        FIELD_LAB = [("water_type", "Water type"), ("cover", "Cover and habitat"), ("forage", "Forage"), ("access", "Public access"),
+                     ("seasonal", "Seasonal notes"), ("other", "Other")]
+        for k_, (slug_, w_) in enumerate(loc_slugs):
+            sib = [x[0] for j_, x in enumerate(loc_slugs) if j_ != k_]
+            near = [sib[(k_ + d_) % len(sib)] for d_ in (0, 1)] if len(sib) >= 2 else sib
+            name_ = w_["name"]
+            t = fm_block({"type": "fishing-location", "tags": ["fishing", "fishing/location", "fishing/region/north-florida"],
+                          "aliases": [name_, re.sub(r" *[(].*", "", name_)], "status": "seedling", "certainty": "provisional",
+                          "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
+                          "link-related": ["[[guide-north-florida-water-types]]"] + [f"[[{n_}]]" for n_ in near]})
+            t += f"# {name_}\n\n> [!abstract] Public water, North Florida\n> Facts below come only from cited agency pages (verbatim wording in the collapsed boxes). Anything not listed was not found in a citable source and is deliberately left out.\n\n"
+            for key_, lab_ in FIELD_LAB:
+                cl_ = [c for c in w_["claims"] if c["field"] == key_]
+                if cl_:
+                    t += f"## {lab_}\n\n" + "".join(src_claim(c) for c in cl_) + "\n"
+            t += ("## Not yet sourced\n\n- Typical water clarity and color\n- Tide or gauge reference stations\n- Which of my baits suit this water (see the generic guidance below)\n\n"
+                  "> [!warning] Check conditions yourself\n> Agency forecast pages are dated snapshots. Confirm ramp status, water level and regulations on the FWC site before you go: "
+                  "[freshwater regulations](https://myfwc.com/fishing/freshwater/regulations/).\n\n")
+            t += ("## What to throw (general, from my box)\n\n- Start with " + wl("guide-north-florida-water-types", "North Florida water types") + " to match clarity to bait and color.\n"
+                  "- Use the seasonal playbooks: " + ", ".join(wl(f"moc-season-{a}", b) for a, b in PHASES) + ".\n- Whole-box view: " + wl("guide-pick-a-bait", "Pick a bait") + ".\n\n")
+            t += ("> [!important] Personal spots\n> Put private spots, parking and GPS notes in `_private/spots/` (git-ignored), never in this folder.\n\n")
+            t += "## Nearby waters\n\n" + "\n".join(f"- {wl(n_, dict(loc_slugs)[n_]['name'])}" for n_ in sib[:6]) + "\n\n"
+            t += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+            write(VAULT / "locations" / f"{slug_}.md", t)
+        # ---- seasonal playbooks
+        sc_by = defaultdict(list)
+        for c in (SEAS or {}).get("claims", []):
+            sc_by[c.get("phase")].append(c)
+        for ph, lab in PHASES:
+            t = fm_block({"type": "moc", "tags": ["moc", "fishing", "fishing/season", "fishing/region/north-florida"], "aliases": [f"{lab} playbook (North Florida)"],
+                          "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
+                          "link-related": ["[[guide-north-florida-water-types]]", "[[guide-pick-a-bait]]"]})
+            t += f"# {lab} playbook: North Florida\n\n> [!abstract] How to read this\n> Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.\n\n"
+            cl = sc_by.get(ph, []) + (sc_by.get("cold-front", []) if ph == "winter" else [])
+            t += "## Sourced regional notes\n\n"
+            t += ("".join(src_claim(c) for c in cl) if cl else "_No cited regional note for this phase yet._\n") + "\n"
+            ms_ = sorted([k for k, m in models.items() if ph in (m.get("tactics") or {}).get("season", []) and by_model.get(k)],
+                         key=lambda z: (models[z]["category"], model_title(models[z]).lower()))
+            t += "## From my box (models whose recorded tactics list this phase)\n\n"
+            for c_ in sorted({models[k]["category"] for k in ms_}):
+                t += f"**{CAT_LABEL[c_]}**\n\n" + "\n".join(
+                    f"- {mlink(k)} - depth mode {DER_M.get(k, {}).get('depth_mode', 'unknown')}; fit tannic/stained/clear: "
+                    + "/".join(DER_M[k]['regional_fit_nefl']['labels'][w] for w in ('tannic', 'stained', 'clear')) if k in DER_M else f"- {mlink(k)}"
+                    for k in ms_ if models[k]["category"] == c_) + "\n\n"
+            if not ms_:
+                t += "No model records this phase in its tactics.\n\n"
+            t += "## Where\n\n" + ("\n".join(f"- {wl(a, b['name'])}" for a, b in loc_slugs) or "- no locations yet") + "\n\n"
+            t += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n" + "\n".join(f"- {wl(f'moc-season-{a}', b)}" for a, b in PHASES if a != ph) + f"\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+            write(VAULT / "seasons" / f"moc-season-{ph}.md", t)
+        # ---- region MOC
+        t = fm_block({"type": "moc", "tags": ["moc", "fishing", "fishing/region/north-florida"], "aliases": ["North Florida region", "NE Florida fishing"],
+                      "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
+        t += "# North Florida region\n\n> [!abstract] Scope\n> Public waters and seasonal playbooks for North and Northeast Florida. Central Florida, Georgia and the Carolinas are not built yet. Personal spots live in `_private/spots/` (git-ignored).\n\n"
+        t += "## Seasonal playbooks\n\n" + "\n".join(f"- {wl(f'moc-season-{a}', b)}" for a, b in PHASES) + "\n\n"
+        t += "## Waters\n\n" + ("\n".join(f"- {wl(a, b['name'])}" for a, b in loc_slugs) or "- none yet") + "\n\n"
+        if SJ and SJ.get("unfound"):
+            t += "> [!attention] Researched but not found in a citable source\n" + "\n".join(f"> - {u}" for u in SJ["unfound"]) + "\n\n"
+        for _ph, _lab in (("tannic", "Tannic (tea-colored) water"), ("tide-wind", "Tide, wind and current"), ("forage", "Forage"), ("hardbait", "Hard baits mentioned for this region")):
+            _cl = sc_by.get(_ph, [])
+            if _cl:
+                t += f"## {_lab}\n\n" + "".join(src_claim(c) for c in _cl) + "\n"
+        if SEAS and SEAS.get("conflicts"):
+            t += "> [!attention] Sources disagree\n" + "\n".join(f"> - {clean(x)}" for x in SEAS["conflicts"]) + "\n\n"
+        t += "> [!warning] Source quality\n> Notes are labelled by source type. Guide-site and pro-article claims are single reports, not agency findings; treat them as starting points and update after you fish.\n\n"
+        t += f"## Guides\n\n- {wl('guide-north-florida-water-types', 'North Florida water types')}\n- {wl('guide-pick-a-bait', 'Pick a bait')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+        write(VAULT / f"{REGION_MOC}.md", t)
+        LOC_MOC_LINK = "## Regions and seasons\n\n- " + wl(REGION_MOC, "North Florida region") + "\n" + "\n".join(f"- {wl(f'moc-season-{a}', b + ' playbook')}" for a, b in PHASES) + "\n\n"
+        # private scaffolds (git-ignored folder)
+        pv = VAULT / "_private" / "spots"; pv.mkdir(parents=True, exist_ok=True)
+        (pv / "_spot-template.md").write_text("---\ntype: fishing-spot-private\ntags: [fishing/spot/private]\nwater: \nvisited: \n---\n# Spot name\n\n- Access / parking:\n- Cover / depth:\n- What worked:\n", encoding="utf8", newline="\n")
+
     md = sum(1 for i in items if i["id_confidence"] == "medium")
     lo = sum(1 for i in items if i["id_confidence"] == "low")
     root = fm_block({"type": "moc", "tags": ["moc", "fishing", "fishing/inventory"], "aliases": ["Fishing Tackle Inventory", "Tackle Inventory MOC"],
@@ -705,6 +802,7 @@ def main():
     root += "## Brands\n\n" + "\n".join(f"- {wl(moc_brand(b), b)}" for b in brands) + "\n\n"
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
+    root += LOC_MOC_LINK
     root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)

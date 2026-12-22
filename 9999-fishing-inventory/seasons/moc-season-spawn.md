@@ -1,0 +1,81 @@
+---
+type: moc
+tags:
+- moc
+- fishing
+- fishing/season
+- fishing/region/north-florida
+aliases:
+- Spawn playbook (North Florida)
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-region-north-florida]]'
+link-related:
+- '[[guide-north-florida-water-types]]'
+- '[[guide-pick-a-bait]]'
+---
+# Spawn playbook: North Florida
+
+> [!abstract] How to read this
+> Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
+
+## Sourced regional notes
+
+- FWC lists largemouth feeding range 65-80F and spawning range 62-75F (feeding temps are preferred ranges, wide variation). ([source](https://myfwc.com/fishing/freshwater/fishing-tips/temperatures/), agency)
+  > [!quote]- Source wording
+  > Please note that feeding temperatures only refer to preferred ranges and are subject to wide variations.
+- On the St. Johns, spawning typically starts mid-February; bass begin the cycle once water passes 60F. ([source](https://www.si.com/onsi/fishing/bass-fishing/st-johns-river-florida-bass-fishing-report-best-baits-tactics), pro/angler article)
+  > [!quote]- Source wording
+  > Mid-February typically marks the start of the spawning season for largemouth bass on the St Johns.
+- Spawn begins once water temps push past 60F (St. Johns). ([source](https://www.si.com/onsi/fishing/bass-fishing/st-johns-river-florida-bass-fishing-report-best-baits-tactics), pro/angler article)
+  > [!quote]- Source wording
+  > Typically, largemouth bass begin their spawning cycle once water temperatures push past that critical 60°F threshold.
+- Northern shorelines protected from north wind/fronts are prime spawning areas. ([source](https://www.si.com/onsi/fishing/bass-fishing/st-johns-river-florida-bass-fishing-report-best-baits-tactics), pro/angler article)
+  > [!quote]- Source wording
+  > The best areas have protection from north winds and cold fronts,
+- Pro Kreiger: north of Orlando the timeline runs Jan-May; Florida Jan-April often bed fish. ([source](https://www.bassmaster.com/how-to/news/the-ups-and-downs-of-floridas-early-spawns/), pro/angler article)
+  > [!quote]- Source wording
+  > Most of the time, if you fish in Florida from January to the end of April, you're going to be catching fish off the bed.
+- St. Johns guide-style report: bass move to 1-4 ft and nest once water warms into high 60s. ([source](https://www.aa-fishing.com/fl/st-johns-river-fishing-report.html), guide site)
+  > [!quote]- Source wording
+  > Once water warms into the high 60's, they will move into 1 to 4 feet of water, and create nests.
+
+## From my box (models whose recorded tactics list this phase)
+
+**Crankbaits**
+
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - depth mode unknown; fit tannic/stained/clear: good/good/good
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - depth mode fixed-dive; fit tannic/stained/clear: strong/good/good
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+- [[rapala-bx-brat-06|Rapala BX Brat 06]] x2 - depth mode fixed-dive; fit tannic/stained/clear: good/good/good
+
+**Topwater Baits**
+
+- [[megabass-pop-x|Megabass Pop-X 2.5]] x3 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - depth mode surface; fit tannic/stained/clear: strong/good/good
+- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - depth mode surface; fit tannic/stained/clear: strong/good/good
+
+## Where
+
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
+- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
+- [[loc-lake-george|Lake George (Putnam/Volusia)]]
+- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
+- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
+- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
+- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
+- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+
+## See also
+
+- [[moc-region-north-florida|North Florida region]]
+- [[moc-season-winter|Winter]]
+- [[moc-season-pre-spawn|Pre-spawn]]
+- [[moc-season-post-spawn|Post-spawn]]
+- [[moc-season-summer|Summer]]
+- [[moc-season-fall|Fall]]
+- [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]
