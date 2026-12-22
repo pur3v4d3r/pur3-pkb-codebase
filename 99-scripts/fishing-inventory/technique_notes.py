@@ -112,6 +112,17 @@ def build(ctx):
             b.append(f"> [!evidence]- Source wording (verbatim, verified against the page)\n{q}\n")
         if n_cited < 3:
             b.append("> [!warning] Thin research\n> Fewer than three verified claims were found for this technique.\n")
+        ad = (r.get("ai_depth") or {}).get("sections") or []
+        if ad:
+            b.append("## Deep dive (AI-generated analysis)\n")
+            body = []
+            for sec in ad:
+                body.append(f"> ### {sec['heading']}")
+                body.append(">")
+                body += ["> " + para if para.strip() else ">" for para in sec["text"].split("\n")]
+                body.append(">")
+            b.append("> [!caution]+ AI-generated analysis - NOT source material, may be off\n"
+                     "> Written by a local model only from this note's cited claims, then fact-checked by a second model; sections it could not support were dropped. Verify against the cited sections.\n>\n" + "\n".join(body) + "\n")
         if r.get("ai_supplied"):
             b.append("## AI-supplied extra detail\n")
             lines = []

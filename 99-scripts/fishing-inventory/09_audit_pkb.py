@@ -388,6 +388,15 @@ def main():
                     add("ERROR", "technique-ai-callout", rec["technique_slug"], "AI-supplied text outside callout: %s" % first); break
             if re.search(r"\b(bag limit|creel|size limit|slot limit|licen[sc]e|closed season)\b", c["text"], re.I):
                 add("ERROR", "technique-regulation", rec["technique_slug"], "AI text restates a regulation")
+        for sec in (rec.get("ai_depth") or {}).get("sections", []):
+            first = sec["text"][:50]
+            for ln in txt.splitlines():
+                if first in ln and not ln.lstrip().startswith(">"):
+                    add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_depth text outside callout: %s" % sec["heading"]); break
+            if re.search(r"\b(bag limit|creel|size limit|slot limit|licen[sc]e|closed season)\b", sec["text"], re.I):
+                add("ERROR", "technique-regulation", rec["technique_slug"], "ai_depth text restates a regulation")
+        if (rec.get("ai_depth") or {}).get("sections") and "AI-generated analysis - NOT source material" not in txt:
+            add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_depth exists but the labelled callout is missing")
         if "AI-supplied - NOT source material" not in txt and rec.get("ai_supplied"):
             add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_supplied exists but the labelled callout is missing")
     gap = VAULT / "dashboards" / "dashboard-shopping-gaps.md"
