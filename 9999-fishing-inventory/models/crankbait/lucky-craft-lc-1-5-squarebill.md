@@ -130,6 +130,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus the larger LC 2.5 and the bigger inventory squarebills (e.g. 1.5 class models from other brands) it is a finesse-size option: smaller profile, shallower reach, better in clear or pressured water.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 1 |
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, laydowns, riprap, stumps; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 7 |
+| [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 2 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 11 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

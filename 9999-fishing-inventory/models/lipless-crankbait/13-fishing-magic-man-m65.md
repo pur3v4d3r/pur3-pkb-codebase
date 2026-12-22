@@ -130,6 +130,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, and is a search bait you can fish at any depth by counting it down; the crankbaits in this inventory float and run at a set depth. Use the Magic Man over grass, fall shad and open points; use a squarebill when you need a floating bait that deflects off wood and rock.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 30 |
+| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, points, submerged-grass; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

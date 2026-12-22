@@ -128,6 +128,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tackle Warehouse: the 6XD is the deepest and heaviest, the pick for 17 ft+ fish and for heavy vibration. It is also the hardest to fish all day. In this inventory it has the widest color spread after the 3XD, mostly natural shad, chrome, and craw patterns.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: ledges, rock; shared season: fall, summer; shared clarity: clear, stained | 1 |
+| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared season: fall, summer; shared clarity: clear, stained | 15 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

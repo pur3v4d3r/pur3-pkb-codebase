@@ -126,6 +126,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against the Flat Side (8-10 ft) it has a larger body and longer overall length according to retailer listings.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 19 |
+| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); shared cover: grass-edges, rock, stumps; shared forage: bluegill, shad; shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared forage: bluegill, shad; shared clarity: clear, stained | 7 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

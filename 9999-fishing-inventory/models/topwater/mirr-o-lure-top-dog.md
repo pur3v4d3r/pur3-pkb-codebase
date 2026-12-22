@@ -113,6 +113,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus a Heddon Zara Spook: both are walkers; the Top Dog Jr. and the Spook are similar sizes but the MirrOlure has a stamped body and red-eye finish. If the stamps are absent, these items may be a different walking bait.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); same subtype (walking-bait); shared cover: flats, grass-edges, points; shared clarity: stained | 1 |
+| [[heddon-chug-n-spook|Heddon Chug'N Spook]] | same type (topwater); shared cover: docks, grass-edges; shared clarity: stained | 2 |
+| [[heddon-zara-spook|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared cover: docks, flats, points | 23 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

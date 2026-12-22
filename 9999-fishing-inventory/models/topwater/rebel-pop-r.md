@@ -120,6 +120,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, lighter, concave-mouth chugger with a classic discrete pop, while the Whopper Ploppers are prop baits that burn across the surface and cover water. Use the Pop-R when you can target a specific piece of cover with deliberate cadence; use a Plopper when you need to cover water quickly.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 3 |
+| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
+| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

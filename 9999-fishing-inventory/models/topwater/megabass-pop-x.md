@@ -124,6 +124,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover and calm shallows; the Dog-X is a long-range walker for open-water and schooling fish. Against the Heddon Chug'n Spook and Rebel Pop-R in this inventory, the Pop-X is a smaller, more detailed, Japanese-finish bait with a lighter pop.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] | same type (topwater); same subtype (popper); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad, small baitfish; shared season: fall, post-spawn, spawn, summer; shared clarity: clear, stained | 9 |
+| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, grass-edges, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
+| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

@@ -127,6 +127,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Against the standard Vision 110 in this inventory, it shares the length, weight and depth on the retailer pages, so the difference lies in the FX finish and body print, which I could not source in detail. Against the Lucky Craft Pointer in this inventory, the Vision is the more darty, bill-driven bait.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[megabass-vision-110|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); depth overlap (4 to 6 ft vs 4 to 6 ft); both suspending; shared cover: bluff-walls, docks, open-water, points; shared forage: baitfish, shad; shared season: fall, post-spawn, pre-spawn, winter; shared clarity: clear, stained | 3 |
+| [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 2 |
+| [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); both suspending; shared cover: bluff-walls, open-water, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 17 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

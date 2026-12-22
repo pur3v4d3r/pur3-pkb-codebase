@@ -133,6 +133,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 13-17 ft) runs deeper and heavier; the C10 sits where most day-to-day crankbait fishing happens. Versus the Crush squarebills in this inventory it is a structure tool rather than a cover tool; versus the Curve 55 (5-9 ft) it is deeper, bigger-billed and wobbles wider and more rhythmically.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] | same type (crankbait); same subtype (deep-diver); both loud; shared forage: bluegill, perch, shad; shared season: fall, pre-spawn, summer | 2 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared forage: bluegill, shad; shared season: fall, pre-spawn, summer | 15 |
+| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both loud; shared forage: bluegill, shad; shared season: fall, summer | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

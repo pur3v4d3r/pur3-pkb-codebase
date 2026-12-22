@@ -132,6 +132,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The C10 is the shallower, lighter sibling (8-12 ft, 5/8 oz); the C20 (89mm, 1.6 oz, 16-22 ft) and C25 (95mm, 1.9 oz, 23-27 ft) go deeper. The C15 is the first in the line that needs a stout rod because of the weight, and next to the lipped squarebills in this inventory it is not a cover bait at all but a bottom-contact structure crank.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: bluff-walls, ledges, points; shared forage: bluegill, shad; shared season: fall, pre-spawn, summer; shared clarity: clear | 15 |
+| [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]] | same type (crankbait); same subtype (deep-diver); both loud; shared forage: bluegill, perch, shad; shared season: fall, pre-spawn, summer | 9 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

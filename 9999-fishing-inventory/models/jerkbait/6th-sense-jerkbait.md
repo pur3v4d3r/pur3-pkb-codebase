@@ -116,6 +116,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper and the 106SK is slow-sinking; the HyperJerk 70 (2.76 in, 3/8 oz) is smaller. Settle the identity by comparing lip shape and weight in hand.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[megabass-vision-110|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 3 |
+| [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] | same type (jerkbait); same subtype (suspending-jerkbait); shared cover: bluff-walls, docks, points, submerged-grass; shared season: fall, pre-spawn; shared clarity: clear, stained | 1 |
+| [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared season: fall, pre-spawn; shared clarity: clear, stained | 17 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

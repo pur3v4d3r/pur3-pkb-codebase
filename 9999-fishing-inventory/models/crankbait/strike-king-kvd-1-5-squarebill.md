@@ -139,6 +139,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same shallow depth band. Against the 2.5 it is smaller, lighter (3/8 versus 5/8 oz) and more natural in clear water. The Hard Knock adds rattles (and TW lists it 2-3/4 inch), while the Flat Side is a deeper (8-10 ft) variant of the same shape.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, laydowns, riprap, shallow-grass; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn; shared clarity: clear, muddy, stained | 7 |
+| [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 6 ft vs 3 to 6 ft); both quiet; shared clarity: clear, muddy, stained | 44 |
+| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (3 to 6 ft vs 0 to 6 ft); both quiet; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

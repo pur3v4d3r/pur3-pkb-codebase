@@ -118,6 +118,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter and deflects more; this round crank wobbles tighter and runs a different depth. Versus a Tactical DD crank: this is much shallower.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
+| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); both floating; shared cover: docks, laydowns, rock, stumps; shared season: post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | same type (crankbait); same subtype (medium-diver); shared cover: docks, grass-edges, laydowns, rock; shared season: pre-spawn, summer; shared clarity: clear, stained | 3 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

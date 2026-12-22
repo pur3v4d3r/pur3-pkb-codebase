@@ -130,6 +130,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the full-size Hybrid Hunter (3.5 in, 1 oz, 3-5 ft per Tackle Warehouse): the Jr. is half the weight and 1 ft shallower, quieter and easier to fish on lighter gear. Pick the Jr. for clear water and pressured fish; the full-size when you need distance, depth, and a bigger bite.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | same type (crankbait); same subtype (medium-diver); both loud; shared cover: docks, grass-edges, laydowns, rock; shared clarity: clear, stained | 3 |
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); depth overlap (2 to 4 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, rock, wood; shared forage: crawfish, shad; shared clarity: clear, stained | 16 |
+| [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] | same type (crankbait); same subtype (medium-diver); shared cover: docks, grass-edges, laydowns, rock; shared clarity: clear, stained | 1 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

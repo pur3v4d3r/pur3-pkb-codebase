@@ -137,6 +137,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-3/4 inch, 5/8 oz, 3-6 ft) in this inventory. Pick it for pressured, clear, shallow water; move to the 1.5 for the all-round bait and the 2.5 for dirty water and heavier cover.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (2 to 4 ft vs 3 to 4 ft); both quiet; shared cover: riprap, stumps, wood; shared season: fall, post-spawn; shared clarity: clear, stained | 10 |
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: docks, riprap, shallow-grass, stumps; shared season: fall, post-spawn; shared clarity: clear, stained | 7 |
+| [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); both quiet; shared cover: docks, flats, riprap, shallow-grass; shared clarity: clear, stained | 52 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

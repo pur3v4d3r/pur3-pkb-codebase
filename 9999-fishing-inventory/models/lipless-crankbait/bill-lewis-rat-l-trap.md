@@ -131,6 +131,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is for slow retrieves above shallow grass. Versus a Hammer Trap or Super Natural Trap: those are other Bill Lewis lipless models. Versus other brands' lipless crankbaits: the Rat-L-Trap has a tight, high-frequency wobble.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 7 |
+| [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] | same type (lipless-crankbait); same subtype (lipless); both sinking; both loud; shared season: fall, pre-spawn; shared clarity: clear, stained | 8 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

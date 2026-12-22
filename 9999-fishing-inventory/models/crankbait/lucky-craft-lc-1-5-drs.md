@@ -122,6 +122,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventory squarebills it is the small, loud option.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 4 ft vs 3 to 4 ft); both floating; shared cover: chunk-rock, riprap, wood; shared season: post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); both floating; both loud; shared cover: docks, riprap, wood; shared clarity: clear, stained | 16 |
+| [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] | same type (crankbait); both floating; shared season: post-spawn, pre-spawn, summer; shared clarity: clear, stained | 1 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

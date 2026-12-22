@@ -131,6 +131,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the full-size is double the weight and 1 ft deeper, throws farther, and pushes more water. Choose the full-size for stained water, heavy cover, and big fish; the Jr for clear water and pressured fish. Versus a standard squarebill, the Hybrid Hunter is wider with a different bill and runs a few inches deeper.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] | same type (crankbait); same subtype (medium-diver); both loud; shared cover: docks, grass-edges, laydowns, rock; shared clarity: clear, stained | 4 |
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish; shared clarity: clear, stained | 16 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, crawfish; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 15 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

@@ -155,6 +155,7 @@ def main():
         models[m["model_slug"]] = m
     items = [json.loads(f.read_text(encoding="utf8")) for f in sorted((WORK / "items").glob("*.json"))]
     _dp = WORK / "derived"
+    SUBS = json.loads((_dp / "substitutes.json").read_text(encoding="utf8")) if (_dp / "substitutes.json").exists() else {}
     DER_M = json.loads((_dp / "models.json").read_text(encoding="utf8")) if (_dp / "models.json").exists() else {}
     DER_I = json.loads((_dp / "items.json").read_text(encoding="utf8")) if (_dp / "items.json").exists() else {}
     by_model = defaultdict(list)
@@ -439,6 +440,13 @@ def main():
         if body.get("comparisons"):
             b.append("## Compared with other models in this inventory\n")
             b.append(body["comparisons"] + "\n")
+        _sb = [x for x in SUBS.get(slug, []) if x["slug"] in models][:3]
+        if _sb:
+            b.append("## If this one is not working: closest substitutes in my box\n")
+            b.append("| Substitute | Why (from recorded specs and tactics) | Lures |\n|---|---|---|")
+            for x in _sb:
+                b.append(f"| {wl(x['slug'], model_title(models[x['slug']]))} | {'; '.join(x['reasons']) or 'text similarity only, no shared recorded trait'} | {sum(eff_qty[y['item_slug']] for y in by_model.get(x['slug'], []))} |")
+            b.append("\n*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*\n")
         b.extend(render_depth(m, "Field notes"))
         b.append("## Colorways in inventory\n")
         if its:

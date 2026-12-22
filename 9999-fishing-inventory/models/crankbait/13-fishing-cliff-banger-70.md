@@ -129,6 +129,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are shallow-water squarebill-style baits (1-4 ft), while the Cliff Banger lives from roughly 12 to 15 ft depending on the bill stamp. Choose it when a Scamp or Jabber Jaw will not reach the fish; choose the Magic Man lipless when the fish are over grass or suspended and you need a fast sinking cast-and-rip instead of a diving crank.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); both floating; shared forage: bluegill, crawfish, shad; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 10 |
+| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 1 |
+| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

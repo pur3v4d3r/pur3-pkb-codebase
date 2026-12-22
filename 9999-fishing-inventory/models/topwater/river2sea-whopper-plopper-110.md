@@ -120,6 +120,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the 90 and 75: the 110 is bigger and heavier (1 oz vs about 1/2 oz) and casts farther with a deeper, louder note and a larger bow wave; best on big water, heavy cover and big bass. The 90 is the everyday size and the 75 the finesse option on pressured water. In this inventory the 110 set leans toward bone/white and chrome finishes for shad forage, with Loon and Perch for contrast.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained, tannic | 9 |
+| [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 9 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

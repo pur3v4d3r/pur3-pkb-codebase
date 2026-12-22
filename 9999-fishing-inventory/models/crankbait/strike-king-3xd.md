@@ -128,6 +128,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same retailer's pages: the 3XD is about half the weight of the 5XD and trades 3-5 feet of depth for a smaller profile and an easier retrieve. Choose 3XD at 8-12 ft in clear water, 5XD for the 12-15 ft ledge, 6XD only when fish are truly deep, since it requires heavier gear and more arm to fish all day.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 1 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish, shad; shared clarity: clear, stained | 15 |
+| [[strike-king-6xd|Strike King Pro Model 6XD]] | same type (crankbait); same subtype (deep-diver); shared season: fall; shared clarity: clear, stained | 18 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

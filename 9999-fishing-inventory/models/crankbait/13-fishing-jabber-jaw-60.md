@@ -138,6 +138,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for clean deflection, while the Jabber Jaw adds the bladed-jig thump and a metal lip that self-clears light weeds. Use the Scamp when fish are pressured or the water is clear and still, and the Jabber Jaw when you need vibration or have scattered weeds. Versus the Cliff Banger: the Jabber Jaw is a four-foot-and-shallower bait; the Cliff Banger is a deep crank.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 7 |
+| [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 1 to 3 ft); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, muddy, stained | 1 |
+| [[rapala-bx-brat-06|Rapala BX Brat 06]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 4 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

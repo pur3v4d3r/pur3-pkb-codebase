@@ -130,6 +130,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rounder lip and more erratic action. Versus the Crush 50X squarebill (2-5 ft, 3/8 oz) it runs deeper and is a subtler, rock-friendly bait rather than a wood-crasher.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); shared season: fall; shared clarity: clear | 2 |
+| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); shared cover: chunk-rock, grass-edges, points, rock; shared forage: crawfish, shad; shared season: fall; shared clarity: clear | 28 |
+| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] | same type (crankbait); shared season: fall; shared clarity: clear | 20 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

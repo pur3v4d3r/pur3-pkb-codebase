@@ -131,6 +131,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a squarebill with a hard-hitting kick-out while the OG Slim is a flat-sided, slimmer-bodied crank with a tighter wobble. The BX Brat is for cover contact, the OG Slim for open rock and wood edges where you want a quieter, tighter action.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); depth overlap (0 to 6 ft vs 0 to 6 ft); both floating; shared cover: chunk-rock, riprap, rock, stumps; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn; shared clarity: clear, stained | 10 |
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared cover: chunk-rock, docks, laydowns, riprap; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 7 |
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (0 to 6 ft vs 2 to 5 ft); both floating; shared cover: docks, laydowns, riprap, rock; shared forage: bluegill, crawfish, shad; shared season: fall, post-spawn, pre-spawn, spawn; shared clarity: clear, stained | 16 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

@@ -129,6 +129,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning gear, makes a smaller wake and swing, and gets more strikes from smaller or finicky fish; the Spook is a casting-gear bait with more water displacement. Versus the Chug'N Spook Jr.: the Jr. has a cupped face that pops and chugs; the Puppy just glides.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[heddon-zara-spook|Heddon Zara Spook 4.5]] | same type (topwater); same subtype (walking-bait); shared cover: docks, flats, points, submerged-grass; shared season: post-spawn | 23 |
+| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); same subtype (walking-bait); shared clarity: clear | 1 |
+| [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] | same type (topwater); shared cover: docks, flats, points; shared clarity: clear | 3 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

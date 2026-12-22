@@ -136,6 +136,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The 2.5 is wider and heavier than the 1.5 at the same listed depth, so it is a better wind and stain bait but a less natural one in clear water. Against the 2.5 Wake Bait, which shares its body shape, the squarebill dives and the wake bait does not.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 6 ft vs 3 to 6 ft); both quiet; shared clarity: clear, muddy, stained | 52 |
+| [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] | same type (crankbait); same subtype (squarebill); both quiet; shared clarity: clear, stained | 11 |
+| [[13-fishing-scamp-60|13 Fishing Scamp 60]] | same type (crankbait); same subtype (squarebill); shared clarity: clear, muddy, stained | 7 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

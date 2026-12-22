@@ -121,6 +121,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the 90: the 75 is lighter, rides higher, makes a shorter finer sound and gets on top with less speed; the 90 is the everyday size with a longer cast and more bulk. Versus the 110: the 110 is a one-ounce 4 3/8 in bait with a bigger wake and lower tone for big fish and heavier cover; the 75 is the pressure-bait and small-forage answer. If you own all three, treat 75 for subtle, 90 for everyday, 110 for big water and big fish.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 9 |
+| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 7 |
+| [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]] | same type (topwater); shared cover: flats, open-water, points; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 1 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

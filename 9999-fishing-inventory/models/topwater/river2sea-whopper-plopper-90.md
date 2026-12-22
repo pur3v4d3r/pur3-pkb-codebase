@@ -126,6 +126,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast; the 75 is the finesse choice. Versus the 110: the 110 is one ounce and 4 3/8 in with a bigger bloop and better for big bass and thicker cover. The 90 is the everyday compromise, and in this inventory it carries the broadest color spread, including translucent finishes that lean toward clear water.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained, tannic | 7 |
+| [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] | same type (topwater); same subtype (plopper); shared cover: docks, flats, points, shallow-grass; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+| [[megabass-pop-x|Megabass Pop-X 2.5]] | same type (topwater); shared cover: docks, flats, laydowns, points; shared forage: bluegill, shad; shared season: fall, post-spawn, summer; shared clarity: clear, stained | 3 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

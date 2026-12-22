@@ -126,6 +126,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Between the 3XD (2 in, 7/16 oz, 10-12 ft) and 6XD (3 in, 1 oz, 17 ft+) per Tackle Warehouse: the 5XD is the pick when the 3XD will not reach and the 6XD is too much bait to cast all day. In-hand, body shape is the only available discriminator and it is subtle; stamps and length measurement are the only reliable ways to separate it from a 6XD.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-3xd|Strike King Pro Model 3XD]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points, rock; shared forage: bluegill, crawfish; shared season: fall; shared clarity: clear, stained | 28 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); shared cover: chunk-rock, ledges, points; shared forage: bluegill, crawfish; shared season: fall, summer; shared clarity: clear, stained | 15 |
+| [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 15 ft vs 0 to 18 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

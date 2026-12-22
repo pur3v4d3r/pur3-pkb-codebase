@@ -130,6 +130,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a slimmer body and silent action. Against the Deep Diver in this inventory (listed at 10 ft, bigger body) it is the smaller, more subtle bait.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] | same type (crankbait); shared cover: grass-edges, rock, wood; shared forage: bluegill, craw, shad; shared clarity: clear, stained | 20 |
+| [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] | same type (crankbait); same subtype (flat-side); both quiet; shared cover: ledges, points, rock, wood; shared forage: bluegill, shad; shared clarity: clear, stained | 10 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); shared forage: bluegill, shad; shared clarity: clear, stained | 15 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

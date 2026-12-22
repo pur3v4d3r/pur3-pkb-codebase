@@ -133,6 +133,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller forage and pressured water, with a tighter walk; the Spook is a casting-gear bait with a bigger wake. Versus the Chug'N Spook: the Chug'N has a cupped face that pops and spits water; the Spook only glides, and is quieter. Versus the Super Spook: the Super is longer and has a deeper swing and a bigger body but needs a heavier rod; its stamps would distinguish it from this model.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[heddon-zara-puppy|Heddon Zara Puppy 3]] | same type (topwater); same subtype (walking-bait); shared cover: docks, flats, points, submerged-grass; shared season: post-spawn | 2 |
+| [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: post-spawn, summer; shared clarity: clear, stained | 9 |
+| [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] | same type (topwater); shared cover: docks, flats, laydowns, lily-pads; shared forage: bluegill, shad; shared season: post-spawn, summer; shared clarity: clear, stained | 9 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

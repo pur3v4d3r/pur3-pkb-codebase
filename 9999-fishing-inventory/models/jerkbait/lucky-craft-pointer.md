@@ -117,6 +117,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the squarebills in this set it is a finesse suspending search bait; versus the Pointer 100SP (standard) the deep-diver variant gets deeper but is less neutral.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[megabass-vision-110|Megabass Ito Vision 110]] | same type (jerkbait); same subtype (suspending-jerkbait); both suspending; shared cover: bluff-walls, open-water, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 3 |
+| [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] | same type (jerkbait); same subtype (suspending-jerkbait); both suspending; shared cover: bluff-walls, open-water, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 1 |
+| [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] | same type (jerkbait); same subtype (suspending-jerkbait); shared season: fall, pre-spawn; shared clarity: clear, stained | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

@@ -136,6 +136,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Versus the LiveTarget Bluegill crankbait (3-6 ft): this is far deeper and bigger. Versus a 6th Sense Cloud 9 C10 or C15: those are larger deep-diving cranks from other brands; this DD 75 is a 3 in, 3/4 oz option.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[strike-king-5xd|Strike King Pro Model 5XD]] | same type (crankbait); same subtype (deep-diver); depth overlap (0 to 18 ft vs 0 to 15 ft); shared cover: ledges, points, rock; shared season: fall, summer; shared clarity: clear | 1 |
+| [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] | same type (crankbait); same subtype (deep-diver); both floating; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 15 |
+| [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] | same type (crankbait); same subtype (deep-diver); both loud; shared cover: ledges, points, rock; shared forage: bluegill, shad; shared season: fall, summer; shared clarity: clear | 2 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

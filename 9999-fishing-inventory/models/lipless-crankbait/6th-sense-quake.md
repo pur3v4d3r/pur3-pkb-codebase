@@ -123,6 +123,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 oz, high-pitched rattle) and Duke (55/65mm) are other lipless options in the brand's lineup. Versus the billed crankbaits here it covers water faster and works at any depth, but is less snag-resistant in wood and rock.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] | same type (lipless-crankbait); same subtype (lipless); shared cover: flats, grass-edges, ledges, points; shared forage: shad; shared season: fall, post-spawn, pre-spawn, summer; shared clarity: clear, stained | 3 |
+| [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, points, submerged-grass; shared season: fall, pre-spawn, summer; shared clarity: clear, stained | 21 |
+| [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] | same type (lipless-crankbait); same subtype (lipless); both sinking; shared cover: flats, grass-edges, ledges, points; shared season: fall, pre-spawn, winter; shared clarity: clear, stained | 8 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->

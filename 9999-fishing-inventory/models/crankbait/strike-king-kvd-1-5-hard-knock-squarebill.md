@@ -128,6 +128,16 @@ Built from cited specs only; see [[guide-depth-coverage|Depth coverage]] and [[g
 
 Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longer 2-3/4 inch body and slightly shallower 3-5 ft depth. Choose it for stained or windy water; choose the silent 1.5 for clear or pressured water.
 
+## If this one is not working: closest substitutes in my box
+
+| Substitute | Why (from recorded specs and tactics) | Lures |
+|---|---|---|
+| [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 3 to 4 ft); both loud | 1 |
+| [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] | same type (crankbait); same subtype (squarebill); depth overlap (3 to 5 ft vs 2 to 5 ft); both loud; shared cover: docks, laydowns, rock, stumps | 16 |
+| [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] | same type (crankbait); depth overlap (3 to 5 ft vs 3 to 5 ft); both loud; shared cover: docks, laydowns, rock | 3 |
+
+*Computed: ranking blends a text-similarity score (bge-m3, a local embedding model) with overlap of recorded depth, buoyancy, sound and tactics. Only the structured overlaps are listed as reasons. A starting point, not a fishing guarantee.*
+
 ## Field notes
 
 <!-- AI-DEPTH-START -->
