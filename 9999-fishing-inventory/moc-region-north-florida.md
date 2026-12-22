@@ -29,20 +29,46 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ## Waters
 
-- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
-- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
-- [[loc-lake-george|Lake George (Putnam/Volusia)]]
-- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
-- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
-- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
-- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
-- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+- [[loc-black-creek|Black Creek]]
+- [[loc-cedar-river|Cedar River]]
+- [[loc-doctors-lake|Doctors Lake]]
+- [[loc-jax-community-ponds|Jacksonville-area community ponds]]
+- [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
+- [[loc-kingsley-lake|Kingsley Lake]]
+- [[loc-lake-asbury|Lake Asbury]]
+- [[loc-lake-crescent|Lake Crescent]]
+- [[loc-lake-george|Lake George]]
+- [[loc-lake-santa-fe|Lake Santa Fe]]
+- [[loc-lochloosa-lake|Lochloosa Lake]]
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
+- [[loc-newnans-lake|Newnans Lake]]
+- [[loc-orange-lake|Orange Lake]]
+- [[loc-ortega-river|Ortega River]]
+- [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-trout-river|Trout River]]
 
 > [!attention] Researched but not found in a citable source
-> - Trout River / Ortega / Cedar tidal creeks
-> - Julington/Durbin Creek
+> - Cross Florida Greenway page not fetched
+> - FWC site-forecast pages for Kingsley Lake and Lake Asbury do not exist in results; Asbury size/depth/species unsourced beyond third-party; public access unconfirmed
+> - Fetched pages for Dames Point 8720219, Buckman Bridge 8720357, Racy Point 8720625, Jax Univ 8720245 NOAA IDs were seen only in search snippets, not fetched/quoted
+> - Fishing piers map (jacksonville.gov) returned 404; fwcampblanding.pdf not text-extractable; stockingsummary2024.pdf not directly fetched (stocking claim via search snippet only, treat as provisional)
+> - Hanna Park lake species/depth not stated on city page; Camp Milton, Dutton Island, Baymeadows: nothing found
+> - Lower river Jacksonville vs Palatka reach split: FWC does not distinguish; only Wikipedia salinity gradient
+> - NOAA PORTS 8720218 page content empty via fetch
+> - No depth, clarity, USGS gauge for Newnans, Santa Fe, Lochloosa on FWC pages; Santa Fe lists no ramps
+> - No gauge numbers found for Black Creek, Lake Crescent, Orange, Lochloosa, Lake George, Shands Bridge
+> - No sourced winter water temperature statement found
+> - Ortega length, Cedar length: not stated
 > - Putnam County lakes other than Crescent
-> - Ocklawaha River (separate page not fetched; covered under Rodman)
+> - Quotes were produced by the WebFetch extraction layer (summarized), not raw page text; some quotes may be minor paraphrase
+> - SJRWMD, NOAA station, FWC ramp finder not fetched
+> - SJRWMD, USGS, county park pages not fetched (time budget)
+> - UF/IFAS Lake George or Crescent specific studies: search returned only generic hydrilla/bass fact sheets, not fetched
+> - USGS OFR pubs (403 Forbidden)
+> - USGS pages do not name measured parameters in fetched text
+> - USGS/NOAA gauge ids: no page read states them for any of the four waters
+> - Wikipedia 404s: Ortega_River, Cedar_River; Jacksonville ramp page for Curtis Lee Johnson returned 404 on fetch (ramp quotes came from search-result snippet); Wayne B. Stevens page 404 on fetch (snippet)
+> - lake-link Asbury page returned 403
 
 ## Tannic (tea-colored) water
 

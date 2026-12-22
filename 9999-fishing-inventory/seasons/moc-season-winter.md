@@ -63,14 +63,23 @@ link-related:
 
 ## Where
 
-- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka reach)]]
-- [[loc-doctors-inlet-st-johns-river-black-creek|Doctors Inlet / St. Johns River / Black Creek (Clay County)]]
-- [[loc-lake-george|Lake George (Putnam/Volusia)]]
-- [[loc-lake-crescent|Lake Crescent (Putnam/Flagler)]]
-- [[loc-rodman-reservoir|Rodman Reservoir (Ocklawaha River)]]
-- [[loc-orange-lake|Orange Lake (Alachua/Marion)]]
-- [[loc-lochloosa-lake|Lochloosa Lake (Alachua)]]
-- [[loc-lake-santa-fe|Lake Santa Fe (Alachua/Bradford)]]
+- [[loc-black-creek|Black Creek]]
+- [[loc-cedar-river|Cedar River]]
+- [[loc-doctors-lake|Doctors Lake]]
+- [[loc-jax-community-ponds|Jacksonville-area community ponds]]
+- [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
+- [[loc-kingsley-lake|Kingsley Lake]]
+- [[loc-lake-asbury|Lake Asbury]]
+- [[loc-lake-crescent|Lake Crescent]]
+- [[loc-lake-george|Lake George]]
+- [[loc-lake-santa-fe|Lake Santa Fe]]
+- [[loc-lochloosa-lake|Lochloosa Lake]]
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
+- [[loc-newnans-lake|Newnans Lake]]
+- [[loc-orange-lake|Orange Lake]]
+- [[loc-ortega-river|Ortega River]]
+- [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-trout-river|Trout River]]
 
 ## See also
 

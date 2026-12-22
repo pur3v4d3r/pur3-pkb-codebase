@@ -1,0 +1,66 @@
+---
+type: fishing-location
+tags:
+- fishing
+- fishing/location
+- fishing/region/north-florida
+aliases:
+- Lake Asbury
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-region-north-florida]]'
+system: Community reservoir near Black Creek (tributary of St. Johns River); public access unconfirmed
+counties:
+- Clay
+claim_count: 3
+---
+# Lake Asbury
+
+> [!abstract] Public water, North Florida
+> 3 cited facts; system: Community reservoir near Black Creek (tributary of St. Johns River); public access unconfirmed; counties: Clay. Verbatim source wording sits in the collapsed boxes; anything not listed was not found in a citable source.
+
+## Overview and size
+
+- Community bordered on north by Black Creek, tributary of St. Johns ([source](https://en.wikipedia.org/wiki/Lake_Asbury,_Florida))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > It is bordered on the north by Black Creek, a tributary of the St. Johns River.
+
+## Public access
+
+- Realtor source says lakes are private, lot-owner access only. Treat as NOT confirmed public ([source](https://lakehouse.com/lake-asbury-florida-lake-homes-for-sale-b201.html))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > the 3 lakes in Lake Asbury are private lakes, and they can only be accessed by the lake lot owners
+- County-run Ronnie Van Zant Park is a 3-acre FWC-listed fishing pond (separate water) with child-accompaniment rule ([source](https://myfwc.com/fishing/freshwater/regulations/fish-management-areas/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > Anglers aged 16 or older must be accompanied by a child under 16.
+
+## Not yet sourced
+
+- Typical water clarity and color
+- Gauge or tide station
+- Depth
+
+## What my box offers here
+
+No cover words were cited for this water, so nothing is matched yet.
+
+## Connected and nearby waters
+
+- [[loc-black-creek|Black Creek]]
+
+## Before you go
+
+> [!warning] Check conditions yourself
+> Agency pages are dated snapshots. Confirm ramp status, water level and regulations: [FWC freshwater regulations](https://myfwc.com/fishing/freshwater/regulations/).
+> - [Lake_Asbury,_Florida](https://en.wikipedia.org/wiki/Lake_Asbury,_Florida)
+
+> [!important] Personal spots
+> Private spots, parking and GPS notes belong in `_private/spots/` (git-ignored), never here.
+
+## See also
+
+- [[moc-region-north-florida|North Florida region]]
+- [[guide-north-florida-hydrology|North Florida hydrology and gauges]]
+- [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]
