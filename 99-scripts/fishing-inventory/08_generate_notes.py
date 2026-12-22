@@ -818,7 +818,7 @@ def main():
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
@@ -828,7 +828,7 @@ def main():
                          "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
     write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
 
-Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]] and [[dashboard-inventory-value|Inventory value]].
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] and [[dashboard-tie-on|What should I tie on]].
 
 ## Totals by category
 
@@ -900,6 +900,91 @@ dv.paragraph("Priced items: " + priced + " of " + pages.length + ". Total value:
 dv.table(["Lure", "Qty", "Unit $", "Line $"], rows.sort((a, b) => b[3] - a[3]));
 ```
 """)
+
+    # ------------------------------------------------------------------ tie-on dashboard (Meta-Bind)
+    _cats = sorted({m["category"] for m in models.values() if m.get("category")})
+    _cat_opts = ", ".join(f"option({c}, {c.replace('-', ' ').title()})" for c in _cats)
+    _tie_fm = {"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": ["What should I tie on"], "status": "seedling",
+               "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]",
+               "filter_clarity": "stained", "filter_depth": "any", "filter_sound": "any", "filter_category": []}
+    _old = VAULT / "dashboards" / "dashboard-tie-on.md"
+    if _old.exists():  # keep the user's saved filter choices across regeneration
+        _ot = _old.read_text(encoding="utf8")
+        for _k in ("filter_clarity", "filter_depth", "filter_sound"):
+            _mm = re.search(r"^" + _k + r": '?([^'\n]+)'?$", _ot, re.M)
+            if _mm: _tie_fm[_k] = _mm.group(1)
+        _ml = re.search(r"^filter_category:\n((?:- .*\n)+)", _ot, re.M)
+        if _ml: _tie_fm["filter_category"] = [x[2:].strip().strip("'") for x in _ml.group(1).splitlines()]
+    _TIE = """# What should I tie on
+
+Back to @@ROOT@@. Region context: [[moc-region-north-florida|North Florida]], [[guide-north-florida-water-types|water types]].
+
+> [!info] How this works
+> Pick water clarity, target depth, sound and bait types below. The table updates by itself (about 2 seconds). Your choices are saved in this note's properties (`filter_*`). Ranking uses the regional-fit labels computed from each model's recorded specs (see the model notes); models whose depth or sound is still `unknown` are listed apart, never guessed.
+
+```meta-bind
+INPUT[select(option(tannic, Tannic or blackwater), option(stained, Stained), option(clear, Clear), title(Water clarity)):filter_clarity]
+```
+
+```meta-bind
+INPUT[select(option(any, Any depth), option(0-3, Shallow 0 to 3 ft), option(3-8, Mid 3 to 8 ft), option(8-99, Deep 8 ft and more), title(Target depth)):filter_depth]
+```
+
+```meta-bind
+INPUT[select(option(any, Any sound), option(quiet, Quiet or silent), option(loud, Rattle or prop noise), title(Sound)):filter_sound]
+```
+
+```meta-bind
+INPUT[multiSelect(@@CATS@@, title(Bait types - empty means all)):filter_category]
+```
+
+```dataviewjs
+const cur = dv.current();
+const clarity = cur.filter_clarity || "stained";
+const depth = cur.filter_depth || "any";
+const sound = cur.filter_sound || "any";
+let cats = cur.filter_category;
+cats = Array.isArray(cats) ? cats : (cats ? [cats] : []);
+const rank = { "good": 3, "situational": 2, "poor": 1 };
+const models = dv.pages("#fishing/lure-model");
+const num = (v) => (typeof v === "number" ? v : null);
+const quiet = (m) => ["silent", "none", "quiet"].includes(String(m.sound_profile || "").toLowerCase());
+const loud = (m) => ["rattle", "prop-noise", "loud", "click", "knock"].some(k => String(m.sound_profile || "").toLowerCase().includes(k));
+const known = [], unknown = [];
+for (const m of models) {
+  if (cats.length && !cats.includes(m.category)) continue;
+  const fit = m["regional_fit_" + clarity] || "situational";
+  const dmax = num(m.depth_max_ft), dmin = num(m.depth_min_ft);
+  let depthOk = true, depthKnown = true;
+  if (depth !== "any") {
+    const parts = depth.split("-"), lo = Number(parts[0]), hi = Number(parts[1]);
+    if (dmax === null) { depthKnown = false; }
+    else { const mn = dmin === null ? 0 : dmin; depthOk = dmax >= lo && mn <= hi; }
+  }
+  let soundOk = true, soundKnown = true;
+  if (sound !== "any") {
+    if (!m.sound_profile || m.sound_profile === "unknown") soundKnown = false;
+    else soundOk = sound === "quiet" ? quiet(m) : loud(m);
+  }
+  if (!depthOk || !soundOk) continue;
+  const row = [m.file.link, m.category, (dmin === null ? "?" : dmin) + " to " + (dmax === null ? "?" : dmax) + " ft",
+               m.buoyancy || "unknown", m.sound_profile || "unknown", fit, m.total_quantity, rank[fit] || 0];
+  (depthKnown && soundKnown ? known : unknown).push(row);
+}
+known.sort((a, b) => b[7] - a[7] || b[6] - a[6]);
+unknown.sort((a, b) => b[7] - a[7]);
+const head = ["Model", "Type", "Depth", "Buoyancy", "Sound", "Fit (" + clarity + ")", "Lures"];
+dv.header(3, "Matches (" + known.length + ")");
+dv.table(head, known.map(r => r.slice(0, 7)));
+dv.header(3, "Could match - depth or sound not yet known (" + unknown.length + ")");
+dv.paragraph("These pass the other filters but a spec you filtered on is still unknown. Check the lure and update the model note.");
+dv.table(head, unknown.map(r => r.slice(0, 7)));
+```
+
+> [!warning] Not a guarantee
+> Fit labels are rules over recorded specs plus general practice (see [[guide-north-florida-water-types]]); they are a starting point for a tie-on decision, not a prediction.
+"""
+    write(VAULT / "dashboards" / "dashboard-tie-on.md", fm_block(_tie_fm) + _TIE.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@CATS@@", _cat_opts))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"

@@ -80,6 +80,7 @@ modified: '2026-12-20'
 - [[dashboard-inventory|Inventory]]
 - [[dashboard-needs-review|Needs review]]
 - [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)
+- [[dashboard-tie-on|What should I tie on]] (interactive filters)
 
 > [!important] Portability
 > This folder is self-contained. See [[PORTABLE]] for copying it to another device.
