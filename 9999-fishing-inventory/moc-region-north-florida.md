@@ -35,7 +35,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[loc-newnans-lake|Newnans Lake]]
 - [[loc-orange-lake|Orange Lake]]
 
-**Clay County** (12)
+**Clay County** (13)
 - [[loc-big-lake-johnson|Big Lake Johnson]]
 - [[loc-black-creek|Black Creek]]
 - [[loc-devil-s-washbasin|Devil's Washbasin]]
@@ -46,48 +46,82 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[loc-little-lake-johnson|Little Lake Johnson]]
 - [[loc-nearby-keystone-heights-lakes|Nearby Keystone Heights lakes]]
 - [[loc-pebble-lake|Pebble Lake]]
+- [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]]
 - [[loc-sheeler-lake|Sheeler Lake]]
 - [[moc-gold-head-branch-state-park|Mike Roess Gold Head Branch State Park (park hub)]]
 
-**Duval County** (5)
+**Duval County** (8)
 - [[loc-cedar-river|Cedar River]]
+- [[loc-fort-family-regional-park-lake|Fort Family Regional Park lake]]
 - [[loc-jax-community-ponds|Jacksonville-area community ponds]]
 - [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
 - [[loc-ortega-river|Ortega River]]
+- [[loc-pope-duval-park-ponds|Pope Duval Park ponds]]
+- [[loc-st-augustine-road-ponds|St. Augustine Road Ponds]]
 - [[loc-trout-river|Trout River]]
 
-**Putnam County** (4)
+**Putnam County** (9)
+- [[loc-lake-broward|Lake Broward]]
 - [[loc-lake-crescent|Lake Crescent]]
 - [[loc-lake-george|Lake George]]
+- [[loc-lake-grandin|Lake Grandin]]
+- [[loc-lake-ida|Lake Ida]]
+- [[loc-lake-stella|Lake Stella]]
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]]
 
 > [!attention] Researched but not found in a citable source
 > - Cross Florida Greenway page not fetched
 > - Current park fishing regulations/fees text and current closure status: floridastateparks.org returned HTTP 403 to every fetch, so URLs are listed in agency_links but not read or quoted
+> - Depth, clarity/colour, pH, chemistry for all six waters - no page read gave these
+> - Drainage basin/watershed, and whether the ponds are retention/borrow/spring-fed - not stated (only Clay Today's vague 'watershed issues' for Ronnie Van Zant)
 > - Explicit electric-motor-only or hand-launch wording from the park itself (only third-party 'canoes and small boats welcome; large boats not permitted')
 > - FWC fish attractor pages for any of these lakes
 > - FWC site-forecast pages for Kingsley Lake and Lake Asbury do not exist in results; Asbury size/depth/species unsourced beyond third-party; public access unconfirmed
 > - Fetched pages for Dames Point 8720219, Buckman Bridge 8720357, Racy Point 8720625, Jax Univ 8720245 NOAA IDs were seen only in search snippets, not fetched/quoted
 > - Fishing piers map (jacksonville.gov) returned 404; fwcampblanding.pdf not text-extractable; stockingsummary2024.pdf not directly fetched (stocking claim via search snippet only, treat as provisional)
 > - Hanna Park lake species/depth not stated on city page; Camp Milton, Dutton Island, Baymeadows: nothing found
+> - Kenwood, Kirkpatrick/Rodman Recreation Area and Rodman Campground floridastateparks.org pages returned HTTP 403 (only seen in search snippets; no claims made from them, links kept in agency_links for the user to check)
+> - LAKEWATCH, SJRWMD, USGS/NWIS gauge or monitoring-station IDs for any of the six - none found
+> - Lake Ida: any MFL row (not in rule 40C-8.031 text read), any gauge.
+> - Lake Ida: nearly everything - acreage (72/120/129/189 conflicting in unread listings), depth, species, hydrology, ramp condition; no official source read beyond a ramp listing.
+> - Lake-Link, Fishbrain, boatrampguide pages returned 403/404 or were not fetched; PDFs SJ79-5 (scanned, no text layer) and LAKEWATCH pages unusable.
 > - Lake-specific FWC freshwater forecast page for Gold Head Branch or Lake Johnson (FWC NE region forecast list does not include them)
+> - Losco Regional Park pond (now Richard H. Kravitz Regional Park, Duval): the city park page lists no fishing, pond or launch, so it is not a sourced fishing water
+> - Losco/Kravitz park pond: no read agency page mentions a pond or fishing; fishbrain/search snippets not cited
 > - Lower river Jacksonville vs Palatka reach split: FWC does not distinguish; only Wikipedia salinity gradient
+> - Max/mean depth and surface area for Broward, Stella, Ida (no agency source read).
 > - NOAA PORTS 8720218 page content empty via fetch
+> - No dated FWC/DEP drawdown or temporary-launch notice found; a search summary mentioned Nov 2025-Mar 2026 drawdown with temporary launches at Kenwood Landing/Orange Springs but the FWC page itself does not say this
 > - No depth, clarity, USGS gauge for Newnans, Santa Fe, Lochloosa on FWC pages; Santa Fe lists no ramps
+> - No gauge id stated on any agency page read
 > - No gauge numbers found for Black Creek, Lake Crescent, Orange, Lochloosa, Lake George, Shands Bridge
 > - No sourced winter water temperature statement found
+> - Nutrient impairment listings / WBID for all four Putnam lakes: no FDEP Verified List page naming them found.
+> - Orange Springs ramp amenities, hand-launch/motor restrictions for Rodman: no agency text read
 > - Ortega length, Cedar length: not stated
+> - Palmetto Leaves Regional Park pond: the city page shows only a Big Davis Creek canoe/kayak launch and no fishing pond
+> - Palmetto Leaves: no pond or fishing on city or Visit Jacksonville pages
 > - Putnam County lakes other than Crescent
+> - Putnam County pages and other Lake George ramps (Georgetown, Drayton Island etc.) not found
 > - Quotes were produced by the WebFetch extraction layer (summarized), not raw page text; some quotes may be minor paraphrase
+> - SJRWMD or USGS station id for Lake Broward level graph (page shows no id); Stella has no graph on the page; P-0270 on that page is a Putnam well, not tied to any lake.
 > - SJRWMD, NOAA station, FWC ramp finder not fetched
 > - SJRWMD, USGS, county park pages not fetched (time budget)
+> - Seepage vs groundwater vs rain feeding and closed vs outlet status for Broward, Stella, Ida.
+> - St. Johns at Palatka: no page read ties 'Boathouse Riverfront Park' to a public fishing site; no FWC page naming Palatka; no current gauge with continuous level data at Palatka (USGS-02244450 is historic); no pH/colour numbers for Palatka reach.
+> - Stocking specifics for Ronnie Van Zant, Pope Duval and Baymeadows ponds (FWC PDF names only Hanna Park and St Augustine Rd South for sunshine bass)
 > - Sweetwater Lake: not mentioned in any page read (park plan lists five lakes: Big/Little Johnson, Sheeler, Devil's Washbasin/Deer, Pebble); likely not part of the park
 > - UF/IFAS Lake George or Crescent specific studies: search returned only generic hydrilla/bass fact sheets, not fetched
 > - USGS OFR pubs (403 Forbidden)
 > - USGS pages do not name measured parameters in fetched text
 > - USGS/NOAA gauge ids: no page read states them for any of the four waters
+> - Vegetation/cover specifics for the FMA ponds beyond generic FWC management text
+> - Volusia Wharf ramp (USFS) page returned 403; not read
+> - Water color (Pt-Co), Secchi, pH, alkalinity, conductance, TSI/trophic state for Broward, Stella, Grandin and Ida: LAKEWATCH dashboard landing page has no rows (data via dashboard or data request form); lakequality.org pages failed (SSL error); FDEP lake-region PDF is regional only.
 > - Water temperature/seasonal bite patterns for the lake
+> - Whether FWC 'Baymeadows' pond is the Fort Family Regional Park lake
 > - Wikipedia 404s: Ortega_River, Cedar_River; Jacksonville ramp page for Curtis Lee Johnson returned 404 on fetch (ramp quotes came from search-result snippet); Wayne B. Stevens page 404 on fetch (snippet)
 > - lake-link Asbury page returned 403
 

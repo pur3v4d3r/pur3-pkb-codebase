@@ -67,5 +67,6 @@ None reach the top rating under the current rules.
 - [[guide-pick-a-bait|Pick a bait]]
 - [[guide-tray-loadouts|Tray loadouts by season and clarity]]
 - [[guide-box-analytics|Box gaps and redundancy]]
+- [[guide-waters-by-type|Waters by type, clarity and gauges]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

@@ -65,6 +65,7 @@ modified: '2026-12-20'
 - [[guide-tray-loadouts|Tray loadouts by season and clarity]]
 - [[guide-box-analytics|Box gaps and redundancy]]
 - [[guide-north-florida-water-types|North Florida water types]]
+- [[guide-waters-by-type|Waters by type, clarity and gauges]]
 - [[glossary-fishing-terms|Glossary]]
 
 ## Regions and seasons

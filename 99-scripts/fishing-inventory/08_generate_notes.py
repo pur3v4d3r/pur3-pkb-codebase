@@ -545,6 +545,7 @@ def main():
               ("guide-tray-loadouts", "Tray loadouts by season and clarity"),
               ("guide-box-analytics", "Box gaps and redundancy"),
               ("guide-north-florida-water-types", "North Florida water types"),
+              ("guide-waters-by-type", "Waters by type, clarity and gauges"),
               ("glossary-fishing-terms", "Glossary")]
 
     def mqty(s):
@@ -913,6 +914,23 @@ def main():
             _hub += f"> [!warning] Source caveats\n> {clean(_gj.get('notes', ''))}\n\n"
             _hub += f"## See also\n\n- {wl(REGION_MOC, 'North Florida region')}\n- {wl(HYDRO_G, 'North Florida hydrology and gauges')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
             write(loc_path("moc-gold-head-branch-state-park"), _hub)
+        _wt = guide_fm("Waters by type, clarity and gauges", ["fishing/planning", "fishing/region/north-florida"]) + "# Waters by type, clarity and gauges\n\n"
+        _wt += ("> [!abstract] What this shows\n> One row per water note: the water type as the sources describe it, the cited clarity or color, and how many gauge, lake-level or drainage facts are cited "
+                "(see " + wl("guide-north-florida-hydrology", "North Florida hydrology and gauges") + "). A dash means no source read states it; it is never guessed. "
+                "Use " + wl("guide-north-florida-water-types", "North Florida water types") + " for what each clarity means for bait choice.\n\n")
+        _cel = lambda x_: clean(x_).replace("|", "/")
+        for _c in sorted({LOC_COUNTY.get(k_, "Other") for k_ in _waters}):
+            _wt += f"## {_c} County\n\n| Water | Water type (as sourced) | Cited clarity or color | Gauge and level facts |\n|---|---|---|---|\n"
+            for k_, w_ in sorted(_waters.items()):
+                if LOC_COUNTY.get(k_) != _c:
+                    continue
+                _clr = [c_ for c_ in w_["claims"] if c_.get("field") in ("clarity_color", "clarity")]
+                _gg = [c_ for c_ in w_["claims"] if c_.get("field") in ("gauge", "gauges") or re.search(r"\\busgs\\b|minimum level|lake level", c_["text"], re.I)]
+                _wt += (f"| {wl(k_, w_['name'])} | {_cel(w_.get('system') or '-')} | "
+                        + (_cel(_clr[0]["text"]) + (f" (+{len(_clr) - 1} more)" if len(_clr) > 1 else "") if _clr else "-")
+                        + f" | {len(_gg) if _gg else '-'} |\n")
+            _wt += "\n"
+        write(VAULT / "guides" / "guide-waters-by-type.md", _wt + see_also("guide-waters-by-type"))
         _hg = guide_fm("North Florida hydrology and gauges", ["fishing/planning", "fishing/region/north-florida"]) + "# North Florida hydrology and gauges\n\n"
         _hg += "> [!abstract] What this is\n> Gauge, tide and water-chemistry facts for the St. Johns system, each with its source. Use the stations to check water level, tide stage and temperature before a trip.\n\n"
         _hg += ("".join(_rn_claim(c_) for c_ in _hydro) if _hydro else "_No gauge or tide station has been cited yet._\n") + "\n"

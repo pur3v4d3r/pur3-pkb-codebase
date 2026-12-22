@@ -39,6 +39,10 @@ cover_tags: []
 
 No cover words were cited for this water, so nothing is matched yet.
 
+## Connected and nearby waters
+
+- [[loc-lake-grandin|Lake Grandin]]
+
 ## Before you go
 
 > [!warning] Check conditions yourself

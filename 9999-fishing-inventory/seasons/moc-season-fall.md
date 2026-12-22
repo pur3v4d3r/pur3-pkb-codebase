@@ -87,7 +87,7 @@ link-related:
 - [[loc-newnans-lake|Newnans Lake]]
 - [[loc-orange-lake|Orange Lake]]
 
-**Clay County** (12)
+**Clay County** (13)
 - [[loc-big-lake-johnson|Big Lake Johnson]]
 - [[loc-black-creek|Black Creek]]
 - [[loc-devil-s-washbasin|Devil's Washbasin]]
@@ -98,21 +98,30 @@ link-related:
 - [[loc-little-lake-johnson|Little Lake Johnson]]
 - [[loc-nearby-keystone-heights-lakes|Nearby Keystone Heights lakes]]
 - [[loc-pebble-lake|Pebble Lake]]
+- [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]]
 - [[loc-sheeler-lake|Sheeler Lake]]
 - [[moc-gold-head-branch-state-park|Mike Roess Gold Head Branch State Park (park hub)]]
 
-**Duval County** (5)
+**Duval County** (8)
 - [[loc-cedar-river|Cedar River]]
+- [[loc-fort-family-regional-park-lake|Fort Family Regional Park lake]]
 - [[loc-jax-community-ponds|Jacksonville-area community ponds]]
 - [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
 - [[loc-ortega-river|Ortega River]]
+- [[loc-pope-duval-park-ponds|Pope Duval Park ponds]]
+- [[loc-st-augustine-road-ponds|St. Augustine Road Ponds]]
 - [[loc-trout-river|Trout River]]
 
-**Putnam County** (4)
+**Putnam County** (9)
+- [[loc-lake-broward|Lake Broward]]
 - [[loc-lake-crescent|Lake Crescent]]
 - [[loc-lake-george|Lake George]]
+- [[loc-lake-grandin|Lake Grandin]]
+- [[loc-lake-ida|Lake Ida]]
+- [[loc-lake-stella|Lake Stella]]
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]]
 
 ## See also
 

@@ -71,12 +71,15 @@ def canon(name):
     return ("loc-" + kebab(short_name(name)), short_name(name))
 
 
+REFUTED_LEADS = ("losco", "palmetto leaves")  # scouting leads the sources did not support as fishing waters; listed under "not found" instead
+
+
 def merge_waters(caches):
     """caches: list of loaded JSON dicts. Returns {slug: water} with merged, deduped claims."""
     out = {}
     for c in caches:
         for w in c.get("waters", []):
-            if not w.get("claims") or "hydrology" in w["name"].lower():
+            if not w.get("claims") or "hydrology" in w["name"].lower() or any(r in w["name"].lower() for r in REFUTED_LEADS):
                 continue
             slug, disp = canon(w["name"])
             cur = out.setdefault(slug, {"name": disp, "system": None, "counties": [], "claims": [], "agency_links": []})
@@ -209,7 +212,9 @@ def build(ctx, caches):
 
     # hydrology guide (gauges + tidal/salinity facts from the hydrology cache; also any gauge claims on waters)
     g = [c for cc in caches for w in cc.get("waters", []) if "hydrology" in w["name"].lower() for c in w["claims"]]
-    g += [c for w in waters.values() for c in w["claims"] if c.get("field") in ("gauge", "chemistry") and re.search(r"gauge|station|tide|salin|conductance|usgs|noaa", c["text"] + c.get("quote", ""), re.I)]
+    g += [dict(c, text=w["name"] + ": " + c["text"]) for w in waters.values() for c in w["claims"]
+          if (c.get("field") in ("gauge", "gauges", "chemistry") or re.search(r"\busgs\b|gauge|lake level|minimum level|drainage area|watershed", c["text"], re.I))
+          and re.search(r"gauge|station|tide|salin|conductance|usgs|noaa|minimum level|lake level|drainage area|recharge|basin", c["text"] + c.get("quote", ""), re.I)]
     seen, gl = set(), []
     for c in g:
         k = c.get("quote", "")[:80]

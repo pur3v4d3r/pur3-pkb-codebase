@@ -156,6 +156,8 @@ def main():
             continue
         if len(w["claims"]) < 4:
             print("SKIP %s (only %d claims)" % (slug, len(w["claims"]))); continue
+        if slug in __import__("region_notes").NON_FISHING:
+            print("SKIP %s (not a sourced fishing water)" % slug); continue
         if a.limit and done >= a.limit:
             break
         inp = {"water": w["name"], "system": w.get("system"), "counties": w["counties"],

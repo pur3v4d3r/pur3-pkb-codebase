@@ -60,30 +60,72 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - Low river levels let high tide reverse flow ([source](https://www.sjrwmd.com/streamlines/a-journey-on-the-st-johns-river-where-the-river-meets-the-ocean/))
   > [!quote]- Source wording
   > A high tide during low river levels will cause the river to reverse its flow
-- Salinity at Buckman Bridge about 2.9 ppt ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Little Lake Johnson: Fishing reported as below potential because of low lake levels ([source](https://stateparks.com/gold_head_branch.html))
+  > [!quote]- Source wording
+  > The lake levels are low currently and fishing is not as good as it can be.
+- Little Lake Johnson: Depth 11.6 ft measured in the western portion (Little Lake Johnson) in 1936 at lake level 93.7 ft MSL (historic, not current) ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording
+  > In 1936, water depth measured in the western portion of the lake (i.e., Little Lake Johnson) was 11.6 feet when the lake level was at 93.7 feet above MSL (USDI, NPS 1936b).
+- Nearby Keystone Heights lakes: Park plan names Lake Brooklyn, Geneva, Cowpen and Grandin as below minimum lake levels in the same watershed; context only, no fishing info ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording
+  > (i.e., Lake Brooklyn, Lake Geneva, Lake Cowpen and Lake Grandin) whose minimum surface water levels have significantly declined below baseline of their required minimum lake level (MFL)
+- Lower St. Johns River (Jacksonville to Palatka): Salinity at Buckman Bridge about 2.9 ppt ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > it decreases to 2.9 ppt
-- Salinity about 0.81 ppt at Shands Bridge near Green Cove Springs ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Lower St. Johns River (Jacksonville to Palatka): Salinity about 0.81 ppt at Shands Bridge near Green Cove Springs ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > 0.81 ppt at the Shands Bridge near Green Cove Springs
-- Near central Jacksonville average salinity measured 11.40 ppt ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Lower St. Johns River (Jacksonville to Palatka): Near central Jacksonville average salinity measured 11.40 ppt ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > average salinity has been measured at 11.40 ppt
-- Tides affect water levels as far south as Lake George ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Lower St. Johns River (Jacksonville to Palatka): Tides affect water levels as far south as Lake George ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > Tides regularly affect water levels as far south as Lake George
-- Tidal rise about 1.2 ft at Jacksonville, 0.7 ft at Orange Park, 1.2 ft at Palatka ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Lower St. Johns River (Jacksonville to Palatka): Tidal rise about 1.2 ft at Jacksonville, 0.7 ft at Orange Park, 1.2 ft at Palatka ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > Tides typically raise the river about 1.2 feet at Jacksonville
-- Mouth at Mayport: tidal flow exceeds 50,000 cfs ([source](https://en.wikipedia.org/wiki/St._Johns_River))
+- Lower St. Johns River (Jacksonville to Palatka): Mouth at Mayport: tidal flow exceeds 50,000 cfs ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording
   > With tides, it exceeds 50,000 cubic feet per second.
-- USGS gauge Cedar River at San Juan Avenue, site 02246459, tidal stream ([source](https://waterdata.usgs.gov/monitoring-location/02246459))
+- Cedar River: USGS gauge Cedar River at San Juan Avenue, site 02246459, tidal stream ([source](https://waterdata.usgs.gov/monitoring-location/02246459))
   > [!quote]- Source wording
   > Cedar River at San Juan Avenue at Jacksonville, FL
-- USGS classes the site as tidal stream ([source](https://waterdata.usgs.gov/monitoring-location/02246459))
+- Cedar River: Gauge drainage area 22.8 sq mi ([source](https://waterdata.usgs.gov/monitoring-location/02246459))
+  > [!quote]- Source wording
+  > 22.8 square miles
+- Cedar River: USGS classes the site as tidal stream ([source](https://waterdata.usgs.gov/monitoring-location/02246459))
   > [!quote]- Source wording
   > Tidal stream
+- Lake Broward: SJRWMD hydrologic-data page includes a Lake Broward level graph (max of monthly maximums, average of monthly averages, min of monthly minimums, actual level); provisional data; no station id shown ([source](https://www.sjrwmd.com/?p=4007))
+  > [!quote]- Source wording
+  > These graphs are based on provisional data that are subject to revision.
+- Lake Broward: SJRWMD has adopted minimum levels (MFL) for Broward, Putnam; rule row shows minimum average about 38.2-38.25 ft NGVD, frequent high 40.0, frequent low 36.5 ([source](https://flrules.org/gateway/notice_Files.asp?ID=6321701))
+  > [!quote]- Source wording
+  > (n) BROWARDPutnamTemporarily Flooded40.0Typically Saturated38.25Semipermanently Flooded36.5
+- Lake Stella: Nearest gauge listed on the access-site page is Dunns Creek near Satsuma (7.6 mi away) - a nearby gauge, not a lake gauge ([source](https://howsyourriver.com/access_sites/lake-stella-public-boat-ramp))
+  > [!quote]- Source wording
+  > Dunns Creek near Satsuma, FL, 7.6 mi away: 11.81 ft and falling, much above normal for today.
+- Lake Stella: USGS lists a groundwater well named for the lake (not a lake-level gauge) ([source](https://waterdata.usgs.gov/monitoring-location/country/US/state/12/county/107))
+  > [!quote]- Source wording
+  > USGS-292555081305003: P-2037 Replacement Well at Lake Stella
+- Lake Grandin: About 360 acres estimated from a USGS quad; about 3 miles north of Interlachen; in the Interlachen Hills physiographic division ([source](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/TP/SJ2008-3.pdf))
+  > [!quote]- Source wording
+  > The lake has an area of about 360 acres as estimated from the Putnam Hall (U.S. Geological Survey [USGS] quadrangle map, scale 1:24,0000, lake elevation not given), and is within the Interlachen Hills physiographic division of the Central Lakes District (Neubauer 1995).
+- Lake Grandin: Surface outlet via canal to Etonia Creek; drainage area 3.71 sq mi ([source](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/TP/SJ2008-3.pdf))
+  > [!quote]- Source wording
+  > Lake Grandin has a drainage area of 3.71 square miles and a surface water outlet to Etonia Creek to the north through a canal (USGS 1993 as cited in Neubauer 1995).
+- Lake Grandin: USGS station exists for the lake: discrete water-quality samples 1957-07-11 to 1995-07-27, no continuous level record shown; drainage area 3.71 sq mi ([source](https://waterdata.usgs.gov/monitoring-location/02244950/))
+  > [!quote]- Source wording
+  > LAKE GRANDIN NR INTERLACHEN, FLA.
+- St. Johns River at Palatka: USGS station ST. JOHNS RIVER AT PALATKA, FLA. (USGS-02244450): drainage area 7,094 sq mi; daily data 1967-1982; no continuous data ([source](https://waterdata.usgs.gov/monitoring-location/02244450/))
+  > [!quote]- Source wording
+  > ST. JOHNS RIVER AT PALATKA, FLA.
+- St. Johns River at Palatka: Other USGS stations near Palatka listed for Putnam County include St. Johns River at Dancy Point (USGS-294130081382000) and Rice Creek near Palatka (USGS-02245200) ([source](https://waterdata.usgs.gov/monitoring-location/country/US/state/12/county/107))
+  > [!quote]- Source wording
+  > USGS-294130081382000: St. Johns River at Dancy Point Near Palatka, FL
+- St. Johns River at Palatka: Access page cites a nearby live gauge (Buffalo Bluff near Satsuma, 4.5 mi away) ([source](https://howsyourriver.com/access_sites/palatka-riverfront-park))
+  > [!quote]- Source wording
+  > Buffalo Bluff near Satsuma gauge, 4.5 mi away: 11.93 ft and falling, much above normal for today.
 
 ## Waters
 
@@ -93,7 +135,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[loc-newnans-lake|Newnans Lake]]
 - [[loc-orange-lake|Orange Lake]]
 
-**Clay County** (12)
+**Clay County** (13)
 - [[loc-big-lake-johnson|Big Lake Johnson]]
 - [[loc-black-creek|Black Creek]]
 - [[loc-devil-s-washbasin|Devil's Washbasin]]
@@ -104,21 +146,30 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[loc-little-lake-johnson|Little Lake Johnson]]
 - [[loc-nearby-keystone-heights-lakes|Nearby Keystone Heights lakes]]
 - [[loc-pebble-lake|Pebble Lake]]
+- [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]]
 - [[loc-sheeler-lake|Sheeler Lake]]
 - [[moc-gold-head-branch-state-park|Mike Roess Gold Head Branch State Park (park hub)]]
 
-**Duval County** (5)
+**Duval County** (8)
 - [[loc-cedar-river|Cedar River]]
+- [[loc-fort-family-regional-park-lake|Fort Family Regional Park lake]]
 - [[loc-jax-community-ponds|Jacksonville-area community ponds]]
 - [[loc-julington-creek-durbin-creek|Julington Creek / Durbin Creek]]
 - [[loc-ortega-river|Ortega River]]
+- [[loc-pope-duval-park-ponds|Pope Duval Park ponds]]
+- [[loc-st-augustine-road-ponds|St. Augustine Road Ponds]]
 - [[loc-trout-river|Trout River]]
 
-**Putnam County** (4)
+**Putnam County** (9)
+- [[loc-lake-broward|Lake Broward]]
 - [[loc-lake-crescent|Lake Crescent]]
 - [[loc-lake-george|Lake George]]
+- [[loc-lake-grandin|Lake Grandin]]
+- [[loc-lake-ida|Lake Ida]]
+- [[loc-lake-stella|Lake Stella]]
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]]
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]]
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]]
 
 - [[moc-region-north-florida|North Florida region]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]
