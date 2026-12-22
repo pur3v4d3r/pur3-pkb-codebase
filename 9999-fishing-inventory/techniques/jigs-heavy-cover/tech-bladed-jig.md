@@ -172,6 +172,14 @@ source_count: 3
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-googan-squad-clickbait-bladed-jig|Googan Squad Clickbait Bladed Jig]]
+- [[cat-z-man-chatterbait-jackhammer-stealthblade|Z-Man ChatterBait JackHammer StealthBlade]]
+- [[cat-z-man-chatterbait-jackhammer|Z-Man ChatterBait JackHammer]]
+- [[cat-z-man-chatterbait-mini-max|Z-Man ChatterBait Mini Max]]
+- [[cat-z-man-chatterbait-mini|Z-Man ChatterBait Mini]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, shallow-grass, stumps, submerged-grass)

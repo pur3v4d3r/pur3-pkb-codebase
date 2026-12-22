@@ -139,6 +139,19 @@ See also the consolidation queue in the pipeline folder (`data/derived/consolida
 - No recorded buoyancy (27): [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[13-fishing-scamp-60|13 Fishing Scamp 60]], [[6th-sense-cloud-9-c10|6th Sense Cloud 9 C10]], [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]], [[6th-sense-curve-55|6th Sense Curve 55]], [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]], [[heddon-chug-n-spook|Heddon Chug'N Spook]], [[heddon-zara-puppy|Heddon Zara Puppy 3]], [[heddon-zara-spook|Heddon Zara Spook 4.5]], [[megabass-pop-x|Megabass Pop-X 2.5]], [[mirr-o-lure-top-dog|MirrOlure Top Dog]], [[rebel-pop-r|Rebel Pop-R (P60) 2.5]], [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]], [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]], [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-5xd|Strike King Pro Model 5XD]], [[strike-king-6xd|Strike King Pro Model 6XD]], [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]], [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]], [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]], [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]], [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]], [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]], [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]
 - No recorded sound (26): [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]], [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]], [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]], [[13-fishing-scamp-60|13 Fishing Scamp 60]], [[6th-sense-curve-55|6th Sense Curve 55]], [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]], [[6th-sense-quake|6th Sense Quake Lipless Crankbait]], [[heddon-chug-n-spook|Heddon Chug'N Spook]], [[heddon-zara-puppy|Heddon Zara Puppy 3]], [[heddon-zara-spook|Heddon Zara Spook 4.5]], [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]], [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]], [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]], [[megabass-pop-x|Megabass Pop-X 2.5]], [[megabass-vision-110|Megabass Ito Vision 110]], [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]], [[mirr-o-lure-top-dog|MirrOlure Top Dog]], [[rapala-bx-brat-06|Rapala BX Brat 06]], [[rebel-pop-r|Rebel Pop-R (P60) 2.5]], [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]], [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]], [[strike-king-3xd|Strike King Pro Model 3XD]], [[strike-king-5xd|Strike King Pro Model 5XD]], [[strike-king-6xd|Strike King Pro Model 6XD]], [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]]
 
+## Catalog baits (owned, not photographed; counted separately)
+
+> [!info] Not part of the counts above
+> These are reference records for manufacturer lines in the box that have not been photographed. They are not in the totals, redundancy or gap lists, and they are never a shopping suggestion. See [[moc-catalog-baits|Catalog baits]].
+
+- buzzbait: 3 entries from Booyah, Strike King
+- chatterbait: 4 entries from Z-Man
+- frog: 2 entries from SPRO
+- jig: 22 entries from Dirty Jigs, Googan Squad, Strike King
+- soft-plastic: 26 entries from Berkley, Big Bite Baits, Gary Yamamoto, Reaction Innovations, Strike King, Zoom
+- spinnerbait: 5 entries from Booyah, Strike King
+- swimbait: 8 entries from Big Bite Baits, Gary Yamamoto, Reaction Innovations, Strike King, Zoom
+
 ## See also
 
 - [[guide-conditions-matrix|Conditions matrix]]
@@ -150,5 +163,6 @@ See also the consolidation queue in the pipeline folder (`data/derived/consolida
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[guide-waters-by-type|Waters by type, clarity and gauges]]
 - [[guide-technique-by-conditions|Technique by conditions]]
+- [[guide-technique-glossary|Technique glossary]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

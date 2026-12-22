@@ -134,6 +134,21 @@ source_count: 6
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-yomama|Big Bite Baits Yomama]]
+- [[cat-gary-yamamoto-fat-baby-craw|Gary Yamamoto Fat Baby Craw]]
+- [[cat-gary-yamamoto-zako-slim|Gary Yamamoto Zako Slim]]
+- [[cat-gary-yamamoto-zako-swimbait|Gary Yamamoto Zako Swimbait]]
+- [[cat-reaction-innovations-skinny-dipper|Reaction Innovations Skinny Dipper]]
+- [[cat-reaction-innovations-smallie-beaver|Reaction Innovations Smallie Beaver]]
+- [[cat-reaction-innovations-sweet-beaver|Reaction Innovations Sweet Beaver]]
+- [[cat-strike-king-denny-brauer-structure-casting-jig|Strike King Denny Brauer Structure Casting Jig]]
+- [[cat-strike-king-rage-craw|Strike King Rage Craw]]
+- [[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]]
+- [[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]]
+- [[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

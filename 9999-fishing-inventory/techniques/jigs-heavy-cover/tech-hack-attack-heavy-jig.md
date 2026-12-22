@@ -166,6 +166,13 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-dirty-jigs-tour-level-no-jack-version-2-flipping-jig|Dirty Jigs Tour Level No-Jack Version 2 Flipping Jig]]
+- [[cat-googan-squad-thicc-flippin-jig|Googan Squad Thicc Flippin' Jig]]
+- [[cat-strike-king-hack-attack-fluorocarbon-flippin-jig|Strike King Hack Attack Fluorocarbon Flippin Jig]]
+- [[cat-strike-king-hack-attack-jig|Strike King Hack Attack Jig]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: laydowns, shallow-grass, stumps, submerged-grass, wood)

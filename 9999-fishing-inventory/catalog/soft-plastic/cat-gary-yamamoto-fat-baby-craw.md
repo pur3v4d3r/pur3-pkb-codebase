@@ -1,0 +1,98 @@
+---
+type: fishing-catalog-bait
+tags:
+- fishing/catalog
+- fishing/soft-plastic
+- fishing/brand/gary-yamamoto
+- fishing/inventory-pending
+aliases:
+- Gary Yamamoto Fat Baby Craw
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-catalog-soft-plastic]]'
+link-related:
+- '[[moc-catalog-baits]]'
+- '[[tech-craw-baits]]'
+- '[[tech-flipping]]'
+- '[[tech-jig-trailers]]'
+catalog_slug: gary-yamamoto-fat-baby-craw
+brand: Gary Yamamoto
+line: Fat Baby Craw
+category: soft-plastic
+bait_class: craw
+catalog: true
+owned: yes-class
+inventory_status: owned-not-photographed
+technique_slugs:
+- craw-baits
+- flipping
+- jig-trailers
+- pitching
+claim_count: 0
+unverified_claim_count: 3
+---
+# Gary Yamamoto Fat Baby Craw
+
+> [!info] Catalog entry - owned class, not yet inventoried
+> This is a reference record for a manufacturer line. It is not a photographed item and not a statement that a specific product is in the box. It is an inventory to-do, never a shopping gap.
+
+[**Brand**:: Gary Yamamoto]
+[**Line**:: Fat Baby Craw]
+[**Bait-class**:: craw]
+[**Cited-claims**:: 0]
+
+## What the maker says
+
+No claim for this line could be re-verified against the live page; see the agent-reported leads below.
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+
+
+> [!warning]- Reported by a research agent - NOT independently verified
+> The page blocks automated checking (for example a bot wall), so these could not be re-fetched and matched. Treat as leads and check the product page.
+> - Matches any jig. [tacklewarehouse.com](https://www.tacklewarehouse.com/descpage-YFBC.html)
+> - Salt loaded. [tacklewarehouse.com](https://www.tacklewarehouse.com/descpage-YFBC.html)
+> - Round body resists snagging. [tacklewarehouse.com](https://www.tacklewarehouse.com/descpage-YFBC.html)
+
+## Links
+
+- Product page: https://www.tacklewarehouse.com/descpage-YFBC.html
+
+## Techniques for this bait
+
+- [[tech-craw-baits|Craw / Crawdad Baits]]
+- [[tech-flipping|Flipping]]
+- [[tech-jig-trailers|Jig Trailer Pairing]]
+- [[tech-pitching|Pitching]]
+
+## Other catalog baits in this category
+
+- [[cat-berkley-powerbait-maxscent-flat-worm|Berkley PowerBait MaxScent Flat Worm]]
+- [[cat-berkley-powerbait-power-worm|Berkley PowerBait Power Worm]]
+- [[cat-big-bite-baits-tour-swim-worm|Big Bite Baits Tour Swim Worm]]
+- [[cat-big-bite-baits-trick-stick|Big Bite Baits Trick Stick]]
+- [[cat-big-bite-baits-yomama|Big Bite Baits Yomama]]
+- [[cat-gary-yamamoto-covert-senko|Gary Yamamoto Covert Senko]]
+
+> [!attention]- Not found
+> - sizes quote (3.75 in read as listing field, not verbatim sentence)
+> - manufacturer page not found
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-catalog-soft-plastic|Soft Plastics (catalog)]]**
+   - *Connection*: Every catalog entry of this bait type.
+
+2. **[[moc-catalog-baits|Catalog baits]]**
+   - *Connection*: All owned-not-inventoried reference records.
+
+3. **[[tech-craw-baits|Craw / Crawdad Baits]]**
+   - *Connection*: A technique this bait is fished with.
+
+4. **[[tech-flipping|Flipping]]**
+   - *Connection*: A technique this bait is fished with.
+

@@ -156,6 +156,11 @@ source_count: 3
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-spro-bronzeye-frog-60|SPRO Bronzeye Frog 60]]
+- [[cat-spro-bronzeye-frog-65|SPRO Bronzeye Frog 65]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, laydowns, lily-pads, shallow-grass, stumps, wood)

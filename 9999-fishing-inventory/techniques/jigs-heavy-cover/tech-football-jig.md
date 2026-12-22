@@ -321,6 +321,14 @@ source_count: 9
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-dirty-jigs-tour-level-finesse-football-jig|Dirty Jigs Tour Level Finesse Football Jig]]
+- [[cat-dirty-jigs-tour-level-skirted-football-jig|Dirty Jigs Tour Level Skirted Football Jig]]
+- [[cat-googan-squad-gridiron-football-jig|Googan Squad Gridiron Football Jig]]
+- [[cat-strike-king-bitsy-football-jig|Strike King Bitsy Football Jig]]
+- [[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]]
+
 ## Waters with matching cited cover
 
 - [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, flats, ledges, points)

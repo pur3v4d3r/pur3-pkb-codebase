@@ -399,9 +399,27 @@ def main():
             add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_depth exists but the labelled callout is missing")
         if "AI-supplied - NOT source material" not in txt and rec.get("ai_supplied"):
             add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_supplied exists but the labelled callout is missing")
+    cdir = DATA / "catalog"
+    for f in sorted(cdir.glob("*.json")) if cdir.exists() else []:
+        if f.name.startswith("_"):
+            continue
+        rec = json.loads(f.read_text(encoding="utf8"))
+        hits = list((VAULT / "catalog").rglob("cat-" + rec["catalog_slug"] + ".md"))
+        if len(hits) != 1:
+            add("ERROR", "catalog-note", rec["catalog_slug"], "expected exactly one note, found %d" % len(hits)); continue
+        txt = hits[0].read_text(encoding="utf8")
+        if "Catalog entry - owned class, not yet inventoried" not in txt:
+            add("ERROR", "catalog-note", rec["catalog_slug"], "catalog badge missing")
+        for c in rec["claims"]:
+            if c["url"] not in txt or (c.get("quote") or "")[:40] not in txt:
+                add("ERROR", "catalog-citation", rec["catalog_slug"], "claim url/quote missing from note: %s" % c["text"][:40])
+        if re.search(r"\b(price|\$\d|in stock|buy now|add to cart)\b", " ".join(c["text"] for c in rec["claims"]), re.I):
+            add("WARN", "catalog-price", rec["catalog_slug"], "price/stock wording in a claim")
     gap = VAULT / "dashboards" / "dashboard-shopping-gaps.md"
     if gap.exists() and "tech-" in gap.read_text(encoding="utf8"):
         add("ERROR", "technique-shopping", "dashboard-shopping-gaps", "technique notes must never feed shopping gaps")
+    if gap.exists() and "cat-" in gap.read_text(encoding="utf8"):
+        add("ERROR", "catalog-shopping", "dashboard-shopping-gaps", "catalog notes must never feed shopping gaps")
     print("phase3 checks: %d region claims scanned" % nclaims)
 
     # ---- report

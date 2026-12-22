@@ -141,6 +141,10 @@ def build(ctx):
         else:
             b.append("> [!info] Owned, not yet inventoried\n> The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. "
                      "This is an inventory to-do, not a gap.\n")
+        cats_ = [c_ for c_ in ctx.get("catalog", {}).values() if s in c_["technique_slugs"]]
+        if cats_:
+            b.append("## Catalog baits for this technique (owned class, not yet inventoried)\n\n" +
+                     "\n".join(f"- {wl('cat-' + c_['catalog_slug'], c_['brand'] + ' ' + c_['line'])}" for c_ in cats_[:12]) + "\n")
         # waters
         if r.get("cover"):
             ws = [w for w in locs if set(w["cover_tags"]) & set(r["cover"])]
@@ -181,7 +185,7 @@ def build(ctx):
     t += "[**Technique-Count**:: " + str(n_all) + "]\n[**Flagships**:: " + str(sum(1 for s in order if recs[s].get('flagship'))) + "]\n\n"
     t += "## Families\n\n" + "\n".join(f"- {wl(fam_moc(f), ctx['FAMS'][f])} ({len(ss)}): {FAM_BLURB[f]}" for f, ss in by_fam.items()) + "\n\n"
     t += "## Flagships\n\n" + "\n".join(f"- {wl(tslug(s), recs[s]['name'])}" for s in order if recs[s].get("flagship")) + "\n\n"
-    t += f"## Tools\n\n- {wl('dashboard-which-technique', 'Which technique now')}\n- {wl('dashboard-technique-baits', 'Technique to baits')}\n- {wl('dashboard-inventory-pending', 'Inventory pending')}\n- {wl('guide-technique-by-conditions', 'Technique by conditions')}\n- {wl('moc-region-north-florida', 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+    t += f"## Tools\n\n- {wl('dashboard-which-technique', 'Which technique now')}\n- {wl('dashboard-technique-baits', 'Technique to baits')}\n- {wl('dashboard-inventory-pending', 'Inventory pending')}\n- {wl('guide-technique-by-conditions', 'Technique by conditions')}\n- {wl('guide-technique-glossary', 'Technique glossary')}\n- {wl('moc-catalog-baits', 'Catalog baits')}\n- {wl('moc-region-north-florida', 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
     out[f"mocs/{HUB}.md"] = fm_block(fm) + t
 
     # ---- conditions guide
@@ -199,4 +203,15 @@ def build(ctx):
         t += f"### {c.title()}\n\n" + ("\n".join(f"- {wl(tslug(s), recs[s]['name'])}" for s in xs) if xs else "- none cited") + "\n\n"
     t += f"## See also\n\n- {wl(HUB, 'Fishing Techniques')}\n- {wl('guide-conditions-matrix', 'Conditions matrix')}\n- {wl('dashboard-which-technique', 'Which technique now')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
     out["guides/guide-technique-by-conditions.md"] = fm_block(fm) + t
+    fm = {"type": "fishing-guide", "tags": ["fishing", "fishing/guide", "fishing/technique"], "aliases": ["Technique glossary"],
+          "status": "seedling", "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{HUB}]]"}
+    t = "# Technique glossary\n\n> [!abstract] Overview\n> Every technique with its alternative names and one-line summary. Summaries are paraphrased from cited sources; see each note for the quotes.\n\n"
+    for f_, ss in by_fam.items():
+        t += f"## {ctx['FAMS'][f_]}\n\n"
+        for s_ in sorted(ss, key=lambda x: recs[x]["name"].lower()):
+            al = [a_ for a_ in recs[s_].get("aliases", []) if a_.lower() != recs[s_]["name"].lower()]
+            t += f"- {wl(tslug(s_), recs[s_]['name'])}" + (f" (also: {', '.join(al[:4])})" if al else "") + f": {recs[s_].get('summary', '').split('. ')[0].rstrip('.')}.\n"
+        t += "\n"
+    t += f"## See also\n\n- {wl(HUB, 'Fishing Techniques')}\n- {wl('glossary-fishing-terms', 'Glossary')}\n- {wl('guide-technique-by-conditions', 'Technique by conditions')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+    out["guides/guide-technique-glossary.md"] = fm_block(fm) + t
     return out

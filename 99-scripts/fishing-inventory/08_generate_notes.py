@@ -196,6 +196,7 @@ def main():
     TAX = json.loads((WORK / "techniques" / "_taxonomy.json").read_text(encoding="utf8")) if (WORK / "techniques" / "_taxonomy.json").exists() else {"families": {}, "techniques": []}
     TREC = {t["slug"]: json.loads((WORK / "techniques" / f"{t['slug']}.json").read_text(encoding="utf8")) for t in TAX["techniques"]}
     TFAMS = {k: v["name"] for k, v in TAX["families"].items()}
+    CATALOG = {f_.stem: json.loads(f_.read_text(encoding="utf8")) for f_ in sorted((WORK / "catalog").glob("*.json")) if not f_.name.startswith("_")} if (WORK / "catalog").exists() else {}
     TECH_BY_CAT = defaultdict(list)
     for _t in TAX["techniques"]:
         for _c in TREC[_t["slug"]]["model_categories"]:
@@ -609,6 +610,7 @@ def main():
               ("guide-north-florida-water-types", "North Florida water types"),
               ("guide-waters-by-type", "Waters by type, clarity and gauges"),
               ("guide-technique-by-conditions", "Technique by conditions"),
+              ("guide-technique-glossary", "Technique glossary"),
               ("glossary-fishing-terms", "Glossary")]
 
     def mqty(s):
@@ -852,6 +854,13 @@ def main():
     for key, lab in (("buoyancy", "buoyancy"), ("sound_profile", "sound")):
         ms = sorted(x for x, m in models.items() if sval(m["specs"], key) in (None, "unknown"))
         g += f"- No recorded {lab} ({len(ms)}): " + (", ".join(wl(x, model_title(models[x])) for x in ms) or "none") + "\n"
+    if CATALOG:
+        _cc = defaultdict(list)
+        for _r in CATALOG.values():
+            _cc[_r["category"]].append(_r)
+        g += "\n## Catalog baits (owned, not photographed; counted separately)\n\n> [!info] Not part of the counts above\n> These are reference records for manufacturer lines in the box that have not been photographed. They are not in the totals, redundancy or gap lists, and they are never a shopping suggestion. See [[moc-catalog-baits|Catalog baits]].\n\n"
+        for _c, _rs in sorted(_cc.items()):
+            g += f"- {_c}: {len(_rs)} entries from " + ", ".join(sorted({x['brand'] for x in _rs})) + "\n"
     write(VAULT / "guides" / "guide-box-analytics.md", g + "\n" + see_also("guide-box-analytics"))
 
     # 5 glossary (hand-written, generic definitions; no lure-specific claims)
@@ -1047,6 +1056,14 @@ def main():
         (pv / "_spot-template.md").write_text("---\ntype: fishing-spot-private\ntags: [fishing/spot/private]\nwater: \nvisited: \n---\n# Spot name\n\n- Access / parking:\n- Cover / depth:\n- What worked:\n", encoding="utf8", newline="\n")
 
     # ------------------------------------------------------------------ technique layer (Phase 4)
+    import catalog_notes as _cn
+    _bm = lambda b_: moc_brand(b_) if b_ in brands else None
+    _cout = _cn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, catalog=CATALOG, trec=TREC, brand_moc=_bm))
+    for _old in list((VAULT / "catalog").rglob("*.md")) if (VAULT / "catalog").exists() else []:
+        if str(_old.relative_to(VAULT)).replace("\\", "/") not in _cout:
+            _old.unlink()
+    for _rel, _txt in _cout.items():
+        write(VAULT / _rel, _txt)
     import technique_notes as _tn
     _tlocs = []
     for f_ in sorted((VAULT / "locations").rglob("loc-*.md")):
@@ -1056,7 +1073,7 @@ def main():
             continue
         _tlocs.append({"slug": f_.stem, "title": (_y.get("aliases") or [f_.stem])[0], "cover_tags": _y.get("cover_tags") or []})
     _tout = _tn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, models=models, mlink=mlink, model_title=model_title,
-                           tax=TAX, recs=TREC, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
+                           tax=TAX, recs=TREC, catalog=CATALOG, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
     for _old in list((VAULT / "techniques").rglob("*.md")) if (VAULT / "techniques").exists() else []:
         if str(_old.relative_to(VAULT)).replace("\\", "/") not in _tout:
             _old.unlink()
@@ -1075,7 +1092,7 @@ def main():
     root += "## Brands\n\n" + "\n".join(f"- {wl(moc_brand(b), b)}" for b in brands) + "\n\n"
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
-    root += "## Techniques\n\n- [[moc-fishing-techniques|Fishing Techniques]] (" + str(len(TAX["techniques"])) + " technique deep dives in " + str(len(TFAMS)) + " families)\n- [[dashboard-which-technique|Which technique now]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-inventory-pending|Inventory pending]], [[guide-technique-by-conditions|Technique by conditions]]\n\n"
+    root += "## Techniques\n\n- [[moc-fishing-techniques|Fishing Techniques]] (" + str(len(TAX["techniques"])) + " technique deep dives in " + str(len(TFAMS)) + " families)\n- [[dashboard-which-technique|Which technique now]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-inventory-pending|Inventory pending]], [[guide-technique-by-conditions|Technique by conditions]], [[guide-technique-glossary|Technique glossary]]\n- [[moc-catalog-baits|Catalog baits]] (owned, not yet inventoried manufacturer lines)\n\n"
     root += LOC_MOC_LINK
     root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
@@ -1777,6 +1794,8 @@ const t = dv.pages("#fishing/technique").where(p => p.type === "fishing-techniqu
 if (!t) { dv.paragraph("Pick a technique."); } else {
   dv.paragraph("Technique: " + t.file.link + " (" + arr(t.model_categories).join(", ") + ")");
   const ms = dv.pages("#fishing/lure-model").where(m => arr(t.model_categories).includes(m.category));
+  const cb = dv.pages("#fishing/catalog").where(p => p.type === "fishing-catalog-bait" && arr(p.technique_slugs).includes(slug));
+  if (cb.length) { dv.header(3, "Catalog baits (owned, not yet inventoried)"); dv.table(["Catalog bait", "Brand", "Type"], cb.map(p => [p.file.link, p.brand, p.category])); }
   if (ms.length === 0) { dv.paragraph("Owned, not yet inventoried. Nothing photographed in this category yet."); }
   else { dv.table(["Model", "Type", "Depth", "Sound", "Lures in box"], ms.sort(m => m.file.name).map(m => [m.file.link, m.category, m.depth_max_ft ? m.depth_max_ft + " ft" : "unknown", m.sound_profile || "unknown", m.total_quantity])); }
 }
@@ -1800,6 +1819,9 @@ dv.paragraph(rows.length + " techniques have no photographed baits yet.");
 dv.table(["Technique", "Family", "Bait categories to inventory", "Status"], rows.map(p => [p.file.link, p.family, arr(p.model_categories).join(", "), p.inventory_status]));
 const cats = {};
 rows.forEach(p => arr(p.model_categories).forEach(c => cats[c] = (cats[c] || 0) + 1));
+dv.header(3, "Catalog baits waiting to be photographed");
+const cat = dv.pages("#fishing/catalog").where(p => p.type === "fishing-catalog-bait").sort(p => p.category);
+dv.table(["Catalog bait", "Brand", "Type", "Cited claims"], cat.map(p => [p.file.link, p.brand, p.category, p.claim_count]));
 dv.header(3, "Categories by number of techniques waiting");
 dv.table(["Category", "Techniques waiting"], Object.entries(cats).sort((a, b) => b[1] - a[1]));
 ```

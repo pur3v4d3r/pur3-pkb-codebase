@@ -196,6 +196,14 @@ source_count: 4
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-booyah-blade-spinnerbait-colorado-willow|Booyah Blade Spinnerbait (Colorado/Willow)]]
+- [[cat-booyah-covert-double-colorado-spinnerbait|Booyah Covert Double Colorado Spinnerbait]]
+- [[cat-booyah-super-shad-spinnerbait|Booyah Super Shad Spinnerbait]]
+- [[cat-strike-king-kvd-finesse-spinnerbait-double-willow|Strike King KVD Finesse Spinnerbait (Double Willow)]]
+- [[cat-strike-king-premier-plus-spinnerbait|Strike King Premier Plus Spinnerbait]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, laydowns, ledges, shallow-grass, stumps, submerged-grass, wood)

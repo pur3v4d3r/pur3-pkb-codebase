@@ -170,6 +170,13 @@ source_count: 4
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-trick-stick|Big Bite Baits Trick Stick]]
+- [[cat-gary-yamamoto-covert-senko|Gary Yamamoto Covert Senko]]
+- [[cat-gary-yamamoto-kut-tail-worm|Gary Yamamoto Kut-Tail Worm]]
+- [[cat-gary-yamamoto-senko|Gary Yamamoto Senko]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, ledges, stumps)

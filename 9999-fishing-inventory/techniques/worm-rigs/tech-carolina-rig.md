@@ -243,6 +243,21 @@ source_count: 6
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-berkley-powerbait-power-worm|Berkley PowerBait Power Worm]]
+- [[cat-big-bite-baits-tour-swim-worm|Big Bite Baits Tour Swim Worm]]
+- [[cat-gary-yamamoto-double-tail-hula-grub|Gary Yamamoto Double Tail Hula Grub]]
+- [[cat-reaction-innovations-skinny-dipper|Reaction Innovations Skinny Dipper]]
+- [[cat-strike-king-kvd-perfect-plastics-caffeine-shad|Strike King KVD Perfect Plastics Caffeine Shad]]
+- [[cat-strike-king-rage-craw|Strike King Rage Craw]]
+- [[cat-strike-king-rage-cut-r-worm|Strike King Rage Cut-R-Worm]]
+- [[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]]
+- [[cat-strike-king-rage-hawg|Strike King Rage Hawg]]
+- [[cat-strike-king-rage-thumper-worm|Strike King Rage Thumper Worm]]
+- [[cat-zoom-5-lizard|Zoom 5" Lizard]]
+- [[cat-zoom-brush-hog|Zoom Brush Hog]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: grass-edges, ledges, rock, submerged-grass)

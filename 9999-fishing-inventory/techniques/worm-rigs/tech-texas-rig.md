@@ -268,6 +268,21 @@ source_count: 7
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-berkley-powerbait-power-worm|Berkley PowerBait Power Worm]]
+- [[cat-big-bite-baits-tour-swim-worm|Big Bite Baits Tour Swim Worm]]
+- [[cat-big-bite-baits-trick-stick|Big Bite Baits Trick Stick]]
+- [[cat-big-bite-baits-yomama|Big Bite Baits Yomama]]
+- [[cat-gary-yamamoto-double-tail-hula-grub|Gary Yamamoto Double Tail Hula Grub]]
+- [[cat-reaction-innovations-smallie-beaver|Reaction Innovations Smallie Beaver]]
+- [[cat-reaction-innovations-sweet-beaver|Reaction Innovations Sweet Beaver]]
+- [[cat-strike-king-rage-craw|Strike King Rage Craw]]
+- [[cat-strike-king-rage-cut-r-worm|Strike King Rage Cut-R-Worm]]
+- [[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]]
+- [[cat-strike-king-rage-hawg|Strike King Rage Hawg]]
+- [[cat-strike-king-rage-thumper-worm|Strike King Rage Thumper Worm]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, lily-pads, shallow-grass, stumps, submerged-grass, wood)

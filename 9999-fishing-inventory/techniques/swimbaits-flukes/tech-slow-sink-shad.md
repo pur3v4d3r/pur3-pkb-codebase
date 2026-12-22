@@ -149,6 +149,10 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-suicide-shad-swimbait|Big Bite Baits Suicide Shad Swimbait]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, rock)

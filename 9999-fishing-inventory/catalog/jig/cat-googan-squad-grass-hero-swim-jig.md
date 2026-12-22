@@ -1,0 +1,88 @@
+---
+type: fishing-catalog-bait
+tags:
+- fishing/catalog
+- fishing/jig
+- fishing/brand/googan-squad
+- fishing/inventory-pending
+aliases:
+- Googan Squad Grass Hero Swim Jig
+status: seedling
+certainty: provisional
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-catalog-jig]]'
+link-related:
+- '[[moc-catalog-baits]]'
+- '[[tech-swim-jig]]'
+catalog_slug: googan-squad-grass-hero-swim-jig
+brand: Googan Squad
+line: Grass Hero Swim Jig
+category: jig
+bait_class: swim-jig
+catalog: true
+owned: yes-class
+inventory_status: owned-not-photographed
+technique_slugs:
+- swim-jig
+claim_count: 0
+unverified_claim_count: 3
+---
+# Googan Squad Grass Hero Swim Jig
+
+> [!info] Catalog entry - owned class, not yet inventoried
+> This is a reference record for a manufacturer line. It is not a photographed item and not a statement that a specific product is in the box. It is an inventory to-do, never a shopping gap.
+
+[**Brand**:: Googan Squad]
+[**Line**:: Grass Hero Swim Jig]
+[**Bait-class**:: swim-jig]
+[**Cited-claims**:: 0]
+
+## What the maker says
+
+No claim for this line could be re-verified against the live page; see the agent-reported leads below.
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+
+
+> [!warning]- Reported by a research agent - NOT independently verified
+> The page blocks automated checking (for example a bot wall), so these could not be re-fetched and matched. Treat as leads and check the product page.
+> - Slender pointed head with vertical tie to penetrate heavy vegetation on the fall and glide. [tacklewarehouse.com](https://www.tacklewarehouse.com/Googan_Squad_Grass_Hero_Swim_Jig/descpage-GSTTS.html)
+> - U-shaped weedguard wraps hook point. [tacklewarehouse.com](https://www.tacklewarehouse.com/Googan_Squad_Grass_Hero_Swim_Jig/descpage-GSTTS.html)
+> - Double barbed keeper; hand-tied skirt. [tacklewarehouse.com](https://www.tacklewarehouse.com/Googan_Squad_Grass_Hero_Swim_Jig/descpage-GSTTS.html)
+
+## Links
+
+- Product page: https://www.tacklewarehouse.com/Googan_Squad_Grass_Hero_Swim_Jig/descpage-GSTTS.html
+- Colors (retailer page, not copied here): https://www.tacklewarehouse.com/Googan_Squad_Grass_Hero_Swim_Jig/descpage-GSTTS.html
+
+## Techniques for this bait
+
+- [[tech-swim-jig|Swim Jig]]
+
+## Other catalog baits in this category
+
+- [[cat-dirty-jigs-finesse-swim-jig|Dirty Jigs Finesse Swim Jig]]
+- [[cat-dirty-jigs-luke-clausen-finesse-jig|Dirty Jigs Luke Clausen Finesse Jig]]
+- [[cat-dirty-jigs-tour-level-finesse-football-jig|Dirty Jigs Tour Level Finesse Football Jig]]
+- [[cat-dirty-jigs-tour-level-no-jack-version-2-flipping-jig|Dirty Jigs Tour Level No-Jack Version 2 Flipping Jig]]
+- [[cat-dirty-jigs-tour-level-pitchin-jig|Dirty Jigs Tour Level Pitchin' Jig]]
+- [[cat-dirty-jigs-tour-level-skirted-football-jig|Dirty Jigs Tour Level Skirted Football Jig]]
+
+> [!attention]- Not found
+> - weights
+> - hook size
+
+---
+
+# Related Topics for PKB Expansion
+
+1. **[[moc-catalog-jig|Jigs (catalog)]]**
+   - *Connection*: Every catalog entry of this bait type.
+
+2. **[[moc-catalog-baits|Catalog baits]]**
+   - *Connection*: All owned-not-inventoried reference records.
+
+3. **[[tech-swim-jig|Swim Jig]]**
+   - *Connection*: A technique this bait is fished with.
+

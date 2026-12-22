@@ -175,6 +175,14 @@ source_count: 6
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-trick-stick|Big Bite Baits Trick Stick]]
+- [[cat-gary-yamamoto-covert-senko|Gary Yamamoto Covert Senko]]
+- [[cat-gary-yamamoto-senko|Gary Yamamoto Senko]]
+- [[cat-strike-king-3x-zero-sinking-stick-worm|Strike King 3X Zero Sinking Stick Worm]]
+- [[cat-strike-king-kvd-perfect-plastics-ocho|Strike King KVD Perfect Plastics Ocho]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, riprap, rock, shallow-grass)

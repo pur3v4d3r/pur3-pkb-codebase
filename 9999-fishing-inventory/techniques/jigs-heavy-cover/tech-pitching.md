@@ -168,6 +168,21 @@ source_count: 6
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-berkley-powerbait-power-worm|Berkley PowerBait Power Worm]]
+- [[cat-big-bite-baits-yomama|Big Bite Baits Yomama]]
+- [[cat-dirty-jigs-luke-clausen-finesse-jig|Dirty Jigs Luke Clausen Finesse Jig]]
+- [[cat-dirty-jigs-tour-level-no-jack-version-2-flipping-jig|Dirty Jigs Tour Level No-Jack Version 2 Flipping Jig]]
+- [[cat-dirty-jigs-tour-level-pitchin-jig|Dirty Jigs Tour Level Pitchin' Jig]]
+- [[cat-gary-yamamoto-double-tail-hula-grub|Gary Yamamoto Double Tail Hula Grub]]
+- [[cat-gary-yamamoto-fat-baby-craw|Gary Yamamoto Fat Baby Craw]]
+- [[cat-googan-squad-juicee-casting-jig|Googan Squad Juicee Casting Jig]]
+- [[cat-googan-squad-lil-juicee-finesse-jig|Googan Squad Lil Juicee Finesse Jig]]
+- [[cat-googan-squad-thicc-flippin-jig|Googan Squad Thicc Flippin' Jig]]
+- [[cat-reaction-innovations-sweet-beaver|Reaction Innovations Sweet Beaver]]
+- [[cat-strike-king-denny-brauer-structure-casting-jig|Strike King Denny Brauer Structure Casting Jig]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, laydowns, lily-pads, shallow-grass, stumps, submerged-grass, wood)

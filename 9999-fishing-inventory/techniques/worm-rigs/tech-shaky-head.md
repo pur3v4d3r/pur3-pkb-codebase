@@ -291,6 +291,13 @@ source_count: 8
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-berkley-powerbait-maxscent-flat-worm|Berkley PowerBait MaxScent Flat Worm]]
+- [[cat-big-bite-baits-tour-swim-worm|Big Bite Baits Tour Swim Worm]]
+- [[cat-gary-yamamoto-kut-tail-worm|Gary Yamamoto Kut-Tail Worm]]
+- [[cat-zoom-trick-worm|Zoom Trick Worm]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: docks, ledges, rock, shallow-grass, submerged-grass)

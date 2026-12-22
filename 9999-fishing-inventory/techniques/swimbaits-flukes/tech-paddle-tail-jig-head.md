@@ -199,6 +199,15 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-suicide-shad-swimbait|Big Bite Baits Suicide Shad Swimbait]]
+- [[cat-gary-yamamoto-zako-swimbait|Gary Yamamoto Zako Swimbait]]
+- [[cat-reaction-innovations-skinny-dipper|Reaction Innovations Skinny Dipper]]
+- [[cat-strike-king-kvd-perfect-plastics-swim-n-caffeine-shad|Strike King KVD Perfect Plastics Swim'n Caffeine Shad]]
+- [[cat-strike-king-rage-slim-swimmer|Strike King Rage Slim Swimmer]]
+- [[cat-strike-king-rage-swimmer|Strike King Rage Swimmer]]
+
 ## Waters with matching cited cover
 
 - [[loc-kingsley-lake|Kingsley Lake]] (cited cover: flats, ledges, points)

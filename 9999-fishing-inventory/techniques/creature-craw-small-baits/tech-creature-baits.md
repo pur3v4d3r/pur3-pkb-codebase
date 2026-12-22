@@ -182,6 +182,11 @@ source_count: 9
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-strike-king-rage-hawg|Strike King Rage Hawg]]
+- [[cat-zoom-brush-hog|Zoom Brush Hog]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, lily-pads, submerged-grass)

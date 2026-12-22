@@ -167,6 +167,12 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-yomama|Big Bite Baits Yomama]]
+- [[cat-reaction-innovations-smallie-beaver|Reaction Innovations Smallie Beaver]]
+- [[cat-reaction-innovations-sweet-beaver|Reaction Innovations Sweet Beaver]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, laydowns, shallow-grass, stumps, submerged-grass, wood)

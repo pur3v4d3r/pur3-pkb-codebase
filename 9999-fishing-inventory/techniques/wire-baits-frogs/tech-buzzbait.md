@@ -192,6 +192,12 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-booyah-buzz-buzzbait|Booyah Buzz Buzzbait]]
+- [[cat-strike-king-premier-plus-double-take-buzzbait|Strike King Premier Plus Double Take Buzzbait]]
+- [[cat-strike-king-tour-grade-buzzbait|Strike King Tour Grade Buzzbait]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, laydowns, lily-pads, shallow-grass, stumps, submerged-grass, wood)

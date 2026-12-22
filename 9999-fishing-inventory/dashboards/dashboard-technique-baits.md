@@ -30,6 +30,8 @@ const t = dv.pages("#fishing/technique").where(p => p.type === "fishing-techniqu
 if (!t) { dv.paragraph("Pick a technique."); } else {
   dv.paragraph("Technique: " + t.file.link + " (" + arr(t.model_categories).join(", ") + ")");
   const ms = dv.pages("#fishing/lure-model").where(m => arr(t.model_categories).includes(m.category));
+  const cb = dv.pages("#fishing/catalog").where(p => p.type === "fishing-catalog-bait" && arr(p.technique_slugs).includes(slug));
+  if (cb.length) { dv.header(3, "Catalog baits (owned, not yet inventoried)"); dv.table(["Catalog bait", "Brand", "Type"], cb.map(p => [p.file.link, p.brand, p.category])); }
   if (ms.length === 0) { dv.paragraph("Owned, not yet inventoried. Nothing photographed in this category yet."); }
   else { dv.table(["Model", "Type", "Depth", "Sound", "Lures in box"], ms.sort(m => m.file.name).map(m => [m.file.link, m.category, m.depth_max_ft ? m.depth_max_ft + " ft" : "unknown", m.sound_profile || "unknown", m.total_quantity])); }
 }

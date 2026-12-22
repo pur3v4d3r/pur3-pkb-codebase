@@ -82,4 +82,5 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[guide-waters-by-type|Waters by type, clarity and gauges]]
 - [[guide-technique-by-conditions|Technique by conditions]]
+- [[guide-technique-glossary|Technique glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

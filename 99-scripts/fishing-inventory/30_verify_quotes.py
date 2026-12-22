@@ -36,7 +36,8 @@ def fetch(url):
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
         raw = urllib.request.urlopen(req, timeout=25).read(3_000_000).decode("utf8", "replace")
-        raw = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", raw)
+        raw = re.sub(r"(?is)<(style)[^>]*>.*?</\1>", " ", raw)  # keep <script> text: many shops ship descriptions in JSON blobs
+        raw = raw.replace("\\u2019", "'").replace("\\u2018", "'").replace("\\u201c", '"').replace("\\u201d", '"').replace("\\/", "/").replace("\\u0026", "&").replace("\\u003c", "<").replace("\\u003e", ">").replace("\\n", " ")
         txt = norm(re.sub(r"(?s)<[^>]+>", " ", raw))
     except Exception as e:
         txt = None

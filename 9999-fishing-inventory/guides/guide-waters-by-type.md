@@ -82,5 +82,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[guide-box-analytics|Box gaps and redundancy]]
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[guide-technique-by-conditions|Technique by conditions]]
+- [[guide-technique-glossary|Technique glossary]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

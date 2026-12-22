@@ -181,6 +181,11 @@ source_count: 3
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-strike-king-kvd-perfect-plastics-caffeine-shad|Strike King KVD Perfect Plastics Caffeine Shad]]
+- [[cat-zoom-super-fluke|Zoom Super Fluke]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: grass-edges, laydowns, shallow-grass, stumps, wood)

@@ -159,6 +159,10 @@ source_count: 6
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-zoom-5-lizard|Zoom 5" Lizard]]
+
 ## Waters with matching cited cover
 
 - [[loc-lake-george|Lake George]] (cited cover: rock, submerged-grass)

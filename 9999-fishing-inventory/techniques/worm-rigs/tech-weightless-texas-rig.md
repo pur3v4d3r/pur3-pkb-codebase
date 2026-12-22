@@ -177,6 +177,16 @@ source_count: 7
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-big-bite-baits-tour-swim-worm|Big Bite Baits Tour Swim Worm]]
+- [[cat-big-bite-baits-trick-stick|Big Bite Baits Trick Stick]]
+- [[cat-gary-yamamoto-senko|Gary Yamamoto Senko]]
+- [[cat-strike-king-3x-zero-sinking-stick-worm|Strike King 3X Zero Sinking Stick Worm]]
+- [[cat-strike-king-kvd-perfect-plastics-ocho|Strike King KVD Perfect Plastics Ocho]]
+- [[cat-strike-king-rage-db-craw|Strike King Rage DB Craw]]
+- [[cat-zoom-trick-worm|Zoom Trick Worm]]
+
 ## Waters with matching cited cover
 
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, lily-pads, shallow-grass, stumps)

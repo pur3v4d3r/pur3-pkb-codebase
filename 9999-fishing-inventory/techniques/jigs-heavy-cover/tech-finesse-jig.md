@@ -136,6 +136,17 @@ source_count: 3
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Catalog baits for this technique (owned class, not yet inventoried)
+
+- [[cat-dirty-jigs-finesse-swim-jig|Dirty Jigs Finesse Swim Jig]]
+- [[cat-dirty-jigs-luke-clausen-finesse-jig|Dirty Jigs Luke Clausen Finesse Jig]]
+- [[cat-dirty-jigs-tour-level-finesse-football-jig|Dirty Jigs Tour Level Finesse Football Jig]]
+- [[cat-googan-squad-juicee-casting-jig|Googan Squad Juicee Casting Jig]]
+- [[cat-googan-squad-lil-juicee-finesse-jig|Googan Squad Lil Juicee Finesse Jig]]
+- [[cat-strike-king-bitsy-bug-mini-casting-jig|Strike King Bitsy Bug Mini Casting Jig]]
+- [[cat-strike-king-bitsy-football-jig|Strike King Bitsy Football Jig]]
+- [[cat-strike-king-tour-grade-football-finesse-jig|Strike King Tour Grade Football Finesse Jig]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]
