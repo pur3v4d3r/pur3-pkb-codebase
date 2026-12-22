@@ -29,6 +29,22 @@ depth_min_ft: 2
 depth_max_ft: 5
 buoyancy: floating
 sound_profile: faint-rattle
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- fall
+- winter
+clarities:
+- clear
+- stained
+cover:
+- wood
+- laydowns
+- stumps
+- rock
+- riprap
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: strong
 regional_fit_stained: good

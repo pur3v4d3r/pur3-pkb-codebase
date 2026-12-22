@@ -29,6 +29,18 @@ weight_oz: 0.625
 depth_min_ft: 8
 depth_max_ft: 12
 sound_profile: rattle
+seasons:
+- pre-spawn
+- post-spawn
+- summer
+- fall
+cover:
+- points
+- flats
+- rock
+- chunk-rock
+- riprap
+- wood
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

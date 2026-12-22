@@ -20,6 +20,13 @@ category: topwater
 subcategory: walking-bait
 colorways_in_inventory: 2
 total_quantity: 2
+clarities:
+- stained
+cover:
+- flats
+- docks
+- grass-edges
+- points
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

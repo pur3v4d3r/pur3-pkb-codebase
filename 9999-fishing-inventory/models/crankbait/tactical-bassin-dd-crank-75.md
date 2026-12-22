@@ -26,6 +26,15 @@ weight_oz: 0.75
 depth_max_ft: 18
 buoyancy: floating
 sound_profile: rattle
+seasons:
+- summer
+- fall
+clarities:
+- clear
+cover:
+- ledges
+- points
+- rock
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

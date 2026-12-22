@@ -16,6 +16,7 @@ counties:
 - Duval
 - Clay
 claim_count: 12
+cover_tags: []
 ---
 # Jacksonville-area community ponds
 

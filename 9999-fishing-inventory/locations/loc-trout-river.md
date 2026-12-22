@@ -15,6 +15,12 @@ system: tributary of St. Johns River
 counties:
 - Duval
 claim_count: 8
+cover_tags:
+- laydowns
+- riprap
+- rock
+- stumps
+- wood
 ---
 # Trout River
 

@@ -15,6 +15,10 @@ system: tributary of St. Johns River
 counties:
 - Clay
 claim_count: 16
+cover_tags:
+- grass-edges
+- shallow-grass
+- submerged-grass
 ---
 # Black Creek
 

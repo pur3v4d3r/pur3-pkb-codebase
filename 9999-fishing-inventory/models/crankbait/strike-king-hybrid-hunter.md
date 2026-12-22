@@ -28,6 +28,19 @@ weight_oz: 1
 depth_min_ft: 3
 depth_max_ft: 5
 sound_profile: multi-rattle-high
+seasons:
+- pre-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- grass-edges
+- laydowns
+- docks
+- riprap
+- rock
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

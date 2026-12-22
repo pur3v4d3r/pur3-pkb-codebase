@@ -21,6 +21,21 @@ subcategory: medium-diver
 colorways_in_inventory: 1
 total_quantity: 1
 buoyancy: floating
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- summer
+clarities:
+- clear
+- stained
+cover:
+- rock
+- wood
+- grass-edges
+- stumps
+- docks
+- laydowns
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

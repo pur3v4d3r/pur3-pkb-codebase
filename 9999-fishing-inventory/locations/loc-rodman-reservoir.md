@@ -18,6 +18,14 @@ counties:
 - Clay
 - Lake
 claim_count: 33
+cover_tags:
+- grass-edges
+- laydowns
+- ledges
+- shallow-grass
+- stumps
+- submerged-grass
+- wood
 ---
 # Rodman Reservoir and the Ocklawaha River
 

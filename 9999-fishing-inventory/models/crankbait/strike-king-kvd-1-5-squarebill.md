@@ -30,6 +30,22 @@ weight_oz: 0.375
 depth_min_ft: 3
 depth_max_ft: 6
 sound_profile: silent
+seasons:
+- pre-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- rock
+- riprap
+- stumps
+- laydowns
+- shallow-grass
+- flats
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

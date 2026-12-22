@@ -26,6 +26,22 @@ weight_oz: 0.375
 depth_max_ft: 6
 buoyancy: floating
 msrp_usd: 12.99
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- fall
+clarities:
+- clear
+- stained
+cover:
+- wood
+- laydowns
+- stumps
+- rock
+- riprap
+- chunk-rock
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

@@ -24,6 +24,22 @@ total_quantity: 9
 length_in: 3.5
 weight_oz: 0.5
 sound_profile: prop-noise
+seasons:
+- post-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+- tannic
+cover:
+- shallow-grass
+- submerged-grass
+- docks
+- laydowns
+- points
+- flats
+- lily-pads
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

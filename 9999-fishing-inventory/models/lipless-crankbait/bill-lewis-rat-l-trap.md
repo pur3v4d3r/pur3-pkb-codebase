@@ -22,6 +22,19 @@ colorways_in_inventory: 2
 total_quantity: 2
 buoyancy: sinking
 sound_profile: rattle
+seasons:
+- pre-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- shallow-grass
+- flats
+- points
+- rock
 depth_mode: variable-countdown
 regional_fit_tannic: strong
 regional_fit_stained: good

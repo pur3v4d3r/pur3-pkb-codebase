@@ -22,6 +22,19 @@ colorways_in_inventory: 7
 total_quantity: 7
 buoyancy: sinking
 sound_profile: rattle
+seasons:
+- pre-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- submerged-grass
+- grass-edges
+- flats
+- riprap
+- points
 depth_mode: variable-countdown
 regional_fit_tannic: strong
 regional_fit_stained: good

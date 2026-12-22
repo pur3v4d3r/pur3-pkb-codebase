@@ -26,6 +26,17 @@ total_quantity: 1
 length_in: 2.5
 weight_oz: 0.625
 depth_max_ft: 15
+seasons:
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- ledges
+- points
+- rock
+- chunk-rock
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

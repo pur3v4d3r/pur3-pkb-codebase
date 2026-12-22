@@ -20,6 +20,19 @@ category: jerkbait
 subcategory: suspending-jerkbait
 colorways_in_inventory: 2
 total_quantity: 2
+seasons:
+- pre-spawn
+- fall
+clarities:
+- clear
+- stained
+cover:
+- bluff-walls
+- points
+- rock
+- grass-edges
+- submerged-grass
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

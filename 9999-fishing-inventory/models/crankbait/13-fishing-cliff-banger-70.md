@@ -27,6 +27,19 @@ subcategory: deep-diver
 colorways_in_inventory: 12
 total_quantity: 15
 buoyancy: floating
+seasons:
+- pre-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- ledges
+- points
+- chunk-rock
+- bluff-walls
+- submerged-grass
 depth_mode: unknown
 regional_fit_tannic: good
 regional_fit_stained: good

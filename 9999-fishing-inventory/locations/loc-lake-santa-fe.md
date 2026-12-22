@@ -15,6 +15,15 @@ system: Santa Fe lakes, Alachua County (Little Santa Fe connected via the pass)
 counties:
 - Alachua
 claim_count: 15
+cover_tags:
+- docks
+- grass-edges
+- laydowns
+- ledges
+- shallow-grass
+- stumps
+- submerged-grass
+- wood
 ---
 # Lake Santa Fe
 

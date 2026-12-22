@@ -380,6 +380,10 @@ def main():
         for k in ("length_in", "weight_oz", "depth_min_ft", "depth_max_ft", "buoyancy", "sound_profile", "msrp_usd"):
             if sval(sp, k) is not None:
                 fm[k] = sval(sp, k)
+        _tac = m.get("tactics") or {}
+        for _k, _src in (("seasons", "season"), ("clarities", "water_clarity"), ("cover", "cover")):
+            if _tac.get(_src):
+                fm[_k] = list(_tac[_src])
         _dm = DER_M.get(slug)
         if _dm:
             fm["depth_mode"] = _dm["depth_mode"]
@@ -925,7 +929,7 @@ def main():
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
@@ -935,7 +939,7 @@ def main():
                          "certainty": "provisional", "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]"})
     write(VAULT / "dashboards" / "dashboard-inventory.md", dash_fm("Fishing Inventory Dashboard") + f"""# Inventory
 
-Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] and [[dashboard-gallery|Lure gallery]].
+Back to {wl(ROOT_MOC, 'Fishing Tackle Inventory')}. See also [[dashboard-needs-review|Needs review]], [[dashboard-inventory-value|Inventory value]] [[dashboard-tie-on|What should I tie on]] and [[dashboard-trips|Trip logs]] [[dashboard-gallery|Lure gallery]], [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]] and [[dashboard-box-maintenance|Box maintenance]].
 
 ## Totals by category
 
@@ -1223,6 +1227,192 @@ if (missing) dv.paragraph(missing + " colorways have no photo file on this devic
 ```
 """
     write(VAULT / "dashboards" / "dashboard-gallery.md", fm_block(_gfm) + _GAL.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@CATS@@", _gc).replace("@@FAMS@@", _gf))
+
+    # ------------------------------------------------------------------ extra dashboards (Meta-Bind + DataviewJS)
+    def keep_filters(path, fm, keys):
+        """Preserve the user's saved filter values across regeneration."""
+        if not path.exists():
+            return fm
+        ot = path.read_text(encoding="utf8")
+        for k in keys:
+            mm = re.search(r"^" + k + r": '?([^'\n]+)'?$", ot, re.M)
+            if mm:
+                v = mm.group(1)
+                fm[k] = (v == "true") if isinstance(fm[k], bool) else v
+        return fm
+
+    def opts(vals):
+        return ", ".join(f"option({v}, {str(l).replace(',', ' ').replace('(', ' ').replace(')', ' ')})" for v, l in vals)
+
+    def dfm(title, **flt):
+        return {"type": "dashboard", "tags": ["fishing", "dashboard"], "aliases": [title], "status": "seedling", "certainty": "provisional",
+                "created": TODAY, "modified": TODAY, "link-up": f"[[{ROOT_MOC}]]", **flt}
+
+    _locrows = []
+    for f_ in sorted((VAULT / "locations").glob("loc-*.md")):
+        _t = f_.read_text(encoding="utf8")
+        _m = re.match(r"---\n(.*?)\n---\n", _t, re.S)
+        _y = yaml.safe_load(_m.group(1)) if _m else {}
+        _locrows.append((f_.stem, (_y.get("aliases") or [f_.stem])[0], _y.get("counties") or []))
+    _counties = sorted({c for _, _, cs in _locrows for c in cs})
+    _SE = ["winter", "pre-spawn", "spawn", "post-spawn", "summer", "fall"]
+
+    # ---- trip planner
+    _pf = dfm("Trip planner", filter_plan_water=_locrows[0][0] if _locrows else "", filter_plan_season="winter", filter_plan_clarity="stained")
+    _pf = keep_filters(VAULT / "dashboards" / "dashboard-trip-planner.md", _pf, ["filter_plan_water", "filter_plan_season", "filter_plan_clarity"])
+    _PLAN = """# Trip planner
+
+Back to @@ROOT@@. Related: [[dashboard-tie-on|What should I tie on]], [[guide-tray-loadouts]], [[moc-region-north-florida]].
+
+> [!info] How this works
+> Pick the water, season and the clarity you expect. The table lists models in my box whose recorded tactics list that season and clarity, ranked by how many of the water's cited cover words (see the water note) they match, then by regional fit. Season and clarity come from each model's recorded tactics; cover words come from the cited water note. It is a matching aid, not a fishing guarantee.
+
+```meta-bind
+INPUT[select(@@WATERS@@, title(Water)):filter_plan_water]
+```
+
+```meta-bind
+INPUT[select(@@SEASONS@@, title(Season)):filter_plan_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic, Tannic or blackwater), option(stained, Stained), option(clear, Clear), title(Expected clarity)):filter_plan_clarity]
+```
+
+```dataviewjs
+const cur = dv.current();
+const water = cur.filter_plan_water, season = cur.filter_plan_season || "winter", clarity = cur.filter_plan_clarity || "stained";
+const loc = dv.page(water);
+if (!loc) { dv.paragraph("Water note not found: " + water); }
+else {
+  const cover = Array.isArray(loc.cover_tags) ? loc.cover_tags : (loc.cover_tags ? [loc.cover_tags] : []);
+  dv.paragraph("Water: " + loc.file.link + " | counties: " + (Array.isArray(loc.counties) ? loc.counties.join(", ") : loc.counties) + " | cited cover words matched to my box: " + (cover.join(", ") || "none cited") + " | season note: [[moc-season-" + season + "]]");
+  const cmap = { tannic: ["tannic", "stained", "muddy"], stained: ["stained", "muddy"], clear: ["clear"] };
+  const rank = { good: 3, situational: 2, poor: 1 };
+  const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+  const rows = [];
+  for (const m of dv.pages("#fishing/lure-model")) {
+    if (!arr(m.seasons).includes(season)) continue;
+    if (!arr(m.clarities).some(c => cmap[clarity].includes(c))) continue;
+    const mine = arr(m.cover).filter(c => cover.includes(c));
+    const fit = m["regional_fit_" + clarity] || "situational";
+    rows.push([m.file.link, m.category, mine.join(", ") || "-", fit, m.total_quantity, mine.length, rank[fit] || 0]);
+  }
+  rows.sort((a, b) => b[5] - a[5] || b[6] - a[6] || b[4] - a[4]);
+  dv.header(3, "Candidates (" + rows.length + ")");
+  dv.table(["Model", "Type", "Matches this water's cover", "Fit (" + clarity + ")", "Lures"], rows.slice(0, 15).map(r => r.slice(0, 5)));
+  if (rows.length > 15) dv.paragraph("Showing the top 15 of " + rows.length + ".");
+}
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-trip-planner.md", fm_block(_pf) + _PLAN.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory"))
+          .replace("@@WATERS@@", opts([(a, b) for a, b, _ in _locrows])).replace("@@SEASONS@@", opts([(x, x.title()) for x in _SE])))
+
+    # ---- color picker
+    _cf = dfm("Color picker", filter_color_clarity="stained", filter_color_family="any", filter_color_confirmed=False)
+    _cf = keep_filters(VAULT / "dashboards" / "dashboard-color-picker.md", _cf, ["filter_color_clarity", "filter_color_family", "filter_color_confirmed"])
+    _fams2 = sorted({it.get("color_family") for it in items if it.get("color_family")})
+    _COL = """# Color picker
+
+Back to @@ROOT@@. Related: [[guide-color-coverage]], [[dashboard-gallery|Lure gallery]], [[guide-north-florida-water-types]].
+
+> [!info] How this works
+> Choose the water clarity and, if you like, one color family. The table lists colorways in my box whose regional-fit label for that clarity is good first, then situational. Labels are rule-based general practice (see the water-types guide), not a catch record.
+
+```meta-bind
+INPUT[select(option(tannic, Tannic or blackwater), option(stained, Stained), option(clear, Clear), title(Water clarity)):filter_color_clarity]
+```
+
+```meta-bind
+INPUT[select(option(any, All color families), @@FAMS@@, title(Color family)):filter_color_family]
+```
+
+`INPUT[toggle(title(Confirmed colors only)):filter_color_confirmed]`
+
+```dataviewjs
+const cur = dv.current();
+const clarity = cur.filter_color_clarity || "stained", fam = cur.filter_color_family || "any", onlyConf = cur.filter_color_confirmed === true;
+const rank = { good: 3, situational: 2, poor: 1 };
+const rows = dv.pages("#fishing/lure")
+  .where(p => (fam === "any" || p.color_family === fam) && (!onlyConf || p.color_confirmed === true))
+  .map(p => ({ p: p, fit: p["regional_fit_" + clarity] || "situational" }))
+  .where(x => x.fit !== "poor")
+  .sort(x => -(rank[x.fit] || 0) * 1000 - (x.p.quantity || 0));
+dv.paragraph(rows.length + " colorways (good first).");
+dv.table(["Lure", "Color", "Family", "Fit", "Qty"], rows.slice(0, 60).map(x => [x.p.file.link, x.p.display_title || x.p.color, x.p.color_family, x.fit, x.p.quantity]));
+if (rows.length > 60) dv.paragraph("Showing the first 60; narrow with the color family.");
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-color-picker.md", fm_block(_cf) + _COL.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")).replace("@@FAMS@@", opts([(x, x.replace('-', ' ').title()) for x in _fams2])))
+
+    # ---- box maintenance and research queue
+    _mf = dfm("Box maintenance", filter_maint_view="hooks")
+    _mf = keep_filters(VAULT / "dashboards" / "dashboard-box-maintenance.md", _mf, ["filter_maint_view"])
+    _MNT = """# Box maintenance and research queue
+
+Back to @@ROOT@@. Related: [[dashboard-needs-review|Needs review]], [[guide-box-analytics]], [[dashboard-inventory|Inventory]].
+
+```meta-bind
+INPUT[select(option(hooks, Hooks and tuning notes), option(status, Not in the box), option(review, Low-confidence identifications), option(specs, Models missing depth or sound), title(Show)):filter_maint_view]
+```
+
+```dataviewjs
+const view = dv.current().filter_maint_view || "hooks";
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const lures = dv.pages("#fishing/lure");
+if (view === "hooks") {
+  const rows = lures.where(p => arr(p.hook_mods).length > 0 || arr(p.review_reasons).some(r => /treble|hook|ring/i.test(String(r))));
+  dv.paragraph(rows.length + " lures with hook notes or hook-related verification notes.");
+  dv.table(["Lure", "Hook mods", "Verification notes"], rows.sort(p => p.file.name).map(p => [p.file.link, arr(p.hook_mods).join("; ") || "-", arr(p.review_reasons).filter(r => /treble|hook|ring/i.test(String(r))).join("; ") || "-"]));
+} else if (view === "status") {
+  const rows = lures.where(p => p.inventory_status && p.inventory_status !== "in-box");
+  dv.paragraph(rows.length + " lures not marked in-box.");
+  dv.table(["Lure", "Status", "Stored"], rows.sort(p => p.file.name).map(p => [p.file.link, p.inventory_status, p.storage_location || "-"]));
+} else if (view === "review") {
+  const rows = lures.where(p => p.needs_human_review === true);
+  dv.paragraph(rows.length + " lures need a human look.");
+  dv.table(["Lure", "Confidence", "Why"], rows.sort(p => p.conf_rank).slice(0, 80).map(p => [p.file.link, p.id_confidence, arr(p.review_reasons).join("; ")]));
+} else {
+  const rows = dv.pages("#fishing/lure-model").where(m => !m.depth_max_ft || !m.sound_profile);
+  dv.paragraph(rows.length + " models missing a recorded depth or sound. Topwater depth is the surface, so it is not a gap in practice.");
+  dv.table(["Model", "Type", "Depth", "Sound", "Lures"], rows.sort(m => m.file.name).map(m => [m.file.link, m.category, m.depth_max_ft ? m.depth_max_ft + " ft" : "unknown", m.sound_profile || "unknown", m.total_quantity]));
+}
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-box-maintenance.md", fm_block(_mf) + _MNT.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
+
+    # ---- water explorer
+    _wf = dfm("Water explorer", filter_water_county="any", filter_water_cover="any")
+    _wf = keep_filters(VAULT / "dashboards" / "dashboard-water-explorer.md", _wf, ["filter_water_county", "filter_water_cover"])
+    _ctags = sorted({t for f_ in (VAULT / "locations").glob("loc-*.md") for t in (yaml.safe_load(re.match(r"---\n(.*?)\n---\n", f_.read_text(encoding="utf8"), re.S).group(1)).get("cover_tags") or [])})
+    _EXP = """# Water explorer
+
+Back to @@ROOT@@. Related: [[moc-region-north-florida]], [[dashboard-trip-planner|Trip planner]], [[guide-north-florida-hydrology]].
+
+> [!info] How this works
+> Filter the cited public waters by county or by a cited cover word. `Cited facts` is the number of sourced claims in the water note: more means a deeper note, fewer means a gap to research.
+
+```meta-bind
+INPUT[select(option(any, Any county), @@COUNTIES@@, title(County)):filter_water_county]
+```
+
+```meta-bind
+INPUT[select(option(any, Any cited cover), @@COVER@@, title(Cited cover word)):filter_water_cover]
+```
+
+```dataviewjs
+const cur = dv.current();
+const county = cur.filter_water_county || "any", cover = cur.filter_water_cover || "any";
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const rows = dv.pages("#fishing/location")
+  .where(p => (county === "any" || arr(p.counties).includes(county)) && (cover === "any" || arr(p.cover_tags).includes(cover)))
+  .sort(p => -(p.claim_count || 0));
+dv.paragraph(rows.length + " waters.");
+dv.table(["Water", "System", "Counties", "Cited facts", "Cited cover"], rows.map(p => [p.file.link, p.system || "-", arr(p.counties).join(", "), p.claim_count, arr(p.cover_tags).join(", ") || "-"]));
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-water-explorer.md", fm_block(_wf) + _EXP.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory"))
+          .replace("@@COUNTIES@@", opts([(c, c) for c in _counties])).replace("@@COVER@@", opts([(c, c.replace('-', ' ')) for c in _ctags])))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"

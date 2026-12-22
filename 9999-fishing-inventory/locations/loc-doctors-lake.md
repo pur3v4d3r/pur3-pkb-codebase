@@ -15,6 +15,11 @@ system: St. Johns River via Doctors Inlet
 counties:
 - Clay
 claim_count: 9
+cover_tags:
+- docks
+- grass-edges
+- shallow-grass
+- submerged-grass
 ---
 # Doctors Lake
 

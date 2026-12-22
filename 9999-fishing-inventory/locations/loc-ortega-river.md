@@ -16,6 +16,7 @@ counties:
 - Duval
 - Clay
 claim_count: 5
+cover_tags: []
 ---
 # Ortega River
 

@@ -28,6 +28,18 @@ depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
 sound_profile: single-knocker
+seasons:
+- pre-spawn
+- post-spawn
+- summer
+clarities:
+- stained
+- clear
+cover:
+- wood
+- riprap
+- chunk-rock
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

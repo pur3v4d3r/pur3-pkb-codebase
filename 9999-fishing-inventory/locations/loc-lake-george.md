@@ -18,6 +18,14 @@ counties:
 - Lake
 - Marion
 claim_count: 20
+cover_tags:
+- docks
+- grass-edges
+- ledges
+- riprap
+- rock
+- shallow-grass
+- submerged-grass
 ---
 # Lake George
 

@@ -16,6 +16,8 @@ counties:
 - Duval
 - St. Johns
 claim_count: 7
+cover_tags:
+- lily-pads
 ---
 # Julington Creek / Durbin Creek
 

@@ -28,6 +28,15 @@ weight_oz: 0.375
 depth_min_ft: 3
 depth_max_ft: 5
 sound_profile: rattle
+clarities:
+- stained
+- muddy
+cover:
+- rock
+- stumps
+- laydowns
+- shallow-grass
+- docks
 depth_mode: fixed-dive
 regional_fit_tannic: strong
 regional_fit_stained: good

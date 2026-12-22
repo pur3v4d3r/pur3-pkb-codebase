@@ -15,6 +15,11 @@ system: Sinkhole lake on edge of Trail Ridge, no named inflow/outflow stated
 counties:
 - Clay
 claim_count: 21
+cover_tags:
+- docks
+- flats
+- ledges
+- points
 ---
 # Kingsley Lake
 

@@ -26,6 +26,21 @@ colorways_in_inventory: 23
 total_quantity: 23
 length_in: 4.5
 weight_oz: 0.75
+seasons:
+- post-spawn
+- summer
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- flats
+- submerged-grass
+- docks
+- laydowns
+- stumps
+- lily-pads
+- points
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

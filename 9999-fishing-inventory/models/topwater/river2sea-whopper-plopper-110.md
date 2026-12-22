@@ -23,6 +23,26 @@ colorways_in_inventory: 7
 total_quantity: 7
 length_in: 4.375
 weight_oz: 1
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+- muddy
+- tannic
+cover:
+- shallow-grass
+- submerged-grass
+- lily-pads
+- docks
+- laydowns
+- points
+- flats
+- open-water
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

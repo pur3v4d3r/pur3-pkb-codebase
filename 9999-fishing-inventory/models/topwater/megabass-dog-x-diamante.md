@@ -28,6 +28,18 @@ length_in: 4.75
 weight_oz: 0.75
 buoyancy: floating
 msrp_usd: 21.99
+seasons:
+- summer
+- fall
+- post-spawn
+clarities:
+- clear
+- stained
+cover:
+- open-water
+- points
+- flats
+- grass-edges
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

@@ -23,6 +23,18 @@ total_quantity: 17
 length_in: 4
 weight_oz: 0.625
 buoyancy: suspending
+seasons:
+- pre-spawn
+- fall
+- winter
+clarities:
+- clear
+- stained
+cover:
+- bluff-walls
+- points
+- ledges
+- open-water
 depth_mode: suspending-fixed
 regional_fit_tannic: situational
 regional_fit_stained: good

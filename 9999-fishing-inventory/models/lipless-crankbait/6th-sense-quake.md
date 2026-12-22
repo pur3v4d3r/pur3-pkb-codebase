@@ -21,6 +21,21 @@ subcategory: lipless
 colorways_in_inventory: 12
 total_quantity: 30
 buoyancy: sinking
+seasons:
+- pre-spawn
+- post-spawn
+- summer
+- fall
+- winter
+clarities:
+- clear
+- stained
+cover:
+- grass-edges
+- submerged-grass
+- flats
+- points
+- ledges
 depth_mode: variable-countdown
 regional_fit_tannic: strong
 regional_fit_stained: good

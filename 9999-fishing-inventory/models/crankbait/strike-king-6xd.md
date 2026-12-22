@@ -27,6 +27,15 @@ length_in: 3
 weight_oz: 1
 depth_min_ft: 17
 depth_max_ft: 17
+seasons:
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- ledges
+- rock
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

@@ -26,6 +26,22 @@ weight_oz: 0.5
 depth_max_ft: 6
 buoyancy: floating
 sound_profile: silent
+seasons:
+- pre-spawn
+- post-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- rock
+- chunk-rock
+- riprap
+- wood
+- stumps
+- points
+- ledges
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

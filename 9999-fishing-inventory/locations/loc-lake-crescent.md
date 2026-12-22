@@ -16,6 +16,12 @@ counties:
 - Putnam
 - Flagler
 claim_count: 16
+cover_tags:
+- docks
+- grass-edges
+- ledges
+- shallow-grass
+- submerged-grass
 ---
 # Lake Crescent
 

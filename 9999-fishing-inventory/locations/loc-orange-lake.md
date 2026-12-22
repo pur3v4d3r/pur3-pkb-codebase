@@ -16,6 +16,12 @@ counties:
 - Alachua
 - Marion
 claim_count: 20
+cover_tags:
+- docks
+- grass-edges
+- lily-pads
+- shallow-grass
+- submerged-grass
 ---
 # Orange Lake
 

@@ -29,6 +29,23 @@ length_in: 2.375
 weight_oz: 0.5
 depth_min_ft: 1
 depth_max_ft: 3
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- fall
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- wood
+- laydowns
+- stumps
+- riprap
+- chunk-rock
+- docks
+- shallow-grass
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

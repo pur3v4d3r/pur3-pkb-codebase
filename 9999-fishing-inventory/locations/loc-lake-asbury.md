@@ -15,6 +15,7 @@ system: Community reservoir near Black Creek (tributary of St. Johns River); pub
 counties:
 - Clay
 claim_count: 3
+cover_tags: []
 ---
 # Lake Asbury
 

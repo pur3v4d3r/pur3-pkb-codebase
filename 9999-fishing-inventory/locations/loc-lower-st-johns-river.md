@@ -18,6 +18,14 @@ counties:
 - Clay
 - Duval
 claim_count: 34
+cover_tags:
+- docks
+- grass-edges
+- ledges
+- riprap
+- rock
+- shallow-grass
+- submerged-grass
 ---
 # Lower St. Johns River (Jacksonville to Palatka)
 

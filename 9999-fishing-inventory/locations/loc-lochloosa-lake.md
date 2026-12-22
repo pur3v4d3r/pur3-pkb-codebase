@@ -15,6 +15,15 @@ system: Orange Creek Basin; Alachua County; Little Lochloosa sub-area
 counties:
 - Alachua
 claim_count: 12
+cover_tags:
+- docks
+- grass-edges
+- laydowns
+- lily-pads
+- shallow-grass
+- stumps
+- submerged-grass
+- wood
 ---
 # Lochloosa Lake
 

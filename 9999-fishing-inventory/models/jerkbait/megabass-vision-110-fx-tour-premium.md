@@ -28,6 +28,20 @@ depth_min_ft: 4
 depth_max_ft: 6
 buoyancy: suspending
 msrp_usd: 24.99
+seasons:
+- pre-spawn
+- fall
+- winter
+- post-spawn
+clarities:
+- clear
+- stained
+cover:
+- points
+- bluff-walls
+- docks
+- open-water
+- submerged-grass
 depth_mode: suspending-fixed
 regional_fit_tannic: situational
 regional_fit_stained: good

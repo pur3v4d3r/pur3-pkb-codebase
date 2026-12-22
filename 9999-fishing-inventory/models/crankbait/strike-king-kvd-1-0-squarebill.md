@@ -28,6 +28,19 @@ weight_oz: 0.25
 depth_min_ft: 2
 depth_max_ft: 4
 sound_profile: silent
+seasons:
+- post-spawn
+- fall
+clarities:
+- clear
+- stained
+cover:
+- flats
+- stumps
+- docks
+- shallow-grass
+- riprap
+- wood
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

@@ -26,6 +26,19 @@ weight_oz: 0.75
 depth_max_ft: 15
 buoyancy: sinking
 sound_profile: rattle
+seasons:
+- pre-spawn
+- fall
+- winter
+clarities:
+- clear
+- stained
+cover:
+- submerged-grass
+- grass-edges
+- ledges
+- points
+- flats
 depth_mode: variable-countdown
 regional_fit_tannic: strong
 regional_fit_stained: good

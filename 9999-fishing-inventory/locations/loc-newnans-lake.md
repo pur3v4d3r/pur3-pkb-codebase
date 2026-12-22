@@ -15,6 +15,15 @@ system: Orange Creek Basin; Alachua County
 counties:
 - Alachua
 claim_count: 18
+cover_tags:
+- docks
+- grass-edges
+- laydowns
+- lily-pads
+- shallow-grass
+- stumps
+- submerged-grass
+- wood
 ---
 # Newnans Lake
 

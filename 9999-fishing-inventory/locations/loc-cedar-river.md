@@ -15,6 +15,7 @@ system: tributary of Ortega River
 counties:
 - Duval
 claim_count: 5
+cover_tags: []
 ---
 # Cedar River
 

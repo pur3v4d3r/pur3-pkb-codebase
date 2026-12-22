@@ -27,6 +27,17 @@ total_quantity: 20
 length_in: 3.375
 weight_oz: 0.4375
 depth_max_ft: 10
+seasons:
+- fall
+clarities:
+- clear
+- stained
+cover:
+- grass-edges
+- submerged-grass
+- wood
+- stumps
+- rock
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

@@ -28,6 +28,19 @@ depth_min_ft: 3
 depth_max_ft: 4
 buoyancy: floating
 sound_profile: silent
+seasons:
+- pre-spawn
+- post-spawn
+- fall
+clarities:
+- clear
+- stained
+cover:
+- wood
+- laydowns
+- stumps
+- riprap
+- chunk-rock
 depth_mode: fixed-dive
 regional_fit_tannic: situational
 regional_fit_stained: good

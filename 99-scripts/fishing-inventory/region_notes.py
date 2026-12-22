@@ -144,7 +144,8 @@ def build(ctx, caches):
         t = fm_block({"type": "fishing-location", "tags": ["fishing", "fishing/location", "fishing/region/north-florida"],
                       "aliases": [w["name"]], "status": "seedling", "certainty": "provisional",
                       "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
-                      "system": w.get("system") or "", "counties": w["counties"], "claim_count": len(w["claims"])})
+                      "system": w.get("system") or "", "counties": w["counties"], "claim_count": len(w["claims"]),
+                      "cover_tags": sorted(box_matches(w)[1])})
         t += f"# {w['name']}\n\n"
         t += (f"> [!abstract] North Florida water\n> {len(w['claims'])} cited facts"
               + (f"; system: {w['system']}" if w.get("system") else "")

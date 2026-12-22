@@ -27,6 +27,21 @@ total_quantity: 3
 length_in: 2.5
 weight_oz: 0.25
 msrp_usd: 19.99
+seasons:
+- spawn
+- post-spawn
+- summer
+- fall
+clarities:
+- clear
+- stained
+cover:
+- shallow-grass
+- grass-edges
+- docks
+- points
+- flats
+- laydowns
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

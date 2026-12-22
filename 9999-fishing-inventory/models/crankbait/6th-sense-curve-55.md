@@ -27,6 +27,16 @@ length_in: 2.5
 weight_oz: 0.375
 depth_min_ft: 5
 depth_max_ft: 9
+seasons:
+- fall
+clarities:
+- clear
+cover:
+- chunk-rock
+- rock
+- flats
+- grass-edges
+- points
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

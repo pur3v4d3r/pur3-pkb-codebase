@@ -27,6 +27,23 @@ colorways_in_inventory: 7
 total_quantity: 7
 length_in: 2.375
 weight_oz: 0.5
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- fall
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- wood
+- laydowns
+- stumps
+- riprap
+- chunk-rock
+- docks
+- shallow-grass
 depth_mode: unknown
 regional_fit_tannic: good
 regional_fit_stained: good

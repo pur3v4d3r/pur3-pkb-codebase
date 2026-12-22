@@ -27,6 +27,19 @@ weight_oz: 1.0
 depth_min_ft: 13
 depth_max_ft: 17
 sound_profile: rattle
+seasons:
+- pre-spawn
+- summer
+- fall
+- winter
+clarities:
+- clear
+cover:
+- ledges
+- points
+- rock
+- stumps
+- bluff-walls
 depth_mode: fixed-dive
 regional_fit_tannic: good
 regional_fit_stained: good

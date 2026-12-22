@@ -26,6 +26,15 @@ colorways_in_inventory: 2
 total_quantity: 2
 length_in: 3
 weight_oz: 0.25
+seasons:
+- post-spawn
+clarities:
+- clear
+cover:
+- points
+- submerged-grass
+- flats
+- docks
 depth_mode: surface
 regional_fit_tannic: strong
 regional_fit_stained: good

@@ -28,6 +28,15 @@ weight_oz: 0.375
 depth_min_ft: 8
 depth_max_ft: 10
 sound_profile: silent
+clarities:
+- clear
+- stained
+cover:
+- points
+- ledges
+- wood
+- grass-edges
+- rock
 depth_mode: fixed-dive
 regional_fit_tannic: weak
 regional_fit_stained: good

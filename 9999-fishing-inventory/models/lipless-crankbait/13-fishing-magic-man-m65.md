@@ -28,6 +28,23 @@ colorways_in_inventory: 3
 total_quantity: 3
 length_in: 2.5
 weight_oz: 0.5
+seasons:
+- pre-spawn
+- post-spawn
+- summer
+- fall
+- winter
+clarities:
+- clear
+- stained
+- muddy
+cover:
+- submerged-grass
+- grass-edges
+- flats
+- points
+- ledges
+- open-water
 depth_mode: variable-countdown
 regional_fit_tannic: good
 regional_fit_stained: good

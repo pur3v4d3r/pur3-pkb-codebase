@@ -11,7 +11,7 @@ created: '2026-12-20'
 modified: '2026-12-20'
 link-up: '[[moc-fishing-tackle-inventory]]'
 filter_clarity: stained
-filter_depth: 3-8
+filter_depth: any
 filter_sound: any
 filter_category: []
 ---
