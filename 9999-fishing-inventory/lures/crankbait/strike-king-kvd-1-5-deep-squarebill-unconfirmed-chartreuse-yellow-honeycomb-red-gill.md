@@ -129,5 +129,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]]
 

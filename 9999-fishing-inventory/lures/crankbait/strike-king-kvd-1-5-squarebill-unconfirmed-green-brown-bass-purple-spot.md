@@ -117,7 +117,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
+- [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 
 ## My notes
 
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]]
 

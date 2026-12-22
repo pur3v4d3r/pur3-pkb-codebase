@@ -170,22 +170,22 @@ Compared with the 1.0, the 1.5 is a bigger, more versatile profile at the same s
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-bright-red-orange-black-ribs|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-orange-tiger-white-belly|DB Craw]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-red-craw-black-ribs|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad]] | 3 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back|Gizzard Shad]] | 2 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-orange-tiger|Green Pump Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-dark-bluegill-green-red-eye|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-green-yellow-bluegill-orange-belly|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad]] | 3 | medium |
+| [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad]] | 2 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-orange-tiger|Green Pump Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-dark-bluegill-green-red-eye|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-green-yellow-bluegill-orange-belly|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]] | 1 | high |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Orange Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Oyster]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] | 1 | medium |
 | [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-rusty-copper-red-metallic|Sam Rayburn Red Craw]] | 1 | high |
 | [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] | 3 | high |

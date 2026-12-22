@@ -116,7 +116,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White body with fine black spec... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Oyster (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -130,5 +130,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-bone-white|Bone / White]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]]
 

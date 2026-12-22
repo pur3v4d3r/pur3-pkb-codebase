@@ -112,7 +112,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[rapala-og-slim-06-unconfirmed-olive-back-pearl-yellow-fin|Unconfirmed — olive back pearl yellow fin (Rapala OG Slim 06 (Ott's Garage Slim))]]
 - [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides (13 Fishing Magic Man 65)]]
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
 
@@ -126,5 +126,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-jerkbait|Jerkbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
+- Other colorways of this model: [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]], [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]]
 

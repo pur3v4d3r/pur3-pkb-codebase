@@ -91,7 +91,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]
 
-- [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
+- [[rebel-pop-r-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
 - [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]] x2 - medium (review)
 - [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth]] x1 - low (review)
 
@@ -101,7 +101,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]]
 
-- [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]] x1 - medium (review)
+- [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
@@ -109,7 +109,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back|Gizzard Shad]] x2 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad]] x2 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-black-back-yellow-stripe-gold-chrome|Unconfirmed — black back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-blue-back-chartreuse-scales|Unconfirmed — blue back and sides with chartreuse-green wash on shoulder]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-gold-olive-metallic|Unconfirmed — metallic gold-olive body]] x1 - medium (review)

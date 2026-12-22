@@ -112,7 +112,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

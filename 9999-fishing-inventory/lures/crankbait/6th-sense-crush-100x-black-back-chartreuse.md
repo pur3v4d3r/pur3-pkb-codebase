@@ -118,7 +118,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[strike-king-red-eyed-shad-unconfirmed-black-back-chartreuse-belly|Unconfirmed - black back chartreuse belly (Strike King Red Eyed Shad)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-black-back-chartreuse-actual-alt1.webp]]

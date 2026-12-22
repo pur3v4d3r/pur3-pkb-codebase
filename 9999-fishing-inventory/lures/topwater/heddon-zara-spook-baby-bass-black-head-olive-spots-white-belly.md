@@ -138,5 +138,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-bluegill-green|Bluegill / Green]]
-- Other colorways of this model: [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]]
+- Other colorways of this model: [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]], [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]]
 

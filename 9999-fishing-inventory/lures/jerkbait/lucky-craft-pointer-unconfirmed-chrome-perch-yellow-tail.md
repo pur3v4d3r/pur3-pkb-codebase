@@ -126,5 +126,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-jerkbait|Jerkbaits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]], [[lucky-craft-pointer-unconfirmed-full-chrome-red-eye|Unconfirmed - full chrome, black scale back, red eye]]
+- Other colorways of this model: [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]], [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
 

@@ -114,7 +114,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-6xd-unconfirmed-silver-bluegill-olive-bars-purple-tail|Unconfirmed — silver bluegill olive bars purp... (Strike King Pro Model 6XD)]]
 - [[strike-king-3xd-unconfirmed-gray-back-purple-tail-yellow-belly|Unconfirmed — gray back purple tail yellow belly (Strike King Pro Model 3XD)]]
-- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
+- [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 
 ## My notes
 

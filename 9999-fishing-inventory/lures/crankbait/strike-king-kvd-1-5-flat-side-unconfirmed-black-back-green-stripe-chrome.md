@@ -117,7 +117,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-flat-side|the model
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
 - [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-black-back-gold-chrome|Unconfirmed — Black back with scale pattern (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]]
+- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]], [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]], [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]], [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]]
 

@@ -112,7 +112,7 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Pearl Chart Belly (Strike King Pro Model 3XD)]]
+- [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-white-blue-sheen-yellow-stripe|Unconfirmed — Pearl-white body with blue sheen (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 > [!example]- Alternate photo views

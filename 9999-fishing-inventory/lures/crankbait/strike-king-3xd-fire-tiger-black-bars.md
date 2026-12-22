@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-perch-firetiger|Perch / Fire Tiger]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]]
+- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
 

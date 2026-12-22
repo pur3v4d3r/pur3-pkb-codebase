@@ -125,5 +125,5 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-custom-specialty|Custom / Specialty]]
-- Other colorways of this model: [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-fire-tiger-black-bars|Firetiger]], [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]]
+- Other colorways of this model: [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]], [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]]
 

@@ -114,7 +114,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-cloud-9-c10-unconfirmed-yellow-green-perch-bars|Unconfirmed — yellow green perch bars (6th Sense Cloud 9 C10)]]
 - [[6th-sense-quake-green-back-yellow-perch-firetiger|Mud Gill (6th Sense Quake Lipless Crankbait)]]
 

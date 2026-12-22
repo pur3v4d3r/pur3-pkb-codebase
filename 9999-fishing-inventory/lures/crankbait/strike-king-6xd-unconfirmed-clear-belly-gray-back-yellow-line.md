@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]], [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]]
+- Other colorways of this model: [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]], [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]], [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]]
 

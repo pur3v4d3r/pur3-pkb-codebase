@@ -46,14 +46,14 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
-- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
+- [[bill-lewis-rat-l-trap-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
 - [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]] x1 - medium (review)
 
 ## [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]
 
 8 colorways, 8 lures.
 
-- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
+- [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]] x1 - medium (review)

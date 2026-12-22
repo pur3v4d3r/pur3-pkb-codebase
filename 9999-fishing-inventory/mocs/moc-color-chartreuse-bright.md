@@ -104,12 +104,12 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]
 
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back]] x1 - medium (review)
+- [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-pearl-gray-back-chartreuse-line|Unconfirmed — pearl white with blue glitter, gray back, yellow-chartreuse lateral line]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-red-gill-black-spot|Unconfirmed — chartreuse with red gill slash, black spot]] x1 - medium (review)
@@ -118,9 +118,9 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]] x1 - high
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]] x1 - high
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-chartreuse-green-speckle-back|Chart Blue Black Splatterback]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-black-back-red-gill|Unconfirmed — chartreuse with black back, red gill slash]] x1 - low (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-holo-scales-black-spot|Unconfirmed — chartreuse-yellow body]] x2 - low (review)
@@ -152,7 +152,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ### [[strike-king-6xd|Strike King Pro Model 6XD]]
 
 - [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] x1 - high
-- [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart]] x1 - medium (review)
+- [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart]] x1 - medium (review)
 - [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] x2 - high
 - [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] x1 - medium (review)
 

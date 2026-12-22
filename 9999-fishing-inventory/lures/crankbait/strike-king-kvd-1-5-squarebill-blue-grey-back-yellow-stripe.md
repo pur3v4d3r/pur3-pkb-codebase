@@ -120,7 +120,7 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-squarebill|the mode
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-2-5-squarebill-blue-back-yellow-stripe-pearl|Sexy Shad (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
 - [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse late... (Strike King KVD 1.0 HC Squarebill (Silent))]]
 
 ## My notes
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart]], [[strike-king-kvd-1-5-squarebill-chartreuse-black-teal-speckle-back|Chart Blue Black Splatterback]]
+- Other colorways of this model: [[strike-king-kvd-1-5-squarebill-black-blue-white-bars|Wicked]], [[strike-king-kvd-1-5-squarebill-bluegill-grey-head-orange-belly|Neon Bluegill]], [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream]], [[strike-king-kvd-1-5-squarebill-bright-red-orange-black-ribs|Chili Craw]]
 

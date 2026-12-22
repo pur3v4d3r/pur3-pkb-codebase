@@ -21,10 +21,10 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 7 colorways, 9 lures.
 
-- [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]] x1 - medium (review)
-- [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone]] x1 - medium (review)
+- [[rebel-pop-r-glow-white-yellow-eye|Bone]] x1 - medium (review)
+- [[rebel-pop-r-white-red-gill-line|Bone]] x1 - medium (review)
 - [[rebel-pop-r-fire-tiger|Fire Tiger]] x1 - high
 - [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]] x2 - high
-- [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
+- [[rebel-pop-r-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
 - [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]] x2 - medium (review)
 - [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth]] x1 - low (review)

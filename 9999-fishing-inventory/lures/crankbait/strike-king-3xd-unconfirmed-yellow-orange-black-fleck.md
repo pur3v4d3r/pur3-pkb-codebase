@@ -118,7 +118,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
+- [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-chartreuse-black-flake|Unconfirmed — Chartreuse-yellow body with gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
 
@@ -134,5 +134,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-fire-tiger-black-bars|Firetiger]]
+- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
 

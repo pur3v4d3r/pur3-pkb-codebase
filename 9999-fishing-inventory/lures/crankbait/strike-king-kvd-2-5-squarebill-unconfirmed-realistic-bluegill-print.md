@@ -117,7 +117,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-bluegill-orange-belly-olive|Orange Bream (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-bluegill-orange-belly-olive|Orange Bream (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-red-eyed-shad-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print (Strike King Red Eyed Shad)]]
 - [[strike-king-red-eyed-shad-2tap-unconfirmed-bluegill-realistic-print|Unconfirmed - bluegill realistic print 2tap (Strike King Red Eyed Shad 2-TAP)]]
 

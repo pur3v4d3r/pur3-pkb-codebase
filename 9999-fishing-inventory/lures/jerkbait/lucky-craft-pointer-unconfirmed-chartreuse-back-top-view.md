@@ -122,5 +122,5 @@ Sources and basis for each spec are on [[lucky-craft-pointer|the model note]].
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-jerkbait|Jerkbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]], [[lucky-craft-pointer-unconfirmed-full-chrome-red-eye|Unconfirmed - full chrome, black scale back, red eye]]
+- Other colorways of this model: [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]], [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, holographic scribble]], [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]], [[lucky-craft-pointer-unconfirmed-chrome-red-head-red-spots|Unconfirmed - chrome with red head and red spots]]
 

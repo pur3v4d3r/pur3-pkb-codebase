@@ -160,7 +160,7 @@ Versus the DRS (single deep rattle) the plain LC 1.5 is the quiet option. Versus
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|American Shad]] | 1 | low |
+| [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]] | 1 | low |
 | [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]] | 1 | low |

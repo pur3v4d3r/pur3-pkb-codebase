@@ -63,8 +63,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 4 colorways, 4 lures.
 
-- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]] x1 - medium (review)
-- [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]] x1 - medium (review)
+- [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]] x1 - medium (review)
+- [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]] x1 - medium (review)
 - [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]] x1 - high
 - [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] x1 - medium (review)
 

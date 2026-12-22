@@ -156,7 +156,7 @@ Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning 
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[heddon-zara-puppy-black-back-chrome-scale|Black Shiner]] | 1 | high |
-| [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]] | 1 | medium |
+| [[heddon-zara-puppy-white-shad-print|G-Finish Shad]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html

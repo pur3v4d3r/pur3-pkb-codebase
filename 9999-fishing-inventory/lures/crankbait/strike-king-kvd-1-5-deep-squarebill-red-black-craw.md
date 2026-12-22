@@ -114,8 +114,8 @@ Sources and basis for each spec are on [[strike-king-kvd-1-5-deep-squarebill|the
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-red-eyed-shad-unconfirmed-bright-red-craw-orange-belly|Unconfirmed - bright red craw orange belly (Strike King Red Eyed Shad)]]
-- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
-- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
+- [[strike-king-6xd-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
 
 ## My notes
 
@@ -129,5 +129,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]]
+- Other colorways of this model: [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]], [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]], [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]], [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]]
 

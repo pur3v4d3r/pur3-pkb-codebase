@@ -121,7 +121,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-lc-1-5-squarebill-unconfirmed-pearl-white-gold-head-hologram|Unconfirmed — pearl white gold head hologram (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
-- [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
+- [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
 
 > [!example]- Alternate photo views
 > ![[6th-sense-crush-100x-unconfirmed-blue-back-holo-white-yellow-throat-actual-alt1.webp]]

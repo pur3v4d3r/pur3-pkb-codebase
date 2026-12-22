@@ -118,7 +118,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[heddon-zara-spook-unconfirmed-olive-flake-back-chrome-belly-black-spot|Unconfirmed - olive flake back chrome belly b... (Heddon Zara Spook 4.5)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, b... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 
 ## My notes

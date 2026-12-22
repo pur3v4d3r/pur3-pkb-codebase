@@ -28,7 +28,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 14 colorways, 17 lures.
 
-- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
+- [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
 - [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]] x1 - low (review)
 - [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow holographic scales]] x1 - medium (review)
 - [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]] x1 - medium (review)

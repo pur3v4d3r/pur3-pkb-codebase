@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]], [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-chartreuse-back-white-belly|Unconfirmed — blue/chartreuse scaled back, white belly, orange throat]], [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-gray-bluegill-purple-tail|Unconfirmed — gray-blue head, chartreuse flank with black spot, purple tail, orange belly]]
+- Other colorways of this model: [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]], [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]], [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]], [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]]
 

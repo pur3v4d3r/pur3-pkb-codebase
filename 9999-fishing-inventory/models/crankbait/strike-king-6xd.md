@@ -156,15 +156,15 @@ Versus the 3XD (2 in, 7/16 oz, 10-12 ft) and 5XD (2.5 in, 5/8 oz, 15 ft) per Tac
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw]] | 1 | medium |
+| [[strike-king-6xd-red-black-craw|Chili Craw]] | 1 | medium |
 | [[strike-king-6xd-blue-back-white-chartreuse-belly|Citrus Shad]] | 1 | high |
-| [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Gizzard Shad]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-realistic-olive-orange-belly-red-eye|Natural Bream]] | 2 | medium |
-| [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad]] | 1 | medium |
+| [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]] | 1 | medium |
+| [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart]] | 1 | medium |
+| [[strike-king-6xd-realistic-olive-orange-belly-red-eye|Natural Bream]] | 2 | medium |
+| [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]] | 1 | medium |
 | [[strike-king-6xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 2 | high |
-| [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Sexy Shad]] | 1 | medium |
-| [[strike-king-6xd-unconfirmed-tan-orange-back-white-belly|TN Shad 2.0]] | 1 | medium |
+| [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]] | 1 | medium |
+| [[strike-king-6xd-tan-orange-back-white-belly|TN Shad 2.0]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-black-gold-olive-back-top-view|Unconfirmed — black gold olive back top view]] | 1 | low |
 | [[strike-king-6xd-unconfirmed-chartreuse-olive-back-red-gill|Unconfirmed — chartreuse olive back red gill]] | 1 | medium |
 | [[strike-king-6xd-unconfirmed-chrome-holographic-blue-tint|Unconfirmed — chrome holographic blue tint]] | 1 | medium |

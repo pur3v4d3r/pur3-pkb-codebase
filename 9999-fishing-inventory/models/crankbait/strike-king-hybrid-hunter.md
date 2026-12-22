@@ -162,7 +162,7 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-hybrid-hunter-chartreuse-black-back-red-gill|Chart Black Back]] | 1 | high |
-| [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]] | 1 | medium |
+| [[strike-king-hybrid-hunter-red-craw-black-bars|Delta Red]] | 1 | medium |
 | [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]] | 1 | high |
 
 > [!methodology-and-sources]- Sources

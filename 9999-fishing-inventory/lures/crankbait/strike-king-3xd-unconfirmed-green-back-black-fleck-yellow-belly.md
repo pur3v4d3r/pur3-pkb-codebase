@@ -115,7 +115,7 @@ Sources and basis for each spec are on [[strike-king-3xd|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-6xd-unconfirmed-lime-green-back-yellow-belly|Green Back/Chart (Strike King Pro Model 6XD)]]
+- [[strike-king-6xd-lime-green-back-yellow-belly|Green Back/Chart (Strike King Pro Model 6XD)]]
 - [[strike-king-3xd-unconfirmed-chartreuse-green-back-black-fleck|Unconfirmed — chartreuse green back black fleck (Strike King Pro Model 3XD)]]
 - [[strike-king-3xd-unconfirmed-lime-back-yellow-belly-spot|Unconfirmed — lime back yellow belly spot (Strike King Pro Model 3XD)]]
 
@@ -131,5 +131,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-fire-tiger-black-bars|Firetiger]]
+- Other colorways of this model: [[strike-king-3xd-black-green-bars|Wicked Firetiger]], [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]], [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]], [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]]
 

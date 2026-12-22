@@ -129,5 +129,5 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-squarebill|the model
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-custom-specialty|Custom / Specialty]]
-- Other colorways of this model: [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill]]
+- Other colorways of this model: [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-spot|Unconfirmed — chartreuse black back spot]]
 

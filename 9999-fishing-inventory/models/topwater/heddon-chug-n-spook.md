@@ -151,7 +151,7 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth]] | 1 | medium |
+| [[heddon-chug-n-spook-cream-white-red-gill|Bone-Orange Mouth]] | 1 | medium |
 | [[heddon-chug-n-spook-unconfirmed-holographic-baitfish|Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources

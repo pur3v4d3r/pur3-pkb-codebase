@@ -117,7 +117,7 @@ Sources and basis for each spec are on [[strike-king-kvd-2-5-squarebill|the mode
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-2-5-squarebill-chartreuse-blue-back|Powder Blue Back Char (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-3xd-unconfirmed-chartreuse-yellow-red-gill|Unconfirmed — chartreuse yellow red gill (Strike King Pro Model 3XD)]]
 

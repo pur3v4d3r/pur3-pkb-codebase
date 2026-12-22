@@ -160,8 +160,8 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-chartreuse-gray-back-red-gill|Chart Black Back]] | 1 | medium |
-| [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-red-orange-black-speckle-craw|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill|Chart Black Back]] | 1 | medium |
+| [[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw|Chili Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars, orange belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gray-silver-black-bars-copper-spots|Unconfirmed — gray/silver body, black bars with blue sheen, copper spots, orange head]] | 1 | medium |
 | [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-gold-black-head-brown-scales|Unconfirmed — metallic gold body, black head/back, brown scale print, black spot]] | 1 | medium |

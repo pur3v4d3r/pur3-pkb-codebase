@@ -21,5 +21,5 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
-- [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
+- [[bill-lewis-rat-l-trap-chrome-black-back-blue-stripe|Chrome Black Back]] x1 - medium (review)
 - [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]] x1 - medium (review)

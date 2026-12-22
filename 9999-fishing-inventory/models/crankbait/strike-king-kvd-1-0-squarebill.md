@@ -166,9 +166,9 @@ The 1.0 runs shallower and smaller than the 1.5 (2-1/4 inch, 3-6 ft) and 2.5 (2-
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart]] | 2 | high |
-| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-bluegill-pale-belly-bars|Chart Perch]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-olive-bluegill-pale-belly-bars|Chart Perch]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] | 1 | high |
-| [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad]] | 1 | medium |
+| [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-green-back-chartreuse-sides-orange-belly|Unconfirmed — dark green back, chartreuse sides, orange belly]] | 1 | medium |
 | [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black bars, orange belly]] | 2 | medium |

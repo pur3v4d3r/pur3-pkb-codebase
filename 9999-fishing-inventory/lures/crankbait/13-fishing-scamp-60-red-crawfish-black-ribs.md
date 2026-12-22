@@ -108,7 +108,7 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Delta Red (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
+- [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
 - [[strike-king-kvd-1-5-hard-knock-squarebill-unconfirmed-dark-red-black-bars-orange-belly|Unconfirmed — dark red back with black bars,... (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-1-0-squarebill-unconfirmed-dark-red-craw-orange-belly|Unconfirmed — dark red craw back with black b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
 

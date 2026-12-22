@@ -106,8 +106,8 @@ Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish (6th Sense Curve 55)]]
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
-- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+- [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red (Strike King KVD 1.5 HC Flat Side Crankbait)]]
+- [[strike-king-6xd-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
 
 ## My notes
 

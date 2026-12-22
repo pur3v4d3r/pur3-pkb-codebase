@@ -129,5 +129,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]]
+- Other colorways of this model: [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]], [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]], [[rebel-pop-r-smooth-silver-black-back|Pearl Black]]
 

@@ -153,7 +153,7 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] | 1 | medium |
+| [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] | 1 | medium |
 | [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]] | 1 | medium |
 | [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]] | 1 | medium |
 | [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]] | 1 | medium |

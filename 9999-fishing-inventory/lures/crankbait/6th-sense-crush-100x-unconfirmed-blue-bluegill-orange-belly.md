@@ -121,7 +121,7 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
+- [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-green-brown-bass-purple-spot|Unconfirmed — green-brown back with dark vert... (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-cloud-9-c10-unconfirmed-olive-green-bluegill-blue-tail|Unconfirmed — olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
 

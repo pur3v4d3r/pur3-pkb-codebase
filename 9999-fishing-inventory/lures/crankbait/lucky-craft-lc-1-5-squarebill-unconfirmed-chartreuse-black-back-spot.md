@@ -137,5 +137,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chrome-black-back-red-gill|Unconfirmed — chrome black back red gill]]
+- Other colorways of this model: [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]], [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]]
 

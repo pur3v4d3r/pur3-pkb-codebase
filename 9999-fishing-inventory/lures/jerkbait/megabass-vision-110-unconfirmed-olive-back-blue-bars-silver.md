@@ -119,7 +119,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[13-fishing-magic-man-m65-unconfirmed-olive-back-silver-sides|Unconfirmed - olive back, silver sides (13 Fishing Magic Man 65)]]
 - [[lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear|Unconfirmed - olive-gold back, pink-silver tr... (Lucky Craft Pointer (SP / Deep Diver))]]
-- [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad (Heddon Zara Spook 4.5)]]
 
 > [!example]- Alternate photo views
 > ![[megabass-vision-110-unconfirmed-olive-back-blue-bars-silver-actual-alt1.webp]]

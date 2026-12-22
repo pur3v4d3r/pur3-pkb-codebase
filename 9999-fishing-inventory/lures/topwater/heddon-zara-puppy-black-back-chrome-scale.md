@@ -126,5 +126,5 @@ Sources and basis for each spec are on [[heddon-zara-puppy|the model note]].
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]]
+- Other colorways of this model: [[heddon-zara-puppy-white-shad-print|G-Finish Shad]]
 

@@ -118,5 +118,5 @@ Sources and basis for each spec are on [[bill-lewis-rat-l-trap|the model note]].
 - Brand: [[moc-brand-bill-lewis|Bill Lewis]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]]
+- Other colorways of this model: [[bill-lewis-rat-l-trap-chrome-black-back-blue-stripe|Chrome Black Back]]
 

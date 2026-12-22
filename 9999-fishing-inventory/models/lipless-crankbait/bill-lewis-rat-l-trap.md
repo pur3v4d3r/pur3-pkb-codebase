@@ -161,7 +161,7 @@ Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[bill-lewis-rat-l-trap-unconfirmed-chrome-black-back-blue-stripe|Chrome Black Back]] | 1 | medium |
+| [[bill-lewis-rat-l-trap-chrome-black-back-blue-stripe|Chrome Black Back]] | 1 | medium |
 | [[bill-lewis-rat-l-trap-unconfirmed-chartreuse-edge-chrome|Unconfirmed - chrome with chartreuse edge]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources

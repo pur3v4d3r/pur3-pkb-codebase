@@ -65,7 +65,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[6th-sense-curve-55|6th Sense Curve 55]]
 
-- [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]] x1 - medium (review)
+- [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]] x1 - medium (review)
 - [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] x1 - medium (review)
 
 ### [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]]
@@ -80,23 +80,23 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[heddon-zara-puppy|Heddon Zara Puppy 3]]
 
-- [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]] x1 - medium (review)
+- [[heddon-zara-puppy-white-shad-print|G-Finish Shad]] x1 - medium (review)
 
 ### [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
-- [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] x1 - medium (review)
+- [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]] x1 - medium (review)
+- [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-gray-back-yellow-sides-blue-tail-holo|Unconfirmed - gray back yellow sides blue tail holo]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-olive-flake-back-chrome-belly-black-spot|Unconfirmed - olive flake back chrome belly black spot]] x1 - medium (review)
 
 ### [[lucky-craft-lv-500|Lucky Craft LV-500 Max]]
 
-- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
+- [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
 
 ### [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]
 
-- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
+- [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
 - [[lucky-craft-pointer-unconfirmed-olive-gold-back-pink-clear|Unconfirmed - olive-gold back, pink-silver translucent sides]] x1 - medium (review)
 
 ### [[megabass-vision-110|Megabass Ito Vision 110]]
@@ -127,12 +127,12 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ### [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]
 
 - [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad]] x1 - high
-- [[strike-king-kvd-1-0-squarebill-unconfirmed-olive-back-pearl-belly-black-spot|Tennessee Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-0-squarebill-unconfirmed-blue-gray-back-chartreuse-line-white-belly|Unconfirmed — blue-gray back, chartreuse lateral line, white belly]] x1 - medium (review)
 
 ### [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed)]]
 
-- [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-green-back-pearl-chartreuse-blue-tint|Unconfirmed — Green-olive back]] x1 - medium (review)
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-green-back-pearl-black-spot|Unconfirmed — Olive-green back fading to pearl sides]] x1 - medium (review)
@@ -145,8 +145,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]]
 
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] x1 - medium (review)
-- [[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line|Sexy Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-back-pearl-sides-black-spot|Unconfirmed — gray-black back, pearl sides, black spot and gill slash]] x1 - medium (review)
 - [[strike-king-kvd-1-5-flat-side-unconfirmed-olive-back-pearl-white|Unconfirmed — olive back, pearl white sides, light orange throat]] x1 - medium (review)
@@ -155,8 +155,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pale-blue-grey-pearl-back|Gizzard Shad]] x3 - medium (review)
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-grey-green-back|Gizzard Shad]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-pale-blue-grey-pearl-back|Gizzard Shad]] x3 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-blue-grey-back-yellow-stripe|Sexy Shad]] x3 - high
 - [[strike-king-kvd-1-5-squarebill-olive-brown-back-pink-pearl|Tennessee Shad]] x1 - high
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scale pattern]] x4 - medium (review)
@@ -175,16 +175,16 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-3xd|Strike King Pro Model 3XD]]
 
-- [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Chartreuse Shad]] x1 - medium (review)
+- [[strike-king-3xd-lavender-gray-back-pearl-white|Chartreuse Shad]] x1 - medium (review)
 - [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line]] x1 - medium (review)
 - [[strike-king-3xd-unconfirmed-pearl-white-tan-back-spot|Unconfirmed — pearl white tan back spot]] x1 - medium (review)
 
 ### [[strike-king-6xd|Strike King Pro Model 6XD]]
 
-- [[strike-king-6xd-unconfirmed-gray-back-pearl-white-spot|Gizzard Shad]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-gray-silver-yellow-line-white-belly|Sexy Shad]] x1 - medium (review)
-- [[strike-king-6xd-unconfirmed-tan-orange-back-white-belly|TN Shad 2.0]] x1 - medium (review)
+- [[strike-king-6xd-gray-back-pearl-white-spot|Gizzard Shad]] x1 - medium (review)
+- [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad]] x1 - medium (review)
+- [[strike-king-6xd-gray-silver-yellow-line-white-belly|Sexy Shad]] x1 - medium (review)
+- [[strike-king-6xd-tan-orange-back-white-belly|TN Shad 2.0]] x1 - medium (review)
 - [[strike-king-6xd-unconfirmed-olive-tan-back-pearl-white-pink-chin|Unconfirmed — olive tan back pearl white pink chin]] x1 - medium (review)
 
 ### [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]]

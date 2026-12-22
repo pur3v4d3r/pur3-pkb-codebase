@@ -113,7 +113,7 @@ Sources and basis for each spec are on [[heddon-zara-spook|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-clear-ghost-with-feather|Clear (Heddon Zara Spook 4.5)]]
 - [[megabass-pop-x-unconfirmed-translucent-amber-cicada|Unconfirmed - translucent amber/yellow body,... (Megabass Pop-X 2.5)]]
 
 ## My notes
@@ -128,5 +128,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]]
+- Other colorways of this model: [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]], [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]], [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]], [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]]
 

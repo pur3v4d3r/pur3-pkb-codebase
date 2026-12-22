@@ -116,7 +116,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-chartreuse-olive-back-white|Unconfirmed — olive-chartreuse back with scal... (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-tan-gray-back-yellow-stripe-pearl|Unconfirmed — Gray-tan scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
-- [[strike-king-6xd-unconfirmed-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
+- [[strike-king-6xd-dark-green-back-silver-yellow-line|Natural Shad (Strike King Pro Model 6XD)]]
 
 ## My notes
 

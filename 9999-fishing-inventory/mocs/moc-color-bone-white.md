@@ -30,11 +30,11 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[heddon-chug-n-spook|Heddon Chug'N Spook]]
 
-- [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth]] x1 - medium (review)
+- [[heddon-chug-n-spook-cream-white-red-gill|Bone-Orange Mouth]] x1 - medium (review)
 
 ### [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
-- [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Bone]] x1 - medium (review)
+- [[heddon-zara-spook-bone-white-red-gill-line|Bone]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-cream-holographic-scales-red-eye|Unconfirmed - cream holographic scales red eye]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-red-head-pearl-white-holographic|Unconfirmed - red head pearl white holographic]] x1 - medium (review)
 
@@ -53,8 +53,8 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]
 
-- [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]] x1 - medium (review)
-- [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone]] x1 - medium (review)
+- [[rebel-pop-r-glow-white-yellow-eye|Bone]] x1 - medium (review)
+- [[rebel-pop-r-white-red-gill-line|Bone]] x1 - medium (review)
 
 ### [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]]
 
@@ -68,7 +68,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]
 
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Oyster]] x1 - medium (review)
+- [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster]] x1 - medium (review)
 - [[strike-king-kvd-1-5-squarebill-unconfirmed-white-light-blue-back|Unconfirmed — white body]] x1 - medium (review)
 
 ### [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]
@@ -79,6 +79,6 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 ### [[strike-king-3xd|Strike King Pro Model 3XD]]
 
-- [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Pearl Chart Belly]] x1 - medium (review)
+- [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly]] x1 - medium (review)
 - [[strike-king-3xd-unconfirmed-white-black-fleck-red-gill-yellow-belly|Unconfirmed — white black fleck red gill yellow belly]] x1 - medium (review)
 

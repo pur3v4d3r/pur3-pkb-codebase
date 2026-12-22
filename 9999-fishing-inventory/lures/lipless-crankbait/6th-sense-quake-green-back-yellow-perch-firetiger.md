@@ -109,7 +109,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[strike-king-kvd-2-5-squarebill-fire-tiger-green|Firetiger (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[river2sea-whopper-plopper-90-black-yellow-dot-scale|Yellow Head (River2Sea Whopper Plopper 90)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 
 ## My notes
 

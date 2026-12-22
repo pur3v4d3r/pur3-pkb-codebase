@@ -156,8 +156,8 @@ Versus the Cloud 9 C10 (8-12 ft, 5/8 oz) it is shallower and lighter, with a rou
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]] | 1 | medium |
-| [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]] | 1 | medium |
+| [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]] | 1 | medium |
+| [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]] | 1 | medium |
 | [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]] | 1 | high |
 | [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]] | 1 | medium |
 

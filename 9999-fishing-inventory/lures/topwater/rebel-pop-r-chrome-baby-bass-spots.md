@@ -134,5 +134,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-rebel|Rebel]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]], [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]], [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]]
+- Other colorways of this model: [[rebel-pop-r-fire-tiger|Fire Tiger]], [[rebel-pop-r-glow-white-yellow-eye|Bone]], [[rebel-pop-r-smooth-silver-black-back|Pearl Black]], [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]]
 

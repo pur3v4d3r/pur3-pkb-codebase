@@ -21,7 +21,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 2 colorways, 2 lures.
 
-- [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth]] x1 - medium (review)
+- [[heddon-chug-n-spook-cream-white-red-gill|Bone-Orange Mouth]] x1 - medium (review)
 - [[heddon-chug-n-spook-unconfirmed-holographic-baitfish|Unconfirmed - dark back, holographic silver/blue sides with black dots, 3D eye]] x1 - medium (review)
 
 ## [[heddon-zara-puppy|Heddon Zara Puppy 3]]
@@ -29,19 +29,19 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 2 colorways, 2 lures.
 
 - [[heddon-zara-puppy-black-back-chrome-scale|Black Shiner]] x1 - high
-- [[heddon-zara-puppy-unconfirmed-white-shad-print|G-Finish Shad]] x1 - medium (review)
+- [[heddon-zara-puppy-white-shad-print|G-Finish Shad]] x1 - medium (review)
 
 ## [[heddon-zara-spook|Heddon Zara Spook 4.5]]
 
 23 colorways, 23 lures.
 
 - [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]] x1 - high
-- [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Bone]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]] x1 - medium (review)
-- [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] x1 - medium (review)
+- [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]] x1 - medium (review)
+- [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]] x1 - medium (review)
+- [[heddon-zara-spook-bone-white-red-gill-line|Bone]] x1 - medium (review)
+- [[heddon-zara-spook-clear-ghost-with-feather|Clear]] x1 - medium (review)
+- [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]] x1 - medium (review)
+- [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] x1 - medium (review)
 - [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated]] x1 - medium (review)
@@ -84,11 +84,11 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 7 colorways, 9 lures.
 
-- [[rebel-pop-r-unconfirmed-glow-white-yellow-eye|Bone]] x1 - medium (review)
-- [[rebel-pop-r-unconfirmed-white-red-gill-line|Bone]] x1 - medium (review)
+- [[rebel-pop-r-glow-white-yellow-eye|Bone]] x1 - medium (review)
+- [[rebel-pop-r-white-red-gill-line|Bone]] x1 - medium (review)
 - [[rebel-pop-r-fire-tiger|Fire Tiger]] x1 - high
 - [[rebel-pop-r-chrome-baby-bass-spots|Ole' Bass]] x2 - high
-- [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
+- [[rebel-pop-r-smooth-silver-black-back|Pearl Black]] x1 - medium (review)
 - [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch sides, yellow eye]] x2 - medium (review)
 - [[rebel-pop-r-unconfirmed-white-back-chrome-crosshatch|Unconfirmed - pearl white back, chrome cross-hatch sides, red mouth]] x1 - low (review)
 

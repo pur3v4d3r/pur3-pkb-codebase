@@ -120,7 +120,7 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[6th-sense-crush-100x-unconfirmed-gray-barred-orange-belly-red-treble|Unconfirmed — gray barred orange belly red tr... (6th Sense Crush 100X Squarebill)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-crush-100x-unconfirmed-olive-green-perch|Unconfirmed — olive green perch (6th Sense Crush 100X Squarebill)]]
 
 > [!example]- Alternate photo views

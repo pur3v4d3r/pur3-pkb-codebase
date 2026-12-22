@@ -119,7 +119,7 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle (Lucky Craft LV-500 Max)]]
 - [[lucky-craft-pointer-unconfirmed-blue-back-chrome-holographic|Unconfirmed - dark blue back, chrome sides, h... (Lucky Craft Pointer (SP / Deep Diver))]]
-- [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner (Heddon Zara Spook 4.5)]]
+- [[heddon-zara-spook-black-back-chrome-sides|Black Shiner (Heddon Zara Spook 4.5)]]
 
 ## My notes
 
@@ -133,5 +133,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-lucky-craft|Lucky Craft]]
 - Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]]
 - Color family: [[moc-color-black-blue|Black / Blue]]
-- Other colorways of this model: [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]], [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]], [[lucky-craft-lv-500-unconfirmed-olive-back-yellow-belly|Unconfirmed - olive back, yellow belly]]
+- Other colorways of this model: [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]], [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]], [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]], [[lucky-craft-lv-500-unconfirmed-gray-translucent-holographic|Unconfirmed - gray translucent holographic]]
 

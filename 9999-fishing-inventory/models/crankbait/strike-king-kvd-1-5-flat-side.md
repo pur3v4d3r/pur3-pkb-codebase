@@ -162,11 +162,11 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-bright-red-black-craw-ribs|Chili Craw]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-dark-red-black-bars-craw|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-flat-side-unconfirmed-pearl-blue-sheen-yellow-line|Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-chartreuse-back-yellow-line-white-belly|Chartreuse Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-bright-red-black-craw-ribs|Chili Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-dark-red-black-bars-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-flat-side-pearl-blue-sheen-yellow-line|Sexy Shad]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-purple-pearl-chrome|Unconfirmed — black back, chrome/pearl sides with purple sheen]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-black-back-green-stripe-chrome|Unconfirmed — black scaled back, green stripe, chrome/silver sides]] | 1 | medium |
 | [[strike-king-kvd-1-5-flat-side-unconfirmed-blue-back-chartreuse-yellow-belly|Unconfirmed — blue back, chartreuse sides, yellow belly]] | 1 | medium |

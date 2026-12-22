@@ -108,8 +108,8 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
-- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
+- [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad (Lucky Craft LV-500 Max)]]
+- [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad (Lucky Craft Pointer (SP / Deep Diver))]]
 - [[6th-sense-quake-unconfirmed-pearl-shad-gold-back-blue-tail|Unconfirmed - pearl shad gold back blue tail (6th Sense Quake Lipless Crankbait)]]
 
 ## My notes

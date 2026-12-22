@@ -155,11 +155,11 @@ Versus the 5XD (2.5 in, 5/8 oz, 15 ft) and 6XD (3 in, 1 oz, 17 ft+) per the same
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill]] | 1 | high |
-| [[strike-king-3xd-unconfirmed-lavender-gray-back-pearl-white|Chartreuse Shad]] | 1 | medium |
-| [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw]] | 1 | medium |
-| [[strike-king-3xd-unconfirmed-dark-red-black-tiger-craw|Delta Red]] | 1 | medium |
+| [[strike-king-3xd-lavender-gray-back-pearl-white|Chartreuse Shad]] | 1 | medium |
+| [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw]] | 1 | medium |
+| [[strike-king-3xd-dark-red-black-tiger-craw|Delta Red]] | 1 | medium |
 | [[strike-king-3xd-fire-tiger-black-bars|Firetiger]] | 4 | high |
-| [[strike-king-3xd-unconfirmed-pearl-white-translucent-two-spots|Pearl Chart Belly]] | 1 | medium |
+| [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly]] | 1 | medium |
 | [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char]] | 1 | high |
 | [[strike-king-3xd-unconfirmed-black-back-chrome-yellow-line|Unconfirmed — black back chrome yellow line]] | 1 | medium |
 | [[strike-king-3xd-unconfirmed-black-back-pearl-yellow-line|Unconfirmed — black back pearl yellow line]] | 1 | medium |

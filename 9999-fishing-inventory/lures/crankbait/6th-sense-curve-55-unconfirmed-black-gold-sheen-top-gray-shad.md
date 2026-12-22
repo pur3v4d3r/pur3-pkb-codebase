@@ -137,5 +137,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-shad-natural|Shad / Natural]]
-- Other colorways of this model: [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]]
+- Other colorways of this model: [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]], [[6th-sense-curve-55-orange-craw-black-bars|Boiled Crawfish]]
 

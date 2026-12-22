@@ -27,7 +27,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 9 colorways, 10 lures.
 
-- [[lucky-craft-lc-1-5-squarebill-unconfirmed-dark-back-holo-scale-flash|American Shad]] x1 - low (review)
+- [[lucky-craft-lc-1-5-squarebill-dark-back-holo-scale-flash|American Shad]] x1 - low (review)
 - [[lucky-craft-lc-1-5-squarebill-unconfirmed-black-crackle-chartreuse-belly|Unconfirmed — black crackle chartreuse belly]] x1 - low (review)
 - [[lucky-craft-lc-1-5-squarebill-unconfirmed-blue-back-olive-gold-sides|Unconfirmed — blue back olive gold sides]] x1 - low (review)
 - [[lucky-craft-lc-1-5-squarebill-unconfirmed-chartreuse-black-back-no-spot|Unconfirmed — chartreuse black back no spot]] x1 - low (review)
@@ -41,7 +41,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 8 colorways, 8 lures.
 
-- [[lucky-craft-lv-500-unconfirmed-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
+- [[lucky-craft-lv-500-pearl-chartreuse-lateral-stripe|Chartreuse Shad]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-silver-holographic-squiggle|Unconfirmed - black-silver back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-blue-back-holographic-squiggle|Unconfirmed - blue back, holographic squiggle]] x1 - medium (review)
 - [[lucky-craft-lv-500-unconfirmed-black-back-chartreuse-belly-holo|Unconfirmed - blue-black back, chartreuse belly, holographic scales]] x1 - medium (review)
@@ -54,7 +54,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 14 colorways, 17 lures.
 
-- [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
+- [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]] x2 - medium (review)
 - [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]] x1 - low (review)
 - [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow holographic scales]] x1 - medium (review)
 - [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]] x1 - medium (review)

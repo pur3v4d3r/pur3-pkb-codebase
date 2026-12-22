@@ -145,7 +145,7 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[lucky-craft-pointer-unconfirmed-pearl-chartreuse-stripe|Chartreuse Shad]] | 2 | medium |
+| [[lucky-craft-pointer-pearl-chartreuse-stripe|Chartreuse Shad]] | 2 | medium |
 | [[lucky-craft-pointer-unconfirmed-chartreuse-back-top-view|Unconfirmed - bright chartreuse back (top view only)]] | 1 | low |
 | [[lucky-craft-pointer-unconfirmed-holographic-scale-silver|Unconfirmed - chrome body with rainbow holographic scales]] | 1 | medium |
 | [[lucky-craft-pointer-unconfirmed-chrome-perch-yellow-tail|Unconfirmed - chrome perch with yellow tail tip]] | 1 | medium |

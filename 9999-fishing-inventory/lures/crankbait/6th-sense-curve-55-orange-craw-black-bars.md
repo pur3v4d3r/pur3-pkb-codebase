@@ -120,8 +120,8 @@ Sources and basis for each spec are on [[6th-sense-curve-55|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[6th-sense-quake-bright-orange-craw-black-bars|Boiled Crawfish (6th Sense Quake Lipless Crankbait)]]
-- [[strike-king-6xd-unconfirmed-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
-- [[strike-king-3xd-unconfirmed-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
+- [[strike-king-6xd-red-black-craw|Chili Craw (Strike King Pro Model 6XD)]]
+- [[strike-king-3xd-bright-orange-red-black-craw|Chili Craw (Strike King Pro Model 3XD)]]
 
 ## My notes
 
@@ -135,5 +135,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-6th-sense|6th Sense]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-craw-red|Craw / Red]]
-- Other colorways of this model: [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]], [[6th-sense-curve-55-unconfirmed-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-unconfirmed-gray-purple-shad-willow-blade|Bluegill Spawn]]
+- Other colorways of this model: [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn]], [[6th-sense-curve-55-gray-purple-shad-willow-blade|Bluegill Spawn]], [[6th-sense-curve-55-unconfirmed-black-gold-sheen-top-gray-shad|Unconfirmed — black gold sheen top gray shad]]
 

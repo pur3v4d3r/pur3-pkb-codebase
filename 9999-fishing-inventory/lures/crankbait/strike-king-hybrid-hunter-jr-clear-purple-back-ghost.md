@@ -136,5 +136,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-translucent-ghost|Translucent / Ghost]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]], [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]], [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back]], [[strike-king-hybrid-hunter-jr-gold-holographic|Gold Black]], [[strike-king-hybrid-hunter-jr-red-craw-black-bars|Delta Red]]
 

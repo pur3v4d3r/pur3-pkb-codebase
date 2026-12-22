@@ -151,14 +151,14 @@ Against the standard KVD 1.5 (3-6 ft) it dives roughly four feet deeper; against
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-solid-black-dark|Brown Craw]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-solid-black-dark|Brown Craw]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-red-black-craw|Chili Craw]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-red-brown-craw|Delta Red]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-dark-bluegill-olive-gold|Natural Bream]] | 1 | medium |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-olive-bluegill-red-hooks|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-dark-bluegill-olive-gold|Natural Bream]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-olive-bluegill-red-hooks|Natural Bream]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-dark-purple-back-bluegill-olive|Neon Bluegill]] | 1 | high |
 | [[strike-king-kvd-1-5-deep-squarebill-chartreuse-blue-back-black-spot|Powder Blue Back Char]] | 1 | high |
-| [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] | 1 | medium |
+| [[strike-king-kvd-1-5-deep-squarebill-blue-gray-back-pearl-chartreuse-lateral|Sexy Shad]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-bright-green-chartreuse-black-speckle|Unconfirmed — Bright lime/green back fading to chartreuse yellow sides and belly]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-chartreuse-brown-craw|Unconfirmed — Chartreuse yellow body with brown/orange tiger-barred back]] | 1 | medium |
 | [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-gray-back-pearl-shad-spot|Unconfirmed — Gray/smoke back]] | 1 | medium |

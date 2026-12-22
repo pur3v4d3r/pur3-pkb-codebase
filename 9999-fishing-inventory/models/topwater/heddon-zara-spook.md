@@ -162,12 +162,12 @@ Versus the Zara Puppy (3 in, 1/4 oz): the Puppy is for spinning gear, smaller fo
 | Colorway | Qty | Confidence |
 |---|---|---|
 | [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass]] | 1 | high |
-| [[heddon-zara-spook-unconfirmed-black-back-chrome-sides|Black Shiner]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-black-gold-bars-feather|Black Shore Minnow]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-bone-white-red-gill-line|Bone]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-clear-ghost-with-feather|Clear]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-black-head-smoke-flake-body-feather|Flitter Shad]] | 1 | medium |
-| [[heddon-zara-spook-unconfirmed-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] | 1 | medium |
+| [[heddon-zara-spook-black-back-chrome-sides|Black Shiner]] | 1 | medium |
+| [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow]] | 1 | medium |
+| [[heddon-zara-spook-bone-white-red-gill-line|Bone]] | 1 | medium |
+| [[heddon-zara-spook-clear-ghost-with-feather|Clear]] | 1 | medium |
+| [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad]] | 1 | medium |
+| [[heddon-zara-spook-blue-head-pink-purple-holo-shad|G-Finish Blue Shad]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-blue-gray-back-yellow-sides-black-spot|Unconfirmed - blue gray back yellow sides black spot]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-chartreuse-edge-clear-silver-foil-red-gill|Unconfirmed - chartreuse edge clear silver foil red gill]] | 1 | medium |
 | [[heddon-zara-spook-unconfirmed-chrome-nickel-plated|Unconfirmed - chrome nickel plated]] | 1 | medium |

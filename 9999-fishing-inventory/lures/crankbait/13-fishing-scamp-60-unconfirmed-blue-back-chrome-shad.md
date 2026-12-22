@@ -111,8 +111,8 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-silver-grey-chrome-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
+- [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[rebel-pop-r-unconfirmed-chrome-black-back-crosshatch|Unconfirmed - black back, chrome cross-hatch... (Rebel Pop-R (P60) 2.5)]]
 
 > [!example]- Alternate photo views

@@ -137,5 +137,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-strike-king|Strike King]]
 - Category: [[moc-category-crankbait|Crankbaits]]
 - Color family: [[moc-color-chartreuse-bright|Chartreuse / Bright]]
-- Other colorways of this model: [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]], [[strike-king-hybrid-hunter-unconfirmed-red-craw-black-bars|Delta Red]]
+- Other colorways of this model: [[strike-king-hybrid-hunter-lilac-pearl-chartreuse-belly|Sweet Shad]], [[strike-king-hybrid-hunter-red-craw-black-bars|Delta Red]]
 

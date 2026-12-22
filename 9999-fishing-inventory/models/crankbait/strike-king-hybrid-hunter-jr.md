@@ -162,10 +162,10 @@ Versus the full-size Hybrid Hunter (3.5 in, 1 oz, 3-5 ft per Tackle Warehouse): 
 
 | Colorway | Qty | Confidence |
 |---|---|---|
-| [[strike-king-hybrid-hunter-jr-unconfirmed-blue-black-chrome-baitfish|Chrome Blue Back]] | 1 | medium |
-| [[strike-king-hybrid-hunter-jr-unconfirmed-red-craw-black-bars|Delta Red]] | 1 | medium |
+| [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back]] | 1 | medium |
+| [[strike-king-hybrid-hunter-jr-red-craw-black-bars|Delta Red]] | 1 | medium |
 | [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple]] | 1 | high |
-| [[strike-king-hybrid-hunter-jr-unconfirmed-gold-holographic|Gold Black]] | 1 | medium |
+| [[strike-king-hybrid-hunter-jr-gold-holographic|Gold Black]] | 1 | medium |
 
 > [!methodology-and-sources]- Sources
 > - https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Jr_Crankbait/descpage-SKHHJR.html

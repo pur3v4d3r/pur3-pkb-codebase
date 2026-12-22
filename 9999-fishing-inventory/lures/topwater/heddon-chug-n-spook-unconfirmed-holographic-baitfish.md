@@ -108,7 +108,7 @@ No length, weight or depth is confirmed for this model yet. Any other cited spec
 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
-- [[rebel-pop-r-unconfirmed-smooth-silver-black-back|Pearl Black (Rebel Pop-R (P60) 2.5)]]
+- [[rebel-pop-r-smooth-silver-black-back|Pearl Black (Rebel Pop-R (P60) 2.5)]]
 - [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
 
 ## My notes
@@ -123,5 +123,5 @@ Closest by visible finish, from a text-similarity match of the color description
 - Brand: [[moc-brand-heddon|Heddon]]
 - Category: [[moc-category-topwater|Topwater Baits]]
 - Color family: [[moc-color-chrome-flash|Chrome / Flash]]
-- Other colorways of this model: [[heddon-chug-n-spook-unconfirmed-cream-white-red-gill|Bone-Orange Mouth]]
+- Other colorways of this model: [[heddon-chug-n-spook-cream-white-red-gill|Bone-Orange Mouth]]
 

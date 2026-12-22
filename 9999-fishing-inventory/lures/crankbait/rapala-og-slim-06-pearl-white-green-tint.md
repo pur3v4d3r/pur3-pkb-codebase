@@ -120,7 +120,7 @@ Sources and basis for each spec are on [[rapala-og-slim-06|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-1-5-deep-squarebill-unconfirmed-white-black-speckle-red-gill|Unconfirmed — White/pearl body (Strike King KVD 1.5 Deep Diver Squarebill (catalog name unconfirmed))]]
-- [[strike-king-kvd-1-5-squarebill-unconfirmed-pearl-beige-orange-blush|Oyster (Strike King KVD 1.5 HC Squarebill (Silent))]]
+- [[strike-king-kvd-1-5-squarebill-pearl-beige-orange-blush|Oyster (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-2-5-squarebill-unconfirmed-pearl-olive-back|Unconfirmed — Pearl-white body with olive-gre... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 
 ## My notes
