@@ -355,6 +355,44 @@ def main():
         for m_ in models:
             if m_ not in sub:
                 add("WARN", "substitutes", m_, "model missing from substitutes.json (re-run 25)")
+    # (f) Phase 4 technique layer
+    _v = Path(__file__).parent / "29_validate_techniques.py"
+    if _v.exists():
+        r = subprocess.run([sys.executable, str(_v)], capture_output=True, text=True, timeout=120, env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"})
+        if r.returncode != 0:
+            add("ERROR", "technique-schema", "data/techniques", " | ".join(r.stdout.strip().splitlines()[:3]))
+    tdir = DATA / "techniques"
+    seen_slugs = {}
+    for f in sorted(tdir.glob("*.json")) if tdir.exists() else []:
+        if f.name.startswith("_"):
+            continue
+        rec = json.loads(f.read_text(encoding="utf8"))
+        hits = list((VAULT / "techniques").rglob("tech-" + rec["technique_slug"] + ".md"))
+        if len(hits) != 1:
+            add("ERROR", "technique-note", rec["technique_slug"], "expected exactly one note, found %d" % len(hits)); continue
+        txt = hits[0].read_text(encoding="utf8")
+        m_ = re.search(r"^technique_slug: (\S+)", txt, re.M)
+        if not m_ or m_.group(1) != rec["technique_slug"]:
+            add("ERROR", "technique-note", rec["technique_slug"], "frontmatter technique_slug mismatch")
+        if rec["technique_slug"] in seen_slugs:
+            add("ERROR", "technique-note", rec["technique_slug"], "duplicate slug")
+        seen_slugs[rec["technique_slug"]] = 1
+        for k in ("rigging", "gear", "retrieve", "mistakes", "north_florida", "conditions_claims"):
+            for c in rec.get(k, []):
+                if c["url"] not in txt or (c.get("quote") or "")[:40] not in txt:
+                    add("ERROR", "technique-citation", rec["technique_slug"], "claim url/quote missing from note: %s" % c["text"][:40])
+        for c in rec.get("ai_supplied", []):
+            first = c["text"][:50]
+            for ln in txt.splitlines():
+                if first in ln and not ln.lstrip().startswith(">"):
+                    add("ERROR", "technique-ai-callout", rec["technique_slug"], "AI-supplied text outside callout: %s" % first); break
+            if re.search(r"\b(bag limit|creel|size limit|slot limit|licen[sc]e|closed season)\b", c["text"], re.I):
+                add("ERROR", "technique-regulation", rec["technique_slug"], "AI text restates a regulation")
+        if "AI-supplied - NOT source material" not in txt and rec.get("ai_supplied"):
+            add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_supplied exists but the labelled callout is missing")
+    gap = VAULT / "dashboards" / "dashboard-shopping-gaps.md"
+    if gap.exists() and "tech-" in gap.read_text(encoding="utf8"):
+        add("ERROR", "technique-shopping", "dashboard-shopping-gaps", "technique notes must never feed shopping gaps")
     print("phase3 checks: %d region claims scanned" % nclaims)
 
     # ---- report

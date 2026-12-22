@@ -240,6 +240,10 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 > - https://www.tacklewarehouse.com/Strike_King_Red_Eye_Shad/descpage-SKRES.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

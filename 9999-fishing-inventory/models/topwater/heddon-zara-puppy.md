@@ -202,6 +202,15 @@ Versus the Zara Spook (4.5 in, 3/4 oz): the Puppy is easier to cast on spinning 
 > - Color chart: https://www.tacklewarehouse.com/Heddon_Zara_Puppy_Walking_Bait/descpage-HZP3.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

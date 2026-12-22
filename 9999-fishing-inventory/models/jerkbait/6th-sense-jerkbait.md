@@ -194,6 +194,13 @@ The candidate Provoke 106X is 4.17 in, 1/2 oz, 3-5 ft; the 106DD dives deeper an
 > - https://6thsensefishing.com/products/provoke-106-series
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-suspending-jerkbait|Suspending Jerkbait]]
+- [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]
+- [[tech-floating-minnow-twitch|Floating Minnow Twitching]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

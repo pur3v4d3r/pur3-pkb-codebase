@@ -198,6 +198,15 @@ Versus the 90 and 75: the 110 is bigger and heavier (1 oz vs about 1/2 oz) and c
 > - Color chart: https://www.fishermanswarehouse.com/www/site/web/product/river2sea-whopper-plopper-110/127513
 > Researched 2026-12-20 (claude-session4-research-agent).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -212,6 +212,15 @@ Against the Dog-X Diamante, the Pop-X is a short-range, noisy popper for cover a
 > - Color chart: https://www.tacklewarehouse.com/Megabass_Pop_X/descpage-MBPOPX.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

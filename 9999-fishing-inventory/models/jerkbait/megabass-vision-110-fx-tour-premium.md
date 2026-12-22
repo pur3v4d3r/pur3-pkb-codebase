@@ -209,6 +209,13 @@ Against the standard Vision 110 in this inventory, it shares the length, weight 
 > - Color chart: https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_FX_Tour_Premium_Jerkbaits/descpage-MBFXTP.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-suspending-jerkbait|Suspending Jerkbait]]
+- [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]
+- [[tech-floating-minnow-twitch|Floating Minnow Twitching]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -215,6 +215,10 @@ Versus the squarebills in this set it is a deep, ripping search bait; versus oth
 > - Color chart: https://www.tacklewarehouse.com/Lucky_Craft_LV_500_Lipless_Crankbaits/descpage-LCLV500.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

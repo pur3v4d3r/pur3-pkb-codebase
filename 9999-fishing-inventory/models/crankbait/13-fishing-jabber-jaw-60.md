@@ -216,6 +216,13 @@ Versus the Scamp 60 and 1.5: the Scamp is a quiet plastic-lip squarebill for cle
 > - Color chart: https://www.opticsplanet.com/13-fishing-jabber-jaw-deep-hybrid-squarebill-1-2oz-7-9lb.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

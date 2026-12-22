@@ -224,6 +224,10 @@ Versus a Bill Lewis Floating Rat-L-Trap (3 in, 1/3 oz): the floating version is 
 > - Color chart: https://www.tacklewarehouse.com/Bill_Lewis_Rat-L-Trap/descpage-RT5.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -228,6 +228,13 @@ Against the 1.5 squarebill (3-6 ft) the Flat Side runs a few feet deeper with a 
 > - Color chart: https://www.tacklewarehouse.com/Strike_King_KVD_HC_Flat_Side_15_Crankbait/descpage-SKKVDFS.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

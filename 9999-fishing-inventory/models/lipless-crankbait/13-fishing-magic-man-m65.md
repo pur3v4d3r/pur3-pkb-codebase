@@ -201,6 +201,10 @@ Versus the Cliff Banger and the squarebills: the Magic Man has no lip, sinks, an
 > - https://fishandsave.com/a/s/products/13-fishing-magic-man-65-2-1-2-1-2-oz
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

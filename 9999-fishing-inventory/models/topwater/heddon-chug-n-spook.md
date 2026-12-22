@@ -197,6 +197,15 @@ Versus the Zara Spook: the Spook is quieter and walks wider; the Chug'N makes no
 > - Color chart: https://www.tacklewarehouse.com/Heddon_Chugn_Spook_Walking_Bait/descpage-HCS.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

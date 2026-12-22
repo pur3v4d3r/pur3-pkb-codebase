@@ -216,6 +216,13 @@ Versus the Hybrid Hunter Jr (3 in, 1/2 oz, 2-4 ft per Tackle Warehouse): the ful
 > - https://www.tacklewarehouse.com/Strike_King_Hybrid_Hunter_Crankbait/descpage-SKHH.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

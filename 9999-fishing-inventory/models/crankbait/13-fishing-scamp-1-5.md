@@ -201,6 +201,13 @@ Likely the same bait as the Scamp 60; the 2.5 (2-3/4 in, 3/4 oz, 3 to 5 ft per a
 > - Color chart: https://www.sportsmans.com/fishing-gear-supplies/lures-bait/hard-baits/13-fishing-scamp-square-bill-crankbait/p/p200506
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

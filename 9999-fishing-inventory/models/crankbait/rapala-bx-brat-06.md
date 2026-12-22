@@ -196,6 +196,13 @@ Versus the OG Slim 06: both are rated to about 6 ft, but the BX Brat is a square
 > - Color chart: https://landbigfish.com/Rapala/Rapala-BX-Brat
 > Researched 2026-12-20 (claude-session4-research-agent).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

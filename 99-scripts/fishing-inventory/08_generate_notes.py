@@ -193,6 +193,13 @@ def main():
     by_model = defaultdict(list)
     for i in items:
         by_model[i["model_slug"]].append(i)
+    TAX = json.loads((WORK / "techniques" / "_taxonomy.json").read_text(encoding="utf8")) if (WORK / "techniques" / "_taxonomy.json").exists() else {"families": {}, "techniques": []}
+    TREC = {t["slug"]: json.loads((WORK / "techniques" / f"{t['slug']}.json").read_text(encoding="utf8")) for t in TAX["techniques"]}
+    TFAMS = {k: v["name"] for k, v in TAX["families"].items()}
+    TECH_BY_CAT = defaultdict(list)
+    for _t in TAX["techniques"]:
+        for _c in TREC[_t["slug"]]["model_categories"]:
+            TECH_BY_CAT[_c].append(_t["slug"])
     missing = [i["item_slug"] for i in items if i["model_slug"] not in models]
     assert not missing, missing
 
@@ -525,6 +532,9 @@ def main():
                 lines.append(f"- Color chart: {prov['official_color_chart_url']}")
             b.append("> [!methodology-and-sources]- Sources\n" + "\n".join("> " + l for l in lines) +
                      f"\n> Researched {prov.get('researched_at', '')} ({prov.get('researched_by', '')}).\n")
+        _tq = [x for x in TECH_BY_CAT.get(cat, []) if TREC[x].get("status") != "planned"]
+        if _tq:
+            b.append("## Techniques for this bait\n\n" + "\n".join(f"- {wl('tech-' + x, TREC[x]['name'])}" for x in _tq[:12]) + "\n")
         b.append("## My notes\n")
         b.append(f"{UN_START}\n{usernotes if usernotes is not None else ''}\n{UN_END}\n")
         b.append("---\n\n# Related Topics for PKB Expansion\n")
@@ -598,6 +608,7 @@ def main():
               ("guide-box-analytics", "Box gaps and redundancy"),
               ("guide-north-florida-water-types", "North Florida water types"),
               ("guide-waters-by-type", "Waters by type, clarity and gauges"),
+              ("guide-technique-by-conditions", "Technique by conditions"),
               ("glossary-fishing-terms", "Glossary")]
 
     def mqty(s):
@@ -1035,6 +1046,23 @@ def main():
         pv = VAULT / "_private" / "spots"; pv.mkdir(parents=True, exist_ok=True)
         (pv / "_spot-template.md").write_text("---\ntype: fishing-spot-private\ntags: [fishing/spot/private]\nwater: \nvisited: \n---\n# Spot name\n\n- Access / parking:\n- Cover / depth:\n- What worked:\n", encoding="utf8", newline="\n")
 
+    # ------------------------------------------------------------------ technique layer (Phase 4)
+    import technique_notes as _tn
+    _tlocs = []
+    for f_ in sorted((VAULT / "locations").rglob("loc-*.md")):
+        _m = re.match(r"---\n(.*?)\n---\n", f_.read_text(encoding="utf8"), re.S)
+        _y = yaml.safe_load(_m.group(1)) if _m else {}
+        if _y.get("fishable") is False:
+            continue
+        _tlocs.append({"slug": f_.stem, "title": (_y.get("aliases") or [f_.stem])[0], "cover_tags": _y.get("cover_tags") or []})
+    _tout = _tn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, models=models, mlink=mlink, model_title=model_title,
+                           tax=TAX, recs=TREC, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
+    for _old in list((VAULT / "techniques").rglob("*.md")) if (VAULT / "techniques").exists() else []:
+        if str(_old.relative_to(VAULT)).replace("\\", "/") not in _tout:
+            _old.unlink()
+    for _rel, _txt in _tout.items():
+        write(VAULT / _rel, _txt)
+
     md = sum(1 for i in items if i["id_confidence"] == "medium")
     lo = sum(1 for i in items if i["id_confidence"] == "low")
     root = fm_block({"type": "moc", "tags": ["moc", "fishing", "fishing/inventory"], "aliases": ["Fishing Tackle Inventory", "Tackle Inventory MOC"],
@@ -1047,6 +1075,7 @@ def main():
     root += "## Brands\n\n" + "\n".join(f"- {wl(moc_brand(b), b)}" for b in brands) + "\n\n"
     root += "## Color families\n\n" + "\n".join(f"- {wl(moc_color(f), FAM_LABEL[f])}" for f in fams) + "\n\n"
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
+    root += "## Techniques\n\n- [[moc-fishing-techniques|Fishing Techniques]] (" + str(len(TAX["techniques"])) + " technique deep dives in " + str(len(TFAMS)) + " families)\n- [[dashboard-which-technique|Which technique now]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-inventory-pending|Inventory pending]], [[guide-technique-by-conditions|Technique by conditions]]\n\n"
     root += LOC_MOC_LINK
     root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
@@ -1220,7 +1249,7 @@ dv.table(head, unknown.map(r => r.slice(0, 7)));
     _locs = sorted(f.stem for f in (VAULT / "locations").rglob("loc-*.md"))
     _trip_fm = {"type": "fishing-trip", "tags": ["fishing/trip/private"], "date": "", "water": "", "time_of_day": "",
                 "clarity": "", "water_temp_f": None, "wind": "", "front_or_weather": "", "fish_caught": 0, "biggest_lb": None,
-                "lures_used": [], "best_lure": "", "what_worked": "", "what_did_not": "", "verify_next": ""}
+                "lures_used": [], "best_lure": "", "techniques_used": [], "best_technique": "", "what_worked": "", "what_did_not": "", "verify_next": ""}
     _TRIP_BODY = """# Trip: water, date
 
 > Duplicate `_private/trips/_trip-template.md` (same fields as the block above) and rename the copy `YYYY-MM-DD-water.md`. Logs there are gitignored (the repo is public), so spots, times and catches stay on your machine. The [[dashboard-trips|trip dashboard]] reads that folder.
@@ -1228,6 +1257,7 @@ dv.table(head, unknown.map(r => r.slice(0, 7)));
 - `water`: a location slug, e.g. @@LOCS@@. Other water: any text.
 - `clarity`: tannic, stained or clear. `time_of_day`: dawn, morning, midday, afternoon, dusk or night.
 - `lures_used`: model slugs from the box, as a YAML list (e.g. `strike-king-kvd-1-5-squarebill`). Use the exact `model_slug` of the model note.
+- `techniques_used`: technique slugs (the note name without the `tech-` prefix, e.g. `texas-rig`, `football-jig`) as a YAML list; `best_technique`: one slug. The trip dashboard rolls fish up per technique.
 - `best_lure`: one model slug. Put what you learned about depth, sound or buoyancy in `what_worked` so the model note can be updated.
 
 ## Conditions
@@ -1245,7 +1275,7 @@ dv.table(head, unknown.map(r => r.slice(0, 7)));
     (_tp / "_trip-template.md").write_text("---\n" + jdump_yaml({**_trip_fm, "type": "fishing-trip-template"}) + "---\n" + _TRIP_BODY.replace("@@LOCS@@", "loc-lake-george"), encoding="utf8", newline="\n")
     _TRIPS = """# Trip logs
 
-Back to @@ROOT@@. Template: [[template-trip-log]]. Regional context: [[moc-region-north-florida]].
+Back to @@ROOT@@. Template: [[template-trip-log]]. Regional context: [[moc-region-north-florida]]. Techniques: [[moc-fishing-techniques|Fishing Techniques]].
 
 > [!warning] Private data
 > Logs live in `_private/trips/` (gitignored). This dashboard only shows them on your machine; it is empty until you add a log.
@@ -1281,6 +1311,15 @@ else {
   const mp = dv.pages("#fishing/lure-model");
   const link = (slug) => { const m = mp.find(x => x.model_slug === slug); return m ? m.file.link : slug; };
   dv.table(["Model", "Used", "Best"], Object.entries(byL).sort((a, b) => b[1].best - a[1].best || b[1].used - a[1].used).map(([k, v]) => [link(k), v.used, v.best]));
+  dv.header(3, "Techniques: trips used and trips as best technique");
+  const byT = {};
+  for (const t of trips) {
+    for (const x of asList(t.techniques_used)) { const k = String(x); (byT[k] = byT[k] || { used: 0, best: 0, fish: 0 }); byT[k].used++; byT[k].fish += Number(t.fish_caught) || 0; }
+    if (t.best_technique) { const k = String(t.best_technique); (byT[k] = byT[k] || { used: 0, best: 0, fish: 0 }); byT[k].best++; }
+  }
+  const tp = dv.pages("#fishing/technique").where(x => x.type === "fishing-technique");
+  const tlink = (slug) => { const m = tp.find(x => x.technique_slug === slug); return m ? m.file.link : slug; };
+  dv.table(["Technique", "Used", "Best", "Fish on trips used"], Object.entries(byT).sort((a, b) => b[1].best - a[1].best || b[1].used - a[1].used).map(([k, v]) => [tlink(k), v.used, v.best, v.fish]));
   dv.header(3, "Recent trips");
   dv.table(["Date", "Water", "Fish", "Best lure", "Verify next"], trips.sort(t => t.date, "desc").slice(0, 15).map(t => [t.date, t.water, t.fish_caught, t.best_lure, t.verify_next]));
 }
@@ -1658,6 +1697,114 @@ if (rows.length > 60) dv.paragraph("Showing the 60 needing attention first.");
 ```
 """
     write(VAULT / "dashboards" / "dashboard-hook-checks.md", fm_block(dfm("Hook and ring checks")) + _HOOK.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
+
+    # ---- technique dashboards (Phase 4)
+    _tcover = sorted({c for r_ in TREC.values() for c in (r_.get("cover") or [])})
+    _SEAS = [x for x, _ in PHASES]
+    _wt = dfm("Which technique now", filter_tq_season="any", filter_tq_clarity="any", filter_tq_cover="any", filter_tq_family="any", filter_tq_depth=0)
+    _wt = keep_filters(VAULT / "dashboards" / "dashboard-which-technique.md", _wt, ["filter_tq_season", "filter_tq_clarity", "filter_tq_cover", "filter_tq_family", "filter_tq_depth"])
+    if isinstance(_wt["filter_tq_depth"], str):
+        try:
+            _wt["filter_tq_depth"] = int(float(_wt["filter_tq_depth"]))
+        except ValueError:
+            _wt["filter_tq_depth"] = 0
+    _WT = """# Which technique now
+
+Back to @@ROOT@@. Related: [[moc-fishing-techniques|Fishing Techniques]], [[dashboard-technique-baits|Technique to baits]], [[guide-technique-by-conditions]], [[dashboard-bite-now|What's biting now]].
+
+> [!info] How this works
+> Filters read the cited conditions stored in each technique note. A technique with no cited value for a filter is still listed (marked with a dash), because missing data is not the same as "does not work". Depth 0 means any depth.
+
+```meta-bind
+INPUT[select(option(any, Any season), @@SEASONS@@, title(Season)):filter_tq_season]
+```
+
+```meta-bind
+INPUT[select(option(any, Any clarity), option(clear, Clear), option(stained, Stained), option(tannic, Tannic), option(muddy, Muddy), title(Water clarity)):filter_tq_clarity]
+```
+
+```meta-bind
+INPUT[select(option(any, Any cover), @@COVER@@, title(Cover)):filter_tq_cover]
+```
+
+```meta-bind
+INPUT[select(option(any, Any family), @@FAMS@@, title(Family)):filter_tq_family]
+```
+
+```meta-bind
+INPUT[number(minValue(0), maxValue(60), title(Target depth in feet)):filter_tq_depth]
+```
+
+```dataviewjs
+const cur = dv.current();
+const season = cur.filter_tq_season || "any", clarity = cur.filter_tq_clarity || "any", cover = cur.filter_tq_cover || "any", fam = cur.filter_tq_family || "any";
+const depth = Number(cur.filter_tq_depth) || 0;
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const rows = dv.pages("#fishing/technique").where(p => p.type === "fishing-technique")
+  .where(p => (fam === "any" || p.family === fam)
+    && (season === "any" || arr(p.seasons).length === 0 || arr(p.seasons).includes(season))
+    && (clarity === "any" || arr(p.clarities).length === 0 || arr(p.clarities).includes(clarity))
+    && (cover === "any" || arr(p.cover).length === 0 || arr(p.cover).includes(cover))
+    && (depth === 0 || p.depth_max_ft == null || (depth <= p.depth_max_ft && (p.depth_min_ft == null || depth >= p.depth_min_ft))))
+  .sort(p => [p.flagship ? 0 : 1, -(p.claim_count || 0)]);
+dv.paragraph(rows.length + " techniques match.");
+dv.table(["Technique", "Family", "Seasons", "Water", "Depth ft", "Cover", "Cited claims", "Baits in vault"],
+  rows.map(p => [p.file.link, p.family, arr(p.seasons).join(", ") || "-", arr(p.clarities).join(", ") || "-",
+    p.depth_max_ft != null ? ((p.depth_min_ft != null ? p.depth_min_ft : "?") + " to " + p.depth_max_ft) : "-", arr(p.cover).join(", ") || "-", p.claim_count, p.baits_in_vault]));
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-which-technique.md", fm_block(_wt) + _WT.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory"))
+          .replace("@@SEASONS@@", opts([(x, x.title()) for x in _SEAS])).replace("@@COVER@@", opts([(c, c.replace("-", " ")) for c in _tcover]))
+          .replace("@@FAMS@@", opts(list(TFAMS.items()))))
+
+    _tb = dfm("Technique to baits", filter_tb_technique=TAX["techniques"][0]["slug"] if TAX["techniques"] else "")
+    _tb = keep_filters(VAULT / "dashboards" / "dashboard-technique-baits.md", _tb, ["filter_tb_technique"])
+    _TB = """# Technique to baits
+
+Back to @@ROOT@@. Related: [[moc-fishing-techniques|Fishing Techniques]], [[dashboard-which-technique|Which technique now]], [[dashboard-tie-on|What should I tie on]].
+
+> [!info] How this works
+> Pick a technique to see the photographed baits in the vault that fit it by category. If none are listed, the baits for that technique are owned but not yet inventoried: it is a to-do, not a gap.
+
+```meta-bind
+INPUT[select(@@TECHS@@, title(Technique)):filter_tb_technique]
+```
+
+```dataviewjs
+const slug = dv.current().filter_tb_technique;
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const t = dv.pages("#fishing/technique").where(p => p.type === "fishing-technique" && p.technique_slug === slug)[0];
+if (!t) { dv.paragraph("Pick a technique."); } else {
+  dv.paragraph("Technique: " + t.file.link + " (" + arr(t.model_categories).join(", ") + ")");
+  const ms = dv.pages("#fishing/lure-model").where(m => arr(t.model_categories).includes(m.category));
+  if (ms.length === 0) { dv.paragraph("Owned, not yet inventoried. Nothing photographed in this category yet."); }
+  else { dv.table(["Model", "Type", "Depth", "Sound", "Lures in box"], ms.sort(m => m.file.name).map(m => [m.file.link, m.category, m.depth_max_ft ? m.depth_max_ft + " ft" : "unknown", m.sound_profile || "unknown", m.total_quantity])); }
+}
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-technique-baits.md", fm_block(_tb) + _TB.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory"))
+          .replace("@@TECHS@@", opts([(t["slug"], TREC[t["slug"]]["name"]) for t in TAX["techniques"]])))
+
+    _ip = dfm("Inventory pending")
+    _IP = """# Inventory pending
+
+Back to @@ROOT@@. Related: [[moc-fishing-techniques|Fishing Techniques]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-which-technique|Which technique now]].
+
+> [!important] This is an inventory to-do list, not a shopping list
+> Every technique below is fished with baits already owned; they have not been photographed or added to the vault. Nothing here feeds the shopping-gaps dashboard.
+
+```dataviewjs
+const arr = (v) => Array.isArray(v) ? v : (v ? [v] : []);
+const rows = dv.pages("#fishing/technique").where(p => p.type === "fishing-technique" && p.baits_in_vault === 0).sort(p => p.family);
+dv.paragraph(rows.length + " techniques have no photographed baits yet.");
+dv.table(["Technique", "Family", "Bait categories to inventory", "Status"], rows.map(p => [p.file.link, p.family, arr(p.model_categories).join(", "), p.inventory_status]));
+const cats = {};
+rows.forEach(p => arr(p.model_categories).forEach(c => cats[c] = (cats[c] || 0) + 1));
+dv.header(3, "Categories by number of techniques waiting");
+dv.table(["Category", "Techniques waiting"], Object.entries(cats).sort((a, b) => b[1] - a[1]));
+```
+"""
+    write(VAULT / "dashboards" / "dashboard-inventory-pending.md", fm_block(_ip) + _IP.replace("@@ROOT@@", wl(ROOT_MOC, "Fishing Tackle Inventory")))
 
     # ------------------------------------------------------------------ private sidecar
     side = VAULT / "_private" / "purchases.json"

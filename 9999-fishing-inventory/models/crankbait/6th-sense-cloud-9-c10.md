@@ -202,6 +202,13 @@ The C6 (65mm, 1/2 oz, 4-8 ft) is the shallower sibling and the C15 (76mm, 1 oz, 
 > - https://www.tacklewarehouse.com/6th_Sense_Cloud_9_Series_C10_Crankbaits/descpage-6SC10.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

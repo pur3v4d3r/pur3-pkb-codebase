@@ -216,6 +216,13 @@ Compared with the silent 1.5, the Hard Knock adds a knocker and, per TW, a longe
 > - Color chart: https://www.tacklewarehouse.com/Strike_King_KVD_15_Hard_Knock_Squarebill_Crankbait/descpage-SKHK15.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

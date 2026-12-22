@@ -220,6 +220,10 @@ The Quake is the only 6th Sense lipless in this inventory; the Snatch 70X (5/8 o
 > - https://www.tacklewarehouse.com/6th_Sense_Quake_Lipless_Crankbait/descpage-6SQ70.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

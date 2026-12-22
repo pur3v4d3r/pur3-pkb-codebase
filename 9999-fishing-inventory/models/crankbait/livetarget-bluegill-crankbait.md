@@ -201,6 +201,13 @@ Versus the LiveTarget Bluegill Flat Side Squarebill: the squarebill is flatter a
 > - Color chart: https://www.tacklewarehouse.com/LIVETARGET_Bluegill_Crankbait/descpage-KLTPUMP.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

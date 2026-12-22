@@ -198,6 +198,15 @@ Versus the 75: the 90 is heavier and longer with a stronger wake and longer cast
 > - Color chart: https://landbigfish.com/River2Sea/Whopper-Plopper-90
 > Researched 2026-12-20 (claude-session4-research-agent).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

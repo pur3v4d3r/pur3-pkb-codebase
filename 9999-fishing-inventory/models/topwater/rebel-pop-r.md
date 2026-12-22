@@ -216,6 +216,15 @@ Versus the Whopper Plopper range in this inventory: the Pop-R is a shorter, ligh
 > - Color chart: https://www.tacklewarehouse.com/Rebel_Pop-R_Topwater_Popper/descpage-RPR.html
 > Researched 2026-12-20 (claude-session4-research-agent).
 
+## Techniques for this bait
+
+- [[tech-walking-dog|Walking the Dog]]
+- [[tech-popper|Popper]]
+- [[tech-chugger|Chugger]]
+- [[tech-prop-bait|Prop Bait / Wopper Plopper]]
+- [[tech-buzzing-topwater|Buzzing Topwater (Pop-R Style)]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

@@ -201,6 +201,13 @@ Within this inventory it is the deep specialist: the Scamp and Jabber Jaw 60 are
 > - Color chart: https://www.campsaver.com/13-fishing-cliff-banger-crankbait-1-2oz-8ft.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

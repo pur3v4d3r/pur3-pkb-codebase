@@ -13,7 +13,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 ---
 # Trip logs
 
-Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Template: [[template-trip-log]]. Regional context: [[moc-region-north-florida]].
+Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Template: [[template-trip-log]]. Regional context: [[moc-region-north-florida]]. Techniques: [[moc-fishing-techniques|Fishing Techniques]].
 
 > [!warning] Private data
 > Logs live in `_private/trips/` (gitignored). This dashboard only shows them on your machine; it is empty until you add a log.
@@ -49,6 +49,15 @@ else {
   const mp = dv.pages("#fishing/lure-model");
   const link = (slug) => { const m = mp.find(x => x.model_slug === slug); return m ? m.file.link : slug; };
   dv.table(["Model", "Used", "Best"], Object.entries(byL).sort((a, b) => b[1].best - a[1].best || b[1].used - a[1].used).map(([k, v]) => [link(k), v.used, v.best]));
+  dv.header(3, "Techniques: trips used and trips as best technique");
+  const byT = {};
+  for (const t of trips) {
+    for (const x of asList(t.techniques_used)) { const k = String(x); (byT[k] = byT[k] || { used: 0, best: 0, fish: 0 }); byT[k].used++; byT[k].fish += Number(t.fish_caught) || 0; }
+    if (t.best_technique) { const k = String(t.best_technique); (byT[k] = byT[k] || { used: 0, best: 0, fish: 0 }); byT[k].best++; }
+  }
+  const tp = dv.pages("#fishing/technique").where(x => x.type === "fishing-technique");
+  const tlink = (slug) => { const m = tp.find(x => x.technique_slug === slug); return m ? m.file.link : slug; };
+  dv.table(["Technique", "Used", "Best", "Fish on trips used"], Object.entries(byT).sort((a, b) => b[1].best - a[1].best || b[1].used - a[1].used).map(([k, v]) => [tlink(k), v.used, v.best, v.fish]));
   dv.header(3, "Recent trips");
   dv.table(["Date", "Water", "Fish", "Best lure", "Verify next"], trips.sort(t => t.date, "desc").slice(0, 15).map(t => [t.date, t.water, t.fish_caught, t.best_lure, t.verify_next]));
 }

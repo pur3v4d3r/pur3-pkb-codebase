@@ -149,5 +149,6 @@ See also the consolidation queue in the pipeline folder (`data/derived/consolida
 - [[guide-tray-loadouts|Tray loadouts by season and clarity]]
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[guide-waters-by-type|Waters by type, clarity and gauges]]
+- [[guide-technique-by-conditions|Technique by conditions]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

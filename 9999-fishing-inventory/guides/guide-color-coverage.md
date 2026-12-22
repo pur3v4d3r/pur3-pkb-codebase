@@ -47,5 +47,6 @@ Bluegill / Green / Jerkbaits, Bone / White / Lipless Crankbaits, Craw / Red / Je
 - [[guide-box-analytics|Box gaps and redundancy]]
 - [[guide-north-florida-water-types|North Florida water types]]
 - [[guide-waters-by-type|Waters by type, clarity and gauges]]
+- [[guide-technique-by-conditions|Technique by conditions]]
 - [[glossary-fishing-terms|Glossary]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

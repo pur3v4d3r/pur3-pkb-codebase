@@ -193,6 +193,10 @@ Within this inventory, the Red Eyed Shad is the only lipless; the others in this
 > - https://www.landbigfish.com/StrikeKing/Strike-King-Red-Eye-Shad-Tungsten-2-Tap
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

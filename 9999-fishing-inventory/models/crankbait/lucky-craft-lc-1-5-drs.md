@@ -201,6 +201,13 @@ Versus the silent LC 1.5: same size and depth, adds sound. Versus other inventor
 > - Color chart: https://www.tacklewarehouse.com/Lucky_Craft_LC_15_DRS_Squarebill_Crankbaits/descpage-LCLCDRS.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-squarebill-crankbait|Squarebill Crankbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
+- [[tech-mid-depth-crankbait|Mid-Depth Crankbait]]
+- [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

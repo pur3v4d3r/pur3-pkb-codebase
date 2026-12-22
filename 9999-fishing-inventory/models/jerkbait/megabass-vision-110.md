@@ -229,6 +229,13 @@ Against the Vision 110 FX Tour Premium in this inventory, the standard 110 is th
 > - Color chart: https://www.tacklewarehouse.com/Megabass_Ito_Vision_110_Jerkbaits/descpage-MB110.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-suspending-jerkbait|Suspending Jerkbait]]
+- [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]
+- [[tech-floating-minnow-twitch|Floating Minnow Twitching]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->

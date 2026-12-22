@@ -208,6 +208,13 @@ Versus the squarebills in this set it is a finesse suspending search bait; versu
 > - Color chart: https://www.tacklewarehouse.com/Lucky_Craft_Pointer_Minnow/descpage-LCPT.html
 > Researched 2026-12-20 (research-agent-session-4).
 
+## Techniques for this bait
+
+- [[tech-suspending-jerkbait|Suspending Jerkbait]]
+- [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]
+- [[tech-floating-minnow-twitch|Floating Minnow Twitching]]
+- [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+
 ## My notes
 
 <!-- USER-NOTES-START -->
