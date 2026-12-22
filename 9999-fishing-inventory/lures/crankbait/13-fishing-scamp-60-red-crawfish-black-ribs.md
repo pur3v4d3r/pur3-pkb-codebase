@@ -53,6 +53,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - Mudbug Punch</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -111,9 +116,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-5-deep-squarebill-dark-red-brown-craw|Delta Red (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-red-crawfish-black-ribs-actual-alt1.webp]]
 
 ## My notes
 

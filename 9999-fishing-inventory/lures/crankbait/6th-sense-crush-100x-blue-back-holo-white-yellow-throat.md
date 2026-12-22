@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-blue-back-holo-white-yellow-throat-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-blue-back-holo-white-yellow-throat-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - blue back holo white yellow throat</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lc-1-5-squarebill-pearl-white-gold-head-hologram|pearl white gold head hologram (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
 - [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-blue-back-holo-white-yellow-throat-actual-alt1.webp]]
 
 ## My notes
 

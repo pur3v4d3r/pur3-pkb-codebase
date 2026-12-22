@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-blue-bluegill-orange-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-blue-bluegill-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - blue bluegill orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -124,9 +129,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-curve-55-blue-gray-bluegill-orange-belly|Bluegill Spawn (6th Sense Curve 55)]]
 - [[strike-king-kvd-1-5-squarebill-green-brown-bass-purple-spot|green-brown back with dark vertical bars (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-blue-bluegill-orange-belly-actual-alt1.webp]]
 
 ## My notes
 

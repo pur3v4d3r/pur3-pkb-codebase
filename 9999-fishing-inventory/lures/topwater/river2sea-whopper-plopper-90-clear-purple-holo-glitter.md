@@ -56,6 +56,11 @@ depth_mode: surface
 
 ![[river2sea-whopper-plopper-90-clear-purple-holo-glitter-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[river2sea-whopper-plopper-90-clear-purple-holo-glitter-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>River2Sea Whopper Plopper 90 - Clear body with purple iridescent sheen</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -116,9 +121,6 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-90|the model 
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[river2sea-whopper-plopper-90-clear-purple-brown-tail|Clear/translucent body (River2Sea Whopper Plopper 90)]]
-
-> [!example]- Alternate photo views
-> ![[river2sea-whopper-plopper-90-clear-purple-holo-glitter-actual-alt1.webp]]
 
 ## My notes
 

@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[rapala-og-slim-06-olive-craw-orange-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[rapala-og-slim-06-olive-craw-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rapala OG Slim 06 (Ott's Garage Slim) - olive craw orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -117,9 +122,6 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[rapala-og-slim-06-brown-gold-craw|Dark Brown Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
 - [[rapala-og-slim-06-red-craw-black-lines|Red Crawdad (Rapala OG Slim 06 (Ott's Garage Slim))]]
-
-> [!example]- Alternate photo views
-> ![[rapala-og-slim-06-olive-craw-orange-belly-actual-alt1.webp]]
 
 ## My notes
 

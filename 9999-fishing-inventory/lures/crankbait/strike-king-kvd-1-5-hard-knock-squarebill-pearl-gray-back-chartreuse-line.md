@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - pearl white with blue glitter, gray back, yellow-chartreuse lateral line</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -118,9 +123,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[rapala-og-slim-06-chartreuse-blue-back-pearl|Citrus Shad (Rapala OG Slim 06 (Ott's Garage Slim))]]
 - [[strike-king-kvd-1-5-flat-side-blue-chartreuse-back-white-belly|blue/chartreuse scaled back, white belly, ora... (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-blue-green-back|Powder Blue Back Char (Strike King KVD 1.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-gray-back-chartreuse-line-actual-alt1.webp]]
 
 ## My notes
 

@@ -55,6 +55,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - Natty Light</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
 - [[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly|Black head/back fading to blue-gray scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-blue-back-shad-white-belly-actual-alt1.webp]]
 
 ## My notes
 

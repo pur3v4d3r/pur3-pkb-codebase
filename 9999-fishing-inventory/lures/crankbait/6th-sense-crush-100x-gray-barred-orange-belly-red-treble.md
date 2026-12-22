@@ -60,6 +60,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-gray-barred-orange-belly-red-treble-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-gray-barred-orange-belly-red-treble-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - gray barred orange belly red treble</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -127,9 +132,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly (6th Sense Crush 100X Squarebill)]]
 - [[6th-sense-crush-100x-green-perch-bars-red-treble|green perch bars red treble (6th Sense Crush 100X Squarebill)]]
 - [[strike-king-kvd-1-0-squarebill-orange-tiger-black-bars-olive-back|olive/yellow back, black tiger bars, orange b... (Strike King KVD 1.0 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-gray-barred-orange-belly-red-treble-actual-alt1.webp]]
 
 ## My notes
 

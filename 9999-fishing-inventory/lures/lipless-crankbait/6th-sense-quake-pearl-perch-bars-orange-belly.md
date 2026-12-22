@@ -53,6 +53,26 @@ depth_mode: variable-countdown
 
 ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt2.webp]]
+>
+> **Lure 4 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt3.webp]]
+>
+> **Lure 5 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt4.webp]]
+>
+> **Lure 6 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt5.webp]]
+>
+> **Lure 7 of this colorway**
+> ![[6th-sense-quake-pearl-perch-bars-orange-belly-actual-alt6.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - 4K Bluegill</span> - quantity **7**, identification confidence **high**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 

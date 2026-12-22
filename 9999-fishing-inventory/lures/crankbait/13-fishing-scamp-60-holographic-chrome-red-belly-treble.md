@@ -57,6 +57,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-holographic-chrome-red-belly-treble-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-holographic-chrome-red-belly-treble-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - silver-chrome with rainbow holographic foil, gold eye, black back</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -121,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[13-fishing-cliff-banger-70-holographic-chrome-scale|Disco Shad (13 Fishing Cliff Banger 70)]]
 - [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales (Lucky Craft LV-500 Max)]]
 - [[heddon-zara-spook-chrome-nickel-plated|chrome nickel plated (Heddon Zara Spook 4.5)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-holographic-chrome-red-belly-treble-actual-alt1.webp]]
 
 ## My notes
 

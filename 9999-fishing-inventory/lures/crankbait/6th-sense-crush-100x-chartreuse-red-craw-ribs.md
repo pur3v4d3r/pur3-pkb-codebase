@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-chartreuse-red-craw-ribs-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-chartreuse-red-craw-ribs-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - chartreuse red craw ribs</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Sources and basis for each spec are on [[6th-sense-crush-100x|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-kvd-2-5-squarebill-red-back-chartreuse-belly|Red back with black rib bars and dots (Strike King KVD 2.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-chartreuse-red-craw-ribs-actual-alt1.webp]]
 
 ## My notes
 

@@ -56,6 +56,11 @@ depth_mode: surface
 
 ![[megabass-pop-x-translucent-amber-cicada-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-pop-x-translucent-amber-cicada-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Pop-X 2.5 - translucent amber/yellow body, brown head, light mark on back</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-pop-x|Megabass Pop-X 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -117,9 +122,6 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[heddon-zara-spook-pink-head-clear-silver-foil-body|pink head clear silver foil body (Heddon Zara Spook 4.5)]]
 - [[heddon-zara-spook-chartreuse-edge-clear-silver-foil-red-gill|chartreuse edge clear silver foil red gill (Heddon Zara Spook 4.5)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-pop-x-translucent-amber-cicada-actual-alt1.webp]]
 
 ## My notes
 

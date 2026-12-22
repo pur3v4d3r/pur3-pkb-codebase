@@ -58,6 +58,17 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white-actual-alt2.webp]]
+>
+> **Lure 4 of this colorway**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-olive-back-white-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - olive-chartreuse back with scale pattern</span> - quantity **4**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 

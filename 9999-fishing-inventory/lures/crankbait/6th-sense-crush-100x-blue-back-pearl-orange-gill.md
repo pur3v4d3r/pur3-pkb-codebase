@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-blue-back-pearl-orange-gill-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-blue-back-pearl-orange-gill-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - blue back pearl orange gill</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[heddon-zara-spook-gray-back-yellow-sides-blue-tail-holo|gray back yellow sides blue tail holo (Heddon Zara Spook 4.5)]]
 - [[13-fishing-magic-man-m65-blue-purple-back-pearl|blue-purple back, pearl belly (13 Fishing Magic Man 65)]]
 - [[6th-sense-cloud-9-c15-blue-back-pearl-pink-gill|blue back pearl pink gill (6th Sense Cloud 9 C15)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-blue-back-pearl-orange-gill-actual-alt1.webp]]
 
 ## My notes
 

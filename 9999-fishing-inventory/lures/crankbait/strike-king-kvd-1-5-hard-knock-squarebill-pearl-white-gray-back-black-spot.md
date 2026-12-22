@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - pearl white, gray scaled back, black spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -120,9 +125,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-5-flat-side-gray-scaled-back-pearl-belly|Blue Gizzard Shad (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 - [[strike-king-kvd-1-0-squarebill-gray-back-pearl-white-black-spot|Gizzard Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-0-squarebill-olive-back-pearl-belly-black-spot|Tennessee Shad (Strike King KVD 1.0 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-pearl-white-gray-back-black-spot-actual-alt1.webp]]
 
 ## My notes
 

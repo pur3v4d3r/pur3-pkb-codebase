@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[rapala-og-slim-06-chartreuse-blue-back-pearl-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[rapala-og-slim-06-chartreuse-blue-back-pearl-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[rapala-og-slim-06-chartreuse-blue-back-pearl-official.webp]]
 >

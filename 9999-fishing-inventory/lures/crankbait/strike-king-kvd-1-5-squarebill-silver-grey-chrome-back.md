@@ -55,6 +55,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back-official.webp]]
 >

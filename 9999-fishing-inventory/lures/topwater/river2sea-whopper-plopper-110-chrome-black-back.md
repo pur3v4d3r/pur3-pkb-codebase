@@ -53,6 +53,11 @@ depth_mode: surface
 
 ![[river2sea-whopper-plopper-110-chrome-black-back-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[river2sea-whopper-plopper-110-chrome-black-back-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>River2Sea Whopper Plopper 110 - Chrome Black</span> - quantity **1**, identification confidence **high**. Model note: [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -103,9 +108,6 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-110|the model
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
-
-> [!example]- Alternate photo views
-> ![[river2sea-whopper-plopper-110-chrome-black-back-actual-alt1.webp]]
 
 ## My notes
 

@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-6xd-blue-back-chartreuse-orange-throat-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-6xd-blue-back-chartreuse-orange-throat-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-6xd-blue-back-chartreuse-orange-throat-official.webp]]
 >

@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-olive-green-perch-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-olive-green-perch-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - olive green perch</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-green-perch-bars-red-treble|green perch bars red treble (6th Sense Crush 100X Squarebill)]]
 - [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly (6th Sense Crush 100X Squarebill)]]
 - [[megabass-vision-110-fx-tour-premium-perch-green-yellow|Pumpkinseed (Megabass Ito Vision 110 FX Tour Premium)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-olive-green-perch-actual-alt1.webp]]
 
 ## My notes
 

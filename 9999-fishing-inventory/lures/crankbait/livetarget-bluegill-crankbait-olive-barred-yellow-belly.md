@@ -54,6 +54,11 @@ depth_mode: fixed-dive
 
 ![[livetarget-bluegill-crankbait-olive-barred-yellow-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[livetarget-bluegill-crankbait-olive-barred-yellow-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>LiveTarget Bluegill Crankbait - olive barred back, yellow belly</span> - quantity **1**, identification confidence **low**. Model note: [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +120,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
 - [[strike-king-3xd-olive-back-white-belly-red-gill|olive back white belly red gill (Strike King Pro Model 3XD)]]
 - [[river2sea-whopper-plopper-90-green-back-black-bars-clear-belly|Olive-green back with black vertical bars (River2Sea Whopper Plopper 90)]]
-
-> [!example]- Alternate photo views
-> ![[livetarget-bluegill-crankbait-olive-barred-yellow-belly-actual-alt1.webp]]
 
 ## My notes
 

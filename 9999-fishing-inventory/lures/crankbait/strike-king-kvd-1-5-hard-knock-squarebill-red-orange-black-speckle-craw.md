@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw-official.webp]]
 >
@@ -123,9 +128,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
 - [[strike-king-red-eyed-shad-bright-red-craw-orange-belly|bright red craw orange belly (Strike King Red Eyed Shad)]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-red-orange-black-speckle-craw-actual-alt1.webp]]
 
 ## My notes
 

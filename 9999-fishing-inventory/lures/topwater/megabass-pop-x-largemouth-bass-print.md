@@ -57,6 +57,11 @@ depth_mode: surface
 
 ![[megabass-pop-x-largemouth-bass-print-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-pop-x-largemouth-bass-print-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Pop-X 2.5 - largemouth bass print, green/gold sides, black dorsal</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-pop-x|Megabass Pop-X 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -120,9 +125,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[megabass-dog-x-diamante-olive-gold-dark-back|black/olive back, gold-olive holographic side... (Megabass Dog-X Diamante 4-3/4)]]
 - [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass (Heddon Zara Spook 4.5)]]
 - [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-pop-x-largemouth-bass-print-actual-alt1.webp]]
 
 ## My notes
 

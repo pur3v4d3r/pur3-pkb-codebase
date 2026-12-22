@@ -53,6 +53,17 @@ depth_mode: variable-countdown
 
 ![[6th-sense-quake-pearl-shad-gold-back-blue-tail-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[6th-sense-quake-pearl-shad-gold-back-blue-tail-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[6th-sense-quake-pearl-shad-gold-back-blue-tail-actual-alt2.webp]]
+>
+> **Lure 4 of this colorway**
+> ![[6th-sense-quake-pearl-shad-gold-back-blue-tail-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - pearl shad gold back blue tail</span> - quantity **4**, identification confidence **medium**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 

@@ -55,6 +55,11 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - Dream Gill</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +120,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 - [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
 - [[6th-sense-quake-pearl-perch-bars-orange-belly|4K Bluegill (6th Sense Quake Lipless Crankbait)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-green-perch-bars-white-belly-actual-alt1.webp]]
 
 ## My notes
 

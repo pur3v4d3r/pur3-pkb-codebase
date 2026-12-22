@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[lucky-craft-lc-1-5-drs-gold-black-hologram-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[lucky-craft-lc-1-5-drs-gold-black-hologram-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Lucky Craft LC 1.5 DRS - gold black hologram</span> - quantity **1**, identification confidence **medium**. Model note: [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -120,9 +125,6 @@ Sources and basis for each spec are on [[lucky-craft-lc-1-5-drs|the model note]]
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot (Strike King Pro Model 6XD)]]
-
-> [!example]- Alternate photo views
-> ![[lucky-craft-lc-1-5-drs-gold-black-hologram-actual-alt1.webp]]
 
 ## My notes
 

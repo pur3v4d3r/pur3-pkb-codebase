@@ -53,6 +53,11 @@ depth_mode: suspending-fixed
 
 ![[lucky-craft-pointer-blue-back-chrome-holographic-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[lucky-craft-pointer-blue-back-chrome-holographic-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Lucky Craft Pointer (SP / Deep Diver) - dark blue back, chrome sides, holographic scribble</span> - quantity **2**, identification confidence **medium**. Model note: [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 

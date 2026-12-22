@@ -55,6 +55,11 @@ depth_mode: surface
 
 ![[rebel-pop-r-chrome-baby-bass-spots-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[rebel-pop-r-chrome-baby-bass-spots-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[rebel-pop-r-chrome-baby-bass-spots-official.webp]]
 >

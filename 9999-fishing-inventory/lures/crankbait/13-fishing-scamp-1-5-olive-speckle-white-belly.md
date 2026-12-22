@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[13-fishing-scamp-1-5-olive-speckle-white-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-1-5-olive-speckle-white-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 1.5 - olive-yellow back with black speckle, white belly, black spot and gold eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-2-5-squarebill-olive-green-flake|Olive-green back with blue/green flake (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[6th-sense-cloud-9-c10-olive-green-bluegill-blue-tail|olive green bluegill blue tail (6th Sense Cloud 9 C10)]]
 - [[6th-sense-crush-100x-blue-bluegill-orange-belly|blue bluegill orange belly (6th Sense Crush 100X Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-1-5-olive-speckle-white-belly-actual-alt1.webp]]
 
 ## My notes
 

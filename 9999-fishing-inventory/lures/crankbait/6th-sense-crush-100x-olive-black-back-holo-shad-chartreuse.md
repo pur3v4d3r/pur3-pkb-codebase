@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - olive black back holo shad chartreuse</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-cloud-9-c10-pearl-holo-shad-red-eye|pearl holo shad red eye (6th Sense Cloud 9 C10)]]
 - [[strike-king-kvd-1-5-squarebill-pearl-grey-green-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-deep-squarebill-green-back-pearl-chartreuse-blue-tint|Green-olive back (Strike King KVD 1.5 Deep Diver Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-olive-black-back-holo-shad-chartreuse-actual-alt1.webp]]
 
 ## My notes
 

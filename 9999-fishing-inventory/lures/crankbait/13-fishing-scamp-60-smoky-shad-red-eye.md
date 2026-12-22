@@ -54,6 +54,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-smoky-shad-red-eye-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-smoky-shad-red-eye-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -112,9 +117,6 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[13-fishing-scamp-60-brown-back-pearl-ghost|dark brown back, pearl/clear sides with laven... (13 Fishing Scamp 60)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-smoky-shad-red-eye-actual-alt1.webp]]
 
 ## My notes
 

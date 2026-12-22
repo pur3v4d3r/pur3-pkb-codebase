@@ -56,6 +56,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-brown-craw-orange-spots-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-brown-craw-orange-spots-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-brown-craw-orange-spots-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-brown-craw-orange-spots-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - red-brown craw back, gold sides, orange dots</span> - quantity **2**, identification confidence **medium**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -118,9 +129,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly|dark red back with black bars, orange belly (Strike King KVD 1.5 Hard Knock Squarebill)]]
 - [[strike-king-kvd-2-5-squarebill-red-back-chartreuse-belly|Red back with black rib bars and dots (Strike King KVD 2.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-brown-craw-orange-spots-actual-alt1.webp]]
 
 ## My notes
 

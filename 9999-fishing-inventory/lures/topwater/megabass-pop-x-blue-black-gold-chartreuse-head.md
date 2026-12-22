@@ -56,6 +56,11 @@ depth_mode: surface
 
 ![[megabass-pop-x-blue-black-gold-chartreuse-head-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-pop-x-blue-black-gold-chartreuse-head-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Pop-X 2.5 - black/blue back, gold holographic sides, chartreuse head</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-pop-x|Megabass Pop-X 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -118,9 +123,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lv-500-blue-back-holographic-squiggle|blue back, holographic squiggle (Lucky Craft LV-500 Max)]]
 - [[heddon-zara-spook-black-gold-bars-feather|Black Shore Minnow (Heddon Zara Spook 4.5)]]
 - [[lucky-craft-lv-500-black-silver-holographic-squiggle|black-silver back, holographic squiggle (Lucky Craft LV-500 Max)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-pop-x-blue-black-gold-chartreuse-head-actual-alt1.webp]]
 
 ## My notes
 

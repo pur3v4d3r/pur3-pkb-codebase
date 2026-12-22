@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - chartreuse-yellow body speckled black on back and tail</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[strike-king-kvd-2-5-squarebill-chartreuse-black-flake|Chartreuse-yellow body with green back and fi... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[strike-king-6xd-chartreuse-olive-back-red-gill|chartreuse olive back red gill (Strike King Pro Model 6XD)]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill-actual-alt1.webp]]
 
 ## My notes
 

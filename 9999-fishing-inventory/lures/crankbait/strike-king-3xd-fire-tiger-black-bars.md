@@ -56,6 +56,17 @@ depth_mode: fixed-dive
 
 ![[strike-king-3xd-fire-tiger-black-bars-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-3xd-fire-tiger-black-bars-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[strike-king-3xd-fire-tiger-black-bars-actual-alt2.webp]]
+>
+> **Lure 4 of this colorway**
+> ![[strike-king-3xd-fire-tiger-black-bars-actual-alt3.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-3xd-fire-tiger-black-bars-official.webp]]
 >

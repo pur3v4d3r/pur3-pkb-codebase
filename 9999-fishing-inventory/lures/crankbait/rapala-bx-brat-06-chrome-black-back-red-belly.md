@@ -57,6 +57,14 @@ depth_mode: fixed-dive
 
 ![[rapala-bx-brat-06-chrome-black-back-red-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[rapala-bx-brat-06-chrome-black-back-red-belly-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[rapala-bx-brat-06-chrome-black-back-red-belly-actual-alt2.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rapala BX Brat 06 - Silver</span> - quantity **2**, identification confidence **high**. Model note: [[rapala-bx-brat-06|Rapala BX Brat 06]]. Category: [[moc-category-crankbait|Crankbaits]].
 

@@ -56,6 +56,11 @@ depth_mode: surface
 
 ![[rebel-pop-r-chrome-black-back-crosshatch-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[rebel-pop-r-chrome-black-back-crosshatch-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Rebel Pop-R (P60) 2.5 - black back, chrome cross-hatch sides, yellow eye</span> - quantity **2**, identification confidence **medium**. Model note: [[rebel-pop-r|Rebel Pop-R (P60) 2.5]]. Category: [[moc-category-topwater|Topwater Baits]].
 

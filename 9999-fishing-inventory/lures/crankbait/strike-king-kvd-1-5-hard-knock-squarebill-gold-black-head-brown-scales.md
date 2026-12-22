@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - metallic gold body, black head/back, brown scale print, black spot</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -118,9 +123,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-3xd-blue-back-gold-brown-belly|Blue Gill (Strike King Pro Model 3XD)]]
 - [[strike-king-6xd-gold-olive-back-black-spot|gold olive back black spot (Strike King Pro Model 6XD)]]
 - [[strike-king-kvd-1-5-squarebill-gold-black-back|gold metallic body with black back and black... (Strike King KVD 1.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-gold-black-head-brown-scales-actual-alt1.webp]]
 
 ## My notes
 

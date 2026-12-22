@@ -249,6 +249,18 @@ def main():
         b.append(f"# {title}\n")
         if actual:
             b.append(f"![[{actual}]]\n")
+        if alts:
+            _lab, _lure = [], 0
+            for _gi, _g in enumerate(i["provenance"]["photo_groups"]):
+                for _pi, _p in enumerate(_g):
+                    if _gi == 0 and _pi == 0:
+                        continue
+                    _lab.append("Another view of this lure" if _gi == 0 else (f"Lure {_gi + 1} of this colorway" + (f", view {_pi + 1}" if _pi else "")))
+            _rows = []
+            for _k, _a in enumerate(alts):
+                _name = imgs["actual_alt_views"][_k] if _k < len(imgs["actual_alt_views"]) else _a
+                _rows.append(f"> **{_lab[_k] if _k < len(_lab) else 'Another photo'}**\n> ![[{_a}]]\n>")
+            b.append("> [!example] More views of my lure" + ("s" if i["quantity"] > 1 else "") + "\n" + "\n".join(_rows) + "\n")
         off = (i.get("images") or {}).get("official")
         if off and (VAULT / "_attachments" / "lures" / off).exists():
             src = (i["images"].get("official_source_url") or "").strip()
@@ -298,8 +310,6 @@ def main():
             b.append("Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):\n")
             b.extend(f"- {wl(x_['slug'], (lambda c_: c_ if len(c_) <= 48 else c_[:45].rstrip() + '...')(dc(by_slug[x_['slug']])) + ' (' + model_title(models[by_slug[x_['slug']]['model_slug']]) + ')')}" for x_ in sim)
             b.append("")
-        if alts:
-            b.append("> [!example]- Alternate photo views\n" + "\n".join(f"> ![[{a}]]" for a in alts) + "\n")
         b.append("## My notes\n")
         b.append(f"{UN_START}\n{usernotes if usernotes is not None else ''}\n{UN_END}\n")
         sibs = [x for x in by_model[i["model_slug"]] if x["item_slug"] != i["item_slug"]][:4]

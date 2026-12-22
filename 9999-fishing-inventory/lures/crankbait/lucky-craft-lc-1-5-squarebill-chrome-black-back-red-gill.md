@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Lucky Craft LC 1.5 Silent Squarebill - chrome black back red gill</span> - quantity **2**, identification confidence **low**. Model note: [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 

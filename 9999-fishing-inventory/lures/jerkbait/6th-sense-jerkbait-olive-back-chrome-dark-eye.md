@@ -53,6 +53,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-jerkbait-olive-back-chrome-dark-eye-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-jerkbait-olive-back-chrome-dark-eye-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Jerkbait (unidentified; Provoke 106 family candidate) - olive back, chrome-white sides, dark eye</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
@@ -109,9 +114,6 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[6th-sense-jerkbait-black-olive-back-red-eye|olive-black back, chrome-white sides, red eye (6th Sense Jerkbait (unidentified; Provoke 106 family candidate))]]
 - [[6th-sense-curve-55-black-gold-sheen-top-gray-shad|black gold sheen top gray shad (6th Sense Curve 55)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-jerkbait-olive-back-chrome-dark-eye-actual-alt1.webp]]
 
 ## My notes
 

@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 Hard Knock Squarebill - dark red back with black bars, orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -120,9 +125,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly|dark red craw back with black bars, orange belly (Strike King KVD 1.0 HC Squarebill (Silent))]]
 - [[strike-king-kvd-1-5-squarebill-dark-red-craw-black-ribs|Delta Red (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-kvd-2-5-squarebill-dark-red-craw-black-ribs|Deep burgundy-red back and sides with heavy b... (Strike King KVD 2.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-dark-red-black-bars-orange-belly-actual-alt1.webp]]
 
 ## My notes
 

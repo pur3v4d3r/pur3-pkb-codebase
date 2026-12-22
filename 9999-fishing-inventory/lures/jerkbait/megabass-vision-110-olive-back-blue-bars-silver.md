@@ -58,6 +58,11 @@ depth_mode: suspending-fixed
 
 ![[megabass-vision-110-olive-back-blue-bars-silver-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-vision-110-olive-back-blue-bars-silver-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Ito Vision 110 - olive head, translucent blue/black barred back, silver sides</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-vision-110|Megabass Ito Vision 110]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
@@ -120,9 +125,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[13-fishing-magic-man-m65-olive-back-silver-sides|olive back, silver sides (13 Fishing Magic Man 65)]]
 - [[lucky-craft-pointer-olive-gold-back-pink-clear|olive-gold back, pink-silver translucent sides (Lucky Craft Pointer (SP / Deep Diver))]]
 - [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad (Heddon Zara Spook 4.5)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-vision-110-olive-back-blue-bars-silver-actual-alt1.webp]]
 
 ## My notes
 

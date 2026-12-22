@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-1-0-squarebill-dark-red-craw-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.0 HC Squarebill (Silent) - dark red craw back with black bars, orange belly</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 

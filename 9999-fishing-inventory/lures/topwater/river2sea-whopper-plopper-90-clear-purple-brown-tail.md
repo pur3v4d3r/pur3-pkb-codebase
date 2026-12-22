@@ -55,6 +55,11 @@ depth_mode: surface
 
 ![[river2sea-whopper-plopper-90-clear-purple-brown-tail-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[river2sea-whopper-plopper-90-clear-purple-brown-tail-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>River2Sea Whopper Plopper 90 - Clear/translucent body</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -115,9 +120,6 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[river2sea-whopper-plopper-90-clear-purple-holo-glitter|Clear body with purple iridescent sheen (River2Sea Whopper Plopper 90)]]
 - [[strike-king-hybrid-hunter-jr-clear-purple-back-ghost|Ghost Purple (Strike King Hybrid Hunter Jr. 3)]]
-
-> [!example]- Alternate photo views
-> ![[river2sea-whopper-plopper-90-clear-purple-brown-tail-actual-alt1.webp]]
 
 ## My notes
 

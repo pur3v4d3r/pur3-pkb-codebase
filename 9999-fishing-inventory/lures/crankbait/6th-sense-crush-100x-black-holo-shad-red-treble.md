@@ -60,6 +60,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-black-holo-shad-red-treble-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-black-holo-shad-red-treble-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - black holo shad red treble</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -127,9 +132,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[heddon-zara-spook-blue-gray-back-yellow-sides-black-spot|blue gray back yellow sides black spot (Heddon Zara Spook 4.5)]]
 - [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[6th-sense-cloud-9-c10-pearl-holo-shad-red-eye|pearl holo shad red eye (6th Sense Cloud 9 C10)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-black-holo-shad-red-treble-actual-alt1.webp]]
 
 ## My notes
 

@@ -58,6 +58,11 @@ depth_mode: surface
 
 ![[megabass-dog-x-diamante-olive-gold-dark-back-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-dog-x-diamante-olive-gold-dark-back-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Dog-X Diamante 4-3/4 - black/olive back, gold-olive holographic sides, white belly</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -123,9 +128,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[heddon-zara-spook-gold-olive-black-spots-baby-bass-style|gold olive black spots baby bass style (Heddon Zara Spook 4.5)]]
 - [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
 - [[heddon-zara-spook-baby-bass-black-head-olive-spots-white-belly|Baby Bass (Heddon Zara Spook 4.5)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-dog-x-diamante-olive-gold-dark-back-actual-alt1.webp]]
 
 ## My notes
 

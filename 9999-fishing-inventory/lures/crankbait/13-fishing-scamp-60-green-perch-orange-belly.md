@@ -54,6 +54,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-green-perch-orange-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-green-perch-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - lime-green back with grey bars, white-pearl sides, orange scale-patch on belly, chartreuse tail, blue gill accent, black eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -114,9 +119,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-pointer-olive-perch-orange-throat|olive perch bars, pearl belly, orange throat (Lucky Craft Pointer (SP / Deep Diver))]]
 - [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-crush-100x-black-back-perch-orange-belly|black back perch orange belly (6th Sense Crush 100X Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-green-perch-orange-belly-actual-alt1.webp]]
 
 ## My notes
 

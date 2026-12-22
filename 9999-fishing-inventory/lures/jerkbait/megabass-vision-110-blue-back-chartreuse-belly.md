@@ -58,6 +58,11 @@ depth_mode: suspending-fixed
 
 ![[megabass-vision-110-blue-back-chartreuse-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-vision-110-blue-back-chartreuse-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Ito Vision 110 - blue/black back, holographic silver sides, chartreuse belly</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-vision-110|Megabass Ito Vision 110]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
 - [[lucky-craft-lc-1-5-squarebill-chrome-black-back-red-gill|chrome black back red gill (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[13-fishing-magic-man-m65-silver-holographic-shad|silver holographic (13 Fishing Magic Man 65)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-vision-110-blue-back-chartreuse-belly-actual-alt1.webp]]
 
 ## My notes
 

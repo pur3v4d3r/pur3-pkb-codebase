@@ -57,6 +57,14 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[strike-king-kvd-2-5-squarebill-black-back-perch-orange-spot-actual-alt2.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 2.5 HC Squarebill (Silent) - Black head/back</span> - quantity **3**, identification confidence **medium**. Model note: [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 

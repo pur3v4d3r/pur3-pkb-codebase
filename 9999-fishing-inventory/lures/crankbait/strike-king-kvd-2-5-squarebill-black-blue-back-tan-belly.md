@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-2-5-squarebill-black-blue-back-tan-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 2.5 HC Squarebill (Silent) - Black head/back fading to blue-gray scaled back</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 

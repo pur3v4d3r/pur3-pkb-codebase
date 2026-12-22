@@ -54,6 +54,11 @@ depth_mode: suspending-fixed
 
 ![[lucky-craft-pointer-pearl-chartreuse-stripe-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[lucky-craft-pointer-pearl-chartreuse-stripe-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[lucky-craft-pointer-pearl-chartreuse-stripe-official.webp]]
 >

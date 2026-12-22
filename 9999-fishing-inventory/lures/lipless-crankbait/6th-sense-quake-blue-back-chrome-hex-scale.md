@@ -54,6 +54,11 @@ depth_mode: variable-countdown
 
 ![[6th-sense-quake-blue-back-chrome-hex-scale-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-quake-blue-back-chrome-hex-scale-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - blue back chrome hex scale</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 
@@ -107,9 +112,6 @@ Sources and basis for each spec are on [[6th-sense-quake|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
-
-> [!example]- Alternate photo views
-> ![[6th-sense-quake-blue-back-chrome-hex-scale-actual-alt1.webp]]
 
 ## My notes
 

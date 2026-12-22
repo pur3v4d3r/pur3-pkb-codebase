@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill-official.webp]]
 >
@@ -123,9 +128,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-5-flat-side-chartreuse-red-gill-black-spot|chartreuse with red gill slash, black spot (Strike King KVD 1.5 HC Flat Side Crankbait)]]
 - [[strike-king-3xd-yellow-orange-black-fleck|yellow orange black fleck (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill|Black Back/Chart (Strike King KVD 1.0 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-hard-knock-squarebill-chartreuse-gray-back-red-gill-actual-alt1.webp]]
 
 ## My notes
 

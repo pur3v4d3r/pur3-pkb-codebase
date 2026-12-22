@@ -53,6 +53,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-brown-back-pearl-ghost-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-brown-back-pearl-ghost-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -111,9 +116,6 @@ Closest by visible finish, from a text-similarity match of the color description
 
 - [[13-fishing-scamp-60-smoky-shad-red-eye|clear/ghost smoky shad, grey-brown back, silv... (13 Fishing Scamp 60)]]
 - [[strike-king-kvd-2-5-squarebill-ghost-gray-back-pearl-yellow|Gray scaled back (Strike King KVD 2.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-brown-back-pearl-ghost-actual-alt1.webp]]
 
 ## My notes
 

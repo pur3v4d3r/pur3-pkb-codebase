@@ -55,6 +55,17 @@ depth_mode: unknown
 
 ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Disco Shad</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[13-fishing-scamp-60-holographic-chrome-red-belly-treble|silver-chrome with rainbow holographic foil,... (13 Fishing Scamp 60)]]
 - [[lucky-craft-lv-500-silver-rainbow-scale-holo|silver with rainbow holographic scales (Lucky Craft LV-500 Max)]]
 - [[lucky-craft-pointer-holographic-scale-silver|chrome body with rainbow holographic scales (Lucky Craft Pointer (SP / Deep Diver))]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-cliff-banger-70-holographic-chrome-scale-actual-alt1.webp]]
 
 ## My notes
 

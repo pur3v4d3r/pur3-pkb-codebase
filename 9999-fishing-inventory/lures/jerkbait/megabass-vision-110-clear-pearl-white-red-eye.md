@@ -58,6 +58,11 @@ depth_mode: suspending-fixed
 
 ![[megabass-vision-110-clear-pearl-white-red-eye-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-vision-110-clear-pearl-white-red-eye-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Ito Vision 110 - clear pearl white, red eye</span> - quantity **1**, identification confidence **medium**. Model note: [[megabass-vision-110|Megabass Ito Vision 110]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
@@ -120,9 +125,6 @@ Sources and basis for each spec are on [[megabass-vision-110|the model note]].
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[lucky-craft-lc-1-5-squarebill-clear-ghost-shad|clear ghost shad (Lucky Craft LC 1.5 Silent Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[megabass-vision-110-clear-pearl-white-red-eye-actual-alt1.webp]]
 
 ## My notes
 

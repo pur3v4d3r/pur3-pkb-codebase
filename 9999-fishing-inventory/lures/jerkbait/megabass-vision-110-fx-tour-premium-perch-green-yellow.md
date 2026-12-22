@@ -58,6 +58,11 @@ depth_mode: suspending-fixed
 
 ![[megabass-vision-110-fx-tour-premium-perch-green-yellow-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[megabass-vision-110-fx-tour-premium-perch-green-yellow-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Megabass Ito Vision 110 FX Tour Premium - Pumpkinseed</span> - quantity **1**, identification confidence **high**. Model note: [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]]. Category: [[moc-category-jerkbait|Jerkbaits]].
 
@@ -121,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-2-5-squarebill-yellow-perch-orange-spot|Yellow-olive back with dark vertical perch ba... (Strike King KVD 2.5 HC Squarebill (Silent))]]
 - [[6th-sense-crush-100x-green-perch-bars-red-treble|green perch bars red treble (6th Sense Crush 100X Squarebill)]]
 - [[lucky-craft-pointer-olive-perch-orange-throat|olive perch bars, pearl belly, orange throat (Lucky Craft Pointer (SP / Deep Diver))]]
-
-> [!example]- Alternate photo views
-> ![[megabass-vision-110-fx-tour-premium-perch-green-yellow-actual-alt1.webp]]
 
 ## My notes
 

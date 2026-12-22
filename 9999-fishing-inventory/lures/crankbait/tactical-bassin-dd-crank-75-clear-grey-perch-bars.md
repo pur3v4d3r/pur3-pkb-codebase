@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[tactical-bassin-dd-crank-75-clear-grey-perch-bars-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[tactical-bassin-dd-crank-75-clear-grey-perch-bars-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Tactical Bassin DD Crank 75 - translucent grey body, dark perch bars, purple sheen</span> - quantity **1**, identification confidence **medium**. Model note: [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -123,9 +128,6 @@ Sources and basis for each spec are on [[tactical-bassin-dd-crank-75|the model n
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[lucky-craft-lv-500-gray-translucent-holographic|gray translucent holographic (Lucky Craft LV-500 Max)]]
-
-> [!example]- Alternate photo views
-> ![[tactical-bassin-dd-crank-75-clear-grey-perch-bars-actual-alt1.webp]]
 
 ## My notes
 

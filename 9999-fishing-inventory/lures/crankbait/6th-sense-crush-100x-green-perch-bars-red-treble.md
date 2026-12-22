@@ -60,6 +60,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-green-perch-bars-red-treble-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-green-perch-bars-red-treble-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - green perch bars red treble</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -127,9 +132,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-olive-green-perch|olive green perch (6th Sense Crush 100X Squarebill)]]
 - [[6th-sense-crush-100x-gray-barred-orange-belly-red-treble|gray barred orange belly red treble (6th Sense Crush 100X Squarebill)]]
 - [[river2sea-whopper-plopper-110-perch-green-orange-fin|Perch (River2Sea Whopper Plopper 110)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-green-perch-bars-red-treble-actual-alt1.webp]]
 
 ## My notes
 

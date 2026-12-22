@@ -55,6 +55,11 @@ depth_mode: variable-countdown
 
 ![[13-fishing-magic-man-m65-olive-back-silver-sides-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-magic-man-m65-olive-back-silver-sides-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Magic Man 65 - olive back, silver sides</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 
@@ -116,9 +121,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[lucky-craft-pointer-olive-gold-back-pink-clear|olive-gold back, pink-silver translucent sides (Lucky Craft Pointer (SP / Deep Diver))]]
 - [[6th-sense-cloud-9-c10-olive-gray-back-shad-bars|olive gray back shad bars (6th Sense Cloud 9 C10)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-magic-man-m65-olive-back-silver-sides-actual-alt1.webp]]
 
 ## My notes
 

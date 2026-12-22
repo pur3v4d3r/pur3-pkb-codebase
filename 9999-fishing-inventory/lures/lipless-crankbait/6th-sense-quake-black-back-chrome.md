@@ -54,6 +54,20 @@ depth_mode: variable-countdown
 
 ![[6th-sense-quake-black-back-chrome-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[6th-sense-quake-black-back-chrome-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[6th-sense-quake-black-back-chrome-actual-alt2.webp]]
+>
+> **Lure 4 of this colorway**
+> ![[6th-sense-quake-black-back-chrome-actual-alt3.webp]]
+>
+> **Lure 5 of this colorway**
+> ![[6th-sense-quake-black-back-chrome-actual-alt4.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - black back chrome</span> - quantity **5**, identification confidence **medium**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 

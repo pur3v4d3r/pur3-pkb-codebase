@@ -55,6 +55,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - Citrus Shad</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-3xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 3XD)]]
 - [[strike-king-5xd-blue-back-chartreuse-orange-throat|Powder Blue Back Char (Strike King Pro Model 5XD)]]
 - [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie (13 Fishing Jabber Jaw 60)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-blue-green-back-chartreuse-belly-actual-alt1.webp]]
 
 ## My notes
 

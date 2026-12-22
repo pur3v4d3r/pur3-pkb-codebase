@@ -53,6 +53,11 @@ depth_mode: unknown
 
 ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Olive Crush</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -111,9 +116,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[livetarget-bluegill-crankbait-olive-barred-yellow-belly|olive barred back, yellow belly (LiveTarget Bluegill Crankbait)]]
 - [[13-fishing-cliff-banger-70-green-bluegill-orange-belly|Dream Gill (13 Fishing Cliff Banger 70)]]
 - [[tactical-bassin-dd-crank-75-olive-green-pumpkin-bars|translucent olive-green body, black bars (Tactical Bassin DD Crank 75)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-cliff-banger-70-olive-speckle-chartreuse-belly-actual-alt1.webp]]
 
 ## My notes
 

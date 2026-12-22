@@ -58,6 +58,14 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot-actual-alt2.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King KVD 1.5 HC Squarebill (Silent) - chartreuse-yellow body</span> - quantity **2**, identification confidence **low**. Model note: [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +130,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[13-fishing-jabber-jaw-60-black-back-chartreuse|Tweetie Pie (13 Fishing Jabber Jaw 60)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-back-red-gill-blade|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[strike-king-kvd-1-5-squarebill-chartreuse-holo-scales-black-spot-actual-alt1.webp]]
 
 ## My notes
 

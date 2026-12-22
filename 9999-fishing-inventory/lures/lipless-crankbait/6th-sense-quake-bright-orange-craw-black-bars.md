@@ -52,6 +52,14 @@ depth_mode: variable-countdown
 
 ![[6th-sense-quake-bright-orange-craw-black-bars-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[6th-sense-quake-bright-orange-craw-black-bars-actual-alt1.webp]]
+>
+> **Lure 3 of this colorway**
+> ![[6th-sense-quake-bright-orange-craw-black-bars-actual-alt2.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Quake Lipless Crankbait - Boiled Crawfish</span> - quantity **3**, identification confidence **high**. Model note: [[6th-sense-quake|6th Sense Quake Lipless Crankbait]]. Category: [[moc-category-lipless-crankbait|Lipless Crankbaits]].
 

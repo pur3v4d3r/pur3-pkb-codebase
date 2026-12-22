@@ -56,6 +56,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-holographic-olive-shad-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-holographic-olive-shad-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-holographic-olive-shad-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-holographic-olive-shad-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - dark olive back, holographic rainbow scales, clear belly</span> - quantity **2**, identification confidence **medium**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -118,9 +129,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[heddon-zara-spook-black-head-smoke-flake-body-feather|Flitter Shad (Heddon Zara Spook 4.5)]]
 - [[strike-king-3xd-black-back-pearl-yellow-line|black back pearl yellow line (Strike King Pro Model 3XD)]]
 - [[6th-sense-crush-100x-black-holo-shad-red-treble|black holo shad red treble (6th Sense Crush 100X Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-holographic-olive-shad-actual-alt1.webp]]
 
 ## My notes
 

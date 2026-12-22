@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-black-back-perch-orange-belly-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-black-back-perch-orange-belly-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - black back perch orange belly</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -122,9 +127,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-gray-barred-orange-belly-red-treble|gray barred orange belly red treble (6th Sense Crush 100X Squarebill)]]
 - [[strike-king-kvd-1-5-squarebill-green-fire-tiger-orange-belly|Firetiger (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[6th-sense-crush-100x-olive-green-perch|olive green perch (6th Sense Crush 100X Squarebill)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-black-back-perch-orange-belly-actual-alt1.webp]]
 
 ## My notes
 

@@ -54,6 +54,11 @@ depth_mode: surface
 
 ![[heddon-zara-puppy-black-back-chrome-scale-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[heddon-zara-puppy-black-back-chrome-scale-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[heddon-zara-puppy-black-back-chrome-scale-official.webp]]
 >
@@ -110,9 +115,6 @@ Sources and basis for each spec are on [[heddon-zara-puppy|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
-
-> [!example]- Alternate photo views
-> ![[heddon-zara-puppy-black-back-chrome-scale-actual-alt1.webp]]
 
 ## My notes
 

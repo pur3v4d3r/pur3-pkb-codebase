@@ -57,6 +57,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-black-back-chartreuse-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-black-back-chartreuse-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - Chartreuse Black-Back</span> - quantity **1**, identification confidence **high**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -119,9 +124,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly (Strike King Red Eyed Shad)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-red-gill|Black Back/Chart (Strike King KVD 1.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-black-back-chartreuse-actual-alt1.webp]]
 
 ## My notes
 

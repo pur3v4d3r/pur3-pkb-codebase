@@ -56,6 +56,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-blue-bluegill-black-head-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-blue-bluegill-black-head-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-blue-bluegill-black-head-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-blue-bluegill-black-head-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - black head, blue barred sides, yellow gill patch</span> - quantity **2**, identification confidence **medium**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -116,9 +127,6 @@ Sources and basis for each spec are on [[13-fishing-jabber-jaw-60|the model note
 Closest by visible finish, from a text-similarity match of the color descriptions (not an official pairing):
 
 - [[bill-lewis-rat-l-trap-chrome-black-back-blue-stripe|Chrome Black Back (Bill Lewis Rat-L-Trap)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-blue-bluegill-black-head-actual-alt1.webp]]
 
 ## My notes
 

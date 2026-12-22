@@ -54,6 +54,11 @@ depth_mode: surface
 
 ![[river2sea-whopper-plopper-110-pearl-cream-white-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[river2sea-whopper-plopper-110-pearl-cream-white-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>River2Sea Whopper Plopper 110 - Pearlescent cream-white body with faint pale-yellow tint</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -114,9 +119,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-kvd-1-5-deep-squarebill-white-black-speckle-red-gill|White/pearl body (Strike King KVD 1.5 Deep Diver Squarebill)]]
 - [[strike-king-3xd-pearl-white-translucent-two-spots|Pearl Chart Belly (Strike King Pro Model 3XD)]]
 - [[strike-king-kvd-2-5-squarebill-pearl-white-blue-sheen-yellow-stripe|Pearl-white body with blue sheen (Strike King KVD 2.5 HC Squarebill (Silent))]]
-
-> [!example]- Alternate photo views
-> ![[river2sea-whopper-plopper-110-pearl-cream-white-actual-alt1.webp]]
 
 ## My notes
 

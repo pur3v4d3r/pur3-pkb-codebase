@@ -54,6 +54,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-blue-back-chrome-shad-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-blue-back-chrome-shad-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - dark blue back and blue head, chrome-silver sides, white belly, black spots, blue-tinted eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -114,9 +119,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[strike-king-hybrid-hunter-jr-blue-black-chrome-baitfish|Chrome Blue Back (Strike King Hybrid Hunter Jr. 3)]]
 - [[strike-king-kvd-1-5-squarebill-silver-grey-chrome-back|Gizzard Shad (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[rebel-pop-r-chrome-black-back-crosshatch|black back, chrome cross-hatch sides, yellow eye (Rebel Pop-R (P60) 2.5)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-blue-back-chrome-shad-actual-alt1.webp]]
 
 ## My notes
 

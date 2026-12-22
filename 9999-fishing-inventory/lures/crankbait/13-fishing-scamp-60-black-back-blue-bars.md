@@ -54,6 +54,11 @@ depth_mode: unknown
 
 ![[13-fishing-scamp-60-black-back-blue-bars-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-scamp-60-black-back-blue-bars-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Scamp 60 - black-green back, blue sides with dark vertical bars, black eye</span> - quantity **1**, identification confidence **medium**. Model note: [[13-fishing-scamp-60|13 Fishing Scamp 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -106,9 +111,6 @@ Sources and basis for each spec are on [[13-fishing-scamp-60|the model note]].
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
-
-> [!example]- Alternate photo views
-> ![[13-fishing-scamp-60-black-back-blue-bars-actual-alt1.webp]]
 
 ## My notes
 

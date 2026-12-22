@@ -55,6 +55,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-6xd-realistic-olive-orange-belly-red-eye-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-6xd-realistic-olive-orange-belly-red-eye-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-6xd-realistic-olive-orange-belly-red-eye-official.webp]]
 >

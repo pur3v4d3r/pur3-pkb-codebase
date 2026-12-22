@@ -54,6 +54,11 @@ depth_mode: surface
 
 ![[river2sea-whopper-plopper-75-white-chartreuse-shad-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[river2sea-whopper-plopper-75-white-chartreuse-shad-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>River2Sea Whopper Plopper 75 - White body</span> - quantity **1**, identification confidence **medium**. Model note: [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]]. Category: [[moc-category-topwater|Topwater Baits]].
 
@@ -106,9 +111,6 @@ Sources and basis for each spec are on [[river2sea-whopper-plopper-75|the model 
 > Drafted by a local model (qwen3.6:27b) from this note's own recorded fields, then fact-checked by a second model (gemma3:27b-it-qat). Entries marked general practice are generic technique, not facts about this specific lure.
 
 <!-- AI-DEPTH-END -->
-
-> [!example]- Alternate photo views
-> ![[river2sea-whopper-plopper-75-white-chartreuse-shad-actual-alt1.webp]]
 
 ## My notes
 

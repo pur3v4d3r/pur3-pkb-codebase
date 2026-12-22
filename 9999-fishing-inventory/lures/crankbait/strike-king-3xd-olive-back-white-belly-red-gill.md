@@ -56,6 +56,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-3xd-olive-back-white-belly-red-gill-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-3xd-olive-back-white-belly-red-gill-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>Strike King Pro Model 3XD - olive back white belly red gill</span> - quantity **2**, identification confidence **medium**. Model note: [[strike-king-3xd|Strike King Pro Model 3XD]]. Category: [[moc-category-crankbait|Crankbaits]].
 

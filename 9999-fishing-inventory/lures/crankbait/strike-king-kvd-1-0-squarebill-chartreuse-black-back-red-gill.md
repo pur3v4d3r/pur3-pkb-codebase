@@ -58,6 +58,11 @@ depth_mode: fixed-dive
 
 ![[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-actual.webp]]
 
+> [!example] More views of my lures
+> **Lure 2 of this colorway**
+> ![[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-actual-alt1.webp]]
+>
+
 > [!example]- Official reference photo
 > ![[strike-king-kvd-1-0-squarebill-chartreuse-black-back-red-gill-official.webp]]
 >

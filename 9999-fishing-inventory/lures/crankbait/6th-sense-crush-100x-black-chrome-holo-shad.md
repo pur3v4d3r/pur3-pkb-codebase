@@ -59,6 +59,11 @@ depth_mode: fixed-dive
 
 ![[6th-sense-crush-100x-black-chrome-holo-shad-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[6th-sense-crush-100x-black-chrome-holo-shad-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>6th Sense Crush 100X Squarebill - black chrome holo shad</span> - quantity **1**, identification confidence **medium**. Model note: [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -124,9 +129,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[6th-sense-crush-100x-black-holo-pearl-chartreuse-belly|Shad-Treuse Scales (6th Sense Crush 100X Squarebill)]]
 - [[strike-king-3xd-black-back-chrome-yellow-line|black back chrome yellow line (Strike King Pro Model 3XD)]]
 - [[13-fishing-scamp-60-holographic-chrome-red-belly-treble|silver-chrome with rainbow holographic foil,... (13 Fishing Scamp 60)]]
-
-> [!example]- Alternate photo views
-> ![[6th-sense-crush-100x-black-chrome-holo-shad-actual-alt1.webp]]
 
 ## My notes
 

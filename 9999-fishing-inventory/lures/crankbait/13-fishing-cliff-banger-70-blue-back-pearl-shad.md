@@ -54,6 +54,11 @@ depth_mode: unknown
 
 ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual.webp]]
 
+> [!example] More views of my lure
+> **Another view of this lure**
+> ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual-alt1.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Cliff Banger 70 - Fantasy Shad</span> - quantity **1**, identification confidence **high**. Model note: [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -113,9 +118,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[heddon-zara-spook-red-head-chartreuse-back-silver-sides|red head chartreuse back silver sides (Heddon Zara Spook 4.5)]]
 - [[heddon-zara-spook-pink-back-silver-sides|pink back silver sides (Heddon Zara Spook 4.5)]]
 - [[13-fishing-scamp-60-blue-back-chrome-shad|dark blue back and blue head, chrome-silver s... (13 Fishing Scamp 60)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-cliff-banger-70-blue-back-pearl-shad-actual-alt1.webp]]
 
 ## My notes
 

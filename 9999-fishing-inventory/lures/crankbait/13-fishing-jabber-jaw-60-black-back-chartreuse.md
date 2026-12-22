@@ -55,6 +55,17 @@ depth_mode: fixed-dive
 
 ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual.webp]]
 
+> [!example] More views of my lures
+> **Another view of this lure**
+> ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual-alt1.webp]]
+>
+> **Lure 2 of this colorway**
+> ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual-alt2.webp]]
+>
+> **Lure 2 of this colorway, view 2**
+> ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual-alt3.webp]]
+>
+
 > [!abstract] Overview
 > <span style='color: #FFC700;'>13 Fishing Jabber Jaw 60 - Tweetie Pie</span> - quantity **2**, identification confidence **high**. Model note: [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]]. Category: [[moc-category-crankbait|Crankbaits]].
 
@@ -115,9 +126,6 @@ Closest by visible finish, from a text-similarity match of the color description
 - [[lucky-craft-lc-1-5-squarebill-chartreuse-black-back-spot|chartreuse black back spot (Lucky Craft LC 1.5 Silent Squarebill)]]
 - [[strike-king-kvd-1-5-squarebill-chartreuse-black-speckle-red-gill|chartreuse-yellow body speckled black on back... (Strike King KVD 1.5 HC Squarebill (Silent))]]
 - [[strike-king-red-eyed-shad-black-back-chartreuse-belly|black back chartreuse belly (Strike King Red Eyed Shad)]]
-
-> [!example]- Alternate photo views
-> ![[13-fishing-jabber-jaw-60-black-back-chartreuse-actual-alt1.webp]]
 
 ## My notes
 
