@@ -113,7 +113,7 @@ def find_variants(variants_dir: Path, pattern: str) -> list[VariantPaths]:
     """
     found: list[VariantPaths] = []
     for outer in sorted(variants_dir.glob(pattern)):
-        if not outer.is_dir() or not outer.name.startswith(VARIANT_PREFIX):
+        if not outer.is_dir():
             continue
         # Inner folder has a space and matches the variant suffix
         candidates = [p for p in outer.iterdir()
@@ -259,8 +259,8 @@ def build_parser() -> argparse.ArgumentParser:
                    help=f"vault root (default: {DEFAULT_VAULT_ROOT})")
     p.add_argument("--variants-dir", type=Path, default=None,
                    help=f"variants directory (default: VAULT/{DEFAULT_VARIANTS_DIR_REL})")
-    p.add_argument("--pattern", default=f"{VARIANT_PREFIX}*",
-                   help=f"glob pattern for variant dirs (default: {VARIANT_PREFIX}*)")
+    p.add_argument("--pattern", default="*",
+                   help=f"glob pattern for variant dirs (default: *)")
     p.add_argument("--move", action="store_true",
                    help="move inner theme folders instead of copying "
                         "(removes them from the variants directory)")

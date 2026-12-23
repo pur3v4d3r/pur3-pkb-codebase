@@ -548,7 +548,8 @@ code, pre, kbd, samp,
   color:          var(--vr-grey-steel);
   font-weight:    var(--vr-weight-semibold);
   letter-spacing: var(--vr-ls-wide);
-  padding:        var(--vr-sp-xs) var(--vr-sp-sm);
+  padding-block:  var(--vr-sp-xs);
+  padding-inline-end: var(--vr-sp-sm);
   border-radius:  var(--vr-radius-none);
   transition:     color var(--vr-transition-fast),
                   background var(--vr-transition-fast);
@@ -576,11 +577,14 @@ code, pre, kbd, samp,
 
 .theme-dark .nav-file-title {
   color:         var(--vr-grey-steel);
-  padding:       var(--vr-sp-xs) var(--vr-sp-sm);
+  padding-block: var(--vr-sp-xs);
+  padding-inline-end: var(--vr-sp-sm);
   border-radius: var(--vr-radius-none);
+  /* Reserve the active-state bar width up-front so text never shifts on click */
+  border-left:   var(--vr-border-bold) solid transparent;
   transition:    color var(--vr-transition-fast),
                  background var(--vr-transition-fast),
-                 border var(--vr-transition-fast);
+                 border-left-color var(--vr-transition-fast);
 }
 
 .theme-dark .nav-file-title:hover {
@@ -592,7 +596,7 @@ code, pre, kbd, samp,
 .theme-dark .nav-file-title.is-active {
   color:        var(--vr-red-neon);
   background:   var(--vr-red-alpha-05);
-  border-left:  var(--vr-border-bold) solid var(--vr-red-neon);
+  border-left-color: var(--vr-red-neon);
   box-shadow:   -4px 0 12px rgba(255, 30, 30, 0.25);
   text-shadow:  var(--vr-text-glow-subtle);
 }
@@ -1829,7 +1833,12 @@ body.is-mobile.theme-dark .markdown-preview-view table {
 .theme-light .nav-file-title.is-active {
   color:       var(--vr-red-core);
   background:  rgba(204, 10, 10, 0.06);
-  border-left: var(--vr-border-bold) solid var(--vr-red-core);
+  border-left-color: var(--vr-red-core);
+}
+
+/* Light mode: same reserved bar so layout is identical to dark */
+.theme-light .nav-file-title {
+  border-left: var(--vr-border-bold) solid transparent;
 }
 
 /* Light mode callout */
@@ -1875,7 +1884,7 @@ body.is-mobile.theme-dark .markdown-preview-view table {
 .theme-dark .vertical-tab-nav-item.is-active {
   color:        var(--vr-red-neon);
   background:   var(--vr-red-alpha-05);
-  border-left:  var(--vr-border-bold) solid var(--vr-red-neon);
+  border-left-color: var(--vr-red-neon);
   box-shadow:   -4px 0 10px rgba(255, 30, 30, 0.25);
   text-shadow:  var(--vr-text-glow-subtle);
 }

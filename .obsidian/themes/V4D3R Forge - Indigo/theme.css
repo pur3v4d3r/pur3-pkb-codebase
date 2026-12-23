@@ -518,13 +518,19 @@ del, s {
   font-weight: var(--vsf-w-semibold);
 }
 
-/* File explorer — minimal, structural */
+/* File explorer — minimal, structural.
+   Indentation of nested rows is set by Obsidian itself, so only vertical +
+   right padding is touched here; and a transparent left bar is reserved on
+   every row so the active-state bar never shifts text on click. */
 .nav-folder-title,
 .nav-file-title {
   color: var(--vsf-grey-nickel);
   border-radius: 0;
-  padding: 3px var(--vsf-s-sm);
-  transition: var(--vsf-t-fast);
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-inline-end: var(--vsf-s-sm);
+  border-left: var(--vsf-b-rule) solid transparent;
+  transition: background-color 0.12s ease, color 0.12s ease, border-left-color 0.12s ease;
 }
 
 .nav-file-title:hover,
@@ -537,8 +543,7 @@ del, s {
 .nav-folder-title.is-active {
   background-color: var(--vsf-red-a15);
   color: var(--vsf-red-oxide);
-  border-left: var(--vsf-b-rule) solid var(--vsf-red-oxide);
-  padding-left: calc(var(--vsf-s-sm) - var(--vsf-b-rule));
+  border-left-color: var(--vsf-red-oxide);
   font-weight: var(--vsf-w-semibold);
 }
 

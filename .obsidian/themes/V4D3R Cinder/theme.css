@@ -344,7 +344,8 @@ body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color:          var(--vc-grey-mid);
-  padding:        var(--vc-space-xs) var(--vc-space-sm);
+  padding-block:  var(--vc-space-xs);
+  padding-inline-end: var(--vc-space-sm);
   border-radius:  var(--vc-radius-sm);
 }
 
@@ -360,7 +361,8 @@ body {
 /* File items — card hover blocks */
 .nav-file-title {
   border-radius:  var(--vc-radius-md);
-  padding:        var(--vc-space-xs) var(--vc-space-sm);
+  padding-block:  var(--vc-space-xs);
+  padding-inline-end: var(--vc-space-sm);
   color:          var(--vc-grey-base);
   font-size:      0.85em;
   transition:     background-color 0.1s ease, color 0.1s ease, border-color 0.1s ease;
@@ -1683,7 +1685,7 @@ a.skip-nav:focus {
 
   .callout { border-left-width: 4px; }
 
-  .nav-file-title.is-active { border-left-width: 4px; }
+  .nav-file-title { border-left-width: 4px; }
 }
 
 

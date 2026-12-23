@@ -454,7 +454,32 @@ RE_BARE_RGB = re.compile(
     r"(--[\w-]+\s*:\s*(?:/\*[^*]*\*/\s*)?)"
     r"(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})(?=\s*[;}\n])"
 )
+# Bare RGB triplet as a var() fallback: var(--ctp-ext-red, 210, 15, 57)  (Catppuccin-style)
+RE_VAR_FALLBACK_RGB = re.compile(
+    r"(var\(\s*--[\w-]+\s*,\s*)(\d{1,3})\s*,\s*(\d{1,3})\s*,\s*(\d{1,3})(?=\s*\))"
+)
+# Bare HSL triplet variable: --color-red-base-hsl: 7, 90%, 92%;
+RE_BARE_HSL = re.compile(
+    r"(--[\w-]+\s*:\s*)(-?[\d.]+),\s*([\d.]+)%,\s*([\d.]+)%(?=\s*[;}\n])"
+)
 RE_VAR_DEF_LINE = re.compile(r"--([\w-]+)\s*:")
+
+# hsl()/hsla(): comma form "hsl(210, 40%, 50%)" and modern form "hsl(210 40% 50% / .5)".
+RE_HSL = re.compile(
+    r"hsla?\(\s*(-?[\d.]+)(?:deg)?\s*(,?)\s*([\d.]+)%\s*,?\s*([\d.]+)%"
+    r"\s*(?:[,/]\s*([\d.]+%?)\s*)?\)"
+)
+# Split HSL themes (Minimal, Prism, ...): "--accent-h: 212;" next to "--accent-s"/"--accent-l".
+RE_HUE_VAR = re.compile(
+    r"(--(?P<prefix>[\w-]+)-h\s*:\s*)(?P<hue>-?\d+(?:\.\d+)?)(?P<unit>deg)?(?=\s*[;}\n])"
+)
+
+
+def _find_hsl_var_prefixes(css: str) -> set[str]:
+    """Prefixes P for which --P-h, --P-s and --P-l are all defined."""
+    def pre(suffix: str) -> set[str]:
+        return set(re.findall(rf"--([\w-]+)-{suffix}\s*:", css))
+    return pre("h") & pre("s") & pre("l")
 
 
 def _is_preserved_line(line: str, preserve_res: list[re.Pattern[str]]) -> bool:
@@ -476,12 +501,22 @@ def transform_css(
     """
     preserve_res = [re.compile(p) for p in preserve_patterns]
     counter = 0
+    hsl_prefixes = _find_hsl_var_prefixes(css)
 
     def _maybe_rotate(r: int, g: int, b: int) -> Optional[tuple[int, int, int]]:
         return transform_color_oklch(r, g, b, scheme, source_hue, sat_min, tolerance)
 
+    def _units(text: str) -> Iterable[str]:
+        # Minified CSS is one giant line; split long lines per declaration so
+        # preserve-patterns only skip the declaration they match, not the file.
+        for ln in text.splitlines(keepends=True):
+            if len(ln) > 2000:
+                yield from re.findall(r"[^;}]*[;}]|[^;}]+$", ln)
+            else:
+                yield ln
+
     out_lines: list[str] = []
-    for line in css.splitlines(keepends=True):
+    for line in _units(css):
         if _is_preserved_line(line, preserve_res):
             out_lines.append(line)
             continue
@@ -524,9 +559,66 @@ def transform_css(
             nr, ng, nb = new
             return f"{prefix}{nr}, {ng}, {nb}"
 
+        def _hsl_sub(m: re.Match) -> str:
+            nonlocal counter
+            h, sep, sat, lig, alpha = m.groups()
+            hh, ss, ll = (float(h) % 360.0) / 360.0, float(sat) / 100.0, float(lig) / 100.0
+            rf, gf, bf = colorsys.hls_to_rgb(hh, ll, ss)
+            new = _maybe_rotate(round(rf * 255), round(gf * 255), round(bf * 255))
+            if new is None:
+                return m.group(0)
+            counter += 1
+            nh, nl, ns = colorsys.rgb_to_hls(new[0] / 255, new[1] / 255, new[2] / 255)
+            nh, ns, nl = round(nh * 360.0, 1), round(ns * 100.0, 1), round(nl * 100.0, 1)
+            if sep == ",":
+                body = f"{nh:g}, {ns:g}%, {nl:g}%"
+                return f"hsla({body}, {alpha})" if alpha is not None else f"hsl({body})"
+            body = f"{nh:g} {ns:g}% {nl:g}%"
+            return f"hsl({body} / {alpha})" if alpha is not None else f"hsl({body})"
+
+        def _huevar_sub(m: re.Match) -> str:
+            nonlocal counter
+            if m.group("prefix") not in hsl_prefixes:
+                return m.group(0)
+            # HSL hue != OKLCH hue: compare/rotate in OKLCH, write back as HSL.
+            rf, gf, bf = colorsys.hls_to_rgb((float(m.group("hue")) % 360.0) / 360.0, 0.5, 0.8)
+            oh = rgb_to_oklch(round(rf * 255), round(gf * 255), round(bf * 255))[2]
+            if not in_source_band(oh, source_hue, tolerance):
+                return m.group(0)
+            offset = ((oh - source_hue + 180.0) % 360.0) - 180.0
+            counter += 1
+            new_oh = (scheme.target_hue + offset * 0.25) % 360.0
+            nr, ng, nb = oklch_to_rgb(0.65, 0.15, new_oh)
+            new_h = colorsys.rgb_to_hls(nr / 255, ng / 255, nb / 255)[0] * 360.0
+            return f"{m.group(1)}{new_h:.0f}{m.group('unit') or ''}"
+
+        def _barehsl_sub(m: re.Match) -> str:
+            nonlocal counter
+            hh, ss, ll = (float(m.group(2)) % 360.0) / 360.0, float(m.group(3)) / 100.0, float(m.group(4)) / 100.0
+            rf, gf, bf = colorsys.hls_to_rgb(hh, ll, ss)
+            new = _maybe_rotate(round(rf * 255), round(gf * 255), round(bf * 255))
+            if new is None:
+                return m.group(0)
+            counter += 1
+            nh, nl, ns = colorsys.rgb_to_hls(new[0] / 255, new[1] / 255, new[2] / 255)
+            return f"{m.group(1)}{nh * 360.0:.0f}, {ns * 100.0:.0f}%, {nl * 100.0:.0f}%"
+
         line = RE_HEX.sub(_hex_sub, line)
+        line = RE_BARE_HSL.sub(_barehsl_sub, line)
+        line = RE_HSL.sub(_hsl_sub, line)
+        line = RE_HUE_VAR.sub(_huevar_sub, line)
         line = RE_RGBA.sub(_rgba_sub, line)
         line = RE_BARE_RGB.sub(_bare_sub, line)
+        def _fallback_sub(m: re.Match) -> str:
+            nonlocal counter
+            r, g, b = int(m.group(2)), int(m.group(3)), int(m.group(4))
+            new = _maybe_rotate(r, g, b)
+            if new is None:
+                return m.group(0)
+            counter += 1
+            return f"{m.group(1)}{new[0]}, {new[1]}, {new[2]}"
+
+        line = RE_VAR_FALLBACK_RGB.sub(_fallback_sub, line)
         out_lines.append(line)
 
     return "".join(out_lines), counter
@@ -537,7 +629,7 @@ def transform_css(
 # ═════════════════════════════════════════════════════════════════════════
 
 def detect_source_hue(
-    css_text: str, sat_min: float = DEFAULT_SAT_MIN
+    css_text: str, sat_min: float = DEFAULT_SAT_MIN, method: str = "mean"
 ) -> Optional[float]:
     """Estimate the dominant accent hue in a CSS source.
 
@@ -562,8 +654,43 @@ def detect_source_hue(
         if (C / 0.4) >= sat_min:
             samples.append((h, C))
 
+    for m in RE_HSL.finditer(css_text):
+        rf, gf, bf = colorsys.hls_to_rgb(
+            (float(m.group(1)) % 360.0) / 360.0,
+            float(m.group(4)) / 100.0, float(m.group(3)) / 100.0)
+        _, C, h = rgb_to_oklch(round(rf * 255), round(gf * 255), round(bf * 255))
+        if (C / 0.4) >= sat_min:
+            samples.append((h, C))
+
+    # Split HSL variables: --P-h / --P-s / --P-l (first definition of each).
+    for prefix in _find_hsl_var_prefixes(css_text):
+        vals = []
+        for suf in ("h", "s", "l"):
+            mv = re.search(rf"--{re.escape(prefix)}-{suf}\s*:\s*(-?[\d.]+)", css_text)
+            vals.append(float(mv.group(1)) if mv else None)
+        if None in vals:
+            continue
+        rf, gf, bf = colorsys.hls_to_rgb((vals[0] % 360.0) / 360.0, vals[2] / 100.0, vals[1] / 100.0)
+        _, C, h = rgb_to_oklch(round(rf * 255), round(gf * 255), round(bf * 255))
+        if (C / 0.4) >= sat_min:
+            samples.append((h, C))
+
     if not samples:
         return None
+
+    if method == "mode":
+        # Dominant hue family: chroma-weighted histogram peak (12-degree bins,
+        # smoothed over neighbours), then a local circular mean around the peak.
+        # Far better than a global mean for multi-hue palettes.
+        bins = [0.0] * 30
+        for h, w in samples:
+            bins[int(h // 12) % 30] += w
+        score = [bins[i - 1] + 2 * bins[i] + bins[(i + 1) % 30] for i in range(30)]
+        peak = max(range(30), key=lambda i: score[i]) * 12 + 6.0
+        near = [(h, w) for h, w in samples if hue_distance(h, peak) <= 20.0]
+        sx = sum(w * math.sin(math.radians(h)) for h, w in near)
+        cx = sum(w * math.cos(math.radians(h)) for h, w in near)
+        return math.degrees(math.atan2(sx, cx)) % 360.0
 
     # Chroma-weighted circular mean.
     sin_sum = sum(w * math.sin(math.radians(h)) for h, w in samples)
@@ -1100,7 +1227,8 @@ def generate_variant(
     if source_hue is None:
         css_text = (theme_source / "theme.css").read_text(encoding="utf-8")
         detected = detect_source_hue(
-            css_text, sat_min=cfg.get("sat_min", DEFAULT_SAT_MIN)
+            css_text, sat_min=cfg.get("sat_min", DEFAULT_SAT_MIN),
+            method=cfg.get("source_hue_method", "mean"),
         )
         if detected is None:
             raise ColorVariantError(
@@ -1130,6 +1258,21 @@ def generate_variant(
         src_theme_css, scheme, source_hue, sat_min, tolerance, preserve
     )
     transforms += n
+    # Optional per-theme accent override for themes whose accent is picked by a
+    # class/setting (e.g. Catppuccin-style "--ctp-accent"): force it to the scheme.
+    ao = cfg.get("accent_override")
+    if ao:
+        c = scheme.chroma_floor if scheme.chroma_floor is not None else 0.12
+        c = max(0.10, min(0.20, c))
+        parts = []
+        for sel, lig in (("body.theme-dark", 0.76), ("body.theme-light", 0.56)):
+            r, g_, b = oklch_to_rgb(lig, c, scheme.target_hue)
+            val = f"{r}, {g_}, {b}" if ao.get("format") == "rgb-triplet" else rgb_to_hex(r, g_, b)
+            parts.append(f"{sel} {{ {ao['var']}: {val} !important; }}")
+        new_theme_css += (
+            f"\n\n/* === {scheme.name} colorway: accent override === */\n" + "\n".join(parts) + "\n"
+        )
+        transforms += 1
     if not dry_run:
         write_text_atomic(theme_dir / "theme.css", new_theme_css)
         files_written += 1

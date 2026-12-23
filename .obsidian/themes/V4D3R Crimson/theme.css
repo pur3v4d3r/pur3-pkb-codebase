@@ -627,7 +627,12 @@ CONTRAST VALIDATION RESULTS:
    .nav-file-title.is-active {
      background-color: var(--v4d3r-red-alpha-20) !important;
      color: var(--v4d3r-red-bright) !important;
-     border-left: var(--v4d3r-border-thick) solid var(--v4d3r-red-primary) !important;
+     border-left-color: var(--v4d3r-red-primary) !important;
+   }
+
+   /* Reserve the active bar width so file names never shift on click */
+   .nav-file-title {
+     border-left: var(--v4d3r-border-thick) solid transparent !important;
    }
    
    /* Root Folder Styling */
@@ -706,7 +711,8 @@ CONTRAST VALIDATION RESULTS:
    .nav-folder-title,
    .nav-file-title {
      color: var(--v4d3r-grey-light) !important;
-     padding: 4px 8px !important;
+     padding-block: 4px !important;
+     padding-inline-end: 8px !important;
      border-radius: var(--v4d3r-radius-sm) !important;
      transition: background-color var(--v4d3r-transition-fast) var(--v4d3r-ease-default),
                  color var(--v4d3r-transition-fast) var(--v4d3r-ease-default) !important;

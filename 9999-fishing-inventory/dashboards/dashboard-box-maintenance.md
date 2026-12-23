@@ -1,16 +1,16 @@
 ---
 type: dashboard
 tags:
-- fishing
-- dashboard
+  - fishing
+  - dashboard
 aliases:
-- Box maintenance
+  - Box maintenance
 status: seedling
 certainty: provisional
-created: '2026-12-20'
-modified: '2026-12-20'
-link-up: '[[moc-fishing-tackle-inventory]]'
-filter_maint_view: hooks
+created: 2026-12-20
+modified: 2026-12-20
+link-up: "[[moc-fishing-tackle-inventory]]"
+filter_maint_view: specs
 ---
 # Box maintenance and research queue
 

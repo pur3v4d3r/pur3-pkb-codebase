@@ -1,17 +1,17 @@
 ---
 type: dashboard
 tags:
-- fishing
-- dashboard
+  - fishing
+  - dashboard
 aliases:
-- Color picker
+  - Color picker
 status: seedling
 certainty: provisional
-created: '2026-12-20'
-modified: '2026-12-20'
-link-up: '[[moc-fishing-tackle-inventory]]'
-filter_color_clarity: stained
-filter_color_family: any
+created: 2026-12-20
+modified: 2026-12-20
+link-up: "[[moc-fishing-tackle-inventory]]"
+filter_color_clarity: tannic
+filter_color_family: bluegill-green
 filter_color_confirmed: false
 ---
 # Color picker
