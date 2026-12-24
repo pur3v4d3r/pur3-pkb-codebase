@@ -3,16 +3,29 @@
 POST /ask {"question": "...", "verify": false}  ->  {"answer_md": "...", "flags": [...], "conditions": {...}}
 GET  /health. Index is loaded once; rebuild with build_index.py then restart. Run: python server.py"""
 import json
+import os
+import threading
+import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import ask as A
 from retrieve import Index
 
 IX = Index()
+IDLE_EXIT_S = 3 * 3600  # exit after 3 h without a request so an auto-started helper does not linger
+LAST = [time.time()]
+
+
+def _watchdog():
+    while True:
+        time.sleep(60)
+        if time.time() - LAST[0] > IDLE_EXIT_S:
+            os._exit(0)
 
 
 class H(BaseHTTPRequestHandler):
     def _send(self, code, obj):
+        LAST[0] = time.time()
         b = json.dumps(obj, ensure_ascii=False).encode("utf8")
         self.send_response(code); self.send_header("Content-Type", "application/json; charset=utf-8"); self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b)
 
@@ -38,5 +51,6 @@ class H(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    print("fishing vault RAG on http://127.0.0.1:8765 (Ctrl+C to stop)")
+    threading.Thread(target=_watchdog, daemon=True).start()
+    print("fishing vault RAG on http://127.0.0.1:8765 (Ctrl+C to stop; exits by itself after 3 h idle)")
     HTTPServer(("127.0.0.1", 8765), H).serve_forever()

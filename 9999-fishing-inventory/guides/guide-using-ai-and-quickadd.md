@@ -30,7 +30,7 @@ Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Setup and wir
 
 ## 1. Ask the vault
 
-**Once per session, start the helper.** Open a terminal in the vault folder and run `python 99-scripts/fishing-rag/server.py`. Leave it running (it listens on your PC only). Ollama must also be running; if the local model app is open, it is.
+**The helper starts itself.** The first time you ask, QuickAdd launches `99-scripts/fishing-rag/server.py` in the background (it listens on your PC only), waits for it to load the index (10-30 seconds), then sends your question. It shuts itself down after 3 hours without a question. Ollama must also be running; if the local model app is open, it is. To start it by hand instead, run `python 99-scripts/fishing-rag/server.py` in a terminal.
 
 **Then in Obsidian:** open any note, run **Fishing: ask the vault**, type your question, and choose **Fast** or **Verified**. The answer lands at your cursor as a callout.
 
@@ -103,7 +103,7 @@ Open [[dashboard-charts]] for models by category, colorways by color family, dep
 
 | What you see | Likely cause | Fix |
 |---|---|---|
-| "Vault server not reachable" | helper not running | start `server.py` (section 1) |
+| "Vault helper did not start" | the helper could not launch (index not built, or Python problem) | run `python 99-scripts/fishing-rag/server.py` in a terminal and read the error; build the index first if needed |
 | Long wait, then nothing | Ollama busy or model loading; another long job using the GPU | wait, or retry after the other job ends; try the smaller model in the command line |
 | "Empty answer from the model" | model returned nothing | run it again; shorten the question |
 | Answer mentions a lure you do not own | it can name catalog or technique notes | check the "owned" number in the pick |

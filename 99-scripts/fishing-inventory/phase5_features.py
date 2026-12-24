@@ -115,12 +115,31 @@ module.exports = async (params) => {
 '''
 
 ASK_VAULT_JS = r'''// QuickAdd user script: ask the fishing vault (RAG over your notes + local model) a question.
-// Needs the local server running:  python 99-scripts/fishing-rag/server.py   (127.0.0.1:8765, this PC only).
+// Starts the local helper (99-scripts/fishing-rag/server.py, 127.0.0.1:8765, this PC only) by itself if it is not running.
 // The answer is inserted as a labelled callout with citations; check the sources, local models make mistakes.
 module.exports = async (params) => {
   const { app, quickAddApi: qa, obsidian } = params;
   const q = await qa.inputPrompt("Ask the fishing vault (e.g. best lure for a tannic lake in May around docks?)");
   if (!q) return;
+  const HOST = "http://127.0.0.1:8765";
+  const alive = async () => { try { const r = await obsidian.requestUrl({ url: HOST + "/health", throw: false }); return r.status === 200; } catch (e) { return false; } };
+  const ensureServer = async () => {
+    if (await alive()) return true;
+    const cp = require("child_process"), path = require("path"), fs = require("fs");
+    const base = app.vault.adapter.getBasePath();
+    const script = path.join(base, "99-scripts", "fishing-rag", "server.py");
+    if (!fs.existsSync(script)) { new obsidian.Notice("Cannot find 99-scripts/fishing-rag/server.py under the vault folder."); return false; }
+    const venv = path.join(base, ".venv", "Scripts", "python.exe");
+    const py = fs.existsSync(venv) ? venv : "python";
+    new obsidian.Notice("Starting the vault helper (loading the index, 10-30 seconds) ...");
+    let failed = false;
+    const child = cp.spawn(py, [script], { cwd: path.dirname(script), detached: true, stdio: "ignore", windowsHide: true });
+    child.on("error", () => { failed = true; });
+    child.unref();
+    for (let i = 0; i < 90 && !failed; i++) { await new Promise(r => setTimeout(r, 1000)); if (await alive()) return true; }
+    return false;
+  };
+  if (!(await ensureServer())) { new obsidian.Notice("Vault helper did not start. Run python 99-scripts/fishing-rag/server.py in a terminal to see why (index not built?)."); return; }
   const mode = await qa.suggester(["Fast", "Verified (second model checks citations, slower)"], [false, true]);
   if (mode === undefined || mode === null) return;
   new obsidian.Notice("Asking the vault ...");
@@ -156,7 +175,7 @@ Back to @@ROOT@@. Setup and wiring: [[guide-plugin-workflows|Plugin workflows]].
 
 ## 1. Ask the vault
 
-**Once per session, start the helper.** Open a terminal in the vault folder and run `python 99-scripts/fishing-rag/server.py`. Leave it running (it listens on your PC only). Ollama must also be running; if the local model app is open, it is.
+**The helper starts itself.** The first time you ask, QuickAdd launches `99-scripts/fishing-rag/server.py` in the background (it listens on your PC only), waits for it to load the index (10-30 seconds), then sends your question. It shuts itself down after 3 hours without a question. Ollama must also be running; if the local model app is open, it is. To start it by hand instead, run `python 99-scripts/fishing-rag/server.py` in a terminal.
 
 **Then in Obsidian:** open any note, run **Fishing: ask the vault**, type your question, and choose **Fast** or **Verified**. The answer lands at your cursor as a callout.
 
@@ -229,7 +248,7 @@ Open [[dashboard-charts]] for models by category, colorways by color family, dep
 
 | What you see | Likely cause | Fix |
 |---|---|---|
-| "Vault server not reachable" | helper not running | start `server.py` (section 1) |
+| "Vault helper did not start" | the helper could not launch (index not built, or Python problem) | run `python 99-scripts/fishing-rag/server.py` in a terminal and read the error; build the index first if needed |
 | Long wait, then nothing | Ollama busy or model loading; another long job using the GPU | wait, or retry after the other job ends; try the smaller model in the command line |
 | "Empty answer from the model" | model returned nothing | run it again; shorten the question |
 | Answer mentions a lure you do not own | it can name catalog or technique notes | check the "owned" number in the pick |
@@ -361,7 +380,7 @@ Installed in this vault: Dataview, Meta-Bind, QuickAdd, Templater, Commander, Ca
 ## 2b. Ask the vault (RAG: search your notes, then answer)
 
 1. Index once (and again after notes change): `python 99-scripts/fishing-rag/build_index.py` (add `--private` to include your trip logs; the index is written outside the vault and git, next to the pipeline workdir).
-2. Start the bridge: `python 99-scripts/fishing-rag/server.py` (listens on 127.0.0.1 only).
+2. The bridge (`python 99-scripts/fishing-rag/server.py`, 127.0.0.1 only) starts automatically when you ask; you can also start it by hand.
 3. QuickAdd macro "Fishing: ask the vault" runs `_scripts/ask-vault.js`. Ask things like "What should I throw on a tannic lake in May around docks and wood?" The answer lists owned lures and techniques with citations to your notes; "Verified" mode has a second model check each cited line.
 4. Command line works too: `python 99-scripts/fishing-rag/ask.py "..."` (add `--verify`, or `--no-llm` to see what the model would be given).
 5. How it decides: conditions are read from the question (keyword rules plus the model), owned lures and techniques are scored from note frontmatter (season, clarity, cover, regional fit), then the most relevant note sections are retrieved (dense bge-m3 plus keyword search) and the model answers only from those.
