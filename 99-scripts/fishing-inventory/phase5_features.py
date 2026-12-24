@@ -114,6 +114,32 @@ module.exports = async (params) => {
 };
 '''
 
+ASK_VAULT_JS = r'''// QuickAdd user script: ask the fishing vault (RAG over your notes + local model) a question.
+// Needs the local server running:  python 99-scripts/fishing-rag/server.py   (127.0.0.1:8765, this PC only).
+// The answer is inserted as a labelled callout with citations; check the sources, local models make mistakes.
+module.exports = async (params) => {
+  const { app, quickAddApi: qa, obsidian } = params;
+  const q = await qa.inputPrompt("Ask the fishing vault (e.g. best lure for a tannic lake in May around docks?)");
+  if (!q) return;
+  const mode = await qa.suggester(["Fast", "Verified (second model checks citations, slower)"], [false, true]);
+  if (mode === undefined || mode === null) return;
+  new obsidian.Notice("Asking the vault ...");
+  let res;
+  try {
+    res = await obsidian.requestUrl({ url: "http://127.0.0.1:8765/ask", method: "POST", contentType: "application/json", body: JSON.stringify({ question: q, verify: mode }) });
+  } catch (e) { new obsidian.Notice("Vault server not reachable. Start: python 99-scripts/fishing-rag/server.py"); return; }
+  const j = res.json || {};
+  if (j.error) { new obsidian.Notice("Vault error: " + j.error); return; }
+  const day = new Date().toISOString().slice(0, 10);
+  const flags = (j.flags || []).length ? "\n>\n> **Flags:** " + j.flags.join("; ") : "";
+  const body = String(j.answer_md || "").split("\n").map(l => "> " + l).join("\n");
+  const callout = "\n> [!ai-generated] Vault advisor (" + day + ") - answers from your notes by a local model, may be wrong\n> **Q:** " + q.replace(/\n/g, " ") + "\n>\n" + body + flags + "\n";
+  const view = app.workspace.getActiveViewOfType(obsidian.MarkdownView);
+  if (view && view.editor) view.editor.replaceSelection(callout);
+  else { const f = app.workspace.getActiveFile(); if (f) await app.vault.append(f, callout); else new obsidian.Notice(String(j.answer_md).slice(0, 300)); }
+};
+'''
+
 CHARTS = r'''# Charts
 
 Back to @@ROOT@@. Related: [[dashboard-tasks|Tackle tasks]], [[guide-plugin-workflows|Plugin workflows]], [[guide-box-analytics]], [[dashboard-inventory|Inventory]], [[moc-fishing-techniques|Fishing Techniques]].
@@ -226,6 +252,14 @@ Installed in this vault: Dataview, Meta-Bind, QuickAdd, Templater, Commander, Ca
 3. It offers four modes (summarize, find gaps, trip log to bullets, free question) and inserts the answer as a callout titled "Local model answer - NOT source material, may be wrong". Check every answer before acting on it.
 4. Untested inside Obsidian at the time it was written: if QuickAdd reports an error, copy the message back to Claude Code and it will fix the script.
 
+## 2b. Ask the vault (RAG: search your notes, then answer)
+
+1. Index once (and again after notes change): `python 99-scripts/fishing-rag/build_index.py` (add `--private` to include your trip logs; the index is written outside the vault and git, next to the pipeline workdir).
+2. Start the bridge: `python 99-scripts/fishing-rag/server.py` (listens on 127.0.0.1 only).
+3. QuickAdd macro "Fishing: ask the vault" runs `_scripts/ask-vault.js`. Ask things like "What should I throw on a tannic lake in May around docks and wood?" The answer lists owned lures and techniques with citations to your notes; "Verified" mode has a second model check each cited line.
+4. Command line works too: `python 99-scripts/fishing-rag/ask.py "..."` (add `--verify`, or `--no-llm` to see what the model would be given).
+5. How it decides: conditions are read from the question (keyword rules plus the model), owned lures and techniques are scored from note frontmatter (season, clarity, cover, regional fit), then the most relevant note sections are retrieved (dense bge-m3 plus keyword search) and the model answers only from those.
+
 ## 3. Task list (Tasks)
 
 Add a QuickAdd Capture choice: capture to `9999-fishing-inventory/_private/tasks/tackle-tasks.md`, "Task" on, format `- [ ] {{VALUE}} #hooks`. The queries on [[dashboard-tasks]] group by tag.
@@ -260,6 +294,7 @@ def build(ctx):
     out = {}
     out["_templates/tpl-trip-log.md"] = TRIP_TPL
     out["_scripts/ask-local-llm.js"] = ASK_JS
+    out["_scripts/ask-vault.js"] = ASK_VAULT_JS
 
     def note(rel, kind, alias, up, related, body):
         out[rel] = fm_block({"type": kind, "tags": ["fishing", kind], "aliases": [alias], "status": "seedling", "certainty": "provisional",

@@ -80,7 +80,7 @@ def gen_group(rec, group, head, cited, ai, seed):
             "\n\nAI_SUPPLIED NOTES (lower trust, use sparingly):\n" + "\n".join("- " + c for c in ai[:20]) +
             "\n\nWrite these sections, in this order, with exactly these headings:\n" +
             "\n".join(f"{i + 1}. {h}: {d}" for i, (h, d) in enumerate(group)) + "\nReturn JSON.")
-    return json.loads(chat(WRITER, SYS_W, user, WSCHEMA, seed, 2600))["sections"]
+    return json.loads(chat(WRITER, SYS_W, user, WSCHEMA, seed, 4200))["sections"]
 
 
 def judge(rec, secs, head, cited, ai):

@@ -39,6 +39,14 @@ Installed in this vault: Dataview, Meta-Bind, QuickAdd, Templater, Commander, Ca
 3. It offers four modes (summarize, find gaps, trip log to bullets, free question) and inserts the answer as a callout titled "Local model answer - NOT source material, may be wrong". Check every answer before acting on it.
 4. Untested inside Obsidian at the time it was written: if QuickAdd reports an error, copy the message back to Claude Code and it will fix the script.
 
+## 2b. Ask the vault (RAG: search your notes, then answer)
+
+1. Index once (and again after notes change): `python 99-scripts/fishing-rag/build_index.py` (add `--private` to include your trip logs; the index is written outside the vault and git, next to the pipeline workdir).
+2. Start the bridge: `python 99-scripts/fishing-rag/server.py` (listens on 127.0.0.1 only).
+3. QuickAdd macro "Fishing: ask the vault" runs `_scripts/ask-vault.js`. Ask things like "What should I throw on a tannic lake in May around docks and wood?" The answer lists owned lures and techniques with citations to your notes; "Verified" mode has a second model check each cited line.
+4. Command line works too: `python 99-scripts/fishing-rag/ask.py "..."` (add `--verify`, or `--no-llm` to see what the model would be given).
+5. How it decides: conditions are read from the question (keyword rules plus the model), owned lures and techniques are scored from note frontmatter (season, clarity, cover, regional fit), then the most relevant note sections are retrieved (dense bge-m3 plus keyword search) and the model answers only from those.
+
 ## 3. Task list (Tasks)
 
 Add a QuickAdd Capture choice: capture to `9999-fishing-inventory/_private/tasks/tackle-tasks.md`, "Task" on, format `- [ ] {{VALUE}} #hooks`. The queries on [[dashboard-tasks]] group by tag.
