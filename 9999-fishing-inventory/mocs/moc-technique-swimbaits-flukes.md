@@ -20,13 +20,13 @@ link-up: '[[moc-fishing-techniques]]'
 
 ## Techniques
 
-- [[tech-weightless-fluke|Weightless Fluke / Super Fluke]]: 28 cited claims
-- [[tech-paddle-tail-jig-head|Paddle-Tail on a Jig Head]]: 35 cited claims
-- [[tech-paddle-tail-ewg|Paddle-Tail on an EWG / Belly Weight Hook]]: 26 cited claims
-- [[tech-slow-sink-shad|Slow-Sink Shad (Suicide Shad Style)]]: 17 cited claims
-- [[tech-glide-baits|Glide Baits]]: 30 cited claims
-- [[tech-hard-body-swimbaits|Hard-Body Swimbaits]]: 26 cited claims
-- [[tech-hollow-belly-swimbaits|Hollow-Belly Swimbaits]]: 31 cited claims
+- [[tech-weightless-fluke|Weightless Fluke / Super Fluke]]: 76 cited claims
+- [[tech-paddle-tail-jig-head|Paddle-Tail on a Jig Head]]: 93 cited claims
+- [[tech-paddle-tail-ewg|Paddle-Tail on an EWG / Belly Weight Hook]]: 81 cited claims
+- [[tech-slow-sink-shad|Slow-Sink Shad (Suicide Shad Style)]]: 52 cited claims
+- [[tech-glide-baits|Glide Baits]]: 110 cited claims
+- [[tech-hard-body-swimbaits|Hard-Body Swimbaits]]: 85 cited claims
+- [[tech-hollow-belly-swimbaits|Hollow-Belly Swimbaits]]: 73 cited claims
 
 ## See also
 

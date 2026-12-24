@@ -20,12 +20,12 @@ link-up: '[[moc-fishing-techniques]]'
 
 ## Techniques
 
-- [[tech-spinnerbait|Spinnerbait (Slow-Roll and Burn)]]: 30 cited claims
-- [[tech-buzzbait|Buzzbait]]: 28 cited claims
-- [[tech-hollow-body-frog|Hollow-Body Frog (Mat Fishing)]]: 20 cited claims
-- [[tech-popping-frog|Popping Frog]]: 6 cited claims
-- [[tech-toad-walking-frog|Toad / Walking Frog]]: 7 cited claims
-- [[tech-wire-bait-trailers|Spinnerbait / Buzzbait Trailers]]: 13 cited claims
+- [[tech-spinnerbait|Spinnerbait (Slow-Roll and Burn)]]: 95 cited claims
+- [[tech-buzzbait|Buzzbait]]: 81 cited claims
+- [[tech-hollow-body-frog|Hollow-Body Frog (Mat Fishing)]]: 160 cited claims
+- [[tech-popping-frog|Popping Frog]]: 65 cited claims
+- [[tech-toad-walking-frog|Toad / Walking Frog]]: 92 cited claims
+- [[tech-wire-bait-trailers|Spinnerbait / Buzzbait Trailers]]: 133 cited claims
 
 ## See also
 

@@ -20,13 +20,13 @@ link-up: '[[moc-fishing-techniques]]'
 
 ## Techniques
 
-- [[tech-lizards|Lizards]]: 22 cited claims
-- [[tech-craw-baits|Craw / Crawdad Baits]]: 25 cited claims
-- [[tech-creature-baits|Creature Baits]]: 28 cited claims
-- [[tech-grubs|Grubs / Curly-Tails]]: 23 cited claims
-- [[tech-tubes|Tube Baits]]: 15 cited claims
-- [[tech-beaver-style-baits|Beaver-Style Baits]]: 17 cited claims
-- [[tech-soft-bait-colors|Soft Plastic Color Selection]]: 13 cited claims
+- [[tech-lizards|Lizards]]: 58 cited claims
+- [[tech-craw-baits|Craw / Crawdad Baits]]: 67 cited claims
+- [[tech-creature-baits|Creature Baits]]: 144 cited claims
+- [[tech-grubs|Grubs / Curly-Tails]]: 54 cited claims
+- [[tech-tubes|Tube Baits]]: 81 cited claims
+- [[tech-beaver-style-baits|Beaver-Style Baits]]: 68 cited claims
+- [[tech-soft-bait-colors|Soft Plastic Color Selection]]: 33 cited claims
 
 ## See also
 

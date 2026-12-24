@@ -20,17 +20,17 @@ link-up: '[[moc-fishing-techniques]]'
 
 ## Techniques
 
-- [[tech-texas-rig|Texas Rig]] (flagship): 26 cited claims
-- [[tech-weightless-texas-rig|Weightless Texas Rig / Texposed]]: 21 cited claims
-- [[tech-carolina-rig|Carolina Rig]] (flagship): 23 cited claims
-- [[tech-wacky-rig|Wacky Rig]]: 23 cited claims
-- [[tech-neko-rig|Neko Rig]]: 22 cited claims
-- [[tech-ned-rig|Ned Rig]] (flagship): 34 cited claims
-- [[tech-shaky-head|Shaky Head]] (flagship): 60 cited claims
-- [[tech-drop-shot|Drop Shot]] (flagship): 26 cited claims
+- [[tech-texas-rig|Texas Rig]] (flagship): 148 cited claims
+- [[tech-weightless-texas-rig|Weightless Texas Rig / Texposed]]: 83 cited claims
+- [[tech-carolina-rig|Carolina Rig]] (flagship): 110 cited claims
+- [[tech-wacky-rig|Wacky Rig]]: 113 cited claims
+- [[tech-neko-rig|Neko Rig]]: 85 cited claims
+- [[tech-ned-rig|Ned Rig]] (flagship): 86 cited claims
+- [[tech-shaky-head|Shaky Head]] (flagship): 118 cited claims
+- [[tech-drop-shot|Drop Shot]] (flagship): 80 cited claims
 - [[tech-split-shot-rig|Split Shot / Mid-Strolling]]: 18 cited claims
-- [[tech-senko-dead-sticking|Senko Dead-Sticking]]: 17 cited claims
-- [[tech-stickworm-skipping|Stickworm Skipping Under Docks]]: 19 cited claims
+- [[tech-senko-dead-sticking|Senko Dead-Sticking]]: 58 cited claims
+- [[tech-stickworm-skipping|Stickworm Skipping Under Docks]]: 56 cited claims
 
 ## See also
 

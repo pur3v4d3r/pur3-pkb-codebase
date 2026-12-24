@@ -20,15 +20,15 @@ link-up: '[[moc-fishing-techniques]]'
 
 ## Techniques
 
-- [[tech-football-jig|Football Jig]] (flagship): 53 cited claims
-- [[tech-hack-attack-heavy-jig|Hack Attack / Heavy Flipping Jig]]: 18 cited claims
-- [[tech-flipping|Flipping]]: 24 cited claims
-- [[tech-pitching|Pitching]]: 19 cited claims
-- [[tech-punching|Punching]]: 24 cited claims
-- [[tech-swim-jig|Swim Jig]] (flagship): 24 cited claims
-- [[tech-finesse-jig|Finesse / Casting Jig]]: 17 cited claims
-- [[tech-bladed-jig|Bladed Jig (ChatterBait)]]: 25 cited claims
-- [[tech-jig-trailers|Jig Trailer Pairing]]: 20 cited claims
+- [[tech-football-jig|Football Jig]] (flagship): 122 cited claims
+- [[tech-hack-attack-heavy-jig|Hack Attack / Heavy Flipping Jig]]: 65 cited claims
+- [[tech-flipping|Flipping]]: 159 cited claims
+- [[tech-pitching|Pitching]]: 124 cited claims
+- [[tech-punching|Punching]]: 103 cited claims
+- [[tech-swim-jig|Swim Jig]] (flagship): 117 cited claims
+- [[tech-finesse-jig|Finesse / Casting Jig]]: 52 cited claims
+- [[tech-bladed-jig|Bladed Jig (ChatterBait)]]: 107 cited claims
+- [[tech-jig-trailers|Jig Trailer Pairing]]: 66 cited claims
 
 ## See also
 
