@@ -21,7 +21,7 @@ import yaml
 PIPE = Path(r"D:\01-projects\fishing-inventory\pipeline")
 VAULT = Path(r"D:\10_pur3v4d3r's-vault\9999-fishing-inventory")
 DATA = PIPE / "data"
-SKIP_DIRS = {"_attachments", "_private"}
+SKIP_DIRS = {"_attachments", "_private", "_templates", "_scripts"}
 USER_OWNED = {"quantity", "inventory_status", "storage_location", "confidence_bait", "condition_notes"}
 THIN_WORDS = 600  # model-note body word floor for the depth audit
 

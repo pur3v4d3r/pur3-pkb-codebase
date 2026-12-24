@@ -10,5 +10,7 @@
   "templater-obsidian",
   "obsidian-text-format",
   "languagetool",
-  "obsidian-meta-bind-plugin"
+  "obsidian-meta-bind-plugin",
+  "obsidian-charts",
+  "obsidian-tasks-plugin"
 ]

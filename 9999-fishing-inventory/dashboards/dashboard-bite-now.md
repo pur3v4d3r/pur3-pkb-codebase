@@ -1,15 +1,15 @@
 ---
 type: dashboard
 tags:
-  - fishing
-  - dashboard
+- fishing
+- dashboard
 aliases:
-  - What's biting now
+- What's biting now
 status: seedling
 certainty: provisional
-created: 2026-12-20
-modified: 2026-12-20
-link-up: "[[moc-fishing-tackle-inventory]]"
+created: '2026-12-20'
+modified: '2026-12-20'
+link-up: '[[moc-fishing-tackle-inventory]]'
 filter_now_season: auto
 filter_now_clarity: tannic
 ---

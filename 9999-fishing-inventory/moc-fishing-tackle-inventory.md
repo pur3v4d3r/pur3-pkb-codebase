@@ -96,6 +96,7 @@ modified: '2026-12-20'
 - [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]
 - [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]
 - [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])
+- [[dashboard-charts|Charts]], [[dashboard-tasks|Tackle tasks]], [[guide-plugin-workflows|Plugin workflows]] (Templater, QuickAdd, Tasks, local-model helper)
 
 > [!important] Portability
 > This folder is self-contained. See [[PORTABLE]] for copying it to another device.

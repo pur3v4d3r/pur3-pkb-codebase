@@ -1081,6 +1081,9 @@ def main():
             _old.unlink()
     for _rel, _txt in _tout.items():
         write(VAULT / _rel, _txt)
+    import phase5_features as _p5
+    for _rel, _txt in _p5.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC)).items():
+        write(VAULT / _rel, _txt)
 
     md = sum(1 for i in items if i["id_confidence"] == "medium")
     lo = sum(1 for i in items if i["id_confidence"] == "low")
@@ -1096,7 +1099,7 @@ def main():
     root += "## Field guides\n\n" + "\n".join(f"- {wl(g_, t_)}" for g_, t_ in GUIDES) + "\n\n"
     root += "## Techniques\n\n- [[moc-fishing-techniques|Fishing Techniques]] (" + str(len(TAX["techniques"])) + " technique deep dives in " + str(len(TFAMS)) + " families)\n- [[dashboard-which-technique|Which technique now]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-inventory-pending|Inventory pending]], [[guide-technique-by-conditions|Technique by conditions]], [[guide-technique-glossary|Technique glossary]]\n- [[moc-catalog-baits|Catalog baits]] (owned, not yet inventoried manufacturer lines)\n\n"
     root += LOC_MOC_LINK
-    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n\n"
+    root += "## Dashboards\n\n- [[dashboard-inventory|Inventory]]\n- [[dashboard-needs-review|Needs review]]\n- [[dashboard-inventory-value|Inventory value]] (reads the private purchase sidecar)\n- [[dashboard-tie-on|What should I tie on]] (interactive filters)\n- [[dashboard-gallery|Lure gallery]] (photo thumbnails)\n- [[dashboard-trip-planner|Trip planner]], [[dashboard-color-picker|Color picker]], [[dashboard-water-explorer|Water explorer]], [[dashboard-box-maintenance|Box maintenance]]\n- [[dashboard-bite-now|What's biting now]], [[dashboard-shopping-gaps|Shopping gaps]], [[dashboard-hook-checks|Hook and ring checks]]\n- [[dashboard-trips|Trip logs]] (private logs; template: [[template-trip-log]])\n- [[dashboard-charts|Charts]], [[dashboard-tasks|Tackle tasks]], [[guide-plugin-workflows|Plugin workflows]] (Templater, QuickAdd, Tasks, local-model helper)\n\n"
     root += "> [!important] Portability\n> This folder is self-contained. See [[PORTABLE]] for copying it to another device.\n"
     write(VAULT / f"{ROOT_MOC}.md", root)
 
