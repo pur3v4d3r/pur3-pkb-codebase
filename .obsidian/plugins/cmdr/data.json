@@ -317,6 +317,8 @@
   ],
   "macros": [],
   "explorer": [],
+  "emptyState": [],
+  "textToolbarCommands": [],
   "hide": {
     "statusbar": [
       "sync",
@@ -331,7 +333,9 @@
       "Open command palette",
       "Insert Callout",
       "Advanced Tables Toolbar"
-    ]
+    ],
+    "editorMenuItems": [],
+    "fileMenuItems": []
   },
   "spacing": "0",
   "advancedToolbar": {
@@ -343,5 +347,6 @@
     "mappedIcons": [],
     "tooltips": false,
     "heightOffset": 0
-  }
+  },
+  "spacingReset": true
 }

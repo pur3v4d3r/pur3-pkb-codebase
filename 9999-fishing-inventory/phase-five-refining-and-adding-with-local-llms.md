@@ -1,23 +1,79 @@
-
 # PHASE FIVE -> REFINING/ADDING WITH LOCAL LLMS
 ## GOAL
-I have a project that I am working on that is both a fishing tackle inventory and a guidence vault for fishing. Currently Im at a point were I want to both refine what is already there and potentially add to all that I have created. I have a gaming pc with a 4090, i9-14000k, plenty of RAM, and storage. This allows me to run some of the top open source LLMs out atm. I would like to use this resource to refine and potentially add to the Mini-Vault for fishing.
-
+I have a project that I am working on that is both a fishing tackle inventory and a guidence Mini-Vault for fishing. Currently Im at a point were I want add to all that I have created. I have a gaming pc with a *4090, i9-14000k, plenty of RAM, and storage*. This allows me to run some of the top open source LLMs out atm. I would like to use this resource to potentially refine and add to the Mini-Vault for fishing. I would like to figure out a way of having the local LLMs to conduct research to add to the depth of each of the notes.
+- **NOTE**: The main goal is to use you Claude Code to create the Python, Prompts, Etc to facilatate the use of lacal LLMs to do the majority of the work. You will need to review the entries, as they are much more prone to making mistakes, etc than you and your agents are.
 ## NOTES
-I have two codebase packs:
-- A codebase pack of the complete vault as it stands currently
-- A codebase pack of the various workflows, logs, etc.
-
+- Need to check if all technique notes have been crerated for the planned techniques from Phase Four. 
+- Then to have the local up-to-date models generate and the judge text to be added to the notes. 
+- Brainstorm ideas for adding to the mini-vault as it is.
+- I also would like to add in additional features from additional community plugins such as:
+  - Commander
+  - Calander
+  - Tasks
+  - Dataview
+  - Charts -> Works well with Dataview to visualiz4e information and such.
+  - Metabind
+  - Quickadd -> Potential for full macros, quickadd, etc.
+  - Templater -> Potential for custom templater templates that can be opened and fill out, among other usefull templater options.
+  - Maybe even Text Generator
+  - Any you think of that I may have missed
+## SOME PROMPT THAT CAN BE USED
+**NOTE**: You will need to barinstrom and plan out the next additonions and the steps to do so, you can find prompts to aid in the process here, review these prompts for the optimal ones to use.
+### OBSIDIAN SPECIALISTS
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-tot-research-then-generate-reference-note-20260107023640.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\report-visual-aids-agent.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\vader-comprehensive-reference-note-generator-v2.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\pkb-speacialist-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\pkb-specialist-agent-v2.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\__practitioners-field-guide-house-voice-generator-v3.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\obsidian-automations.agent.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\PKB_Metadata_Architect_v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\moc-specialist-agent-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-pkb-speacialist-v100-20260107021464.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-comprehenisive-reference-note-generator-v200-20260107028078.md`
+### CODEBASE SPECIALISTS
+- `D:\10_pur3v4d3r's-vault\.github\agents\document-generation-master-prompt.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-codebase-archaeologist-agent-v200-20260107022678.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\codebase-document-generation-master-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\codebase-archaeologist-agent-v2.0.0.md`
+### PYTHON SPEACIALISTS
+- `D:\10_pur3v4d3r's-vault\.github\agents\pkb-script-builder-agent.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\pkb-scripting-architect.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\_python-script-generator-expert-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\python-data-scientist.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\python-script-generator-expert-v1.0.0.md`
+### PROMPT ENGINEERING AND LLM OPERATIONS
+- `D:\10_pur3v4d3r's-vault\.github\agents\_prompt-engineer-agent.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\llmops-engineer.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\machine-learning-engineer.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\mcp-expert.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\nlp-llm-integration-expert.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-agent-cot+tot-v4.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-agent-v200-20260107023216.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-agent-v300-1-20260107029916.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-agent-v300-20260107023510.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-specialist-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-engineering-specialist.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-generator-prompt-engineering-task-decomp-20260107028289.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\cot-prompt-starter-for-exemplar-claude-project.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\rag-architecture-expert.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-multiple-agents-prompt-engineering-20260107025078.md`
+### BRAINSTORMING AND PLANNING PROMPTS
+- `D:\10_pur3v4d3r's-vault\.github\agents\task-decomposition+planning-sequential-prompting.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\prompt-tot-comprehensive-reference-note-generator-v200-20260107022434.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\vader-prompt-task-planning-and-decomp-v1.0.0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\vscode-copilot-taskmaster-agent-tot-self-con-adv-reasoning.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\comprehensive-reasoning-prompt-clean.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\advanced-reasoning-brainstorming-prompt-engineer-v2.0..0.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\advanced-reasoning-brainstorming-system-v2.md`
+- `D:\10_pur3v4d3r's-vault\.github\agents\brainstorming-prompt-clean.md`
 ## KEY LOCATIONS
 - `D:\10_pur3v4d3r's-vault\9999-fishing-inventory` -> The Mini-Vault itself
 - `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\__fishing-inventory-mini-vault-codebase-packs` -> Location of both the current up to date codebase packs
 - `D:\01-projects\fishing-inventory` -> Outside of the main vault, the location of the project files -> Logs, Workflows, Etc.
   - `D:\01-projects\fishing-inventory\pipeline` -> Location of the pipeline for working
-
-
 ## FOLDER STRUCTERS
 ### MINI-VAULT 
-
 ````
 📁 9999-fishing-inventory
 ⏱️  Generated in 4 ms
@@ -150,7 +206,6 @@ I have two codebase packs:
 ├── phase-four-adding-technique-guidence.md
 └── PORTABLE.md
 ````
-
 ### PIPELINE FOLDER -> WORKFLOWS, LOGS, ETC.
 ````
 📁 pipeline
@@ -355,7 +410,6 @@ I have two codebase packs:
 ├── STATE.json
 └── structure_2026-12-21T23-11-19-586Z.txt
 ````
-
 ### PROJECT BRIEFS
 ````
 📁 briefs
@@ -367,22 +421,4 @@ I have two codebase packs:
 └── water-bodies-and-locations-to-potentially-add.md
 ````
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-`````
-
-`````
+**NOTE**: Let me know if you cant find anything or need anything else Im here to help.

@@ -71,8 +71,10 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
     },
     {
       "id": "85de928c-7737-4737-a9db-8d389cc9883f",
@@ -105,8 +107,10 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
     },
     {
       "id": "f2e15b25-eeac-4c7b-83f2-3ac9de2b243f",
@@ -135,8 +139,10 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
     },
     {
       "id": "ff1c8e7a-276c-4bbb-b1ac-677bcd418883",
@@ -414,8 +420,10 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
     },
     {
       "id": "b4fb4c3f-dad6-4755-984e-f5a97da00b99",
@@ -485,8 +493,10 @@
                 "mode": "default",
                 "focus": false
               },
-              "fileExistsMode": "Increment the file name",
-              "setFileExistsBehavior": true
+              "fileExistsBehavior": {
+                "kind": "apply",
+                "mode": "increment"
+              }
             }
           }
         ]
@@ -525,8 +535,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "67e573c2-bacf-45c2-9d48-d30bc440ff84",
@@ -555,8 +567,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "f4b87a80-1c01-4be0-910b-f033fb687d93",
@@ -585,8 +599,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "bd2012fa-687b-4588-8e35-5fe68b49ad83",
@@ -615,8 +631,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "e84d54e3-8fe0-48c9-bfce-0e3315df10be",
@@ -645,8 +663,9 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": false
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
         },
         {
           "id": "1a908b1c-9c28-418c-af0e-134a3266ed4f",
@@ -675,8 +694,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "6731fa44-7c90-43cc-951f-c54e82a6a2b3",
@@ -705,8 +726,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "190b70cc-a38f-4ec9-8db9-e35f3ee9ad5f",
@@ -735,8 +758,9 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": false
+          "fileExistsBehavior": {
+            "kind": "prompt"
+          }
         },
         {
           "id": "a19b2dc9-6ee9-4371-9037-39cd1ba744ec",
@@ -765,8 +789,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "788db9e0-453d-4483-9e3b-81d1fbf29e6c",
@@ -795,8 +821,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "54e14dc1-f2e8-4a14-af1a-c3705fba71ab",
@@ -825,8 +853,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "b9cb24b3-373b-4b92-8430-641f887255a1",
@@ -853,8 +883,10 @@
             "mode": "default",
             "focus": false
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "9393ae7d-742b-4133-bb2d-3246eb96fb95",
@@ -883,8 +915,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "ce26732e-21ec-4b47-875a-cf7c1417eecc",
@@ -913,8 +947,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "aabe3348-adb9-41f0-a8c5-68d29fef040f",
@@ -943,8 +979,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         }
       ],
       "collapsed": true
@@ -1244,8 +1282,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "3a44df97-1141-4a2b-aad8-18155c8e838e",
@@ -1274,8 +1314,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         }
       ],
       "collapsed": true
@@ -1313,8 +1355,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "b4bf79be-3c3a-4bda-a533-9cef1c959ac6",
@@ -1343,8 +1387,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "3554d7a1-9e3c-44f9-9757-01e1509b66c1",
@@ -1373,8 +1419,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         },
         {
           "id": "c9f937cb-dba3-4779-b8cc-93242b7ab5e5",
@@ -1403,8 +1451,10 @@
             "mode": "default",
             "focus": true
           },
-          "fileExistsMode": "Increment the file name",
-          "setFileExistsBehavior": true
+          "fileExistsBehavior": {
+            "kind": "apply",
+            "mode": "increment"
+          }
         }
       ],
       "collapsed": true
@@ -1499,8 +1549,9 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": false
+      "fileExistsBehavior": {
+        "kind": "prompt"
+      }
     },
     {
       "id": "new-concept-with-review-macro",
@@ -1550,8 +1601,10 @@
                 "mode": "default",
                 "focus": true
               },
-              "fileExistsMode": "Increment the file name",
-              "setFileExistsBehavior": true
+              "fileExistsBehavior": {
+                "kind": "apply",
+                "mode": "increment"
+              }
             }
           }
         ]
@@ -1584,8 +1637,10 @@
         "mode": "default",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
     },
     {
       "id": "51eeb364-8d49-4019-b6bc-33d1202a47f2",
@@ -1662,20 +1717,143 @@
         "mode": "live",
         "focus": true
       },
-      "fileExistsMode": "Increment the file name",
-      "setFileExistsBehavior": true
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
+    },
+    {
+      "id": "81680a7f-93c6-4266-bc53-33058f349907",
+      "name": "Fishing: trip log",
+      "type": "Template",
+      "command": true,
+      "templatePath": "9999-fishing-inventory/_templates/tpl-trip-log.md",
+      "fileNameFormat": {
+        "enabled": false,
+        "format": ""
+      },
+      "folder": {
+        "enabled": false,
+        "folders": [],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": true,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "fileExistsBehavior": {
+        "kind": "apply",
+        "mode": "increment"
+      }
+    },
+    {
+      "id": "3e43e827-8a03-4772-8d63-d575f3a8c92b",
+      "name": "Fishing: ask local model",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Fishing: ask local model",
+        "id": "a4e0237b-971e-4215-a814-47be9f3bf7d7",
+        "commands": [
+          {
+            "name": "ask-local-llm",
+            "type": "UserScript",
+            "id": "6c0ab718-8fdf-4db7-9035-ae3dee0d8f64",
+            "path": "9999-fishing-inventory/_scripts/ask-local-llm.js",
+            "settings": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "2967b7fc-b254-404a-873b-8b4296a78dc3",
+      "name": "Fishing: tackle task",
+      "type": "Capture",
+      "command": true,
+      "appendLink": {
+        "enabled": true,
+        "placement": "newLine",
+        "requireActiveFile": false,
+        "linkType": "link"
+      },
+      "captureTo": "9999-fishing-inventory/_private/tasks/tackle-tasks.md",
+      "captureToActiveFile": false,
+      "createFileIfItDoesntExist": {
+        "enabled": true,
+        "createWithTemplate": false,
+        "template": ""
+      },
+      "format": {
+        "enabled": true,
+        "format": "{{VALUE:Task?}} #hooks"
+      },
+      "insertAfter": {
+        "enabled": false,
+        "after": "### Tasks",
+        "insertAtEnd": true,
+        "considerSubsections": true,
+        "createIfNotFound": false,
+        "createIfNotFoundLocation": "bottom"
+      },
+      "newLineCapture": {
+        "enabled": false,
+        "direction": "below"
+      },
+      "prepend": false,
+      "task": true,
+      "openFile": false,
+      "fileOpening": {
+        "location": "tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "activeFileWritePosition": "cursor"
+    },
+    {
+      "id": "276958f9-b1fc-4171-9dc6-52da7fff63d2",
+      "name": "Fishing: ask the vault",
+      "type": "Macro",
+      "command": true,
+      "runOnStartup": false,
+      "macro": {
+        "name": "Fishing: ask the vault",
+        "id": "974df813-6cb2-4368-b3ba-ac0fea32d1e0",
+        "commands": [
+          {
+            "name": "ask-vault",
+            "type": "UserScript",
+            "id": "eca5b9d8-8cdb-4097-a023-8b30ec9321ec",
+            "path": "9999-fishing-inventory/_scripts/ask-vault.js",
+            "settings": {}
+          }
+        ]
+      }
     }
   ],
   "inputPrompt": "multi-line",
   "persistInputPromptDrafts": true,
   "useSelectionAsCaptureValue": true,
+  "namePastedImagesAfterNoteTitle": false,
+  "searchNestedChoices": true,
+  "templateFolderLauncherRow": "bottom",
   "devMode": false,
-  "templateFolderPath": "99-system/01-quickadd",
+  "templateFolderPaths": [
+    "99-system/01-quickadd"
+  ],
   "announceUpdates": "all",
-  "version": "2.12.0",
+  "version": "2.36.0",
   "globalVariables": {},
   "onePageInputEnabled": true,
   "disableOnlineFeatures": false,
+  "enableUriCallbacks": false,
   "enableRibbonIcon": true,
   "showCaptureNotification": true,
   "showInputCancellationNotification": false,
@@ -1691,8 +1869,9 @@
     "lm": "last month",
     "ly": "last year"
   },
+  "showDateCalendar": true,
   "ai": {
-    "defaultModel": "gemini-1.5-flash",
+    "defaultModel": "Ask me",
     "defaultSystemPrompt": "As an AI assistant within Obsidian, your primary goal is to help users manage their ideas and knowledge more effectively. Format your responses using Markdown syntax. Please use the [[Obsidian]] link format. You can write aliases for the links by writing [[Obsidian|the alias after the pipe symbol]]. To use mathematical notation, use LaTeX syntax. LaTeX syntax for larger equations should be on separate lines, surrounded with double dollar signs ($$). You can also inline math expressions by wrapping it in $ symbols. For example, use $$w_{ij}^{\text{new}}:=w_{ij}^{\text{current}}+etacdotdelta_jcdot x_{ij}$$ on a separate line, but you can write \"($eta$ = learning rate, $delta_j$ = error term, $x_{ij}$ = input)\" inline.",
     "promptTemplatesFolderPath": "06 📦Templates/01_Templates-for-QuickAdd/03_Prompt-Templates",
     "showAssistant": true,
@@ -1708,7 +1887,11 @@
           },
           {
             "name": "gpt-4.1-mini",
-            "maxTokens": 1047576
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2025-04-14",
+            "deprecated": true
           },
           {
             "name": "gpt-5-nano",
@@ -1716,15 +1899,25 @@
           },
           {
             "name": "gpt-4o",
-            "maxTokens": 128000
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2024-05-13",
+            "deprecated": true
           },
           {
             "name": "gpt-4.1",
-            "maxTokens": 1047576
+            "maxTokens": 1047576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2025-04-14",
+            "deprecated": true
           },
           {
             "name": "o4-mini",
-            "maxTokens": 200000
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false
           },
           {
             "name": "gpt-5-mini",
@@ -1740,7 +1933,11 @@
           },
           {
             "name": "gpt-4o-mini",
-            "maxTokens": 128000
+            "maxTokens": 128000,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2024-07-18",
+            "deprecated": true
           },
           {
             "name": "gpt-5",
@@ -1804,16 +2001,212 @@
           },
           {
             "name": "o3",
-            "maxTokens": 200000
+            "maxTokens": 200000,
+            "maxOutputTokens": 100000,
+            "supportsTemperature": false
           },
           {
             "name": "gpt-5-chat-latest",
             "maxTokens": 400000
+          },
+          {
+            "name": "gpt-6-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-22"
+          },
+          {
+            "name": "gpt-6-luna",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-22"
+          },
+          {
+            "name": "gpt-6-astra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-09-04"
+          },
+          {
+            "name": "gpt-5.6-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.6-luna",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.6-terra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.5",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-23"
+          },
+          {
+            "name": "gpt-5.4",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-05"
+          },
+          {
+            "name": "gpt-5.4-mini",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-17"
+          },
+          {
+            "name": "gpt-5.4-nano",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-17",
+            "deprecated": true
+          },
+          {
+            "name": "gpt-6-luna-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-12-11"
+          },
+          {
+            "name": "gpt-5.6",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-09"
+          },
+          {
+            "name": "gpt-5.4-pro",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-03-05"
+          },
+          {
+            "name": "gpt-5.5-pro",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-04-23"
+          },
+          {
+            "name": "gpt-6.2-sol-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-6.1-sol-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-5.2-pro",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2025-12-11"
+          },
+          {
+            "name": "gpt-6.3-astra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-12-11"
+          },
+          {
+            "name": "gpt-6.1-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-09-29"
+          },
+          {
+            "name": "gpt-5.2",
+            "maxTokens": 400000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2025-12-11"
+          },
+          {
+            "name": "gpt-6.2-sol",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-17"
+          },
+          {
+            "name": "gpt-6.2-astra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-6.2-astra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-17"
+          },
+          {
+            "name": "gpt-6.3-astra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-12-11"
+          },
+          {
+            "name": "gpt-6.1-terra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-12-11"
+          },
+          {
+            "name": "gpt-6-astra-healthcare",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": false,
+            "releaseDate": "2026-11-24"
+          },
+          {
+            "name": "gpt-6.1-terra",
+            "maxTokens": 1050000,
+            "maxOutputTokens": 128000,
+            "supportsTemperature": true,
+            "releaseDate": "2026-10-26"
           }
         ],
         "autoSyncModels": true,
-        "modelSource": "auto",
-        "apiKeyRef": "quickadd-ai-openai"
+        "modelSource": "modelsDev",
+        "apiKeyRef": "quickadd-ai-openai",
+        "id": "openai",
+        "lastModelSync": {
+          "at": 1798070164554
+        }
       },
       {
         "name": "Gemini",
@@ -1822,15 +2215,26 @@
         "models": [
           {
             "name": "gemini-2.5-flash",
-            "maxTokens": 1048576
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-06-17",
+            "deprecated": true
           },
           {
             "name": "gemini-2.5-flash-lite",
-            "maxTokens": 1048576
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-07-22"
           },
           {
             "name": "gemini-2.5-pro",
-            "maxTokens": 1048576
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-06-17",
+            "deprecated": true
           },
           {
             "name": "gemini-2.0-flash-lite",
@@ -1841,19 +2245,186 @@
             "maxTokens": 1048576
           },
           {
-            "name": "gemini-1.5-flash",
-            "maxTokens": 1000000
+            "name": "gemini-3.8-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-02"
           },
           {
-            "name": "gemini-1.5-flash-8b",
-            "maxTokens": 1000000
+            "name": "gemini-3.7-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-08-13",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-3.6-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "gemini-3.5-flash",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-05-19",
+            "deprecated": true
+          },
+          {
+            "name": "gemini-3.5-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "gemini-3.1-pro-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
+          },
+          {
+            "name": "gemini-3.1-flash-lite",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-05-07"
+          },
+          {
+            "name": "gemini-3-flash-preview",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2025-12-17"
+          },
+          {
+            "name": "gemini-3.1-flash-live-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-26"
+          },
+          {
+            "name": "gemini-4-hydrogen",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-12"
+          },
+          {
+            "name": "gemini-4-neon",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-18"
+          },
+          {
+            "name": "gemma-4-31b-it",
+            "maxTokens": 262144,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-02"
+          },
+          {
+            "name": "gemma-4-26b-a4b-it",
+            "maxTokens": 262144,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-02"
+          },
+          {
+            "name": "gemini-flash-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-09-02"
+          },
+          {
+            "name": "gemini-3.5-live-translate-preview",
+            "maxTokens": 16384,
+            "maxOutputTokens": 16384,
+            "supportsTemperature": true,
+            "releaseDate": "2026-06-09"
+          },
+          {
+            "name": "gemini-helium",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-12-18"
+          },
+          {
+            "name": "deep-research-preview-04-2026",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-21"
+          },
+          {
+            "name": "gemini-flash-lite-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-07-21"
+          },
+          {
+            "name": "deep-research-max-preview-04-2026",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-04-21"
+          },
+          {
+            "name": "gemini-4-carbon",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 32768,
+            "supportsTemperature": true,
+            "releaseDate": "2026-11-10"
+          },
+          {
+            "name": "lyria-3-clip-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-25"
+          },
+          {
+            "name": "gemini-pro-latest",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
+          },
+          {
+            "name": "lyria-3-pro-preview",
+            "maxTokens": 131072,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-03-25"
+          },
+          {
+            "name": "gemini-3.1-pro-preview-customtools",
+            "maxTokens": 1048576,
+            "maxOutputTokens": 65536,
+            "supportsTemperature": true,
+            "releaseDate": "2026-02-19"
           }
         ],
         "autoSyncModels": true,
         "modelSource": "auto",
-        "apiKeyRef": "quickadd-ai-gemini"
+        "apiKeyRef": "quickadd-ai-gemini",
+        "id": "gemini",
+        "lastModelSync": {
+          "at": 1798070164772
+        }
       }
-    ]
+    ],
+    "lastModelAutoSyncAt": 1798070164772
   },
   "migrations": {
     "migrateToMacroIDFromEmbeddedMacro": true,
@@ -1866,6 +2437,11 @@
     "migrateFileOpeningSettings": true,
     "setProviderModelDiscoveryMode": true,
     "backfillFileOpeningDefaults": true,
-    "migrateProviderApiKeysToSecretStorage": true
+    "migrateProviderApiKeysToSecretStorage": true,
+    "consolidateFileExistsBehavior": true,
+    "repairTemplateFileExistsBehavior": true,
+    "migrateToMultipleTemplateFolders": true,
+    "refreshStaleDefaultModelSeeds": true,
+    "pinAiModelRefs": true
   }
 }
