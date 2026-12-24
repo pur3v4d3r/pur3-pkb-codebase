@@ -53,9 +53,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 21
+claim_count: 83
 ai_claim_count: 15
-source_count: 7
+source_count: 12
 ---
 # Weightless Texas Rig / Texposed
 
@@ -66,7 +66,7 @@ source_count: 7
 [**Technique**:: Weightless Texas Rig / Texposed]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 21]
+[**Cited-claims**:: 83]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -81,12 +81,36 @@ source_count: 7
 - With no weight the stickbait sinks slowly alongside and within vegetation or structure for a natural look. [si.com](https://www.si.com/onsi/fishing/bass-fishing/6-best-rigs-soft-stickbait-senko-catch-more-bass)
 - Pro Sam Newby rigs the 5-inch Senko Texas style with no weight the large majority of the time. (90 percent) [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Tackle Warehouse names the straight, tex-posed weedless Texas rig as a standard way to rig a worm (shown for floating worms). [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/floating-worm-patterns-techniques-for-bass-fishing.html)
+- The classic weighted Texas rig uses a bullet-style weight positioned above the hook. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- To make the rig weedless, poke the tip of the hook back through the worm or creature bait to prevent weeds from interfering with the hookset. [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- The standard Texas rig consists of a bullet weight and an EWG hook with a soft plastic rigged onto the hook to make it weedless. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Adding a small rubber peg or bobber stopper above the bullet weight helps keep the weight and bait in contact to reduce weeds on the line. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- The author prefers an unpegged Texas rig in most scenarios to maximize the action of the soft plastic. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- To assemble the rig, thread the bullet weight onto the line and tie the line to the hook using a Palomar knot. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Placing a bobber stopper above the bullet weight keeps the rig together for easier passage through grass holes but reduces bait action. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Using a bobber stopper with a streamlined bait and heavier weight allows the rig to slip through thick grass and reach the bottom. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Rig the hook through the middle of the worm to create movement from both ends. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Use an O-ring or silicone tube to reinforce the worm and prevent tearing. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Rig the hook point parallel with the worm for a weedless approach around heavy cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Rig the hook directly through the tubing to expose the hook point and improve hook-up ratios. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - A weightless Texas-rig is the simplest and most popular method to fish a soft stickbait. This is a weedless presentation that can be worked through any and all structure, including pads, weed clumps, over the edge of slop, or alongside and under boat docks and laydowns. (si.com)
 > - Rigged this way, without any weight, allows the stickbait to slowly sink alongside and within any vegetation or structure (si.com)
 > - When Newby fishes a Senko, he rigs the 5-inch size Texas style without a weight 90 percent of the time. (majorleaguefishing.com)
 > - The first is a straight version, just like how you would rig on a tex-posed weedless Texas-rig. (tacklewarehouse.com)
+> - Perhaps the most classic ways how to Texas rig is with a bullet-style weight above the hook. (mysterytacklebox.com)
+> - By poking the tip of your hook back through your worm or creature bait, you can ensure that weeds and algae won’t impact the action of your lure or interfere with your hookset. (dwr.virginia.gov)
+> - The standard Texas rig consists of a bullet weight and an EWG hook with a soft plastic rigged onto the hook to make it weedless. (outdoorlife.com)
+> - sometimes it can help to add a small rubber peg, also known as a bobber stopper, on the line above the bullet weight to keep the weight and bait in contact to reduce the amount of weeds that could get stuck on your line (outdoorlife.com)
+> - In most scenarios, however, I prefer to go with an unpegged Texas rig to maximize the action of my soft plastic. (outdoorlife.com)
+> - Thread your bullet weight onto your line. Then, using a Palomar knot , tie your line to the Texas rig hook. (outdoorlife.com)
+> - Putting a bobber stopper above your bullet weight can keep the entire rig together, allowing it to slip in and out of holes in the grass more easily. The downside is that you don’t get nearly as much action from your soft plastic. (outdoorlife.com)
+> - This streamlined bait paired with a bobber stopper and heavier bullet weight allows the Texas rig to slip through thicker grass and find its way to the bottom where hungry bass are waiting to ambush. (outdoorlife.com)
+> - To create the unique action that generates movement from both the head and tail, you'll need to rig your finesse hook through the middle of the worm. (tacklewarehouse.com)
+> - to maximize the longevity of each worm use an O-ring or silicone tube to reinforce the worm and extend the life of your soft plastics (tacklewarehouse.com)
+> - Experiment with rigging your hook point parallel with the worm for a more weedless approach around heavy cover (tacklewarehouse.com)
+> - if you need to improve your hook-up ratios, rig the hook directly through the tubing to expose the hook point (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -95,6 +119,23 @@ source_count: 7
 - Newby goes to a 2/0 superline worm hook and 10-lb fluorocarbon when bass are line shy, but misses fewer strikes on a 4/0 hook and 20-lb line when bass tolerate it. (10-20 lb test) [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Jay Yelas fishes weightless worms on a 6.5 ft medium spinning outfit with 10 lb fluorocarbon. (10 lb test) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
 - For a weightless Senko in grass: 30 lb braid for heavy weeds or 15 lb fluorocarbon in open water. (30 braid / 15 fluoro lb test) [majorleaguefishing.com](https://majorleaguefishing.com/?p=157861)
+- The size of the weight depends on cover thickness, depth, desired action, and wind conditions. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- For shallow waters between one and five feet deep, use a bullet weight ranging from one-sixteenth ounce to one-eighth ounce to create a slow-falling presentation. (1/16-1/8 ounce) [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- Place a bobber stop above the free-sliding bullet weight to keep it in a fixed position when fishing heavy cover like thick brush or grassy banks. [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- Using an ultralight combo or sensitive rod helps you feel the bottom of the water and react better to bumps and bites. [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- Typical bullet weights for a Texas rig range from 1/8-ounce to 1/2-ounce, made of lead or tungsten. (1/8 to 1/2 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Recommended soft plastics for the Texas rig include stick baits, ribbontail worms, creature baits, and crawfish imitators. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- A low-profile baitcasting reel with a solid drag is preferred for controlling the rig when casting and fighting bass in grass. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Bullet weights between 1/8 ounce and 1/2 ounce are typically used for Texas rig setups. (1/8 to 1/2 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- 12-pound fluorocarbon line is suggested because its slow-sinking nature helps the bait's action as it falls through the water column. (12 pound) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- A 3000-size spinning reel or larger is preferred to pick up line quickly and provide cranking power for larger fish. (3000 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- When using casting gear, a 100-150 size reel with a 7:1 to 8:1 gear ratio is suggested for quick line retrieval. (100-150 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Anglers typically use 10-20 lb braided mainline for strength and 8-15 lb fluorocarbon leaders to disguise the presentation. (10-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- For casting gear used around heavy cover or with larger worms, straight fluorocarbon line in 12-20 lb test is commonly preferred. (12-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Use a wacky hook with a weedguard when fishing around thick vegetation to reduce hang-ups. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- A size #1 or 1/0 wacky worm hook is considered the standard size for fishing a weightless wacky worm. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- A sinking stickbait is the recommended bait type because its slow and subtle fall makes the rig popular. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- A 3/0 EWG hook, such as the Berkley Fusion19 Superline, is a standard choice for Texas rigging due to its sharpness and reliability. [outdoorlife.com](https://www.outdoorlife.com/fishing/texas-rig-explained)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Depending on the size of the stickbait you are tossing, go with a 4/0 or 5/0 offset shank worm hook for best results. (si.com)
@@ -102,6 +143,23 @@ source_count: 7
 > - If bass are line shy, he matches the Senko with a 2/0 superline worm hook and 10-pound-test Berkley Vanish fluorocarbon line. But, he misses fewer strikes when bass will tolerate a 4/0 hook and 20-pound line. (majorleaguefishing.com)
 > - Yelas fishes his weightless worms on a 6 1/2-foot medium-action spinning outfit with 10-pound-test fluorocarbon line. (fieldandstream.com)
 > - I like 30-pound-test braid for heavy weeds, or 15-pound-test fluorocarbon for open water. (majorleaguefishing.com)
+> - Long-casting, punching vegetation, pitching, and flipping are the typical styles of fishing that require a weight, the size of which depends on cover thickness, depth, desired action, wind, and a host of other variables. (mysterytacklebox.com)
+> - For shallow waters (1 to 5 feet), I recommend a 1/16-ounce to 1/8-ounce bullet weight, which helps create a slow-falling lure. (dwr.virginia.gov)
+> - Additionally, using a bobber stop above the free-sliding bullet weight will keep it in a fixed position, which can be useful when fishing heavy cover such as thick brush or grassy banks. (dwr.virginia.gov)
+> - Using an ultralight combo or sensitive rod can help you really feel out the bottom of the water and react better to bumps and bites. (dwr.virginia.gov)
+> - Typically a lead or tungsten bullet weight from ⅛-ounce to ½-ounce. (outdoorlife.com)
+> - I recommend using a stick bait, a ribbontail worm, a creature bait, or a crawfish imitator. (outdoorlife.com)
+> - As for the baitcasting reel, I prefer a low-profile reel with a solid drag. The low-profile reel gives me even more control when I’m casting or pitching the Texas rig in and around the grass. (outdoorlife.com)
+> - Typically, I stay within ⅛-ounce to ½-ounce for my bullet weights. (outdoorlife.com)
+> - look no further than 12-pound Sunline Super FC Sniper Fluorocarbon Line . The fluorocarbon line will be the best option for your Texas rig as the line is slow sinking in and of itself, helping the action of your bait as it falls through the water column. (outdoorlife.com)
+> - Try using a 3000-size spinning reel or larger for weightless wacky worms, as every turn of the reel handle will pick up more line than spinning reels with a smaller spool, and the larger handle will also provide increased cranking power for big fish. (tacklewarehouse.com)
+> - If you prefer using casting gear for this technique, a 100-150-size casting reel with a 7:1 – 8:1 gear ratio will pick up line quickly and offer plenty of line capacity. (tacklewarehouse.com)
+> - Most anglers look for added strength of a no-stretch braided mainline in the 10-20lb range to deliver the power needed for positive hooksets and use fluorocarbon leaders of 8-15lb test to help disguise their presentation. (tacklewarehouse.com)
+> - When using casting gear, you are typically fishing a larger worm or around heavy cover, so most anglers prefer straight fluorocarbon in 12-20lb test and will choose line size based on water clarity, species, and thickness of the cover present. (tacklewarehouse.com)
+> - If you are fishing around thick vegetation try using a wacky hook with a weedguard to reduce hang-ups (tacklewarehouse.com)
+> - A size #1 or 1/0 wacky worm hook is the standard size for fishing a weightless wacky worm. (tacklewarehouse.com)
+> - A sinking stickbait is the best type of bait to use with a wacky rig. The slow and subtle fall that is produced with a sinking stickbait is what has made wacky rigging so popular. (tacklewarehouse.com)
+> - My choice is almost always a 3/0 Berkley Fusion19 Superline EWG Hook . These hooks are sharp and have never let me down. (outdoorlife.com)
 
 ## Retrieve and presentation
 
@@ -110,6 +168,20 @@ source_count: 7
 - Newby lets the line sag in a loose bow so the bait free-falls without resistance. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Cast right at cover rather than past it. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
 - With weightless versions most bites come on the fall, before the bait reaches bottom. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/best-ways-to-rig-a-senko/)
+- The bait stays in the water column longer before gently resting on the bottom. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- Deadsticking the bait on the bottom is effective when bites are tough. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- Selecting different bullet weight sizes allows the angler to control the bait's fall rate, making it sink slowly or quickly to the bottom. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Without a bobber stopper, the weight sinks to the bottom while the soft plastic glides slowly, creating enticing action as the weight is hopped. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Jigging the rig involves sinking it into cover, lifting it out, dropping it back down, and repeating the cycle to trigger feeding responses. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Bass typically follow the slow-moving rig and strike when the angler stops the drag, feeling compelled to eat the bait. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Anglers should impart less action during the retrieve to increase the number of bites with this lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- The lure's subtle action allows for stealthy, pinpoint pitches to specific targets. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Brightly colored braided line is preferred to detect bites, as a small jump in the line is often the only indicator when the worm falls slowly. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Let the worm fall slowly to the bottom and watch the line for bites during the descent. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- If no bite occurs during the fall, give the worm a couple of hops off the bottom and repeat. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Without a bobber stopper, the weight sinks to the bottom while the soft plastic glides slowly, creating enticing action for bass. [outdoorlife.com](https://www.outdoorlife.com/fishing/texas-rig-explained)
+- Hopping the weight along the bottom causes the soft plastic to dance behind it, creating unique action that is hard to replicate with other techniques. [outdoorlife.com](https://www.outdoorlife.com/fishing/texas-rig-explained)
+- Jigging the rig involves sinking the bait into cover, lifting it out, dropping it back down, and repeating the cycle to trigger feeding responses. [outdoorlife.com](https://www.outdoorlife.com/fishing/texas-rig-explained)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - After casting the bait to a likely bass lair, let it sink freely on controlled slack line (a tight line will pull the bait ahead unnaturally). When you see the line jump or move, respond with a hard hookset (fieldandstream.com)
@@ -117,13 +189,33 @@ source_count: 7
 > - He lets the line sag to the water in a loose bow so the Senko can free fall without any resistance. (majorleaguefishing.com)
 > - Cast right to the cover, not past it. (fieldandstream.com)
 > - With the weightless versions, most of the bites come in the fall, before the bait hits bottom. (outdoorlife.com)
+> - The weightless property of the rig allows an angler to keep the bait in the water column longer before coming to a gentle rest on the bottom. (mysterytacklebox.com)
+> - This, coupled with deadsticking (literally letting the bait sit on bottom and do nothing), can be a highly effective technique when the bite is tough. (mysterytacklebox.com)
+> - With the ability to select any size bullet weight, you have all of the power to have your soft plastic slowly sink through the water column, or have it rocket to the bottom. (outdoorlife.com)
+> - Without a bobber stopper, on a slack line, your bullet weight will sink to the bottom, but your soft plastic will slowly glide towards the bottom while enticing hungry bass into biting. As you hop the weight along, the soft plastic will dance behind it (outdoorlife.com)
+> - My favorite way to work a Texas rig is jigging it. In the same way I would work a football jig in and around cover, allowing the bait to sink down into the cover and then lifting it out, dropping it back down in, and repeating that cycle (outdoorlife.com)
+> - As the bass is following the slow moving rig they’re looking for an opportunity to strike, but once you stop the drag, they’ll suddenly be right on top of the bait and feel like they have to eat it. (outdoorlife.com)
+> - look into why imparting less action during the retrieve is key to getting more bites with the weightless wacky worm. (tacklewarehouse.com)
+> - the subtle action of a weightless wacky worm allows anglers to make pinpoint pitches to targets with a stealthy and methodical approach. (tacklewarehouse.com)
+> - Brightly colored braided fishing lines are preferred to provide high visibility for easier bite detection, as weightless worms often get bit when falling slowly on a slackline, and a small jump in the line is the only indicator. (tacklewarehouse.com)
+> - Cast towards your target, let the worm fall slowly to the bottom and pay close attention to your line. (tacklewarehouse.com)
+> - If you don't get bit as the worm is falling, give it a couple of hops off the bottom, reel up, and repeat. (tacklewarehouse.com)
+> - Without a bobber stopper, on a slack line, your bullet weight will sink to the bottom, but your soft plastic will slowly glide towards the bottom while enticing hungry bass into biting. (outdoorlife.com)
+> - As you hop the weight along, the soft plastic will dance behind it, leaving space between the weight and the bait, causing action in the soft plastic that’s hard to replicate using any other technique. (outdoorlife.com)
+> - My favorite way to work a Texas rig is jigging it. In the same way I would work a football jig in and around cover, allowing the bait to sink down into the cover and then lifting it out, dropping it back down in, and repeating that cycle seems to trigger their predatory feeding response. (outdoorlife.com)
 
 ## Common mistakes
 
 - Yamamoto uses a pressure set (no sweeping hookset) when casting a Senko; the bass hooks itself as it swims off. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
+- Using a weight that is too heavy causes the lure to drag the bottom and risk getting snagged, while a weight that is too light may not reach the target depth. [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- Losing fish in thick grass is common, but the Texas rig leads to fewer lost fish compared to other popular grass fishing options. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Using a lighter action rod when fishing in heavier grass is less safe than using a heavier action rod. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Gary Yamamoto slams bass with the conventional cross-their-eyes hookset when he flips and pitches a Senko, but he never sets the hook when he casts the bait. (majorleaguefishing.com)
+> - If the weight is too heavy, the lure will drag the bottom and risk getting snagged; conversely, a weight that is too light may not reach the depth you are targeting. (dwr.virginia.gov)
+> - Not every hooked fish will end up in your hands, they’re pretty good at digging into the thickest weed patch they can find to avoid capture. The Texas rig, however, seems to be a technique that leads to fewer lost fish than other popular grass fishing options. (outdoorlife.com)
+> - But, if you plan to fish in heavier grass, a heavier action rod will always be a safer bet. (outdoorlife.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -132,6 +224,22 @@ source_count: 7
 - Shallow cover holding bass, including grass topping out about 6 ft down. (6 ft) [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Unweighted Senko is used on heavily pressured fish. [majorleaguefishing.com](https://majorleaguefishing.com/?p=157861)
 - Fine around shallow shoreline cover like stumps, laydowns and patchy grass. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Heavier weights work well in warmer water because bass are more active and willing to chase the lure. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- In dirty water, a quicker, heavier Texas rig is ideal because bass rely on their lateral line to detect vibrations. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- This technique is particularly useful in clear or cold water where fish are finicky. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- The rig is effective for sight fishing in calm, shallow water or holes in vegetation. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted)
+- The Texas rig is effective for fishing warm water ponds from the bank or targeting deep underwater structures from a boat. [dwr.virginia.gov](https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/)
+- The rig shines when fished in and around underwater vegetation or in laydowns along the bank. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- The best grass lines for this technique consist of two different types of grass converging together, such as milfoil and hydrilla. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Creature baits like the Zoom Baby Brush Hog are effective around laydowns during early summer. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- A 7-inch worm rigged with a smaller bullet weight works well in younger, emergent grasses by dancing just above the grass. (7 inch) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- The weightless wacky worm is effective during spring and early summer when bass are shallow, bedding, or guarding fry. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Target shallow water areas with vegetation, deep water access near spawning grounds, docks, brush piles, or reeds. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Worms with less salt sink slower, ideal for skipping under docks and overhanging cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Worms packed with salt fall faster and allow anglers to work them more aggressively. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Use natural colors in clear water and dark or bright variations for dirty water situations. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Introduce natural shad patterns with purple and orange accents in spring to match prominent forage. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- The Texas rig is described as a best option for early summer action. [outdoorlife.com](https://www.outdoorlife.com/fishing/texas-rig-explained)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - works best in clear to somewhat stained water (fieldandstream.com)
@@ -139,6 +247,22 @@ source_count: 7
 > - Newby casts the Senko to any shallow cover that holds bass, such as visible aquatic vegetation, laydowns, boat docks and submerged grass that tops out as deep as 6 feet or so beneath the surface. (majorleaguefishing.com)
 > - Most often, I use it where the fish have been hammered and have seen about every other lure there is. (majorleaguefishing.com)
 > - No matter how you rig them, these worms are deadly around shallow shoreline cover, such as stumps, laydown trees, and patchy grass. (fieldandstream.com)
+> - Typically, when the water is warmer bass are more active and willing to chase a lure. Thus, a heavier weight works well in these conditions. (mysterytacklebox.com)
+> - Likewise, in dirty water bass rely more heavily on their lateral line which detects vibrations and movements in the water. This is also an ideal time for a quicker, heavier Texas rig. (mysterytacklebox.com)
+> - This is particularly useful in clear or cold water where fish may be more finicky. (mysterytacklebox.com)
+> - Weightless Texas rigs are also great for sight fishing in calm, shallow water or fishing holes in vegetation. (mysterytacklebox.com)
+> - The Texas rig is a great setup for fishing warm water ponds from the bank or hitting deep underwater structures off your johnboat. (dwr.virginia.gov)
+> - it truly shines in and around underwater vegetation or in laydowns along the bank (outdoorlife.com)
+> - I’ve found over the years that the best grass line or weed bed consists of two types of grass converging together. Whether that’s milfoil and hydrilla, eelgrass and waterweed, or any other combination you can dream up (outdoorlife.com)
+> - When fishing around laydowns in the early summer, I often find myself reaching for some type of creature bait like a Zoom Baby Brush Hog . (outdoorlife.com)
+> - When fishing in younger, emergent grasses, I tend to rig up a 7-inch Berkley PowerBait Power Worm . The action in the tail is unbeatable, and when I put on a smaller bullet weight, this worm dances through the water column just above the grass (outdoorlife.com)
+> - A powerful lure during the Spring and early Summer, weightless wacky worms are ideal for skipping into shallow areas where bass are bedding, tempting fry guarders, or targeting post-spawn fish that have moved off the bank and are keyed in on the shad spawn. (tacklewarehouse.com)
+> - Try targeting shallow water areas with vegetation, deep water access near spawning grounds, docks, brush piles, or reeds. (tacklewarehouse.com)
+> - The slower sinking action of worms with less salt is ideal for skipping under docks and overhanging cover (tacklewarehouse.com)
+> - while worms packed with salt fall faster and allow anglers to work them more aggressively. (tacklewarehouse.com)
+> - typically you want to lean toward natural colors in clear water and switch to dark or bright variations for dirty water situations. (tacklewarehouse.com)
+> - As shad and bluegill start to become more prominent in shallow waters during the Spring, don't be afraid to introduce some natural shad patterns or colors with purple and orange accents to match the hatch. (tacklewarehouse.com)
+> - The Texas rig just might be a bass angler’s best option for early summer action. (outdoorlife.com)
 
 ## Florida notes
 
@@ -297,6 +421,11 @@ source_count: 7
 > - Outdoor Life: How to Fish a Wacky Rig: https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/ (quality: medium)
 > - Sports Illustrated Outdoors: 6 best rigs for soft stickbaits: https://www.si.com/onsi/fishing/bass-fishing/6-best-rigs-soft-stickbait-senko-catch-more-bass (quality: medium)
 > - Tackle Warehouse: Floating Worm Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/floating-worm-patterns-techniques-for-bass-fishing.html (quality: high)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/how-to-texas-rig-weighted-unweighted (quality: medium)
+> - dwr.virginia.gov: https://dwr.virginia.gov/blog/try-throwing-a-texas-rig/ (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/ (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/texas-rig-explained (quality: medium)
 
 ---
 

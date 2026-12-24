@@ -51,9 +51,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 22
+claim_count: 85
 ai_claim_count: 15
-source_count: 4
+source_count: 6
 ---
 # Neko Rig
 
@@ -64,7 +64,7 @@ source_count: 4
 [**Technique**:: Neko Rig]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 22]
+[**Cited-claims**:: 85]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -78,6 +78,19 @@ source_count: 4
 - Hook rides point-up so fish are hooked in the upper mouth. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
 - Hook runs parallel to the stickbait with the point facing the unweighted end. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
 - In vegetation use a weedless Neko hook with fibre or wire weedguards. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- A nail weight is inserted fully into one end of the stick bait, often secured with super glue to prevent slippage. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The line is tied to the hook using a Palomar knot. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The Neko rig nose dives toward the bottom, unlike a weighted wacky rig which shimmies evenly as it descends. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The rig can be built using soft plastic worms other than traditional stick baits, though stick baits are generally more successful. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The Neko rig typically consists of a soft stickbait or straight-tail worm rigged with an O-ring, hook, and nail weight in one end. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Neko rig weights serve the general purpose of orienting the bait nose-down so it can make contact with the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Inserting the hook point facing the end opposite the weight ensures the hook rides point-up during fishing, aiding upper mouth hookups. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The Neko hook is attached by sliding it under a wacky ring or silicone tubing placed on the worm, with the point oriented upward. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- A Neko rig uses a nail weight placed in the nose of the bait to alter its fall and allow bottom fishing. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- The rig is built by sliding an O-ring onto the worm's midsection to secure the hook and bait. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- The worm is skin-hooked under the O-ring with the hook shank running inline with the body, not sideways. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- Tharp threads the hook from the head to the top of the worm so the hook point faces up for a weedless presentation. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- The Neko rig was built using a Missile Baits Fuse 4.4 bait, a No. 1 Gamakatsu Octopus Hook, and a nail weight. [develop.bassmaster.com](https://develop.bassmaster.com/slideshow/top-lures-at-st-johns-2019)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Typically consisting of a soft stickbait or straight-tail worm rigged with an O-ring, hook, and nail weight in one end, the Neko rig is an incredibly dependable technique anytime bass are oriented towards the bottom. (tacklewarehouse.com)
@@ -85,6 +98,19 @@ source_count: 4
 > - While fishing, this will make the hook ride with the point on top which will help consistently hook the fish in the upper part of the mouth. (tacklewarehouse.com)
 > - Make sure the hook is running parallel to the stick bait and the point is facing the non-weighted end of the rig. (outdoorlife.com)
 > - If you will be fishing in a vegetation-laden body of water, it may be beneficial to utilize a weedless Neko hook with fiber or wire weedguards. (tacklewarehouse.com)
+> - Simply stick the nail weight fully into one end of your stick bait. A helpful tip is to put super glue on the nail weight before inserting it into the bait. (outdoorlife.com)
+> - Using a Palomar knot , tie your line to the hook. (outdoorlife.com)
+> - A weighted wacky rig still shimmies evenly as it descends in the water column, but the Neko rig always nose dives towards the bottom (outdoorlife.com)
+> - you can fish a Neko rig with other soft plastic worms aside from a traditional stick bait, I just generally stick to the stick bait because I’ve been successful with it. (outdoorlife.com)
+> - Typically consisting of a soft stickbait or straight-tail worm rigged with an O-ring, hook, and nail weight in one end, the Neko rig is an incredibly dependable technique (tacklewarehouse.com)
+> - they all serve the same general purpose, which is to orient the bait "nose-down" so it can make contact with the bottom. (tacklewarehouse.com)
+> - After the hook is fully threaded on, the point will be facing away from the bait. While fishing, this will make the hook ride with the point on top which will help consistently hook the fish in the upper part of the mouth. (tacklewarehouse.com)
+> - Slide the hook under the affixed ring or tube ensuring the point is oriented up, away from the head of the worm. (tacklewarehouse.com)
+> - a Neko rig features a nail weight in the nose of the bait, which changes the way the bait falls in the water and allows it to be fished along the bottom. (tacklewarehouse.com)
+> - He slides an "O"ring on to the midsection of a Zoom Magnum Finesse Worm , Finesse Worm, Swamp Crawler, Magnum Trick Worm, or Trick Worm. The ring helps the hook and bait stay connected, reducing lost soft-plastics. (1source.basspro.com)
+> - Finally, the worm is skin hooked under the "O"ring with a size 1 or 1/0 VMC Neko Fishing Hook . It’s positioned so that the hook shank runs inline with the worm’s body, not sideways like a wacky rigged worm. (1source.basspro.com)
+> - “I always thread the hook from the head of the worm to the top of the worm, so you’re hook point is basically facing up,” Tharp said. “I find it to be a lot more weedless that way. (1source.basspro.com)
+> - Making a Neko rig with a No. 1 Gamakatsu Octopus Hook and nail weight using the Fuse 4.4 produced bedding bass. (develop.bassmaster.com)
 
 ## Gear and specs
 
@@ -96,6 +122,31 @@ source_count: 4
 - A 4- or 5-inch stickbait is all you need. (4-5 in) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
 - Spinning rods preferred though casting works. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
 - Braid has little stretch and thin diameter, good for finesse like Neko. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- A light nail weight of 1/32 ounce is used for a slower fall rate and a more finesse presentation. (1/32 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- A heavier nail weight of 1/4 ounce is used to maintain bottom contact while fishing through a spot. (1/4 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- A Daiwa BG 2500 spinning reel with 13.2 pounds of drag is suitable for managing the fight and adjusting drag quickly. (13.2 pounds) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- A 5-inch stick bait is preferred for more action, while a 4-inch bait is better for smaller ponds with smaller baitfish. (5 inch) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- VMC Neko weights ranging from 1/16 to 1/4 ounce are recommended for the terminal tackle setup. (1/4 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- A size 1/O VMC Neko Wacky Hook is suggested as the best hook option for this technique. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Typical Neko hooks have a smooth, straight shank in long or short lengths, with some styles featuring weedguards for fishing around cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Proper hook sizes for the Neko rig often run in the 1/0 to 2 size range, depending on whether an O-ring is used. (1/0-2 hook size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Standard Neko nail weights have a slim, straight construction with ridges along the sides that allow for firm, easy insertion into the bait body. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- A well-rounded Neko rod is typically made of graphite with a medium-light to medium power rating. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Rod lengths in the 6'8" to 7'2" range are considered the sweet spot for line control, hook-setting ability, and accuracy with the Neko rig. (6'8"-7'2" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- A 2500-size spinning reel is a recommended starting point for fishing Neko rigs. (2500 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Braided line with a test strength between 10 and 20 pounds is a top pick for Neko rigs. (10-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- A fluorocarbon leader with a test strength of 6 to 12 pounds should be added to the Neko rig setup. (6-12 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Neko weights typically range from 1/32 to 1/8 ounce, with heavier weights used for deeper water to maintain bottom contact. (1/32–1/8 ounce) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Typical Neko hooks feature a smooth, straight shank and often range in size from 1/0 to 2. (1/0–2 hook size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The rig is highly effective with straight tail worms and stickbaits, but can also be used with craws, creature baits, or Flukes. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- Wacky rig hooks are considered the ideal option for Neko rigging due to their shape and excellent hook-up ratio. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- Neko rig weights are typically offered in sizes ranging from 1/32 ounce to 3/16 ounce. (1/32 to 3/16 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- A 1/16 ounce weight is generally the sweet spot for most Neko rig applications. (1/16 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- Soft stickbaits and straight tail worms are the most commonly used baits for the Neko Rig. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- An O-ring helps extend the life of soft plastics by providing more purchase for the hook and preventing baits from flying off on casts. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- The Neko rig can utilize an O-ring for hook positioning, similar to a wacky rig. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- The recommended rod is a 7-foot fast action medium spinning rod. (7 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- Available weight sizes for the Neko rig include 1/32, 1/16, 3/32, and 1/8 ounce. (1/8 ounce) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Most Neko rig weights are offered in sizes ranging from 1/32oz to 3/16oz. For most applications, 1/16oz is the sweet spot (tacklewarehouse.com)
@@ -106,24 +157,69 @@ source_count: 4
 > - picking between a 4- or 5-inch bait is all you really need. (outdoorlife.com)
 > - Both spinning and casting rods can be successfully used, but just like with most light worm-fishing applications, spinning rods tend to be preferred. (tacklewarehouse.com)
 > - Braided line has little to no stretch and extremely thin diameter for its strength, making it a top pick for finesse tactics like Neko rigs. (tacklewarehouse.com)
+> - You can opt for a light nail weight like a 1/32 ounce option for a slower fall rate and more finesse presentation (outdoorlife.com)
+> - or you can jack up the weight to a 1/4 ounce and really maintain bottom contact as you fish through your favorite spot. (outdoorlife.com)
+> - My reel of choice is the Daiwa BG 2500 spinning reel . With 13.2 pounds of drag available and a large handle, this reel allows you to adjust the drag quickly (outdoorlife.com)
+> - I personally prefer the 5-inch options as they tend to offer more action, but will go with a 4-inch bait if I’m fishing a smaller pond or lake that offers smaller baitfish. (outdoorlife.com)
+> - The Best Neko Rig Nail Weights: VMC Neko Weight (1/16 to 1/4 ounce) (outdoorlife.com)
+> - The Best Neko Rig Hook: VMC Neko Wacky Hook (1/O) (outdoorlife.com)
+> - A typical Neko hook will have a smooth, straight shank in a long or short length, while some styles are designed with weedguards for fishing around cover. (tacklewarehouse.com)
+> - Proper hook sizes often run in the 1/0–2 size range. Whether or not you’re using an O-ring also comes into play when selecting the proper hook size. (tacklewarehouse.com)
+> - your "standard" nail weight is going to characterized by a slim, straight construction with ridges along the sides that allow for firm, easy insertion into the body of the bait (tacklewarehouse.com)
+> - a well-rounded Neko rod will be made of graphite and typically have a medium-light to a medium power. (tacklewarehouse.com)
+> - rods in the 6’6"–7’6” range will get the job done well, with those measuring 6’8”–7’2” being the real sweet spot in terms of line control, hook-setting ability, and accuracy. (tacklewarehouse.com)
+> - While a 2500-size reel is a phenomenal starting point, some anglers may prefer a larger reel as the increased spool diameter provides more inches per turn (tacklewarehouse.com)
+> - Braided line has little to no stretch and extremely thin diameter for its strength, making it a top pick for finesse tactics like Neko rigs. Braids from 10–20lb work great (tacklewarehouse.com)
+> - Be sure to add a 6–12lb fluorocarbon leader in a 3+ foot length for a more natural presentation. Fluorocarbon is an excellent choice for a Neko rig (tacklewarehouse.com)
+> - Weight largely depends on the depth you're fishing and the desired sink rate, with Neko weights typically ranging from 1/32–1/8 ounce. (tacklewarehouse.com)
+> - A typical Neko hook will have a smooth, straight shank in a long or short length, while some styles are designed with weedguards for fishing around cover. Proper hook sizes often run in the 1/0–2 size range. (tacklewarehouse.com)
+> - While incredibly lethal with straight tail worms and stickbaits, don't hesitate to also try Neko-rigging other plastics, like craws, creature baits, or even Flukes. (tacklewarehouse.com)
+> - Due to their shape and excellent hook up ratio, wacky rig hooks are the ideal option for Neko rigging. (tacklewarehouse.com)
+> - Most Neko rig weights are offered in sizes ranging from 1/32oz to 3/16oz. (tacklewarehouse.com)
+> - For most applications, 1/16oz is the sweet spot, sizing up for deeper water or a faster fall rate (tacklewarehouse.com)
+> - While a wide-variety of baits can be neko-rigged, the most commonly used baits are soft stickbaits and straight tail worms. (tacklewarehouse.com)
+> - O-rings provide more purchase for your hook, prevent baits flying off on casts and will ultimately help you catch more fish while going through less worms. (tacklewarehouse.com)
+> - While both techniques can utilize an O-ring with similar hook positioning, a Neko rig features a nail weight in the nose of the bait (tacklewarehouse.com)
+> - Tharp fishes the Neko Rig on a 7’ fast action, medium spinning rod with 10-pound, white braid tied to a 6- to 10-pound fluorocarbon leader. (1source.basspro.com)
+> - The VMC Neko Fishing Weight VMC Neko Fishing Weight comes in 1/32, 1/16, 3/32 and 1/8 ounce sizes. (1source.basspro.com)
 
 ## Retrieve and presentation
 
 - Hop it, drag it, or let it sit on slack line. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
 - Aggressive hops near dock pilings, laydowns or boulder fields. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
 - Drag slowly around rubble, points, humps, mud flats and breaklines. [si.com](https://www.si.com/onsi/fishing/bass-fishing/6-best-rigs-soft-stickbait-senko-catch-more-bass)
+- The rod action is preferred for a reel set hookset rather than a sweeping hookset when fishing the Neko rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Bites are often detected by watching the line zip through the water as the bass swims toward the angler, rather than feeling a strike. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- A lightweight Neko rig serves as an effective follow-up bait after missing a strike on topwater or swimbaits. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The Neko rig is typically fished on the bottom using dragging, hopping, or shaking motions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- A lightly weighted Neko rig may spiral and undulate as it sinks, which can prompt strikes from fish suspending in the water column. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- After casting, the rig is allowed to sink on slack line to ensure it falls straight down. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- On the bottom, the rig is raised a foot or two using two or three short rod tip pops before letting it fall. (2 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- Strikes often occur while the bait is falling, so anglers should watch the line during the descent. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - You can hop it along the bottom, drag it, or simply let it sit on a slack line. (outdoorlife.com)
 > - aggressive hops near cover like dock pilings, laydowns, or boulder fields. (outdoorlife.com)
 > - Slowly drag the Neko rig around rubble, points and humps, as well as mud flats and breaklines. Both smallmouth and largemouth bass love to smash this bottom-contacting bait. (si.com)
+> - I also like the action in this rod as it loads nicely when I reel set with the Neko rig as opposed to a sweeping hookset I might use with other techniques. (outdoorlife.com)
+> - Sometimes the bass will simply pick it up and start swimming towards you, making it tough to feel the bite. Your line zipping through the water is typically a good indication that it’s time to set the hook. (outdoorlife.com)
+> - A lighter Neko rig can also make for an incredibly effective follow up bait for topwater or big swimbaits this time of year. If you miss a strike, fire out a lightweight Neko rig in that general vicinity and hang on. (outdoorlife.com)
+> - Although a Neko rig is very productive on suspended bass, it’s typically fished on the bottom by dragging, hopping, or shaking. (tacklewarehouse.com)
+> - A lightly weighted Neko-rigged bait may spiral and undulate as it sinks, prompting strikes from fish if they are suspending throughout the water column. (tacklewarehouse.com)
+> - Following a cast, the Neko Rig is allowed to sink on slack line. This is essential for the rig to fall straight down. (1source.basspro.com)
+> - Then, Tharp raises the rig a foot or two using two or three short pops of the rod tip. Then lets it fall on slack line. (1source.basspro.com)
+> - Tip: watch the line as strikes often occur on the fall. (1source.basspro.com)
 
 ## Common mistakes
 
 - Bites often are not felt; bass may swim toward you, so watch the line. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Using a perpendicular hook placement like a wacky rig can lead to fewer successful hook sets and more lost fish compared to a parallel hook. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Using a weight that is too light can cause the bait to drift excessively or fail to stand up properly on the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Sometimes the bass will simply pick it up and start swimming towards you, making it tough to feel the bite. (outdoorlife.com)
+> - Rather than the hook being perpendicular to the stick bait like a wacky rig, the parallel hook presentation leads to much better hook sets and fewer lost fish during the fight. (outdoorlife.com)
+> - However, too light of a weight can cause your bait to drift around too much or not stand up properly, so just make sure you are maintaining contact with the bottom. (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -132,6 +228,20 @@ source_count: 4
 - Prime time is the post-spawn around stumps, laydowns, pilings and rock humps. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
 - Excels in pressured and gin-clear fisheries. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
 - Can be skipped under docks in the shallows. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The rig is effective for shallow bass during the spawn and for deeper bass in the post-spawn period. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The technique works well near cover such as dock pilings, laydowns, or boulder fields. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Bass favor ambush locations like stumps, laydowns, dock pilings, and rock humps during the early post-spawn. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- The Neko rig is particularly effective in the post-spawn period when bass pull back off the bank. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Focus efforts on post-spawn periods around cover to effectively fool big bass with this rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-neko-rig/)
+- Heavier Neko rig weights are recommended when fish are locked to the bottom to reach the bottom quickly and target them effectively. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- In the clearest water, translucent colors or muted natural tones like watermelon and shad are recommended as a starting point. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- When there is some stain in the water, solid colors like pb&j, dark pumpkin, and baby bass can work well. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The Neko rig is effective for targeting pressured fish that have seen standard presentations, offering a unique look and action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The Neko rig is a viable finesse strategy during both the dead of winter and the heat of summer. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
+- The Neko Rig excels in pressured fisheries and gin-clear water conditions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- The rig is most effectively fished on the floor of the fishery, where bass are likely to eat it from above. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html)
+- The technique is effective around cover and structure in water depths ranging from two to 30 feet. (30 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
+- The Neko Rig is ineffective in stained and muddy water because it relies on fish visually identifying the bait. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Neko rig is a versatile setup that can be used 12 months of the year in varying depths. (tacklewarehouse.com)
@@ -139,6 +249,27 @@ source_count: 4
 > - A Neko rig is no different, but there is definitely a prime time of year to focus your efforts on to maximize bites (outdoorlife.com)
 > - A deadly rig that excels in pressured and gin-clear fisheries alike (tacklewarehouse.com)
 > - Up shallow, the Neko rig has a similarly wide variety of applications, and it can even be skipped underneath docks. (tacklewarehouse.com)
+> - I typically think of it in terms of how effective a wacky rig is on shallow bass during the spawn and simply take that thought process and apply it to deeper bass in the post-spawn. (outdoorlife.com)
+> - I’m a fan of aggressive hops near cover like dock pilings, laydowns, or boulder fields. (outdoorlife.com)
+> - Whether it’s a stump, laydown, dock piling, or a rock hump out off the bank, these locations are typically loaded with bass ripe for the picking in the early post-spawn. (outdoorlife.com)
+> - if you suffer from impatience like me, it loses its luster in the post-spawn when the bass pull back off the bank. The Neko rig has filled a much needed gap in my finesse tactics lineup (outdoorlife.com)
+> - If you’ll be fishing a Neko rig for the first time this year, focus your efforts on the post-spawn around cover. You’ll be pleasantly surprised with how effective this rig is at fooling big bass during that time of year. (outdoorlife.com)
+> - If fish are locked to the bottom, a heaveir neko rig weight will allow you to get to bottom quickly and target fish more effectively. (tacklewarehouse.com)
+> - As a general starting point, look at translucent colors or muted/natural tones like watermelon and shad when fishing in the clearest water. (tacklewarehouse.com)
+> - If there’s some stain, solid colors like pb&j, dark pumpkin, baby bass, and others can work well. (tacklewarehouse.com)
+> - Perfect for targeting pressured fish that see plenty of the more “standard” presentations, the Neko offers bass a unique look and action they might not be accustomed to. (tacklewarehouse.com)
+> - Whether it’s the dead of winter or the heat of summer, the Neko rig deserves to be part of your finesse fishing strategy! (tacklewarehouse.com)
+> - A deadly rig that excels in pressured and gin-clear fisheries alike, the Neko Rig is a critical addition to every angler’s bag of tricks (tacklewarehouse.com)
+> - Since the Neko Rig is most effectively fished on the floor of your fishery the bass will likely eat your rig from above (tacklewarehouse.com)
+> - Tharp fishes it around cover and structure ranging from two to 30 feet of water. (1source.basspro.com)
+> - Don’t count on the the Neko Rig in stained and muddy water.“It’s a visual technique,” Tharp said. “The fish have to be able to see it or they’re not going to bite it.” (1source.basspro.com)
+
+## Florida notes
+
+- Anglers reported that flipping straight baits is a significant strategy during the spawn in Florida. [develop.bassmaster.com](https://develop.bassmaster.com/slideshow/top-lures-at-st-johns-2019)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - “Flipping a straight bait seems to be a huge deal during the spawn in Florida.” (develop.bassmaster.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -259,6 +390,8 @@ source_count: 4
 > - Sports Illustrated Outdoors: 6 best rigs for soft stickbaits: https://www.si.com/onsi/fishing/bass-fishing/6-best-rigs-soft-stickbait-senko-catch-more-bass (quality: medium)
 > - Tackle Warehouse: How to rig a Neko rig: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-neko-rig-for-bass-fishing.html (quality: high)
 > - Tackle Warehouse: Neko Rig Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html (quality: high)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-information/6264/randall-tharp-explains-how-fish-neko-rig (quality: medium)
+> - develop.bassmaster.com: https://develop.bassmaster.com/slideshow/top-lures-at-st-johns-2019 (quality: medium)
 
 ---
 

@@ -48,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 22
+claim_count: 58
 ai_claim_count: 12
-source_count: 6
+source_count: 10
 ---
 # Lizards
 
@@ -61,7 +61,7 @@ source_count: 6
 [**Technique**:: Lizards]
 [**Family**:: Creature, Craw and Small Baits]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 22]
+[**Cited-claims**:: 58]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -76,6 +76,16 @@ source_count: 6
 - For a Carolina rig, Texas-rig the worm or lizard but leave the hook eye exposed. [fieldandstream.com](https://www.fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
 - Lizards are among the soft plastics Tackle Warehouse lists for Carolina rigs. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-carolina-rig-for-bass-fishing.html)
 - Split-shot lizard: size 2 or 4 shot 10-18 inches above the hook, for a finesse look. (10-18 in) [panfishnation.com](https://panfishnation.com/?p=3345)
+- The Texas rig consists of a hook, a bullet-shaped worm weight, and a soft-plastic bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Lizards are a specific soft-plastic bait type that can be used on a Texas rig to crawl the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Adding a peg stop to a Texas rig prevents the weight from sliding up the line, keeping the presentation compact for heavy cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- The best hook size is usually a 3/0 or 4/0 offset or EWG worm hook. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- A Texas rig consists of a bullet weight, a worm hook, and a soft-plastic lure. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- Offset-shank worm hooks are recommended for fishing lizards on a Texas rig. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The hook point must be slipped just under the skin of the bait's back to make the rig weedless. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The Texas Rig keeps the hook point nearly buried in the plastic, making it weedless and adaptable to multiple bait styles. [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
+- Rotate the hook upward and push the bait body forward to secure the hook point through the plastic without fully exiting. [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
+- Lizards are recommended to be rigged on a Carolina rig for use in deeper water. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/rodman-reservoir)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Texas rig is the most popular rig to be used with lizards. (panfishnation.com)
@@ -84,6 +94,16 @@ source_count: 6
 > - To begin, Texas-rig (see below) a worm or lizard but leave the hook eye exposed. (fieldandstream.com)
 > - A wide variety of soft-plastic baits can be successfully fished on a Carolina Rig, including worms, lizards, crawfish, creature baits, and more. (tacklewarehouse.com)
 > - place a size 2 or 4 shot weight around 10 to 18 inches above the hook (panfishnation.com)
+> - The magic of the Texas rig lies in its simplicity, as it is only comprised of a hook, a bullet-shaped worm weight (either pegged or unpegged), and a soft-plastic bait. (tacklewarehouse.com)
+> - This method allows anglers to crawl the bottom with virtually any soft plastic in existence, including worms, creatures, lizards, craws, and more. (tacklewarehouse.com)
+> - Adding a peg stop to your Texas rig will prevent the weight from sliding up your line and drastically change its performance. When fishing around heavy cover, pitching into stick ups, or trying to bust through matted cover, a pegged weight helps keep your presentation more compact. (tacklewarehouse.com)
+> - Usually the best hook size is a 3/0 or 4/0 offset or EWG (extra wide gap) worm hook. (tacklewarehouse.com)
+> - A Texas rig consists of a bullet weight , a worm hook , and a soft-plastic lure . (fieldandstream.com)
+> - Offset-shank worm hooks are the gold standard for this technique when fishing with thinner baits, like finesse worms and lizards. (fieldandstream.com)
+> - Once the bait is lying straight, slip the point just under the skin of the back of your bait to make the rig weedless. (fieldandstream.com)
+> - The Texas Rig keeps the hook point nearly buried in the plastic, making it weedless and adaptable to multiple bait styles. (fieldandstream.com)
+> - Rotate the hook until it faces upward toward the worm’s body. Grab the worm right behind the hook bend, push its body slightly forward, then bring it back down on the hook point (fieldandstream.com)
+> - Deep diving crank baits and Carolina-rigged soft plastics (worms, lizards, and crawfish) are preferred in the deeper water. (myfwc.com)
 
 ## Gear and specs
 
@@ -94,6 +114,16 @@ source_count: 6
 - Fluorocarbon is the usual Carolina leader for its sensitivity, low stretch and sink. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-carolina-rig-for-bass-fishing.html)
 - Lizards have a big profile and are decent big-fish baits. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5090/guide-soft-baits-bass-love)
 - Zoom plastic takes dye well, so lizards can be customised on the water (e.g. chartreuse tails). [tacklewarehouse.com](https://www.tacklewarehouse.com/Zoom_Lizards/descpage-Z6L.html)
+- A casting reel with a gear ratio of 6:1 to 7:1 or faster is suitable for Texas rigging. (6:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- A 70- or 150-size reel is a good choice because it fits in the palm and allows direct line contact for bite detection. (150 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Fluorocarbon line with a test strength between 12 and 20 pounds is recommended for most Texas rig applications. (12-20 lb test) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- A weight range of 1/4 oz to 3/8 oz is generally recommended for fishing a Texas rig. (1/4 oz to 3/8oz oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Bullet-shaped weights are used because their point slides through and over cover to keep the rig weedless. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The rig pairs well with worms and creature baits of various shapes and sizes. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The Carolina Rig uses an 18-inch leader between a swivel and a Texas-rigged hook for bottom-dredging presentations. (18 inches) [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
+- A brass weight clicking against a glass bead creates noise that helps attract bass on the Carolina Rig. [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
+- The Texas Rig works well with a 3/0 Gamakatsu offset-shank worm hook. (3/0 hook size) [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
+- A 3/0 Gamakatsu offset-shank worm hook is recommended for typical 6- or 7-inch soft baits like lizards. (3/0 hook size) [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - a bullet weight (1/4 ounce to 1 ounce), a 3/0 to 5/0 hook, and your plastic lizard (panfishnation.com)
@@ -103,6 +133,16 @@ source_count: 6
 > - This is most often Fluorocarbon Line so anglers can take advantage of its sensitivity, low stretch, and sinking properties. (tacklewarehouse.com)
 > - Lizards also have a sizable profile, making them a decent big-fish bait. (1source.basspro.com)
 > - Zoom plastic also takes dye very well, enabling you to customize your baits for changing situations while out on the water. (tacklewarehouse.com)
+> - Generally speaking, almost any casting reel with a 6:1 to 7:1 gear ratio or faster will set you up for success here. (tacklewarehouse.com)
+> - As far as size is concerned, a 70- or 150-size reel makes a great choice and easily fits in the palm of your hand, allowing you to keep your fingers in direct contact with the rod blank and/or your line to help detect subtle bites. (tacklewarehouse.com)
+> - For most applications, fluorocarbon lines ranging from 12- to 20-lb test offer the near invisibility, abrasion resistance, and minimal stretch that Texas rigs require. (tacklewarehouse.com)
+> - Typically 1/4 oz to 3/8oz is a good weight range when fishing a Texas rig. (tacklewarehouse.com)
+> - These bullet-shaped weights help make the rig weedless, as the point slides through and over cover. (fieldandstream.com)
+> - there are even more plastic baits you can pair it with, including worms and creature baits of just about every shape and size. (fieldandstream.com)
+> - The Carolina Rig uses an 18-inch leader between a swivel and a Texas-rigged hook for bottom-dredging presentations. (fieldandstream.com)
+> - On the Carolina Rig, a brass weight clicking against a glass bead creates noise that helps attract bass. (fieldandstream.com)
+> - The Texas Rig works well with a 3/0 Gamakatsu offset-shank worm hook. (fieldandstream.com)
+> - I use a 3/0 Gamakatsu ­offset-shank worm hook for a typical 6- or 7-inch worm, but any similar style is fine. (fieldandstream.com)
 
 ## Retrieve and presentation
 
@@ -111,6 +151,11 @@ source_count: 6
 - Split-shot rig suits open, clear water when other rigs are not getting bites. [panfishnation.com](https://panfishnation.com/?p=3345)
 - The Texas-rigged lizard can be pitched, flipped and dragged around rocks and heavy vegetation. [panfishnation.com](https://panfishnation.com/?p=3345)
 - On a visible bed, cast the lizard to the edge and let it sit. [panfishnation.com](https://panfishnation.com/?p=3345)
+- A pegged weight makes the rig more reactive because the entire assembly moves together when action is imparted with the rod tip. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- When you feel a bite, reel down while lowering the rod tip to remove slack before lifting to hook the fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Anglers can work the rig by pitching, flipping, skipping, casting and dragging along the bottom, or hopping it up and down. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- For shallow cover, anglers should convert casts to short pitches to effectively catch fish on the rig. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The Carolina Rig is a common choice for bottom dredging presentations. [fieldandstream.com](https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Carolina rig excels at working the bottoms with your plastic lizard and will help you cover a lot of water as quickly as possible. (panfishnation.com)
@@ -118,6 +163,18 @@ source_count: 6
 > - This rig works great in open and clear water when other rigs are not producing a bite. (panfishnation.com)
 > - The Texas rig can be pitched, flipped, and dragged around structures, rocks, and heavy vegetation. (panfishnation.com)
 > - cast your plastic lizard right on the edge of the bed (panfishnation.com)
+> - A pegged weight also makes your Texas rig more reactive, as the entire rig moves together when you impart action with the rod tip. When not using a peg, the Texas rig and weight create separation as the lure sinks towards the lake bottom with a slow descent. (tacklewarehouse.com)
+> - When you feel a bite reel down as you lower your rod tip, once you have reeled out all the slack in your line, quickly lift the rod tip to drive the hook through the fish’s mouth, ensuring a solid hookset. (tacklewarehouse.com)
+> - You can pitch it, flip it, or skip it. You can also cast it, and then drag the rig along the bottom or hop it up and down. (fieldandstream.com)
+> - Around the shallow cover, convert those casts to short pitches, and you’ll be catching fish on a Texas rig in no time. (fieldandstream.com)
+> - The Carolina Rig is a common choice for bottom dredging. (fieldandstream.com)
+
+## Common mistakes
+
+- To fix short bites, anglers should trim the bait or remove appendages to improve the hookup ratio, especially with large creature baits. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - When you are plagued by short bites, try trimming your bait down or removing some appendages to boost your hookup ratio, especially if you’re using a large creature bait. (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -125,12 +182,32 @@ source_count: 6
 - Bass defend nests and may strike a lizard from aggression during the spawn. [panfishnation.com](https://panfishnation.com/?p=3345)
 - Lizards can catch bass any time of year. [panfishnation.com](https://panfishnation.com/?p=3345)
 - Field & Stream says the Carolina rig works best in more than 10 ft of water after the spawn. (10 ft) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/carolina-rig-fishing-for-bass)
+- Braided mainline is suggested when fishing during the spawn or targeting bass in shallow cover to aid extraction. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Fluorocarbon line is useful for clear water and bottom-contact techniques because it sinks and is less visible underwater. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Anglers generally use pegged weights for heavy cover and un-pegged rigs for a finesse approach with a subtle fall in open water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Craw and bluegill patterns become increasingly effective during spring as fish move up to spawn, while natural colors work year-round. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Bright colors like white, chartreuse, and merthiolate are effective for bedding fish or in heavily stained and dirty water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Heavier weights around 1/2 oz are better suited for deeper water and heavier cover. (1/2oz oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- Lighter weights around 1/8 oz or weightless setups are better for shallow water and slower sink rates. (1/8oz oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html)
+- The Texas rig is primarily fished around cover in water depths of less than 10 feet. (10 feet) [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The rig is effective for finesse fishing in 10 to 15 feet of water around submerged cover like brush piles and rock. (15 feet) [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
+- The rig is particularly effective around shallow vegetation, docks, and wood in all seasons. [fieldandstream.com](https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - plastic lizards will usually work the best when used in the spring during the time when the bass are spawning. (panfishnation.com)
 > - Even if the bass is not hungry, they will often strike a lizard out of aggression during the spawn. (panfishnation.com)
 > - Plastic lizards can catch bass during any time of the year (panfishnation.com)
 > - it works best in more than 10 feet of water after bass are done spawning (fieldandstream.com)
+> - In the event that you are fishing during the spawn or simply targeting bass sheltering in shallow cover, the added power of a braided mainline may be necessary for successful extraction. (tacklewarehouse.com)
+> - Fluorocarbon sinks and is less visible underwater than most other fishing lines, making it useful for clear water, leaders, and bottom-contact techniques. (tacklewarehouse.com)
+> - As a general rule of thumb, most anglers will add a peg to keep the weight connected to the bait in heavy-cover situations and fish an un-pegged Texas rig for a more finesse approach and a subtle rate of fall in open water. (tacklewarehouse.com)
+> - While natural colors like green pumpkin and watermelon produce year-round, craw and bluegill patterns become increasingly effective during the spring as the fish move up to spawn. (tacklewarehouse.com)
+> - Bright colors like white, chartreuse, and merthiolate are a great choice once you’ve located bedding fish or are fishing heavily stained and dirty water. (tacklewarehouse.com)
+> - Heavier weights around 1/2oz are better for deeper water and heavier cover. (tacklewarehouse.com)
+> - Lighter weights around 1/8oz or fishing a weightless Texas Rig are better for shallow water and providing a slower sink rate. (tacklewarehouse.com)
+> - This rig is meant to be fished primarily around cover in less than 10 feet of water. (fieldandstream.com)
+> - it’s also a great rig for slightly more finesse-style fishing in 10- to 15-feet of water around submerged cover, like brush piles and rock. (fieldandstream.com)
+> - When fishing around shallow vegetation, docks, and wood, for example, a light Texas rig with a 3/8- to 1/2-ounce weight rigged with a 4/0 hook and a creature bait can be absolutely killer in winter, spring, summer, and fall. (fieldandstream.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -269,6 +346,10 @@ source_count: 6
 > - Panfish Nation: Tips & Tricks When Using Plastic Lizards For Bass Fishing: https://panfishnation.com/?p=3345 (quality: low)
 > - Tackle Warehouse: How-To Rig A Carolina Rig: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-carolina-rig-for-bass-fishing.html (quality: high)
 > - Tackle Warehouse: Zoom Lizards (product page): https://www.tacklewarehouse.com/Zoom_Lizards/descpage-Z6L.html (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/texas-rig-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - www.fieldandstream.com: https://www.fieldandstream.com/fishing/texas-rig-fishing-bass/ (quality: medium)
+> - fieldandstream.com: https://fieldandstream.com/fishing/four-must-know-soft-bait-rigs (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/sites-forecasts/ne/rodman-reservoir (quality: medium)
 
 ---
 

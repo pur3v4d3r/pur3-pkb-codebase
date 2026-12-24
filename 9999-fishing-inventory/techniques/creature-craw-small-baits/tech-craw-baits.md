@@ -58,9 +58,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 25
+claim_count: 67
 ai_claim_count: 15
-source_count: 7
+source_count: 10
 ---
 # Craw / Crawdad Baits
 
@@ -71,7 +71,7 @@ source_count: 7
 [**Technique**:: Craw / Crawdad Baits]
 [**Family**:: Creature, Craw and Small Baits]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 25]
+[**Cited-claims**:: 67]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -92,6 +92,21 @@ source_count: 7
 - Wheeler pitches a craw on a 4/0 flipping hook and pegged sinker. (4/0 hook size) [ms-sportsman.com](https://www.ms-sportsman.com/content/in-awe-of-the-craw-bass-pros-tips-for-fishing-with-craws/)
 - Alternative: a 1/2-3/4 oz pitching jig dressed with craw trailers. (1/2-3/4 oz) [si.com](https://www.si.com/onsi/fishing/bass-fishing/texas-rigged-soft-plastic-lure-weedline-summer-bass-fishing)
 - Craws are among the soft plastics Tackle Warehouse lists for Carolina rigs. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-carolina-rig-for-bass-fishing.html)
+- The standard Texas rig consists of a bullet weight and an EWG hook with a soft plastic rigged onto the hook to make it weedless. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Adding a small rubber peg or bobber stopper above the bullet weight helps keep the weight and bait in contact to reduce weeds on the line. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- To assemble the rig, thread the bullet weight onto the line and then tie the line to the hook using a Palomar knot. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Using a bobber stopper above the bullet weight keeps the rig together for easier grass penetration but reduces bait action. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Avoid using a bobber stopper when fishing younger, emergent grasses to maintain increased bait action and prevent reeling in too many weeds. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- As summer wanes and grass gets thicker, a bobber stopper may be necessary to get the bait through holes in the grass to the bottom. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- A 7-inch soft plastic worm is effective in younger emergent grasses, where a smaller bullet weight allows it to dance just above the grass. (7 inch) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- When attaching a creature bait to a jig, use a 1/2-ounce or heavier weight to ensure the combo sinks properly. (1/2 ounce) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- Rig the bait by pushing the nose to the hook eye and weight, then hooking through the bottom rear and top. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- Use an 18 to 24-inch leader in open water, but shorten it when fishing grass. (18 to 24 inch) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- To prevent tearing the soft plastic during rigging, the head of the jig should be moistened before inserting the hook point into the tube. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- After threading the tube, the jig is rotated 180 degrees so that both the hook eye and point face the top of the tube. (180 degrees) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The line tie is exposed by pressing fingers on both sides of the eye to push it through the tube body. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The Stupid Tube rig is a hybrid technique that combines the action of an exposed-hook tube with the weedless ability of a Texas rig. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The rig uses a special tube jig head that aligns the line-tie and hook point to allow for snag-free rigging. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Many plastics are also designed so the pinchers face upwards to imitate the defensive stance of a crawfish. (1source.basspro.com)
@@ -104,6 +119,21 @@ source_count: 7
 > - Wheeler does a lot of shallow cover pitching with his Punch Out Craw on a 4/0 flipping hook and a pegged sinker. (ms-sportsman.com)
 > - a 1/2 to 3/4-ounce pitching jig (designed for vegetation, with a slightly pointed head design), dressed with any of these same craw trailers can be a very viable option on certain days (si.com)
 > - A wide variety of soft-plastic baits can be successfully fished on a Carolina Rig, including worms, lizards, crawfish, creature baits, and more. (tacklewarehouse.com)
+> - The standard Texas rig consists of a bullet weight and an EWG hook with a soft plastic rigged onto the hook to make it weedless. (outdoorlife.com)
+> - sometimes it can help to add a small rubber peg, also known as a bobber stopper, on the line above the bullet weight to keep the weight and bait in contact to reduce the amount of weeds that could get stuck on your line (outdoorlife.com)
+> - Thread your bullet weight onto your line. Then, using a Palomar knot , tie your line to the Texas rig hook. (outdoorlife.com)
+> - Putting a bobber stopper above your bullet weight can keep the entire rig together, allowing it to slip in and out of holes in the grass more easily. The downside is that you don’t get nearly as much action from your soft plastic. (outdoorlife.com)
+> - I wouldn’t recommend using a bobber stopper when you’re fishing younger, emergent grasses. You’ll see much more benefit having the increased action in your bait and you shouldn’t reel back too many weeds. (outdoorlife.com)
+> - But as the summer wanes on and the grass gets thicker, a bobber stopper might be necessary to get your bait through the holes in the grass and to the bottom where the bass lie in wait. (outdoorlife.com)
+> - When fishing in younger, emergent grasses, I tend to rig up a 7-inch Berkley PowerBait Power Worm . The action in the tail is unbeatable, and when I put on a smaller bullet weight, this worm dances through the water column just above the grass (outdoorlife.com)
+> - Combine the creature bait with a 1/2-ounce or heavier jig; the creature bait will overpower a lighter jig causing the combo to hardly sink. (mysterytacklebox.com)
+> - The soft plastic creature is rigged similar to a plastic worm with the nose of the lure pushed snug to the eye of the hook and the bullet weight. The hook point is driven through the bottom rear of the bait and then skin hooked on the top of its body. (mysterytacklebox.com)
+> - In open water situations, attach the creature bait to an 18- to 24-inch leader, but shorten the leader when fishing grass. (mysterytacklebox.com)
+> - To reduce friction and the risk of tearing your soft plastic, moisten the head of the Jig before proceeding. (tacklewarehouse.com)
+> - From here we will rotate the jig 180-degrees so the hook eye and hook point are both oriented toward the top of the tube. (tacklewarehouse.com)
+> - Once you have located the eye, simply press your fingers on both sides of the eye in order to push it through the body and expose your jig’s line tie. (tacklewarehouse.com)
+> - Stupid Tube Rigging is hybrid bass fishing technique that combines the action of an exposed-hook tube with the weedless ability of a Texas rig. (tacklewarehouse.com)
+> - Uses a special tube jig head that aligns the line-tie and hook point for snag-free rigging. (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -112,6 +142,16 @@ source_count: 7
 - He pairs it with 20 lb Seaguar fluorocarbon. (20 lb) [ms-sportsman.com](https://www.ms-sportsman.com/content/in-awe-of-the-craw-bass-pros-tips-for-fishing-with-craws/)
 - Weedline craw: Texas rig, 3/8 to 3/4 oz weights, 4/0 hook point slightly buried. (3/8-3/4 oz) [si.com](https://www.si.com/onsi/fishing/bass-fishing/texas-rigged-soft-plastic-lure-weedline-summer-bass-fishing)
 - Use 1/2 to 3/4 oz when bass are aggressive to get the craw down fast. (1/2-3/4 oz) [si.com](https://www.si.com/onsi/fishing/bass-fishing/texas-rigged-soft-plastic-lure-weedline-summer-bass-fishing)
+- Typical bullet weights for a Texas rig range from 1/8-ounce to 1/2-ounce, made of lead or tungsten. (1/8 to 1/2 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Recommended soft plastics for the Texas rig include stick baits, ribbontail worms, creature baits, or crawfish imitators. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- A low-profile baitcasting reel with a solid drag is preferred for controlling the rig when casting and fighting bass in grass. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Bullet weights between 1/8 ounce and 1/2 ounce are typically used for Texas rig setups. (1/8 to 1/2 ounce) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- 12-pound fluorocarbon line is suggested because its slow-sinking nature helps the bait's action as it falls through the water column. (12 pound) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Creature baits typically range in size from 4 to 6 inches, with some 3-inch versions available for finesse fishing. (4 to 6 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- A strong offset wide gap hook sized 3/0 to 5/0 is required to pierce the bulky body of the bait. (3/0 to 5/0 hook size) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- Line selection for this tactic is 17 to 30-pound test fluorocarbon or 50 to 65-pound braid. (17-30 / 50-65 pound test) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- The recommended setup uses a 3- to 4.5-inch tube bait paired with a weighted EWG tube jig featuring a 60-degree line tie. (3-4.5 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- A tube hook with a 60-degree line tie is ideal for Stupid Tube Rigs. (60 degrees) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Pair your Texas-rigged EWG with the lightest bullet weight you can get away with to let the craw bait fall slowly to the bottom while its legs slowly dangle. (mysterytacklebox.com)
@@ -119,17 +159,45 @@ source_count: 7
 > - 20-pound Seaguar fluorocarbon (ms-sportsman.com)
 > - Texas-rigs utilizing a range of weights from 3/8 up to 3/4 of an ounce, with a 4/0 hook rigged with the point just slightly buried in a craw or creature-style soft plastic (si.com)
 > - Use a slightly heavier 1/2 to 3/4 ounce weight and get this in their face fast. (si.com)
+> - Typically a lead or tungsten bullet weight from ⅛-ounce to ½-ounce. (outdoorlife.com)
+> - I recommend using a stick bait, a ribbontail worm, a creature bait, or a crawfish imitator. (outdoorlife.com)
+> - As for the baitcasting reel, I prefer a low-profile reel with a solid drag. The low-profile reel gives me even more control when I’m casting or pitching the Texas rig in and around the grass. (outdoorlife.com)
+> - Typically, I stay within ⅛-ounce to ½-ounce for my bullet weights. (outdoorlife.com)
+> - look no further than 12-pound Sunline Super FC Sniper Fluorocarbon Line . The fluorocarbon line will be the best option for your Texas rig as the line is slow sinking in and of itself, helping the action of your bait as it falls through the water column. (outdoorlife.com)
+> - Creature baits range in size from 4 to 6 inches, although some lure makers are producing 3-inch versions for finesse fishing (mysterytacklebox.com)
+> - A strong offset wide gap hook ranging in size from 3/0 to 5/0 is required for piercing through the bulky body of a freak bait. (mysterytacklebox.com)
+> - filled with 17- to 30-pound test fluorocarbon or 50- to 65-pound braid. (mysterytacklebox.com)
+> - To get started, you simply need your favorite 3- to 4.5-inch Tube bait and a weighted EWG Tube Jig with a 60-degree line tie. (tacklewarehouse.com)
+> - A tube hook with a 60-degree line tie is ideal for Stupid Tube Rigs. (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
 - Prespawn: a craw on a 1/2 oz wobble head reeled slowly around rocky points. (1/2 oz) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/crawfish-spring)
 - Menendez works craws by pitching, skipping and penetrating cover around laydowns, stumps and docks. [ms-sportsman.com](https://www.ms-sportsman.com/content/in-awe-of-the-craw-bass-pros-tips-for-fishing-with-craws/)
 - Broussard retrieves an unweighted craw on a wide-gap hook briskly over matted grass or sparse pads as a reaction bite. [ms-sportsman.com](https://www.ms-sportsman.com/content/in-awe-of-the-craw-bass-pros-tips-for-fishing-with-craws/)
+- Selecting different bullet weight sizes allows the angler to control the bait's fall rate, making it sink slowly or quickly to the bottom. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Without a bobber stopper, the weight sinks while the soft plastic glides slowly toward the bottom to attract bass. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Hopping the weight along the bottom causes the soft plastic to dance behind it, creating action that is hard to replicate with other techniques. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Jigging the rig involves sinking it into cover, lifting it out, dropping it back down, and repeating the cycle to trigger feeding responses. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Using a soft plastic with flapping claws allows the rig to be fished similarly to a swim jig for additional variation. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Bass often strike on the initial fall, but if not, hop the creature along the bottom next to cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- A steady retrieve works best for Carolina-rigged creatures from spring through fall, keeping it crawling on the bottom. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- The rig provides a weedless design that slides cleanly through rocks, grass, and heavy cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The bait falls with a natural horizontal glide instead of a tight spiral. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - on a 1/2 ounce wobble head and slowly reeling it around rocky points (mysterytacklebox.com)
 > - Menendez executes this game plan by targeting laydowns, stumps, docks and any shallow cover likely to hold bass. (ms-sportsman.com)
 > - who rigs an un-weighted Rage Craw on a wide-gap hook and briskly retrieves it over matted grass or sparse pads (ms-sportsman.com)
+> - With the ability to select any size bullet weight, you have all of the power to have your soft plastic slowly sink through the water column, or have it rocket to the bottom. (outdoorlife.com)
+> - Without a bobber stopper, on a slack line, your bullet weight will sink to the bottom, but your soft plastic will slowly glide towards the bottom while enticing hungry bass into biting. (outdoorlife.com)
+> - As you hop the weight along, the soft plastic will dance behind it, leaving space between the weight and the bait, causing action in the soft plastic that’s hard to replicate using any other technique. (outdoorlife.com)
+> - My favorite way to work a Texas rig is jigging it. In the same way I would work a football jig in and around cover, allowing the bait to sink down into the cover and then lifting it out, dropping it back down in, and repeating that cycle seems to trigger their predatory feeding response. (outdoorlife.com)
+> - If jigging or dragging aren’t getting it done, throwing on a soft plastic with flapping claws also allows you to fish a Texas rig similarly to how you’d fish a swim jig. (outdoorlife.com)
+> - Most of the time, bass hit the lure on the initial fall, but if this fails to produce a strike, hop the creature along the bottom next to the cover. (mysterytacklebox.com)
+> - A steady retrieve works best for Carolina-rigged creatures from spring through fall. It’s always better to keep it crawling on the bottom (mysterytacklebox.com)
+> - Stupid Tube rigging provides a weedless design that slides cleanly through rocks, grass, and heavy cover. (tacklewarehouse.com)
+> - Falls with a natural horizontal glide instead of a tight spiral. (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -140,6 +208,14 @@ source_count: 7
 - Cleaner water: green pumpkin with gold and purple. [ms-sportsman.com](https://www.ms-sportsman.com/content/in-awe-of-the-craw-bass-pros-tips-for-fishing-with-craws/)
 - Summer-fall weed-edge bite at about 10-20 ft on natural northern lakes. (10-20 ft) [si.com](https://www.si.com/onsi/fishing/bass-fishing/texas-rigged-soft-plastic-lure-weedline-summer-bass-fishing)
 - The crayfish is the natural food most often imitated when fishing thick cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/flippitch.html)
+- The Texas rig is particularly effective in and around underwater vegetation or in laydowns along the bank. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- The Texas rig is described as a best option for early summer bass fishing action. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Creature baits are often used when fishing around laydowns in the early summer to entice bass holding tight to tree limbs. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/)
+- Green pumpkin, watermelon, or pumpkinseed colors are recommended for clear-water situations. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- Black-and-blue, black neon, June bug, and red shad are recommended colors for stained to murky water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- Casting and working the bait through deep brush piles is effective for catching bass in summer and fall. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs)
+- This rig is effective for fishing around cover such as docks, grass lines, wood, or under boats where large bass tend to lurk. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- Tube baits are designed to imitate crawfish or baitfish and are especially popular for targeting smallmouth bass. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Bass are especially fond of crawfish during the pre-spawn period (mysterytacklebox.com)
@@ -149,6 +225,14 @@ source_count: 7
 > - For cleaner water presentations, I like green pumpkin with gold and purple. (ms-sportsman.com)
 > - usually from ten to maybe twenty-feet deep (si.com)
 > - The natural food source that we most often imitate when fishing for these fish is the crayfish (tacklewarehouse.com)
+> - it truly shines in and around underwater vegetation or in laydowns along the bank (outdoorlife.com)
+> - The Texas rig just might be a bass angler’s best option for early summer action. (outdoorlife.com)
+> - When fishing around laydowns in the early summer, I often find myself reaching for some type of creature bait like a Zoom Baby Brush Hog . The Baby Brush Hog offers just enough action to entice bass holding tight to the tree limbs into biting. (outdoorlife.com)
+> - For clear-water situations, try green pumpkin, watermelon or pumpkinseed. (mysterytacklebox.com)
+> - The choice hues for stained to murky water include black-and-blue, black neon, June bug and red shad. (mysterytacklebox.com)
+> - Casting a Texas-rigged freak bait and working it through deep brush piles similar to a plastic worm catches bass in the summer and fall. (mysterytacklebox.com)
+> - The Stupid Tube allows you to more effectively fish a Tube around cover such as docks, grass lines, wood, or under boats where the biggest bass tend to lurk. (tacklewarehouse.com)
+> - Tube baits have hollow bodies and tentacle-style skirts that can imitate crawfish or baitfish. They are commonly rigged with an internal jighead or weedless hook and are especially popular for smallmouth bass. (tacklewarehouse.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -313,6 +397,9 @@ source_count: 7
 > - Sports Illustrated Outdoors: Texas-rigged soft plastics on the weedline: https://www.si.com/onsi/fishing/bass-fishing/texas-rigged-soft-plastic-lure-weedline-summer-bass-fishing (quality: medium)
 > - Tackle Warehouse: How-To Rig A Carolina Rig: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-carolina-rig-for-bass-fishing.html (quality: high)
 > - Tackle Warehouse: Flipping and Pitching guide: https://www.tacklewarehouse.com/guides/flippitch.html (quality: high)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-texas-rig/ (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/creature-baits-101-how-to-fish-creatures-craws-and-bugs (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html (quality: medium)
 
 ---
 

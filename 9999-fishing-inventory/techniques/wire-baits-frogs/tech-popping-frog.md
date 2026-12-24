@@ -23,11 +23,19 @@ link-related:
 technique_slug: popping-frog
 family: wire-baits-frogs
 flagship: false
-seasons: []
-clarities: []
+seasons:
+- summer
+clarities:
+- stained
 depth_min_ft: null
 depth_max_ft: null
-cover: []
+cover:
+- grass-edges
+- shallow-grass
+- docks
+- laydowns
+- riprap
+- open-water
 forage:
 - bluegill
 - shad
@@ -40,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 6
+claim_count: 65
 ai_claim_count: 15
-source_count: 3
+source_count: 7
 ---
 # Popping Frog
 
@@ -53,7 +61,34 @@ source_count: 3
 [**Technique**:: Popping Frog]
 [**Family**:: Wire Baits and Frogs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 6]
+[**Cited-claims**:: 65]
+
+> [!key-claim] At a glance (from cited sources)
+> - seasons: [[moc-season-summer|summer]]
+> - water: stained
+> - cover: grass-edges, shallow-grass, docks, laydowns, riprap, open-water
+> - forage: bluegill, shad
+
+## Rigging and setup
+
+- Rubber-tassel legs are preferred for lily pad fishing because they maintain action at any speed. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Attach a clear suction cup to the hook eye of a hollow-body frog using superglue to create surface disturbance. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Texas-rig soft-plastic frogs on a 5/0 hook with a split shot placed one foot up the line to make them hover below the surface. (1 foot) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- The hollow-bodied frog features a pointed nose, a hollow body for buoyancy, and long rubber strands that act as legs. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Trim the frog's legs to reduce drag in the water, which makes it easier to walk the bait across the surface. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Tie hollow-body frogs with a simple Palomar knot, as clinch knots tend to slip when tied with slick braided line. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- The angler does not use scents with frogs but may add worm rattles or cat bells inside the legs for noise. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- The frog's legs should not be trimmed when using this specific retrieve technique. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - While there are countless frog options on the market, those with rubber-tassel legs are my favorites for fishing pads, as they maintain action at any speed. (fieldandstream.com)
+> - I add a clear suction cup to the head of my hollow-body frogs to create a surface disturbance that mimics the sound of a frog plopping off a lily pad. To do this, just poke a hole through the cup’s middle, thread it over the hook eye, and secure it in place with superglue. (fieldandstream.com)
+> - Jamie Pistilli drowns his soft-plastic frogs by Texas-rigging them on a 5/0 hook with a split shot a foot up the line. This way, the buoyant frog hovers below the surface. (fieldandstream.com)
+> - It consists of a pointed nose and a hollow body for buoyancy. Most styles feature long rubber strands that act as “legs” and give the frog a little more “life”. (outdoorlife.com)
+> - Long legs create drag in the water and make it very difficult to walk the frog. I like keeping the length, so I vary the trim on the strands to where I am “thinning” the legs (outdoorlife.com)
+> - I tie my hollow-body frogs on with a simple Palomar knot. There are other braid knots that hold well, too, just remember that knots like the clinch that work well with monofilament have a tendency to slip when tied with slick braid. (outdoorlife.com)
+> - No scents at all. I might use worm rattles inside the legs; I’ve even used cat bells for noise, but no scents. (outdoorlife.com)
+> - With this retrieve, I do not trim the frog’s legs (myfwc.com)
 
 ## Gear and specs
 
@@ -63,6 +98,17 @@ source_count: 3
 - Popping frogs make noise and move water, good for open water, riprap, docks and laydowns. [outdoorlife.com](https://www.outdoorlife.com/frog-fishing-hacks-for-bass/)
 - Popping frogs typically walk well and often imitate baitfish as well as frogs. [outdoorlife.com](https://www.outdoorlife.com/frog-fishing-hacks-for-bass/)
 - Tharp open-water frog setup is built around a 7-3 medium heavy rod. [majorleaguefishing.com](https://majorleaguefishing.com/featured/randall-tharp-the-fine-points-of-frogging-tackle-part-2/)
+- Use 50 to 65 pound braided line with a stiff flipping rod when fishing heavy cover. (50-65 pound) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Experienced anglers commonly use a stiff flipping rod paired with 50 or 65-pound-test braided line for this technique. (50-65 pound-test) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Use a quality reel with plenty of line capacity spooled with 50 or 65-pound braid. (50 or 65 pounds) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Use a rod between 7 and 8 feet long with heavy to extra-heavy power and a fast action. (7-8 feet) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Select a reel with a fast gear ratio, such as 8.1:1 or 8.2:1, to manage slack and retrieve quickly. (8.1-8.2 ratio) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Insert aftermarket rattles into the frog body to add noise, which is particularly effective when fishing open water. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- The angler uses a single size of frog bait, specifically the River2Sea Phat Mat Daddy, claiming it is the only size needed. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- A recommended setup for frog fishing includes a seven-foot four-inch medium-heavy to heavy action rod with a high-speed reel. (7'4" length) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- The recommended line for frog fishing is 50 to 65 lb test braided line. (50-65 lb) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Use 6'10" to 7'3" medium-heavy rods with 6.3–7.3:1 baitcasters or 3000-size spinning reels for topwater and moving baits. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Use 50–65 lb braid for heavy vegetation and frogging applications. (50-65 lb) [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - popping frogs often work better in lighter cover and the cupped mouth can be prone to gathering more debris than a standard walking frog. (tacklewarehouse.com)
@@ -71,6 +117,117 @@ source_count: 3
 > - this frog is a great option in when fishing around rip rap, docks, and laydowns. (outdoorlife.com)
 > - These frogs typically walk well, and are often intended to mimic baitfish, in addition to an actual frog. (outdoorlife.com)
 > - His open-water frogging setup is built around the Terminator Walking Frog and a 7-3 medium heavy rod (majorleaguefishing.com)
+> - Use 50- to 65-pound braided line with a stiff flipping rod when fishing heavy cover. (fieldandstream.com)
+> - Here, experienced fishermen commonly use a stiff flipping rod and 50- or 65-pound-test braided line. (fieldandstream.com)
+> - Match your stick with a quality reel that has plenty of line capacity and spool it 50- or 65-pound braid. (fieldandstream.com)
+> - That means a rod that’s 7 to 8 feet, has heavy to extra-heavy power, and has a fast action. (outdoorlife.com)
+> - Daiwa Tatula with the 8.1:1 ratio Shimano SLX with the 8.2:1 ratio (outdoorlife.com)
+> - You can find aftermarket rattles in most tackle shops that you can add to give your bait extra noise. This can be a great addition when fishing open water. (outdoorlife.com)
+> - I make the Ish Monroe River2Sea Phat Mat Daddy frog in one size because it’s the only size you need. (outdoorlife.com)
+> - I like a seven-foot four-inch, medium-heavy to heavy action rod with a high speed reel loaded with 50 to 65 lb braided line for frog fishing. (myfwc.com)
+> - loaded with 50 to 65 lb braided line for frog fishing (myfwc.com)
+> - Topwater/Moving Baits: 6'10"–7'3" medium-heavy rods; 6.3–7.3:1 baitcasters or 3000-size spinning reels. (fishusa.com)
+> - Braid (50–65 lb) for heavy vegetation and frogging. (fishusa.com)
+
+## Retrieve and presentation
+
+- A slight twitch after a pause of about a minute often triggers a strike from a bass on its bed. (1 minute) [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Anglers walk the frog over weeds or around wood by twitching the rod to make the lure sashay side to side. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- A slow stop-and-go retrieve along the outside edges of shoreline cover is a common spring method for this lure. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Hop the frog across the pads and let it sit still for a few seconds when it reaches an open hole. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Shake the rod slightly to move the legs while the frog is resting to attract a tracking bass. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Pause briefly to allow the bass to turn its head and compress the bait before setting the hook hard. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Push the suction cup backward to reduce the pop sound and make the bait slide side to side when fish are wary. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Pitch the frog to a hole in the grass and let it fall to create a flutter that mimics a real frog swimming below the grassline. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Pause the frog if the fish do not respond to a moving retrieve, allowing the fish to dictate the desired presentation. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Set the hook at the 1 o'clock or 11 o'clock position to ensure the hook grabs the top of the fish's mouth. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Mastering the popping frog requires learning to walk the lure across the water surface. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Anglers should allow a bass a second to get the frog in its mouth before swinging for a hookset. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- A steady and fairly fast presentation is the most common retrieve method for frogs across floating vegetation. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- The lure should be moved with the rod rather than the reel, keeping the rod tip down and continually jerking. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- The 'walk the frog' technique can be used to create strikes in open water, under overhanging trees, next to brush, or under docks. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Work a hollow-body frog over pads and grass mats, pausing near open holes in vegetation where bass often strike on the stop. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Be patient. After a minute or so, a slight twitch is often all it takes to get a strike. (fieldandstream.com)
+> - With this setup, they “walk” a frog over weeds or around wood by twitching the rod just enough to make the lure “sashay” from side to side. (fieldandstream.com)
+> - Perhaps the most common way to fish a plastic frog in spring is with a slow stop-and-go retrieve along the outside edges of shoreline cover. (fieldandstream.com)
+> - After the frog smacks down, hop it across the pads, letting it sit still for a few seconds anytime it reaches an open hole. (fieldandstream.com)
+> - Shaking the rod slightly to get the legs moving while it’s resting can seal the deal with a tracking bass. (fieldandstream.com)
+> - Instead, pause for just a moment to allow the bass to turn its head and compress the bait, then take up the slack line and set as hard as you can. (fieldandstream.com)
+> - If fish are wary, push the suction cup backward, like a broken umbrella, to reduce the pop and make the bait slide from side to side. (fieldandstream.com)
+> - He pitches the frog to a hole in the grass and lets it fall. The flutter on the drop looks like a real frog swimming below the grassline. (fieldandstream.com)
+> - If they don’t respond to the moving, then stop and pause. Fish have to dictate and you will need to experiment to figure it out. (outdoorlife.com)
+> - With the frog, you want to set the hook at 1 o’clock or 11 o’clock; never swing to 3 o’clock or downward so you can be sure to hook the fish in the top of the mouth. (outdoorlife.com)
+> - One of the biggest keys to mastering them is to learn to “walk the frog.” (outdoorlife.com)
+> - Allow a bass a second to get the frog in their mouth before you swing for a hookset. (outdoorlife.com)
+> - The type of retrieve most often used with a frog is a steady and fairly fast presentation across floating and matted vegetation. (myfwc.com)
+> - I still move the lure with the rod, not the reel. The rod tip is down and continually jerking. (myfwc.com)
+> - With this setup I can “walk the frog” to create numerous strikes in open water, underneath overhanging trees, next to brush or under docks. (myfwc.com)
+> - work a hollow-body frog over pads and grass mats. Tip: Pause near open holes in vegetation — bass often strike on the stop. (fishusa.com)
+
+## Common mistakes
+
+- Avoid spooking fish by casting directly at the bed; instead, cast beyond the target or onto the bank. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Avoid yanking the bait out of the water immediately; wait for movement behind the bait as bass often follow to the boat. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Avoid assuming the bait must mimic a frog, as bass often feed on baitfish like bream and shad. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Start by casting beyond the bed to avoid spooking the fish. If the spot is close to shore, try casting your lure onto the bank and then gently slide it into the water. (fieldandstream.com)
+> - But make sure you always look for movement behind the bait before you yank it out of the water. Bass will follow right to the boat. (fieldandstream.com)
+> - One of the biggest misconceptions of frog fishing is that the frog is supposed to represent a frog. Anglers need to keep in mind that more times than not, bass are feeding on bream, shad and other baitfish (outdoorlife.com)
+
+## Conditions: season, clarity, depth, temperature
+
+- Outside edges of shoreline cover are prime zones for prespawn bass. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Bass stage near bluff banks in clear lakes, requiring a steady parallel retrieve. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Outside edges of shoreline cover are prime areas for prespawn bass, especially in slightly deeper water. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Bass often stage and spawn in deeper water near steep-falling shorelines and bluff banks on clear lakes. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Bass tuck under docks or overhanging bushes to protect spawning beds from birds and other predators. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Shorter legs make the frog look smarter and less attention-drawing, mimicking how real frogs swim without fully extending their legs. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures)
+- Frog baits are most effective when fished around thick cover such as heavy lily pads, timber, and docks. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Early summer mornings and late evenings are prime times for catching bass on frogs, though they can also be deadly in the fall. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Bass will eat frogs when water temperature is consistently 56 degrees or more, regardless of light conditions or time of day. (56 degrees) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- White frogs are effective when bass are feeding on shad or during cloudy, low-visibility days. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Popping frogs are ideal for open water, rip rap, docks, and laydowns due to their noise and water displacement. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Frogs work around various structures like grass, wood, rock, and docks, provided the fish have the opportunity to see the bait. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Frogs work well near hard bottom where forage is abundant and bass can spawn on or near rocks. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Frogs are effective in March during pre-spawn conditions when there is lots of cover, as demonstrated on Lake Fork. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Look for irregularities in thick vegetation such as points, edges, potholes, shade lines, or mixed cover where bass wait to strike. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/)
+- Bass can be caught on frogs in various covers including rocks, sea walls, grass, laydowns, and even open water without visible cover. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Frogs can be fished successfully year-round in Florida, even without heavy cover like matted grass or lily pads. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- In early spring, bass in Florida waters will feed on top all day long during cloudy days when water temperatures are cool. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Topwater frog fishing is most effective during early mornings, late evenings, and on overcast days. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Walking a frog over pads is a recommended technique for catching bass in the Kissimmee area of Florida. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Outside edges of shoreline cover are prime prespawn zones. (fieldandstream.com)
+> - On clear lakes, bass stage near bluff banks. Cast parallel to the bank and use a steady retrieve rather than a stop-and-go cadence. (fieldandstream.com)
+> - You may pick up bedded bass here, but these are prime areas for prespawn fish , especially in slightly deeper water. (fieldandstream.com)
+> - On clear lakes, bass often stage and even spawn in deeper water near steep-falling shorelines and bluff banks. (fieldandstream.com)
+> - When bass are spawning, they often like to tuck under docks or overhanging bushes to protect their beds from birds and other predators. (fieldandstream.com)
+> - The short legs make the frog look “smart,” VanDam says. A real frog doesn’t want to draw attention by fully extending its legs when it swims. (fieldandstream.com)
+> - Frog baits work best around thick cover. Heavy lily pads are the classic scenario. But you can also be effective throwing frog lures around timber and even docks. (outdoorlife.com)
+> - Early summer mornings and late evenings are prime time for catching bass on frogs. But they can also be deadly in the fall. (outdoorlife.com)
+> - Anytime the water temperature is consistently 56 degrees or more, for me it’s game on,” says bass pro and frog expert Ish Monroe. “It can be overcast or sunny, morning, noon, or night—they will eat a frog. (outdoorlife.com)
+> - This is an obvious choice when bass are keyed in on shad, but I also like white on cloudy, low vis days. (outdoorlife.com)
+> - However, the poppin’ frog will move some water and make noise, which is ideal for fishing open water. In addition to open water, this frog is a great option in when fishing around rip rap, docks, and laydowns. (outdoorlife.com)
+> - You can fish a frog around any type of structure—grass, wood, rock, docks, over-hanging trees—as long as they have the opportunity to see it. (outdoorlife.com)
+> - Typically, fish are on or near hard bottom, forage is abundant, and bass can spawn on or near the rocks. It’s a perfect setup for frogs. (outdoorlife.com)
+> - During Stage 3 of the Bass Pro Tour in March, when I caught eight scorable bass for 34 pounds on day one, it was all with the frog. Great day on Lake Fork, even though it was pre-spawn, there was lots of cover. (outdoorlife.com)
+> - Bass are ambush feeders, so look for irregularities in thick vegetation where they might be waiting to strike, like a point, edge, pothole, shade line, or where there’s a mix of cover. (outdoorlife.com)
+> - Because I have caught bass on rocks, sea walls, grass, laydowns, and even in open water without any visible cover (myfwc.com)
+> - I catch bass on frogs 12 months out of the year here in Florida. Although they certainly work great in the heavy stuff, you really don’t need matted grass or lilly pads (myfwc.com)
+> - In April and May, especially on cloudy days, water temps remain just cool enough that fish will sometimes feed on top all day long. (myfwc.com)
+> - When: Early mornings, late evenings, and overcast days. How: Walk-the-dog with a spook, chug with a popper, or work a hollow-body frog over pads and grass mats. (fishusa.com)
+> - Whether you're punching mats on Okeechobee, walking a frog over Kissimmee's pads, or chasing peacock bass in Miami's canals, the variety and quality are unmatched. (fishusa.com)
+
+## Florida notes
+
+- Florida produces trophy largemouth bass year-round thanks to warm water, Florida-strain genetics, and expansive grass habitat that holds fish in every season. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Florida produces trophy largemouth bass year-round thanks to warm water, Florida-strain genetics, and expansive grass habitat that holds fish in every season. (fishusa.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -177,6 +334,17 @@ source_count: 3
 - [[cat-spro-bronzeye-frog-60|SPRO Bronzeye Frog 60]]
 - [[cat-spro-bronzeye-frog-65|SPRO Bronzeye Frog 65]]
 
+## Waters with matching cited cover
+
+- [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, riprap, shallow-grass)
+- [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, shallow-grass)
+- [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, shallow-grass)
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, riprap, shallow-grass)
+- [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, laydowns, shallow-grass)
+- [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, grass-edges, shallow-grass)
+- [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass)
+- [[loc-orange-lake|Orange Lake]] (cited cover: docks, grass-edges, shallow-grass)
+
 ## Related techniques
 
 - [[tech-popper|Popper]]
@@ -196,6 +364,10 @@ source_count: 3
 > - Tackle Warehouse - Hollow Body Frog Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/hollow-body-frog-patterns-techniques-for-bass-fishing.html (quality: high)
 > - Outdoor Life - Frog fishing for bass guide: https://www.outdoorlife.com/frog-fishing-hacks-for-bass/ (quality: medium)
 > - Major League Fishing - Randall Tharp: Fine Points of Frogging Tackle Part 2: https://majorleaguefishing.com/featured/randall-tharp-the-fine-points-of-frogging-tackle-part-2/ (quality: high)
+> - www.fieldandstream.com: https://www.fieldandstream.com/stories/fishing/freshwater-fishing/how-to-fish-for-bass-with-topwater-frog-lures (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-catch-bass-on-frog-baits/ (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/ (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/florida-bass-fishing/ (quality: medium)
 
 ---
 

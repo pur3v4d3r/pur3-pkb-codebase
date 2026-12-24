@@ -48,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 13
+claim_count: 33
 ai_claim_count: 10
-source_count: 4
+source_count: 8
 ---
 # Soft Plastic Color Selection
 
@@ -61,7 +61,7 @@ source_count: 4
 [**Technique**:: Soft Plastic Color Selection]
 [**Family**:: Creature, Craw and Small Baits]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 13]
+[**Cited-claims**:: 33]
 
 > [!key-claim] At a glance (from cited sources)
 > - water: clear, stained, tannic, muddy
@@ -75,6 +75,7 @@ source_count: 4
 - Silver flake suits shad imitation and red flake suits crawfish-keyed bass. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/choosing-the-right-soft-plastic-color)
 - Chartreuse or pink can work as unnatural colors that stand out in all clarities and give bass a different look. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/choosing-the-right-soft-plastic-color)
 - Outdoor Life lists Junebug, Watermelon Seed and Chartreuse Pearl as must-have colors for the Zoom Super Fluke. [outdoorlife.com](https://www.outdoorlife.com/gear/best-soft-plastic-baits-for-bass/)
+- Using two-toned plastics with contrasting colors provides fish with a second option for visibility. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6410/3-keys-fishing-soft-plastics-stained-water)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The two most common soft-plastic colors used to catch bass across the country are Watermelon (and those including various flake colors) and Green Pumpkin. (monsterbass.com)
@@ -83,24 +84,63 @@ source_count: 4
 > - When imitating shad, silver flake is a good choice as bass are conditioned to seeing glittering and shining from the small baitfish. For bass keyed on crawfish, a red flake may be your best bet. (monsterbass.com)
 > - There are times when unnatural colors like chartreuse or pink are an excellent choice for plastics, and it often comes to water clarity as they stand out in all situations. (monsterbass.com)
 > - Junebug, Watermelon Seed, Chartreuse Pearl (outdoorlife.com)
+> - Another useful tip is to toss two-toned plastics. Contrasting colors will give the fish a second option in terms of visibility (1source.basspro.com)
 
 ## Common mistakes
 
 - Dark colors can still work in clear water and low light, so do not rule them out because water is clear. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/choosing-the-right-soft-plastic-color)
 - Do not over-think color; the writer would rather spend effort on fish location and presentation than small color differences. [themeateater.com](https://www.themeateater.com/fish/freshwater/5-great-soft-plastic-colors-youve-never-heard-of)
+- Anglers should avoid sticking to only one color and instead experiment with a variety to find what works locally. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Just because your water is muddy or tannic, don’t rule out these shades as they are known to work in clear water as well. (monsterbass.com)
 > - I’d rather use my limited faculties to figure out fish location or presentation than to worry right off the bat about whether a slightly different shade of critter will make a meaningful difference. (themeateater.com)
+> - The key to becoming a successful bass angler is to experiment with a variety of colors until you find what works best on your local waters. (1source.basspro.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - In ultra-clear water translucent, realistic patterns matter more and should match forage. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/choosing-the-right-soft-plastic-color)
 - When water is super clear, watermelon enters the mix. [themeateater.com](https://www.themeateater.com/fish/freshwater/5-great-soft-plastic-colors-youve-never-heard-of)
+- Light, subtle, and natural colors are preferred for clear water conditions where bass can see the bait clearly. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- In water with visibility of a foot or less, pros often use chartreuse or yellow skirts on spinnerbaits. (1 foot) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- White or white/blue spinnerbaits are favored choices for fishing in clear water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Specific soft plastic color examples for dingy water include grape, black, or blue baits with chartreuse, red, or orange tails. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Lighter, more translucent lure colors work best for soft plastics in clear water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Favored soft plastic colors for clear water include pumpkinseed, motor oil, strawberry, and smoke. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Metalflake molded into translucent soft plastic worms provides extra flash and attraction in high-visibility situations. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Crawfish-pattern lures are effective in the pre-spawn season on Southern lakes unless the water is muddy. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Professional anglers select specific lure colors based on the current water clarity and forage situation to ensure effectiveness. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass)
+- Natural, light-colored lures are recommended for use in clear water during sunny days. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
+- Lures mimicking local baitfish like gizzard shad or threadfin shad are indispensable for matching the hatch. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
+- Presenting a completely new or unnatural color can sometimes trigger bites from bass that are not feeding. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
+- Silver and baitfish patterns are recommended as go-to lure colors for bass fishing. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
+- Unusual lure colors that do not appear in nature can still be effective because they appear on a bass's menu. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass)
+- Bright hues like red, orange, and chartreuse are recommended for slightly stained lakes or rivers. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6410/3-keys-fishing-soft-plastics-stained-water)
+- Dark colors such as black or brown are suggested for muddy or overly stained water conditions. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6410/3-keys-fishing-soft-plastics-stained-water)
+- Dark colors such as black, blue, and junebug provide ideal contrast and visibility in stained or muddy water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-rules-for-lure-color-selection)
+- Natural colors like green pumpkin, watermelon, and brown are preferred in clear water because dark colors look unnatural there. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-rules-for-lure-color-selection)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - If your local waters are clear, try translucent colors and those with realistic patterns, as they do matter in these conditions. (monsterbass.com)
 > - When it’s super clear, Watermelon works its way into the mix. (themeateater.com)
+> - On the other hand, when water is clear and the fish can get an unobstructed look at the bait, it's best to go with softer, more natural colors. (1source.basspro.com)
+> - For instance, when water clarity is poor (visibility a foot or less), many pros use spinnerbaits with chartreuse or yellow skirts (1source.basspro.com)
+> - Conversely, in clear water, white or white/blue spinnerbaits are favorites, as are crankbaits in chrome, bone and various natural finishes (1source.basspro.com)
+> - Examples are grape, black or blue baits with chartreuse, red or orange tails. (1source.basspro.com)
+> - But in clear water, lighter, more translucent lure colors seem to work best. (1source.basspro.com)
+> - Favored colors here include pumpkinseed, motor oil, strawberry and smoke. (1source.basspro.com)
+> - Also, bits of metalflake molded into these see-through worms provide extra flash and attraction to bass in high-vis situations. (1source.basspro.com)
+> - For instance, crawfish are a main menu item on many Southern lakes in the pre-spawn, and unless the water is muddy, a crawfish-pattern crankbait (1source.basspro.com)
+> - They know each color works in a particular water clarity/forage situation, and when they encounter it, they can tie on the matching lure with assurance. (1source.basspro.com)
+> - Rule 1: Use natural, light-colored lures for clear water/sunny days. (1source.basspro.com)
+> - Whether it's gizzard shad, threadfin shad, golden shiner, or fathead minnows, bass want to eat them, and you can lure them in with chrome, silver, or shad-colored lures (1source.basspro.com)
+> - Experienced bass anglers know that presenting a completely new color to bass that aren't biting can somehow turn them back on, though it's far from settled science as to why. (1source.basspro.com)
+> - Silver and baitfish patterns are go-to colors. For example, here are links to a few go-to lure color examples that fit this rule: (1source.basspro.com)
+> - They might not appear in nature, they do appear on a bass's menu! For example, here are links to a few popular unusual fishing lure colors: (1source.basspro.com)
+> - When fishing slightly stained lakes or rivers, bright hues — such as red, orange and chartreuse — will work to your advantage. (1source.basspro.com)
+> - For muddy or overly stained water, relying on dark colors such as black or brown will bring the best results. (1source.basspro.com)
+> - In stained or muddy water, it’s all about contrast. Dark colors like black and blue, black neon, and junebug are all very visible in murky water and provide the ideal contrast necessary to generate strikes. (mysterytacklebox.com)
+> - To maximize your bites in clear water, instead opt for something natural, like green pumpkin, watermelon, or brown. These shades won’t look out-of-place like a darker color, and the bass will be much more likely to snap them up. (mysterytacklebox.com)
 
 ## Florida notes
 
@@ -223,6 +263,10 @@ source_count: 4
 > - FWC: Bass pro tips: https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/ (quality: high)
 > - MONSTERBASS: Choosing the Right Soft Plastic Color: https://monsterbass.com/blogs/fishing-tips/choosing-the-right-soft-plastic-color (quality: low)
 > - MeatEater: 5 Great Soft Plastic Colors: https://www.themeateater.com/fish/freshwater/5-great-soft-plastic-colors-youve-never-heard-of (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/7368/simple-guide-choosing-lure-colors-bass (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/7834/how-choose-lure-colors-through-eyes-bass (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/6410/3-keys-fishing-soft-plastics-stained-water (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/3-rules-for-lure-color-selection (quality: medium)
 
 ---
 

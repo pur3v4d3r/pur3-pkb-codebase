@@ -51,9 +51,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 31
+claim_count: 73
 ai_claim_count: 16
-source_count: 8
+source_count: 11
 ---
 # Hollow-Belly Swimbaits
 
@@ -64,7 +64,7 @@ source_count: 8
 [**Technique**:: Hollow-Belly Swimbaits]
 [**Family**:: Swimbaits and Flukes]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 31]
+[**Cited-claims**:: 73]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -89,6 +89,17 @@ source_count: 8
 - In grass, use a weedless wide-gap hook on hollow paddle-tail swimbaits; some need belly weights. [majorleaguefishing.com](https://majorleaguefishing.com/?p=157887)
 - Weighted EWG hook rigging makes hollow-bodies weedless and best around submergent vegetation. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
 - Chad Miles rigs a belly-weighted wide-gap hook with a hollow swimbait for shallow, cover-heavy lakes. [fw.ky.gov](https://fw.ky.gov/Fish/Pages/Swimbaits-Fool-Trophy-Fish.aspx)
+- Rig the bait on a swimbait jig head with the hook exposed slightly behind the dorsal fin area. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Alternatively, rig with a weighted EWG hook and screw lock, keeping the hook point exposed for weedless presentation. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Apply super glue or soft plastic repair glue to connect the front of the swimbait to the jig head to improve durability. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Pre-rigged swimbaits with a top hook can be fished closer to the bottom without snagging, unlike belly-hooked versions. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- When using a solid body swimbait as a trailer on a spinnerbait, bladed jig, or swim jig, the colors should match. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Hollow-body swimbaits collapse around the hook when a fish grabs the bait, which facilitates solid hook sets. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- The hollow body of the swimbait collapses around the hook when a fish grabs it, which facilitates solid hook sets. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Swimbait hooks with an offset shank allow anglers to use Texas or Tex-posed rigging methods for swimbaits. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Jigheads are available in light weights like 1/8 or 1/4 ounce for surface running, or heavier 1/2 or 3/4 ounce for bottom bouncing. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass)
+- Internal weighting involves threading line through a tube in the nose and belly, sliding on a bullet weight, and tying a treble hook. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass)
+- A hollow-belly swimbait can be rigged weedless using a weighted hook to fish around shallow cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - the best hook to use is a 6/0 screw lock hook (unionsportsmen.org)
@@ -105,17 +116,38 @@ source_count: 8
 > - In grass, use a weedless wide-gap hook. Some models require a belly weight to serve as a (majorleaguefishing.com)
 > - because you can rig them to be weedless with a weighted EWG hook (mysterytacklebox.com)
 > - I use the belly-weighted wide gap swimbait hook and a hollow body swimbait for shallow lakes with more cover such as Kentucky Lake or Lake Barkley (fw.ky.gov)
+> - The first is a swimbait jig head with your hook exposed out of the top of the bait, typically slightly behind where the dorsal fin would be. (mysterytacklebox.com)
+> - The second option for rigging is to use a weighted EWG hook with a screw lock and the hook point texposed. This will make it weedless to fish around shallow cover (mysterytacklebox.com)
+> - To help improve the durability, you can use super glue to connect the front of the swimbait to the jig head, or just have a bottle of soft plastic repair glue. (mysterytacklebox.com)
+> - The style that has the top hook can be fished closer to the bottom without getting snagged. (mysterytacklebox.com)
+> - If you’re using a solid body swimbait as a trailer on a spinnerbait, bladed jig, or swim jig, you’ll want the colors to match. (mysterytacklebox.com)
+> - Hollow bodied swimbaits collapse around the hook when a fish grabs the bait, making for solid hook sets. (1source.basspro.com)
+> - Another advantage is the hollow body collapses around the hook when a fish grabs the bait, making for solid hook sets. (1source.basspro.com)
+> - Another popular style of swimbait hooks feature and offset shank, such as the Yum Money Minnow Swimbait Hooks, that allows for Texas or Tex-posed rigging of swimbaits. (1source.basspro.com)
+> - Jigheads are available in light weights such as 1/8- or 1/4-ounce sizes for running swimbaits near the surface or heavier models in 1/2- or 3/4-ounce sizes for bouncing along the bottom. (mysterytacklebox.com)
+> - After inserting the tube into the swimbait’s nose, make a slight incision in the lure’s belly and thread your line through the tube and the lure’s belly. Slide the sinker on the line and then tie the treble hook on the line. (mysterytacklebox.com)
+> - Hollow-belly soft plastic swimbaits rigged weedless with a weighted hook is a popular way to fish around shallow cover in clear water. (mysterytacklebox.com)
 
 ## Gear and specs
 
 - Clausen fishes 17 lb Trilene MAXX mono on a 6.4:1 reel. (17 lb) [unionsportsmen.org](https://unionsportsmen.org/powerbait-hollow-belly-top-to-bottom/)
 - Ehrler uses 15-20 lb fluorocarbon. (15-20 lb) [unionsportsmen.org](https://unionsportsmen.org/swimbaits-for-summer-bass/)
 - Medium-heavy casting rod no shorter than 7 ft. (7 ft) [unionsportsmen.org](https://unionsportsmen.org/swimbaits-for-summer-bass/)
+- Multi-joint swimbaits usually have two to three joints that enable the body segments to swim side to side during retrieval. (2 to 3 joints) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Use weights ranging from 1/8oz to 1/4oz for shallow water or up to 1/2oz to 1oz for depths up to 25 feet. (1/8oz to 1oz oz) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Line-through swimbaits are generally manufactured in sizes ranging from 4 to 7 inches in length. (4 - 7 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Specialty swimbait hooks are designed to be outstanding for hollow belly baits and can also work well with slender tubular swimbaits. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Many swimbait-specific hooks feature weighted shanks where the lead acts as a keel to keep the bait swimming straight. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - I spool the 17-pound Trilene MAXX on an Abu Garcia Revo STX with a 6.4:1 gear ratio (unionsportsmen.org)
 > - For line, I use 15 to 20 pound fluorocarbon line. (unionsportsmen.org)
 > - nothing shorter than 7 feet (unionsportsmen.org)
+> - Baits in this category typically have 2 to 3 joints that allow the body segments to swim side to side during retrieve. (mysterytacklebox.com)
+> - You can use weights as light as 1/8oz to 1/4oz to fish this shallow, or weights up to 1/2oz to 1oz to target fish in depths up to 25 feet. (mysterytacklebox.com)
+> - most of these baits come in the 4 - 7 inch range (mysterytacklebox.com)
+> - These hooks are outstanding for hollow belly baits but they can be just as good for slender, tubular style swimbaits (1source.basspro.com)
+> - Many swimbait-specific hooks also feature weighted shanks. The lead acts as a keel to keep the bait swimming straight. (1source.basspro.com)
 
 ## Retrieve and presentation
 
@@ -123,21 +155,47 @@ source_count: 8
 - Let it sink to bottom or count it down for suspended fish instead of cranking at once. [unionsportsmen.org](https://unionsportsmen.org/powerbait-hollow-belly-top-to-bottom/)
 - Let the bait linger and stop beside the boat; followers may use the boat as an ambush point. [unionsportsmen.org](https://unionsportsmen.org/powerbait-hollow-belly-top-to-bottom/)
 - Schooling fish: cast over 30 ft, count down to 10, wind slowly. [unionsportsmen.org](https://unionsportsmen.org/swimbaits-for-summer-bass/)
+- Multi-joint swimbaits are best fished with a slow and steady retrieve to allow the lure's design to create natural action. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- These baits excel at slow retrieval speeds, making them suitable for targeting larger fish in shallow water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Position yourself to cast the bait parallel to dock pilings, and get the bait under the dock if the height allows. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Cast the bait parallel to the bank when fishing rip rap to keep the bait in the strike zone for the longest duration. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Retrieve the bait over the top of submergent vegetation like coontail or hydrilla, counting down to keep it right above or tickling the top. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Weighted shanks on swimbait hooks bolster the soft-plastics swimming action and tail kick during the fall. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Certain swimbait designs feature billed lips to help the lures dive and bolster their side-to-side action. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Swimbaits attached to jigheads fall head first, making this setup best for vertical jigging or stroking the bait off the bottom. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass)
+- Retrieving the swimbait in the shallows with a steady, slow to medium pace triggers the most strikes. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - With a slow, steady retrieve, the bait will be in the strike zone for at least 90 percent of the time before rising up to the boat. (unionsportsmen.org)
 > - Allow the bait to sink to the bottom or count it down when going after suspended fish. (unionsportsmen.org)
 > - let the bait linger in the water and stop when it comes up next to your boat (unionsportsmen.org)
 > - Cast it out over 30 feet of water where the fish are schooling, count it down to 10, and start winding it slowly back to the boat. (unionsportsmen.org)
+> - the best way to fish them is to cast them out and return with a slow and steady retrieve, letting the design of the lure do all the work for you (mysterytacklebox.com)
+> - Line-through swimbaits are great shallow water options when you want a slow retrieval speed and are targeting larger than average fish (mysterytacklebox.com)
+> - Position yourself so that you can cast the bait parallel to the dock pilings . If the dock is high enough that you can get the bait under the dock , even better. (mysterytacklebox.com)
+> - To fish rip rap effectively, you want to cast your bait parallel to the bank, as this will keep your bait in the strike zone the longest. (mysterytacklebox.com)
+> - Retrieve the bait over the top of vegetation like coontail, pondweed, eelgrass, hydrilla, and milfoil. Remember to count down your bait to keep it right above or tickling the top of the vegetation. (mysterytacklebox.com)
+> - It also bolsters the soft-plastics swimming action and tail kick during the fall. (1source.basspro.com)
+> - Certain designs feature billed lips to help lures dive and bolster their side-to-side action. (1source.basspro.com)
+> - Swimbaits attached to jigheads fall head first so this setup works best for vertical jigging or stroking a swimbait off the bottom. (mysterytacklebox.com)
+> - Retrieving the swimbait in the shallows with the same steady, slow to medium pace I employ for my spinnerbaits trigger the most strikes for me. (mysterytacklebox.com)
 
 ## Common mistakes
 
 - Cutting the belly can reduce each bait durability and longevity. [majorleaguefishing.com](https://majorleaguefishing.com/?p=161868)
 - Hollow bodies tear on jig heads; super glue helps. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Avoid fishing line-through swimbaits in heavy cover because the belly-mounted treble hook creates a high risk of getting snagged. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Treble hook versions of pre-rigged swimbaits must stay higher in the water column to prevent snags near cover or the bottom. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Because the hook is exposed on jighead rigs, anglers must avoid throwing them into heavy cover and stick to open water or sparse cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass)
+- Using a treble hook setup on a hollow-belly swimbait yields a higher success rate than weedless or jighead rigs. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - cutting the belly to allow the hook to protrude more on the hookset can limit the durability and longevity of each bait. (majorleaguefishing.com)
 > - you can use super glue to connect the front of the swimbait to the jig head (mysterytacklebox.com)
+> - Because they have a treble hook on the belly, they can’t be fished in heavy cover without risk of getting snagged. (mysterytacklebox.com)
+> - The bottom treble hook prevents this from being fished close to cover or the bottom. The bait needs to stay higher in the water column to prevent snags. (mysterytacklebox.com)
+> - The hook is exposed on this rig so you will need to throw this swimbait in open water or around sparse cover. (mysterytacklebox.com)
+> - I have noticed over the years that my success rate at landing bass is a lot higher with the treble setup than with the swimbaits rigged weedless on a weighted hook or on a jighead with a single exposed hook. (mysterytacklebox.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -145,12 +203,38 @@ source_count: 8
 - Pierce fishes hollow-bodies in clear water and open areas where shad school and suspend. [unionsportsmen.org](https://unionsportsmen.org/swimbaits-for-bass/)
 - Hollow-body swimbaits suit warmer water (about 60 F and up) because of their aggressive action. (60 F) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
 - That setup is weedless and works over weedbeds or through cover. [fw.ky.gov](https://fw.ky.gov/Fish/Pages/Swimbaits-Fool-Trophy-Fish.aspx)
+- Multi-joint swimbaits are effective for targeting larger bass that are looking to feed on a big meal. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- These baits are best suited for warmer water conditions above 60 degrees Fahrenheit. (60 °F) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- The jig head rig is best fished over open water or sparse cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- The weedless EWG hook rig shines when fished around submergent vegetation. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Line-through swimbaits are recommended for use in spring and fall when water temperatures are between 45 and 65 degrees Fahrenheit. (45 - 65 °F) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Pre-rigged swimbaits with aggressive kicking tails are best used in warmer water when fish are more aggressive. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Select a silvery or white finish if shad are the primary forage, or a bluegill pattern if bluegill are the primary forage. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Hollow-body swimbaits produce an extremely lifelike swimming motion in the water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Natural replica swimbaits help anglers match the hatch in clear water systems where stocked trout are a preferred meal for largemouth bass. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Throwing swimbaits is an easy way to present bait from top to bottom in clear water if rigged correctly. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass)
+- Hollow-belly swimbaits are effective for reaching bass hiding behind dock cables and in shallow brush piles without snagging. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
+- Swimbaits outperform blade baits in clear-water situations or on waters experiencing heavy fishing pressure. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
+- The prime time to throw a swimbait in the shallows is after a shad spawn. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Fish them around grass, under docks, on ledges, for schoolers, on the surface or simply for covering water just about any time of year. (majorleaguefishing.com)
 > - I like to fish the hollow body swimbaits in clear water and in open areas where shad school and suspend (unionsportsmen.org)
 > - these are best suited for warmer water (mysterytacklebox.com)
 > - This setup is weedless and works great over weedbeds or through cover for bass. (fw.ky.gov)
+> - They’re a great choice for targeting larger bass looking to feed up on a big meal. (mysterytacklebox.com)
+> - Due to the more aggressive action, these are best suited for warmer water (+60°F) (mysterytacklebox.com)
+> - It’s best to fish this style over open water or sparse cover. (mysterytacklebox.com)
+> - but where this bait really shines is when it is fished around submergent vegetation. (mysterytacklebox.com)
+> - it makes them a great option for use when the water is colder in the Spring and Fall (45 - 65°F) (mysterytacklebox.com)
+> - If it has an aggressive kicking tail, opt for warmer water when the fish are more aggressive. (mysterytacklebox.com)
+> - If shad are the primary forage, select a bait with a silvery/white finish. If it’s bluegill, pick the bluegill pattern. (mysterytacklebox.com)
+> - The hollow body gives baits an extremely lifelike swimming motion in the water. (1source.basspro.com)
+> - These natural replicas help anglers "match the hatch," an important feature in clear water systems such as Western states where stocked trout have become a preferred and easy meal for monster largemouth bass. (1source.basspro.com)
+> - Throwing swimbaits for bass is an easy way to present your bait from top to bottom in clear water if it is rigged correctly. (mysterytacklebox.com)
+> - I like to throw this weedless version to reach big bass hiding behind dock cables and in shallow brush piles without snagging the lure. (mysterytacklebox.com)
+> - Spinnerbaits are typically great lures for throwing during this time, but swimbaits will outperform blade baits in clear-water situations or on waters experiencing heavy fishing pressure. (mysterytacklebox.com)
+> - The prime time to throw a swimbait in the shallows is after a shad spawn. (mysterytacklebox.com)
 
 ## Florida notes
 
@@ -311,6 +395,9 @@ source_count: 8
 > - Swimbaits for Bass (Union Sportsmen / Bert Deener; Patrick Pierce): https://unionsportsmen.org/swimbaits-for-bass/ (quality: medium)
 > - PowerBait Hollow Belly: Top to Bottom (Luke Clausen): https://unionsportsmen.org/powerbait-hollow-belly-top-to-bottom/ (quality: medium)
 > - Swimbaits For Summer Bass (Brent Ehrler): https://unionsportsmen.org/swimbaits-for-summer-bass/ (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/swimbaits-for-bass (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/use-swimbaits-shallow-bass (quality: medium)
 
 ---
 

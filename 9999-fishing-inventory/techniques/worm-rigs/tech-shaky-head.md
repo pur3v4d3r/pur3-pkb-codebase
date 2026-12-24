@@ -23,10 +23,17 @@ link-related:
 technique_slug: shaky-head
 family: worm-rigs
 flagship: true
-seasons: []
-clarities: []
-depth_min_ft: null
-depth_max_ft: null
+seasons:
+- post-spawn
+- summer
+- fall
+- winter
+clarities:
+- clear
+- stained
+- muddy
+depth_min_ft: 0
+depth_max_ft: 30
 cover:
 - wood
 - docks
@@ -46,9 +53,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 60
+claim_count: 118
 ai_claim_count: 15
-source_count: 8
+source_count: 9
 ---
 # Shaky Head
 
@@ -59,7 +66,13 @@ source_count: 8
 [**Technique**:: Shaky Head]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 60]
+[**Cited-claims**:: 118]
+
+> [!key-claim] At a glance (from cited sources)
+> - seasons: [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
+> - water: clear, stained, muddy
+> - depth: 0 to 30 ft
+> - cover: wood, docks, rock, points, shallow-grass, submerged-grass, ledges
 
 ## Rigging and setup
 
@@ -72,6 +85,10 @@ source_count: 8
 - Keeper style should match bait bulk: screw-lock for magnum/creature baits, barbed or wire for standard worms. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
 - Weedless heads use a wire guard or screw-lock keeper so the worm stays upright through brush, wood or grass. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 - Z-Man SMH head: recessed hook eye, snag-resistant, easy to skip, with a welded wire keeper. [tacklewarehouse.com](https://www.tacklewarehouse.com/Z-Man_SMH_Shaking_My_Head_Jig_Heads_3pk/descpage-ZSMHJ.html)
+- The bait eye is affixed horizontally to the jig head, allowing the rig to stand upright when resting on the bottom. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- The choice between a weedless or standard head depends on the severity of the vegetation in the fishing area. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- Weaving the hook point back and forth through the plastic creates a channel for faster and smoother hook penetration. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- The shaky head rig is not limited to worms and can be fished with various soft plastics like crawfish imitations or slim paddle tails. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - When rigging your worm or creature bait, weave the hook point back and forth through the plastic several times. (tacklewarehouse.com)
@@ -83,6 +100,10 @@ source_count: 8
 > - Screw-lock style keepers work well with bulkier plastics like magnum worms or creature baits, while barbed or wire keeper systems are perfect for finesse and standard-size worms. (tacklewarehouse.com)
 > - The jig head typically features a wire guard or screw-lock keeper, allowing the worm to stay upright while moving through brush, wood, or grass. (mudhole.com)
 > - the SMH Jigheads are molded with a meticulously designed head that is snag-resistant, easy to skip, and adds a ton of action to your worm. (tacklewarehouse.com)
+> - The eye position of the bait is generally affixed to the jig in a horizontal manner. This, coupled with the design of the head itself, gives the jig the ability to "stand up" (1source.basspro.com)
+> - Depending on the severity of vegetation will play a part on whether to go weedless or not. (1source.basspro.com)
+> - When rigging your worm or creature bait, weave the hook point back and forth through the plastic several times. This creates a channel, allowing the hook to penetrate the plastic faster and more smoothly during hooksets. (tacklewarehouse.com)
+> - Instead of using a traditional worm, anglers can experiment with a variety of soft plastics such as crawfish imitations or even slim paddle tails. (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -109,6 +130,37 @@ source_count: 8
 - Bass Pro: 6-8 lb monofilament is standard; braid needs a fluoro leader. (6-8 lb) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-with-shaky-head-jig)
 - Bass Pro angler uses mostly 8 lb fluorocarbon, sometimes 6 lb. (6-8 lb) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/4816/shaky-head-fishing-when-doubt-shake-it-out)
 - Power-shaking variant: 16-20 lb fluorocarbon, 7:1 baitcaster, medium-heavy fast rod. (16-20 lb) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/4815/power-shakin-tip-shaky-head-rig-bass-fishing)
+- Recommended plastic baits are thin-profile worms that are subtle in appearance and measure between 3 and 5 inches in length. (3-5 inches) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- A spinning reel in the 2500 to 4000 size range is preferred because the larger spool diameter picks up line quickly and minimizes twists. (2500-4000 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- For larger shaky heads, a 70 to 150 size casting reel with a 7:1 to 8:1 gear ratio is an excellent choice. (70-150 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- The technique is typically fished with spinning tackle and light line to improve sensitivity and control over lighter jig heads. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Heavier jig heads are used in deeper water to maintain constant bottom contact along points, ledges, or offshore structure. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Spinning rods are preferred for shaky head fishing because they handle light line and finesse jig heads better than baitcasting setups. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Casting rods are typically used for heavier shaky heads of around 1/2 oz or more, especially in deeper water or offshore. (1/2 oz) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Shaky head rods typically range in length from 6 feet 8 inches to 7 feet 6 inches. (6'8" to 7'6" length) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Anglers commonly use 8 to 12 lb fluorocarbon straight or 10 to 15 lb braid with an 8 to 12 lb fluorocarbon leader. (8-12 lb) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Lighter jig heads between 1/16 and 1/8 oz are ideal for shallow water and finesse presentations. (1/16 to 1/8 oz) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- For finesse shaky head applications, a rod length of 6 feet 10 inches to 7 feet 0 inches is recommended for balance. (6'10" to 7'0" length) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Finesse shaky head setups often use 10 to 15 lb braid mainline with a 6 to 10 lb fluorocarbon leader. (10-15 lb) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Rod lengths between 7 feet and 7 feet 3 inches help maintain leverage and bottom contact when dragging the jig through vegetation. (7'0"-7'3" length) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- The recommended line setup consists of 10 to 15 pound braid mainline with an 8 to 10 pound fluorocarbon leader. (10-15 lb braid / 8-10 lb fluoro line weight) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- For deep-water fishing, a medium-power rod with a length of 7 feet 3 inches to 7 feet 6 inches helps maintain bottom contact. (7'3"-7'6" length) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- A medium-power rod between 6 feet 8 inches and 7 feet 2 inches offers precise control for pitching under docks. (6'8"-7'2" length) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Fast action rods are preferred for shaky head fishing because they concentrate flex in the upper portion to enhance sensitivity and subtle shakes. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- The recommended mainline is 10 to 15 lb braid, paired with an 8 to 10 lb fluorocarbon leader or used as straight mainline. (10-15 lb) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Medium-Light to Medium power rods with fast or extra-fast tips are suitable for most shaky head scenarios. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- A 2500 to 3000 size spinning reel balances line capacity and weight for most shaky head applications. (2500-3000 size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Moderate gear ratios between 5.2:1 and 6.2:1 are ideal for maintaining control and detecting subtle bites. (5.2:1-6.2:1 ratio) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- A 3000 to 4000 size spinning reel is recommended for deep-water shaky head fishing to ensure sufficient line capacity for offshore points. (3000-4000 reel size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Moderate gear ratios between 5.2:1 and 6.2:1 are ideal for shaky head fishing to balance line pickup and control during fights. (5.2:1-6.2:1 gear ratio) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Smooth, progressive drags are essential for shaky head fishing to prevent light braid and fluorocarbon lines from breaking during sudden runs. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- For finesse shaky head applications, a 2500 to 3000 size spinning reel provides the best balance of line capacity, weight, and ergonomics. (2500-3000 reel size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Dock fishing with a shaky head benefits from a lightweight 2500 to 3000 reel for better ergonomics when pitching and skipping under structures. (2500-3000 reel size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- When using heavier shaky heads of 1/2 ounce or more in deep water, some anglers prefer a casting reel over a spinning reel. (1/2 oz) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Mainline for shaky head fishing is typically 10 to 15 pound test braid, paired with a fluorocarbon leader of 8 to 15 pounds. (10-15 lb) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- A spinning reel sized 3000 to 4000 is recommended for general shaky head fishing. (3000-4000 size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- For dock fishing, a lighter 2500 to 3000 size spinning reel provides better ergonomics for pitching. (2500-3000 size) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Dock fishing setups typically use 8 to 10 pound fluorocarbon leaders. (8-10 lb) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Straight-tail finesse worms are the most consistent soft plastics for shakey head fishing (mudhole.com)
@@ -134,6 +186,37 @@ source_count: 8
 > - Monofilament line like Bass Pro Shops Excel Monofilament fishing line in 6- or 8-pound test is fairly standard, as is fine-diameter braid fishing line. (1source.basspro.com)
 > - I most frequently use 8-lb. test fluorocarbon but occasionally drop down to 6-lb. test. (1source.basspro.com)
 > - Typically, I power shake with 16-lb. to 20-lb. fluorocarbon line and a fast 7:1 ratio baitcasting reel. (1source.basspro.com)
+> - The plastic baits you use should incorporate a thin profile and be subtle in appearance. They will generally fall between 3 and 5 inches in length (1source.basspro.com)
+> - A spinning reel in the 2500–4000-size range is preferred for shakey head fishing, as the larger spool diameter picks up line quickly and helps minimize line twists. (tacklewarehouse.com)
+> - For larger shakey heads, any trusted 70- to 150-size casting reel with a 7:1 to 8:1 gear ratio is an excellent choice. (tacklewarehouse.com)
+> - Shakey head fishing is typically done with spinning tackle and light line to improve sensitivity and control lighter jig heads. (mudhole.com)
+> - In deeper water, heavier shakey head jig heads are used to maintain constant bottom contact along points, ledges, or offshore structure. (mudhole.com)
+> - Spinning rods are commonly used for shakey head fishing because they handle light line, finesse jig heads, and subtle shaking or dragging presentations more effectively than baitcasting setups. (mudhole.com)
+> - Casting rods are typically used when fishing heavier shakey heads (around 1/2 oz and up), especially in deeper water or when targeting offshore structure. (mudhole.com)
+> - Shakey head rods typically range from 6’8″ to 7’6″. (mudhole.com)
+> - For shakey head fishing, anglers commonly use 8–12 lb fluorocarbon straight or 10–15 lb braid with an 8–12 lb fluorocarbon leader. (mudhole.com)
+> - Lighter heads (1/16 – 1/8 oz) are ideal for shallow water and finesse presentations where subtle action and feel are paramount. (mudhole.com)
+> - The 6’10″–7’0″ length gives a balance between accuracy and casting distance, allowing you to manipulate the jig with small shakes or drags (mudhole.com)
+> - Line (Mainline / Leader): 10–15 lb braid / 6–10 lb fluorocarbon (leader or straight mainline) (mudhole.com)
+> - Longer lengths (7’0″–7’3″) help maintain leverage and bottom contact when dragging the jig through vegetation. (mudhole.com)
+> - Line (Mainline / Leader): 10–15 lb braid / 8–10 lb fluorocarbon (leader or straight mainline) (mudhole.com)
+> - For deep-water fishing, a medium-power rod with a longer 7’3″–7’6″ blank helps maintain bottom contact on heavier jig heads. (mudhole.com)
+> - A medium-power rod in the 6’8″–7’2″ range offers precise control for pitching or skipping under docks and around pilings. (mudhole.com)
+> - Fast actions are most popular for shakey head fishing because they concentrate flex in the upper portion of the rod. This enhances sensitivity and allows anglers to impart subtle shakes and light drags without pulling the jig head off the bottom. (mudhole.com)
+> - Line (Mainline / Leader): 10–15 lb braid with 8–10 lb fluorocarbon (leader or straight mainline) (mudhole.com)
+> - Medium-Light to Medium power with a fast or extra-fast tip covers nearly all shakey head scenarios (mudhole.com)
+> - A 2500–3000 size reel balances line capacity, weight, and ergonomics for most shakey head applications (mudhole.com)
+> - Moderate ratios (5.2:1–6.2:1) are ideal for shakey head fishing because they provide a comfortable balance between line pickup and control (mudhole.com)
+> - A 3000–4000 size ensures enough spool to reach offshore points and ledges, while moderate gear ratios provide smooth retrieval and help keep the jig in contact with the bottom. (mudhole.com)
+> - Moderate ratios (5.2:1–6.2:1) are ideal for shakey head fishing because they provide a comfortable balance between line pickup and control during a fight. (mudhole.com)
+> - Smooth, progressive drags are essential for shaky head fishing because lighter braid and fluorocarbon lines can break if tension spikes. (mudhole.com)
+> - A 2500–3000 size reel balances line capacity, weight, and ergonomics for most shakey head applications, while a 4000-size is sometimes preferred for longer rods or deeper/heavier setups. (mudhole.com)
+> - A lightweight 2500–3000 reel gives good ergonomics for pitching and skipping under docks, while smooth drag and moderate gear ratio allow subtle rod-tip shakes without disturbing the worm’s upright position. (mudhole.com)
+> - when using heavier shakey head (1/2oz+), specifically when targeting bass in deep water or open water structure, sometimes anglers prefer a casting reel (mudhole.com)
+> - Line (Mainline / Leader): 10–15 lb braid / 8–15 lb fluorocarbon (mudhole.com)
+> - Reel Type / Size: Spinning reel, 3000–4000 (mudhole.com)
+> - A lightweight 2500–3000 reel gives good ergonomics for pitching and skipping under docks (mudhole.com)
+> - Line (Mainline / Leader): 10–15 lb braid / 8–10 lb fluorocarbon (mudhole.com)
 
 ## Retrieve and presentation
 
@@ -146,6 +229,16 @@ source_count: 8
 - Pitched to docks, it is allowed to settle and shaken in place so the worm quivers. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 - Power shaking: drag the head to brush then shake/hop the worm around it. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/4815/power-shakin-tip-shaky-head-rig-bass-fishing)
 - Offshore: drag the worm slowly with occasional light shakes between pauses. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- The retrieve involves subtly twitching and quivering the bait on the bottom to elicit strikes from non-takers. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- The shaky head is worked by imparting a light quivering action through the rod tip or slack line. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- Slowly dragging the shaky head along the bottom is an effective tactic for covering larger areas. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- When fishing weedless heads near structure, anglers use small shakes and short drags along the bottom to keep the worm in the strike zone. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Anglers work the finesse bait slowly, combining short drags, gentle pauses, and subtle rod-tip shakes to make the worm quiver. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Fast action rods enhance sensitivity for light bites while allowing subtle rod-tip shakes to move the jig naturally. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- The technique involves fishing slowly along the bottom and working the lure with subtle rod-tip movements. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Shaky head fishing emphasizes patience, finesse, and precise control rather than rapid retrieval, so faster gear ratios are usually unnecessary. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- The technique requires keeping the jig in constant contact with the bottom while letting the worm stand naturally. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Shorter leaders keep the worm tight to the bottom for structure feeding, while longer leaders allow a more natural stance. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Using a combination of slow drags, subtle shakes, and pauses is a good place to start. (tacklewarehouse.com)
@@ -157,15 +250,29 @@ source_count: 8
 > - Anglers skip or pitch the bait into tight spaces and allow it to settle on the bottom, then work it with gentle rod-tip shakes so the worm quivers while the jig remains mostly in place. (mudhole.com)
 > - When fishing brush piles, I like to drag the jighead into contact with the piles, and then I will shake/hop the worm around the brush pile. (1source.basspro.com)
 > - The bait is slowly dragged across the bottom with occasional light shakes, keeping the worm standing naturally between movements. (mudhole.com)
+> - A shaky head and finesse worm, subtlety twitched and quivered on bottom can illicit strikes, turning these non-takers into biters. (1source.basspro.com)
+> - Imparting a light, quivering action — either through the rod tip or via the slack line — is all that is ever really needed. (1source.basspro.com)
+> - Slowly dragging a shaky along bottom, especially when working larger areas, can also be an effective tactic. (1source.basspro.com)
+> - Presenting the bait close to structure, anglers use small shakes and short drags along the bottom, letting the worm move naturally without pulling it out of the strike zone. (mudhole.com)
+> - Anglers work the bait slowly, combining short drags, gentle pauses, and subtle rod-tip shakes to make the worm quiver while the jig maintains constant contact (mudhole.com)
+> - Fast action enhances sensitivity for light bites while allowing subtle rod-tip shakes to move the jig naturally without pulling it off the bottom. (mudhole.com)
+> - Because shakey heads are fished slowly along the bottom and worked with subtle rod-tip movements, the reel must provide consistent line management (mudhole.com)
+> - Faster ratios aren’t usually necessary, since shakey head fishing emphasizes patience, finesse, and precise control rather than rapid retrieval. (mudhole.com)
+> - This technique relies on keeping the jig in constant contact with the bottom while letting the worm stand naturally (mudhole.com)
+> - Shorter leaders keep the worm tight to the bottom for bass feeding on structure, while longer leaders let the worm stand more naturally (mudhole.com)
 
 ## Common mistakes
 
 - Don't constantly shake it. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
 - Pre-weave the hook point through the plastic for better hookups. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- Anglers should avoid overworking the bait or jigging it up and down, as this is not recommended. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- Using a standard hook in heavy vegetation can cause snagging, so an offset jig hook should be used to conceal the point. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Contrary to the name, you don't necessarily need to constantly shake a shakey head. (tacklewarehouse.com)
 > - This creates a channel, allowing the hook to penetrate the plastic faster and more smoothly during hooksets. (tacklewarehouse.com)
+> - Although it is called a "jig," jigging it up and down isn't really recommended. (1source.basspro.com)
+> - When fishing around vegetation and heavy cover, consider using an offset jig hook so you can Texas-rig your plastic, conceal the hook point, and avoid snagging or picking up grass on every cast. (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -185,6 +292,17 @@ source_count: 8
 - Excels along weedlines and clumps, riprap, humps, beaches, docks and laydowns. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-with-shaky-head-jig)
 - Weedless heads for brush, laydowns and grass edges. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 - Finesse heads best on rock, gravel and hard bottom; weedless in docks, brush, sparse vegetation. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Cold fronts are a specific scenario where shaky head jigs shine, helping to catch fish that have become tough due to passing weather systems. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- The shaky head is effective for sight fishing or searching for bedding bass, allowing anglers to present bait to wary creatures without spooking them. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- The shaky head is effective for catching both smallmouth and largemouth bass. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig)
+- The shaky head is most effective during summer and winter months when fish are deeper, lethargic, and relating to offshore structure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- The technique is a powerful tool for targeting fish that have become wary of moving baits due to its subtle action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- Adding scent and color to the bait tail enhances its appeal in murky or stained waters. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- Natural patterns like green pumpkin or watermelon are preferred in clear water, while bright colors like chartreuse work better in murky conditions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- This technique is productive all year long and is especially effective in clear water or areas with high fishing pressure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/shakey-head-patterns-techniques-for-bass-fishing.html)
+- Dock shaky head presentations target largemouth bass around docks, pilings, and seawalls. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Mid-range jig heads between 1/8 and 1/4 oz are common for fishing brush, grass edges, and docks. (1/8 - 1/4 oz weight) [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
+- Finesse shaky head fishing is effective over rock, gravel, or hard-bottom areas. [mudhole.com](https://mudhole.com/pages/gear-guide/shakey-head-gear-guide)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Proven to produce year-round, the shakey head truly shines during summer and winter months (tacklewarehouse.com)
@@ -203,6 +321,17 @@ source_count: 8
 > - definitely excel when tossed alongside weedlines and clumps, rip rap and humps, beaches, docks and laydowns. (1source.basspro.com)
 > - Targets: Largemouth bass in brush, laydowns, and grass edges (mudhole.com)
 > - It excels around rock, gravel, and other hard-bottom areas, but can also be effective around docks, brush, and sparse vegetation with weedless jig heads. (mudhole.com)
+> - Cold fronts are another scenario when shaky's can shine. We all know what a tough fish it can become when faced with bluebird skies and passing fronts (1source.basspro.com)
+> - If sight fishing or searching for bedding bass is your thing (and legal), the shaky head system truly shines. Spooking fish is a thing of the past (1source.basspro.com)
+> - Smallmouth and largies love this bait, so making it a go-to lure for both species is definitely beneficial. (1source.basspro.com)
+> - Proven to produce year-round, the shakey head truly shines during summer and winter months when fish are deeper, more lethargic, and relating to offshore structure. (tacklewarehouse.com)
+> - With its subtle action, the shakey head is a powerful tool for targeting fish that have become wary of moving baits. (tacklewarehouse.com)
+> - Lastly, enhance your bait's appeal in murky or stained waters by adding a touch of scent and color to the tail with dipping dye or a soft-plastic dye marker. (tacklewarehouse.com)
+> - In clear water, opt for natural patterns such as green pumpkin, watermelon, or shad options, and in murky or low-visibility conditions, try bright and vivid colors like morning dawn or chartreuse to grab the bass' attention. (tacklewarehouse.com)
+> - a shakey head can be immensely productive all year long and is an especially good choice on clear-water fisheries or those with high fishing pressure. (tacklewarehouse.com)
+> - Targets: Largemouth bass around docks, pilings, and seawalls (mudhole.com)
+> - Mid‑range heads (1/8 – 1/4 oz) are common in brush, grass edges, and docks (mudhole.com)
+> - A 2500–3000 reel fits comfortably in hand for delicate rod-tip shakes over rock, gravel, or hard-bottom areas. (mudhole.com)
 
 ## Florida notes
 
@@ -339,6 +468,7 @@ source_count: 8
 > - Bass Pro Shops 1Source - Shaky Head Fishing: When In Doubt, Shake It Out: https://1source.basspro.com/news-tips/bass/4816/shaky-head-fishing-when-doubt-shake-it-out (quality: medium)
 > - Bass Pro Shops 1Source - Power Shakin' Tip: https://1source.basspro.com/news-tips/bass/4815/power-shakin-tip-shaky-head-rig-bass-fishing (quality: medium)
 > - Tackle Warehouse - Z-Man SMH Shaking My Head Jig Heads (manufacturer description): https://www.tacklewarehouse.com/Z-Man_SMH_Shaking_My_Head_Jig_Heads_3pk/descpage-ZSMHJ.html (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/5322/shakin-bass-fishing-shaky-head-jig (quality: medium)
 
 ---
 

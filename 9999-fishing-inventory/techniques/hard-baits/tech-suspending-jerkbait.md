@@ -30,16 +30,13 @@ seasons:
 clarities:
 - clear
 - stained
-depth_min_ft: null
-depth_max_ft: null
+depth_min_ft: 2
+depth_max_ft: 10
 cover:
 - docks
 - points
 - ledges
-- flats
-- bluff-walls
-- grass-edges
-- stumps
+- open-water
 forage:
 - shad
 target_species:
@@ -51,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 4
-claim_count: 59
+claim_count: 142
 ai_claim_count: 14
-source_count: 10
+source_count: 16
 ---
 # Suspending Jerkbait
 
@@ -64,13 +61,14 @@ source_count: 10
 [**Technique**:: Suspending Jerkbait]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 4]
-[**Cited-claims**:: 59]
+[**Cited-claims**:: 142]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-winter|winter]], [[moc-season-fall|fall]]
 > - water: clear, stained
-> - water temperature: 30 to 60 F
-> - cover: docks, points, ledges, flats, bluff-walls, grass-edges, stumps
+> - depth: 2 to 10 ft
+> - water temperature: 40 to 55 F
+> - cover: docks, points, ledges, open-water
 > - forage: shad
 
 ## Rigging and setup
@@ -82,6 +80,12 @@ source_count: 10
 - For the nose-down tweak he uses 6-8 lb fluorocarbon; mono, braid or heavy fluoro hold the nose up. (6-8 lb) [develop.bassmaster.com](https://develop.bassmaster.com/news/tweak-suspending-jerkbaits)
 - For warming days he tweaks the bait to rise slowly nose-up, using 6-12 lb monofilament. [develop.bassmaster.com](https://develop.bassmaster.com/news/tweak-suspending-jerkbaits)
 - Stick-on lead dots/strips, split ring and hook size changes tune buoyancy; a feathered rear treble adds teasing action. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Apply removable lead stickers to the belly of a jerkbait to adjust buoyancy until it hovers motionless. [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Placing a single lead dot under the chin of a Smithwick Rogue Jr. keeps it hovering in medium current. (1 dot) [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Adding a second lead dot behind the front treble hook causes the lure to sink slowly on the pause. (2 dots) [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Stick-on lead is preferred for smaller freshwater baits because it can be removed if the balance is incorrect. [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Jerkbaits feature a diving lip that takes them to a preset depth, unlike crankbaits which are retrieved steadily. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Adding a fluorocarbon leader helps with stealth and prevents the jerkbait from tangling in braid during the retrieve. (10-20 pound) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Always inspect your treble hooks and upgrade them if necessary. (tacklewarehouse.com)
@@ -91,6 +95,12 @@ source_count: 10
 > - I use 6- or 8-pound Berkley 100% Fluorocarbon. (develop.bassmaster.com)
 > - You want the bait to rise an inch every two or three seconds. (develop.bassmaster.com)
 > - Adjust a bait’s buoyancy by adding stick-on weighted lead dots or strips to its belly or lip. (onthewater.com)
+> - Apply Storm Suspendots (removable lead stickers) to the belly of your existing jerkbaits to make them truly suspend. Start with one dot, test in water, and add more until the lure hovers motionless after diving. (fieldandstream.com)
+> - I know that a single dot or strip under the chin of a Smithwick Rogue Jr. keeps the lure hovering in place in medium current (fieldandstream.com)
+> - if I add a second dot to the belly behind the front treble, the lure will continue to sink very slowly on the pause. (fieldandstream.com)
+> - For smaller freshwater baits, stick-on lead is the way to go because you can always remove it if you get it wrong. (fieldandstream.com)
+> - They all feature a diving lip which takes them down to a preset depth. But unlike crankbaits, which are cast out and retrieved steadily, jerkbaits require a ripping or whipping action with the rod tip to come alive. (outdoorlife.com)
+> - Add a fluorocarbon leader for stealth, and also because a stiff 10- to 20-pound leader prevents the jerkbait from tangling in the braid during the retrieve (onthewater.com)
 
 ## Gear and specs
 
@@ -106,6 +116,31 @@ source_count: 10
 - Campbell uses a 5.1:1 reel for a slow retrieve (note: conflicts with TW 6:1-7:1). (5.1:1 ratio) [majorleaguefishing.com](https://majorleaguefishing.com/tips/2011-01-24-suspending-belief/)
 - MLF pro Mike McClelland uses 8-14 lb fluorocarbon at 48F or colder, a crank-style fluorocarbon above 48F. (8-14 lb) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
 - On the Water lists 15-20 lb braid as a common jerkbait line for long casts and strong snaps (needs a proper rod and loose drag). (15-20 lb) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Jerkbaits measuring between 4 and 6 inches are considered the most versatile size for catching various species. (4-6 inches) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Medium-power baitcasting rods are preferred for larger jerkbaits, while spinning rods are used for finesse situations in clear, pressured waters. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- Mike McClelland uses a Falcon 6'8" signature series micro jerkbait rod for this technique. (6'8" feet) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Mike McClelland recommends using 8- to 14-pound Sunline Super Natural line when water is 48 degrees or colder. (8-14 pounds) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Anglers can adjust a jerkbait's buoyancy to ensure it suspends by changing split rings and using different hook sizes. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Stick-on weighted lead dots or strips can be added to the belly or lip to adjust buoyancy and slow the sinking rate. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- A feather-dressed rear treble hook can be added to a jerkbait to create extra strike-teasing action. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- 15- to 20-pound-test braid is a common line choice for jerkbaits, offering long casting distance and increased running depth due to thin diameter. (15-20 pound-test) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Typically, 3-, 4-, and 5-inch jerkbaits are best for bass, though longer baits can be used for trophy fish. (3-5 inches) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Anglers should carry shallow (0-3 feet), mid-depth (4-7 feet), and deep-diving (7+ feet) jerkbaits to target fish at different depths. (0-7 feet) [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- A baitcaster is often the better reel choice when using heavier fluorocarbon or monofilament line. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- A proper rod and loose drag are essential to counterbalance braid's lack of stretch and prevent hooks from straightening. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- A slightly shorter casting rod between 6 feet 6 inches and 7 feet 2 inches is ideal for twitching jerkbaits. (6'6" to 7'2" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- A medium-powered, moderate-fast taper blank is critical for producing correct action and cushioning treble hooks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers often prefer rods with shorter handles to prevent catching shirt or jacket sleeves while working the bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Spinning rods are viable options that allow for easier manipulation of jerkbaits at different angles. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Spinning setups facilitate easier casting of lightweight finesse-sized jerkbaits. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- A compact 70 to 100 size casting reel with a shallow spool is recommended for jerkbaits to improve casting distance and reduce backlashes. (70-100 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- A 3000-size spinning reel is an excellent choice for jerkbait fishing because it balances line capacity with efficient line pickup. (3000 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Fluorocarbon line in the 10 to 12 pound test range is generally the best choice for jerkbait fishing. (10-12 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Dropping down to 8-pound test fluorocarbon can help achieve extra depth or improve results in crystal clear water when bites are tough. (8 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Adding a red treble hook to the front of the jerkbait creates a visible strike point for fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Feathered treble hooks add drag to the water, helping the jerkbait stop quickly during the pause. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Fluorocarbon is the most popular line choice for jerkbaits because it is less visible, less stretchy, and sinks to help achieve greater and more consistent depth. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Most braid floats, which can prevent a jerkbait from reaching its maximum depth, so anglers should use sinking braid or a long fluorocarbon leader to keep the bait down. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - a slightly shorter casting rod ranging from 6’6” to 7’2” in length is ideal (tacklewarehouse.com)
@@ -120,6 +155,31 @@ source_count: 10
 > - In either case, a 5.1:1 reel ensures the requisite slow retrieve. (majorleaguefishing.com)
 > - Line: 8- to 14-pound Sunline Super Natural when water’s 48 degrees or colder; Sunline Crank FC when above 48 degrees. (onthewater.com)
 > - 15- to 20-pound-test braid is common (onthewater.com)
+> - models measuring between 4 and 6 inches are arguably the most versatile, capable of fooling everything from trophy bass and giant pike to monster trout and walleyes (outdoorlife.com)
+> - For larger jerkbaits, I prefer a medium-power baitcasting rod, which is 90% of the time. But for finesse situations in clear, heavily-pressured waters, I will step down in bait size and use a spinning rod. (1source.basspro.com)
+> - Rod: Falcon 6’8″ Mike McClelland Signature Series Cara ST Micro jerkbait rod (onthewater.com)
+> - Line: 8- to 14-pound Sunline Super Natural when water’s 48 degrees or colder (onthewater.com)
+> - In addition to using stick-on strips, McClelland changes split rings and uses different hook sizes to ensure a jerkbait suspends. (onthewater.com)
+> - Adjust a bait’s buoyancy by adding stick-on weighted lead dots or strips to its belly or lip. Browning uses lead strips so the jerkbait falls slowly. (onthewater.com)
+> - Adding a feather-dressed rear treble hook can add strike-teasing action. Some days, small details make a world of difference. (onthewater.com)
+> - 15- to 20-pound-test braid is common Excellent for making long casts – a good strategy in clear water Thin-diameter increases a bait’s running depth (onthewater.com)
+> - Typically, 3-, 4-, and 5-inch jerkbaits are best for bass. That said, trophy bass will smash pike and muskie jerkbaits, so don’t be afraid to experiment with longer baits. (onthewater.com)
+> - To target fish at different depths during the season, carry shallow (0 to 3 feet), mid-depth (4 to 7 feet), and deep-diving (7 feet or more) jerkbaits. (onthewater.com)
+> - When using heavier fluorocarbon or monofilament line , a baitcaster is often the better reel for the job. (onthewater.com)
+> - A proper rod and loose drag are essential to counterbalancing braid’s lack of stretch and preventing hooks from straightening or pulling free during the fight (onthewater.com)
+> - a slightly shorter casting rod ranging from 6’6” to 7’2” in length is ideal for twitching and jerking with the rod tip down toward the water (tacklewarehouse.com)
+> - A medium-powered, moderate-fast taper blank is critical for helping to produce the correct action while also providing enough cushion to keep small treble hooks from tearing out during the fight (tacklewarehouse.com)
+> - Many anglers prefer their rod to have a shorter handle to avoid catching a shirt or jacket sleeve while working the bait (tacklewarehouse.com)
+> - Spinning rods are also viable and popular options for many jerkbaits. Anglers may find it much easier to manipulate their jerkbait at different angles with a spinning setup (tacklewarehouse.com)
+> - it also allows for much easier casting of more lightweight finesse-sized jerkbaits (tacklewarehouse.com)
+> - Using a compact 70–100 casting reel with a shallow spool can help due to the spool's lighter weight and lower inertia, often resulting in longer casts and fewer backlashes. (tacklewarehouse.com)
+> - On the spinning reel side, a 3000-size reel is an excellent choice for jerkbait fishing since it delivers an ideal combination of line capacity and efficient line pickup. (tacklewarehouse.com)
+> - In most cases, fluorocarbon in the 10- to 12-lb range is the best choice for jerkbaits. (tacklewarehouse.com)
+> - When the bite is tough, the water is absolutely crystal clear, or if you need to get a little extra depth out of your jerkbait, dropping down to 8-lb test can make a big difference. (tacklewarehouse.com)
+> - Try adding a red treble hook up front to create a visible strike point or consider using a feathered treble hook at the rear for some added attraction. (tacklewarehouse.com)
+> - Feathered treble hooks also create a hint of added drag in the water to help your jerkbait stop quickly on the pause. (tacklewarehouse.com)
+> - Fluorocarbon is the most popular choice for fishing jerkbaits. Not only is it less visible and stretchy than monofilament, but the fact that it sinks also helps you achieve a greater and more consistent depth with a jerkbait. (tacklewarehouse.com)
+> - While there are a few sinking braids on the market, most braid floats, which can keep your jerkbait from reaching its maximum depth. Two ways around this include using a sinking braid and/or using a long fluorocarbon leader, which helps keep the bait down. (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
@@ -137,6 +197,27 @@ source_count: 10
 - In warm water the pause is only a second or two with a fast erratic rip; in cold water he extends the pause greatly (writer targets smallmouth and walleye). [outdoorcanada.ca](https://www.outdoorcanada.ca/?p=34192)
 - Pro A.C. Campbell: the colder the water, the longer the pause required; be versatile until something works. [majorleaguefishing.com](https://majorleaguefishing.com/tips/2011-01-24-suspending-belief/)
 - Pro Charlie Ingram: let the fish dictate - vary rod movements and pause duration until bass respond. [outdoorlife.com](https://www.outdoorlife.com/suspended-animation-jerkbaits-are-free-floating-treats-for-pre-spawn-bass/)
+- The lure requires a ripping or whipping action with the rod tip to activate its movement. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- A suspending jerkbait hovers in place or rises very slowly at maximum depth, keeping it in the strike zone longer. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Jerkbaits trigger reaction strikes through flash, rattles, and erratic movement rather than just hunger. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- To get a jerkbait to depth in six feet of water, whip the rod hard three to five times immediately. (3-5 whips) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Once at depth, use slight rod tip taps to make the lure glint or turn without advancing it forward. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Harder rod whips cause the jerkbait to move ahead and farther out to either side. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Keeping a tight line is critical to feel the bite instantly and execute a powerful hookset. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- In cold water conditions, pauses between jerk strokes can last anywhere from 10 to 50 seconds to entice bites. (50 seconds) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- Largemouth bass generally prefer jerkbaits fished slowly, whereas smallmouths typically react better to more aggressive strokes. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- The primary retrieve method involves snapping the rod downward to 5 or 6 o'clock with slack in the line. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- After snapping the rod, quickly return it to the 4 o'clock position while reeling in enough line to account for bait travel. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Suspending jerkbaits maintain their depth when paused but are not motionless, often rocking, tipping, or rolling to stimulate strikes. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- When working jerkbaits around docks, anglers should not be shy about working the bait around dock pilings. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- For ledges and drop-offs, retrieve the bait perpendicular to the break and fan-cast to cover a range of depths. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- The key to jerking is to perform the jerk on a slack line, where the first half picks up slack and the second half snaps the bait. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- The quick, erratic movement of the jerkbait distinguishes it from other reaction baits and triggers bites. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers should reel the jerkbait down with a few turns to get it beneath the surface before starting the retrieve. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- The retrieve involves twitching the rod tip downward and letting it recoil back toward the jerkbait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- After twitching, the lure must be allowed to sit motionless, known as the pause, before reeling in slack. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers should always use the rod to move the jerkbait rather than relying on the reel for action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- During winter or colder months, anglers should slow down the retrieve and use longer pauses between rod tip snaps to trigger reactions from lethargic fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - In water temperatures from 40 to 50 degrees, most strikes come during a five to twenty second pause (googansquad.com)
@@ -153,6 +234,27 @@ source_count: 10
 > - When the water is warm, I’ll rip a jerkbait quickly and erratically, pausing for just a nano-second or two at best. (outdoorcanada.ca)
 > - The colder the water, the longer the pause you have to give it. (majorleaguefishing.com)
 > - If you’re not getting strikes with a jerk/twitch/pause or twitch/pause/jerk/jerk routine, vary the intensity and number of rod movements and the duration of the pauses until you get positive feedback from the bass. (outdoorlife.com)
+> - jerkbaits require a ripping or whipping action with the rod tip to come alive (outdoorlife.com)
+> - once it reaches maximum diving depth, it’ll either hover in place or rise very, very slowly back to the surface. This suspension is important, because it allows you to keep a jerkbait in the zone and in front of fish longer during the retrieve. (outdoorlife.com)
+> - Jerkbaits combine flash, rattles, and erratic movements to coax predators into hitting on instinct, not always out of pure hunger. (outdoorlife.com)
+> - If you were fishing in 6 feet of water with a jerkbait rated to dive to 5 feet, you’d want to whip the rod hard three to five times immediately to get the lure to depth. (outdoorlife.com)
+> - The slightest tap of the rod tip will make a hovering jerkbait glint, turn, or shimmy without advancing it too far forward. (outdoorlife.com)
+> - Meanwhile, harder whips will make it move ahead as well as farther out to either side. (outdoorlife.com)
+> - it’s critical to keep a tight line so you feel the bite instantly and can nail a powerful hookset. (outdoorlife.com)
+> - There may be times when you need to pause 10, 20, 30, or even 50 seconds between jerk-strokes. (1source.basspro.com)
+> - My experience is smallmouths typically want the bait fished with more aggressive strokes, while largies prefer jerkbaits fished slow. (1source.basspro.com)
+> - Next, snap the rod downward to 5 or 6 o’clock. The key here is to have some slack in the line when the rod is snapped downward. (onthewater.com)
+> - Quickly return the rod back to the 4 o’clock position while reeling in enough line to ac-count for the distance the bait has traveled. (onthewater.com)
+> - Suspending models maintain their depth when paused, but they’re not motionless. A quality jerkbait will rock, tip, or roll on the pause. These micro-moves captivate bass and stimulate hits. (onthewater.com)
+> - Around docks: Don’t be shy about working a jerkbait around dock pilings (onthewater.com)
+> - Ledges and drop-offs: Retrieve the bait perpendicular to the break; fan-cast to cover a range of depths (onthewater.com)
+> - When you’re jerking it, the key is to jerk it on a slack line…. you really don’t feel the bait until you get to the second half of the jerk. The first half is picking up slack line; the second half is when you really snap the bait. (onthewater.com)
+> - The quick, erratic movement of the jerkbait is what sets it apart from other reaction baits, making it one of the best lures for triggering bites from bass (tacklewarehouse.com)
+> - it will be more advantageous to reel your jerkbait down with a few turns of the reel handle and get the lure beneath the surface. (tacklewarehouse.com)
+> - twitch your rod tip in a downward motion toward the water and let the rod tip recoil back in the direction of the jerkbait. (tacklewarehouse.com)
+> - You then want to let the lure sit motionless (also known as the “pause”) before reeling in some slack and beginning the twitching action again. (tacklewarehouse.com)
+> - always use the rod to move the jerkbait instead of the reel. (tacklewarehouse.com)
+> - During the winter or colder months, it becomes increasingly important to slow things down with a longer pause to get lethargic fish to react, and sometimes you may have to count several seconds between each snap of the rod tip during the winter. (tacklewarehouse.com)
 
 ## Common mistakes
 
@@ -163,6 +265,13 @@ source_count: 10
 - Foree uses as little drag as possible and lets fish tire rather than horsing them. [majorleaguefishing.com](https://majorleaguefishing.com/tips/2011-01-24-suspending-belief/)
 - Avoid heavy cover; the trebles snag weeds and branches. [outdoorlife.com](https://www.outdoorlife.com/suspended-animation-jerkbaits-are-free-floating-treats-for-pre-spawn-bass/)
 - Using them in warm, murky water is a mistake. [outdoorlife.com](https://www.outdoorlife.com/suspended-animation-jerkbaits-are-free-floating-treats-for-pre-spawn-bass/)
+- Many lures labeled as suspending fail to hover properly, sinking slowly or rising too quickly. [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- If a lure shoots up like a cork on pause, fish holding at depth are unlikely to chase it upward. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Using heavier fluorocarbon can cause certain baits to nose-dip during long pauses, so switching to neutrally-buoyant monofilament may be necessary to keep them horizontal. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- Reeling too much line after a snap prevents the lure from having the slack needed to dart to the side. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Using a reel with a gear ratio that is too fast can hurt the jerkbait's action by pulling in too much line between twitches. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Replacing treble hooks with ones that are too heavy can alter the jerkbait's action and suspension. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Maintaining tension in the line between twitches causes the bait to drift forward, which can make fish shy away. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The most common mistake anglers make is to immediately begin jerking the rod tip as soon as the lure hits the water. (tacklewarehouse.com)
@@ -172,6 +281,13 @@ source_count: 10
 > - The hooks are so sharp on these lures they pull out easily. (majorleaguefishing.com)
 > - And forget about fishing them around heavy cover–those nasty little treble hooks will snag every weed or branch they touch. (outdoorlife.com)
 > - Unlike most other bass lures, suspending jerkbaits work best in cold, clear water but lose their magic in warm, murky conditions. (outdoorlife.com)
+> - Many jerkbaits labeled as 'suspending' don't actually hover properly. They sink slowly or rise back to surface too quickly. (fieldandstream.com)
+> - if you pause and the lure shoots up like a cork, there’s a good chance that fish holding at its diving depth won’t be willing to chase it up. (outdoorlife.com)
+> - The exception to the rule comes when fishing long pauses. There may be times when heavier fluoro can cause certain baits to nose-dip. In those cases, I may switch to neutrally-buoyant monofilament to keep baits horizontal. (1source.basspro.com)
+> - Don’t reel too much line, as the lure needs some slack to give it the freedom to dart to the side. (onthewater.com)
+> - If you use a reel that's too fast, it's easier to hurt the action of your jerkbait by pulling in a bit too much line between twitches. (tacklewarehouse.com)
+> - make sure to use a similar size to the stock hooks, as it is easy to change the action and suspension of your jerkbait if your hooks are too heavy. (tacklewarehouse.com)
+> - Even a little bit of tension in your line can cause the bait to drift forward and cause fish to shy away, so make sure to maintain that slack between twitches (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -193,6 +309,29 @@ source_count: 10
 - Iaconelli: year-round, but shines in cold-water periods of fall into winter and winter into spring. [develop.bassmaster.com](https://develop.bassmaster.com/news/tweak-suspending-jerkbaits)
 - Cypress trees (Louisiana) are winter/spring jerkbait targets. [louisianasportsman.com](https://www.louisianasportsman.com/?p=44080)
 - Clear-water technique; clearer water means more translucent colors. [tacklewarehouse.com](https://www.tacklewarehouse.com/learning-center/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Suspending jerkbaits are effective in cold water when fish are sluggish because they remain in the strike zone longer. [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- A single lead dot under the chin allows the lure to hover in depths up to three feet. (3 feet) [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Anglers should use jerkbaits with double lead dots when fishing in slower runs that are five feet or deeper. (5 feet) [fieldandstream.com](https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass)
+- Suspension is especially important in cold water because fish often attack during long pauses when the lure is stationary. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Jerkbaits are effective for fishing smallmouth bass in early spring, brown trout in winter, and pickerel in summer. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Jerkbait size should be selected to match the typical baitfish size found in the specific body of water being fished. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md)
+- Natural and translucent patterns are preferred in clear water, while bright colors like chartreuse and orange may work better for smallmouths in some situations. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- Jerkbaits are effective in early-season cold water as well as warm-water situations. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass)
+- Warmer water generally requires a faster retrieve, more aggressive snap, and shorter pause to trigger reaction strikes. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- In cold water, it is best to slow down the retrieve and extend the pause time. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- Jerkbaits generally perform best in clear to semi-clear water, though visibility is always a consideration for lure selection. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- As water warms, anglers should speed up the overall cadence but still allow the bait to pause in the strike zone. [onthewater.com](https://onthewater.com/how-to-fish-a-jerkbait)
+- The sharp, unpredictable action of a jerkbait entices lethargic fish to react in the winter. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- In spring, jerkbaits can fire up an entire school of bass, causing big fish to let their guard down. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Heavier fluorocarbon or braided line is recommended when water is dirty and fish are higher in the water column to keep the jerkbait closer to the surface. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Jerkbaits are often most effective in windy conditions, although they can be difficult to cast. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Jerkbait fishing is a clear-water technique that relies on fish seeing the bait's erratic darting and side-to-side action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- In clearer water, anglers should select more translucent colors, while brighter and more opaque colors are more effective in dirtier or stained water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Chrome jerkbaits are highly effective under bright and sunny skies, while chartreuse shad or white-based colors perform better in stained water or low-light conditions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- For targeting smallmouth bass specifically, bright chartreuse or red-colored baits are recommended to fire them up. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Favorite areas for jerkbait fishing include secondary and main-lake points, bluff walls, over submerged brush, and along boat docks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers should target river bank edges, sharp bends, and drop-offs near shallow bars. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes)
+- Bass and panfish should be fished deep in colder waters. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Jerkbaits work best in clear water or lightly stained water. (googansquad.com)
@@ -213,13 +352,38 @@ source_count: 10
 > - A suspending jerkbait catches bass the year around. (develop.bassmaster.com)
 > - in the winter and the spring, the bigger fish live on the cypress trees (louisianasportsman.com)
 > - Jerkbait fishing is a relatively clear-water technique (tacklewarehouse.com)
+> - Suspending jerkbaits excel in cold water when fish are sluggish because they stay in the strike zone longer without forward movement. (fieldandstream.com)
+> - keeps the lure hovering in place in medium current and depths up to 3 feet. (fieldandstream.com)
+> - Whenever I encounter a slower run that’s 5 feet or deeper, I go for the jerkbait sporting double dots. (fieldandstream.com)
+> - When the water is cold, this function is especially important because fish will often attack during a long pause when the lure is doing absolutely nothing. (outdoorlife.com)
+> - From early spring smallmouths, to winter brown trout, to summer pickerel, they’ve been one of my favorite weapons for many years. (outdoorlife.com)
+> - In most scenarios, the smaller the body of water is, the smaller the baitfish will be. Apply that knowledge to the size of your jerkbait and you'll be hit the water with a jerkbait that resembles a live baitfish. (outdoorlife.com)
+> - In clear water, I like more natural patterns, those translucent finish options in silver or natural forage patterns. But there are times when it seems smallmouths react better to bright baits with chartreuse and oranges. (1source.basspro.com)
+> - Finally, although we’re focused on early-season cold water right now, keep in mind that jerkbaits are incredibly versatile. Sure, they’re a great spring, fall and winter bait, but can perform in warm-water situations, too! (1source.basspro.com)
+> - Generally, the warmer the water, the faster the retrieve, the more aggressive the snap, and the shorter the pause. This triggers reaction strikes. (onthewater.com)
+> - Generally, it’s best to slow down in cold water. Assertive snaps can be productive, but extend the pause. (onthewater.com)
+> - Generally, jerkbaits perform best in clear to semi-clear water. Bass visibility is always a consideration when Gustafson chooses a lure. (onthewater.com)
+> - As the water warms, I speed up the cadence as whole, but when I get into strike zone, I still let the bait pause, probably more than the average angler (onthewater.com)
+> - The sharp, unpredictable action of a jerkbait entices lethargic fish to react in the winter (tacklewarehouse.com)
+> - As bass begin to group up during the spring, the jerkbait has the power to fire up an entire school, which is one of the few times the biggest fish in your lake will let their guard down (tacklewarehouse.com)
+> - Alternatively, when the water is dirty and the fish are higher up in the water column, a heavier fluorocarbon or a braided line will keep your jerkbait closer to the surface and provide some added insurance around large fish. (tacklewarehouse.com)
+> - Jerkbaits are often most effective in windy conditions, but they can be exceptionally difficult to cast. (tacklewarehouse.com)
+> - Jerkbait fishing is a relatively clear-water technique, as it often relies on the fish being able to see and zero in on its erratic darting and side-to-side action. (tacklewarehouse.com)
+> - As a rule of thumb, the clearer the water, the more translucent you will want to go with your color selection. Conversely, when fishing dirtier or more stained water, brighter and more opaque colors tend to be more effective. (tacklewarehouse.com)
+> - Chrome can be a killer option under bright and sunny skies, while chartreuse shad or anything with a white base will perform in stained water or low-light conditions. (tacklewarehouse.com)
+> - If you are targeting smallmouth specifically, try tempting them with bright chartreuse or red-colored baits to really fire them up. (tacklewarehouse.com)
+> - Favorite areas for jerkbait fishing include secondary and main-lake points, bluff walls, over submerged brush, and along boat docks. (tacklewarehouse.com)
+> - Anglers can also target edges of river banks, sharp bends, and drop-offs near shallow bars. (myfwc.com)
+> - Fish deep in colder waters for bass and panfish. (myfwc.com)
 
 ## Florida notes
 
 - MLF says jerkbaits have a place in Florida's shallow weedy lakes; the pro fished Kissimmee River points, drains and rocks in cold-front conditions. [majorleaguefishing.com](https://majorleaguefishing.com/tips/2011-01-24-suspending-belief/)
+- Four of the top ten finishers at the St. Johns River tournament credited jerkbaits as a key lure for their success. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - As Campbell discovered, jerkbaits even have their place in Florida’s relatively shallow, weedy lakes. (majorleaguefishing.com)
+> - Four of the Top 10 finishers credited a jerk bait as a key lure in their success on the St Johns River. (si.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -308,14 +472,14 @@ source_count: 10
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, flats, ledges, points)
-- [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, ledges, stumps)
-- [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, ledges)
-- [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, ledges)
-- [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, stumps)
-- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, ledges)
-- [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, stumps)
-- [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: grass-edges, ledges, stumps)
+- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, ledges, points)
+- [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, ledges)
+- [[loc-lake-george|Lake George]] (cited cover: docks, ledges)
+- [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, ledges)
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, ledges)
+- [[loc-doctors-lake|Doctors Lake]] (cited cover: docks)
+- [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks)
+- [[loc-newnans-lake|Newnans Lake]] (cited cover: docks)
 
 ## Related techniques
 
@@ -325,6 +489,7 @@ source_count: 10
 - [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]
 - [[tech-floating-minnow-twitch|Floating Minnow Twitching]]
 - [[tech-stickbait-slow-sink|Slow-Sink Stickbait]]
+- [[tech-shallow-crankbait|Shallow Crankbait]]
 
 > [!attention]- Not found / dropped
 > - north florida specifics
@@ -347,6 +512,12 @@ source_count: 10
 > - otw: https://onthewater.com/how-to-fish-a-jerkbait (quality: medium)
 > - las: https://www.louisianasportsman.com/?p=44080 (quality: medium)
 > - oc: https://www.outdoorcanada.ca/?p=34192 (quality: medium)
+> - fieldandstream.com: https://fieldandstream.com/gear/how-to-fish-suspending-jerkbait-for-bass (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-jerkbait.md (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/5547/11-lessons-jerkbaits-early-season-bass (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/jerkbait-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes (quality: medium)
+> - www.si.com: https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river (quality: medium)
 
 ---
 

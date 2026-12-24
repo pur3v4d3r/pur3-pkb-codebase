@@ -46,9 +46,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 18
+claim_count: 65
 ai_claim_count: 16
-source_count: 5
+source_count: 8
 ---
 # Hack Attack / Heavy Flipping Jig
 
@@ -59,7 +59,7 @@ source_count: 5
 [**Technique**:: Hack Attack / Heavy Flipping Jig]
 [**Family**:: Jigs and Heavy Cover]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 18]
+[**Cited-claims**:: 65]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-winter|winter]]
@@ -75,12 +75,28 @@ source_count: 5
 - A corkscrew wire keeper holds the soft plastic trailer on the jig. [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - Hackney trims the skirt slightly to give the strands more life. [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - One favorite pairing is a black/blue jig with a 4 in black/blue Rage Craw. (4 in) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
+- Use a jig with two weed guards to maximize hangup prevention and allow the hook to penetrate the fish's mouth easily. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Finish the jig package with a large craw trailer, such as the Strike King Rage Tail Craw. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- A bulky beaver or chunk-style trailer slows the bait's fall and imparts a more subtle action for the technique. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- Using a horizontal line tie helps the jig navigate snaggy sticks and brushy cover during flips. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- The Stanley Big Nasty Flip Jig uses a recessed line tie and thick weedguard to navigate vegetation. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The jig includes a weedguard that keeps it snagless and acts as a rudder to help it return to center. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The jig works well with craw-style trailers or boot-tailed swimbaits attached to the back. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The hook must have enough gap to clear the weedguard and prevent the trailer from covering it. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - available in multiple different colors and 4 weights (3/8, 1/2, 3/4 oz, or 1 oz.) (discounttackle.com)
 > - its corkscrew wire keeper secures the soft plastic trailer (louisianasportsman.com)
 > - Hackney does trim the skirt a little bit, which gives the silicone strands a little more life (louisianasportsman.com)
 > - Hackney’s favorite color combinations include a black/blue jig with a 4-inch black/blue Rage Craw (louisianasportsman.com)
+> - Using two weed guards allows for maximum hangup prevention. It also provides an opening for the hook to penetrate a fish’s mouth without the hook having to push through one large, thick weed guard. (fieldandstream.com)
+> - A large craw trailer finishes off the jig package nicely, and the Strike King Rage Tail Craw is my favorite. (fieldandstream.com)
+> - this technique greatly benefits from a bulky beaver/chunk-style trailer to slow down your bait's rate of fall and impart a more subtle action (tacklewarehouse.com)
+> - utilizing a horizontal line tie can aid in your jig's ability to navigate the snaggy sticks and brushy cover where most flips are made (tacklewarehouse.com)
+> - Recessed line tie and thick weedguard come through vegetation especially well (outdoorlife.com)
+> - While the weedguard keeps it grass-free and snagless, it also serves as a rudder of sorts, allowing the jig to lean across the vertical axis and then return to center. (outdoorlife.com)
+> - it also works well with craw-style trailers and boot tailed swimbaits. (outdoorlife.com)
+> - No matter what, the hook should have enough gap to clear the weedguard and not to get covered up by your trailer. (outdoorlife.com)
 
 ## Gear and specs
 
@@ -90,6 +106,28 @@ source_count: 5
 - Hackney flips a 1/2 oz Hack Attack Flipping Jig. (0.5 oz) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - Hackney uses braid no heavier than 50 lb with this jig. (50 lb) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - His rod for it is a 7.5 ft Hack Attack Flippin Stick. (7.5 ft) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
+- Use a jig weighing 3/4 ounce or heavier to effectively punch through thick vegetation. (3/4 ounce) [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Heavy tackle is required to control big bass when fishing in heavy vegetation. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Use a strong, long rod, a beefy reel, braided line, and a meaty jig with a bold hook for heavy cover. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- A fast gear ratio of 7:1 or higher is recommended to take line in quickly between pitches. (7:1 gear ratio) [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Use 50-pound test braided line as a minimum, stepping up to 65-pound test for very thick cover and large fish. (50 pound test) [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Start with a 3/4 ounce jig, stepping up to 1 ounce for thicker cover; if heavier is needed, switch to a punching setup. (0.75 ounce) [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Select a casting reel with a 7:1 to 8:1 gear ratio to quickly retrieve the line after a strike. (7:1 to 8:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- A 100 to 200-size casting reel is suitable for making long casts and covering water between flipping spots. (100 to 200 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- A shallow spool reel in the 70-size range helps prevent backlashes when flipping light lures. (70 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- Use 20 to 25-pound test fluorocarbon line to withstand abrasive cover while maintaining a stealthy presentation. (20-25 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- An Arkie style head is preferred for its skipability and glide on the fall. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- A big beefy hook with a large barb is recommended for pulling big bass from thick vegetation. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- The Stanley Big Nasty Flip Jig is recommended for use with 50, 65, or 80-pound braided line. (80 pound) [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The original Hack Attack jig is designed to withstand the abrasion of heavy braided fishing line. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- A lighter hook version of the Hack Attack is recommended when using fluorocarbon line. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The Hack Attack jig can be used with braided line, though it is often paired with fluorocarbon for a varied approach. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The jig can be fished on braid or fluorocarbon line to extract big bass from heavy grass. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Jigs are available in five different sizes to work varied depth ranges and match the hatch. (5 sizes) [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Hook selection must account for line strength, with 65-pound braid requiring a different hook than 12-pound fluorocarbon. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Skirt density can vary from a few strands to thick jungles depending on the desired profile. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Football-shaped heads are effective for jiggling through rocks but may be disastrous in buck brush or grass. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Pointed heads cut through grass effectively but can get stuck in crevasses among large rocks. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Built around an exclusive Gamakatsu black nickel heavy wire hook for extra bite and a 30 degree line tie (tacklewarehouse.com)
@@ -98,35 +136,91 @@ source_count: 5
 > - Hackney will be flipping a ½-ounce Strike King Hack Attack Flipping Jig that is compact (louisianasportsman.com)
 > - He doesn’t use anything heavier than 50-pound test (louisianasportsman.com)
 > - He flips the jig on a 71/2-foot Hack Attack Flippin Stick (louisianasportsman.com)
+> - Use a 3/4-ounce or heavier jig with heavy tackle to flip into thick vegetation like hydrilla mats, lily pads, and reed clumps. (fieldandstream.com)
+> - Use 3/4-ounce or heavier jigs with heavy tackle to punch through thick cover and control big bass in vegetation (fieldandstream.com)
+> - Flipping jigs in heavy cover requires specific gear: A strong and long rod, a beefy reel, braided line, and a meaty jig with a bold hook. (fieldandstream.com)
+> - No matter what you choose, a fast gear ratio (7:1 or higher) works best because it allows you to take line in quickly between pitches. (fieldandstream.com)
+> - Fish 50-pound test at minimum, stepping up to 65-pound test if you’re targeting really big fish around super thick cover—like 7-pounders around reeds. (fieldandstream.com)
+> - A good starting point is ¾ ounce, stepping up to an ounce for thicker cover. If you need something heavier than 1 ounce to get through the cover, you’re probably better off swapping for a punching setup. (fieldandstream.com)
+> - a speedy reel with a 7:1 to 8:1 gear ratio will allow you to catch up and get a hook in a fish you may otherwise miss (tacklewarehouse.com)
+> - A standard 100 to 200-size casting reel is a great option because it allows you to make long casts and cover more water in between spots (tacklewarehouse.com)
+> - a lot of anglers also prefer a shallow spool reel in the 70-size range to help prevent backlashes, especially when flipping light lures (tacklewarehouse.com)
+> - Spool up your favorite fluorocarbon from 20-25lb to stand up to abrasive cover, while still providing a stealthy, covert approach (tacklewarehouse.com)
+> - we usually prefer the Arkie style for its "skipability" and glide on the fall (tacklewarehouse.com)
+> - A Flipping Jig with a big beefy hook with a big barb is the way to go for horsing big bass from thick vegetation (tacklewarehouse.com)
+> - Tie one onto 50-, 65- or even 80-pound braid, and you can’t flex the hook or break any other part of the jig. (outdoorlife.com)
+> - Among them is the original Hack Attack jig, which withstands the hardest braided fishing line poundings. (outdoorlife.com)
+> - Sometimes, though, the same pointed head style is needed with a lighter hook, especially when using fluorocarbon. (outdoorlife.com)
+> - Yes, you can use it with braid, but the one-two punch of this and the original are a deadly duo when switching back and forth between some of the best fishing lines for bass (outdoorlife.com)
+> - there’s no doubt that you can plunk this into heavy grass on braid or fluorocarbon and extract big bass. (outdoorlife.com)
+> - Picasso has built this in five different sizes to work in varied depth ranges and to “match the hatch,” but they all feature only natural bucktails and premium hackle feathers (outdoorlife.com)
+> - The one you need to remain solid on a short hookset with 65-pound braid is vastly different than the one you drag over a distant rock pile on 12-pound fluorocarbon. (outdoorlife.com)
+> - Depending on the profile you’re trying to create, skirt densities can vary greatly, from just a few strands up to thick jungles. (outdoorlife.com)
+> - A football-shaped head that jiggles through rocks with aplomb may be disastrous in buck brush or grass. (outdoorlife.com)
+> - Meanwhile, the pointed head that cuts through grass like a razor could get stuck in every crevasse in a field of softball-sized rocks. (outdoorlife.com)
 
 ## Retrieve and presentation
 
 - Jig flipping is a slower presentation than plastic. [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - In summer mat flipping the first drop usually gets the bite (reaction bite). [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7528/hackneys-fishing-class-flipping-session-video)
+- Position yourself close to the cover to execute short, precise pitches rather than long casts. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Use a swift, sweeping, and powerful hookset to punch the hook through the fish's mouth and out of the cover. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- The jig can be slow rolled through deep trees with a swimbait trailer to target large bass. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Another thing about flipping a jig is it’s slow. It doesn’t go through cover as fast as plastic. (louisianasportsman.com)
 > - More times than not, flipping mats in the summer time, it’s the initial drop that gets the bite. (1source.basspro.com)
+> - Position yourself close for short, precise pitches and don't hesitate to flip directly into the thickest parts where big bass hide. (fieldandstream.com)
+> - Giving the fish a swift, sweeping, and powerful hookset will punch the hook through the fish’s mouth and out of the cover before it has time to react. (fieldandstream.com)
+> - I’ve done well in Mexico slow rolling the Chartreuse Shad pattern through deep trees with a swimbait on the back (outdoorlife.com)
 
 ## Common mistakes
 
 - Setting the hook with slack line loses fish; reel the slack out first. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7528/hackneys-fishing-class-flipping-session-video)
 - Hackney prefers a jig first because its hookup ratio beats a heavy weight in grass. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/7528/hackneys-fishing-class-flipping-session-video)
+- Avoid using overly stiff broomstick rods because they impede the accuracy of flips and pitches. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Setting the hook with slack in your line is a major error (1source.basspro.com)
 > - If I get 9-bites on a jig, I’ll catch 7 of them. (1source.basspro.com)
+> - Try to avoid any overly stiff, "broomstick" rods, as they will impede your accuracy (tacklewarehouse.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - Hackney says the jig really shines as water drops to the 50-60F range. (60 F) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - Hackney fishes it mostly in 2-3 ft of water, rarely deeper than 4. (4 ft) [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
 - December/winter flipping with a jig is good once vegetation thins. [louisianasportsman.com](https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/)
+- The technique is most effective from late spring through early fall when vegetation is at peak density. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Target irregularities in vegetation such as isolated clumps, hard edges, and transitions between cover types. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- The best time to flip jigs in thick cover is May through October across most of the country. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Heavy jigs are most effective during late spring through early fall when dense patches position bass for a bite. [fieldandstream.com](https://fieldandstream.com/fishing/how-to-flip-a-jig)
+- Natural colors like Black, Black/Blue, PB&J, and Green Pumpkin work well in nearly every scenario. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- Crawfish and bluegill are major bass forage during the Pre-Spawn season. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html)
+- Bass jigs are effective year-round in various water clarities and depths. (12 months) [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Jig selection should be adjusted based on fishing pressure, water clarity, and local forage. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- The Hack Attack jig is effective for flipping and pitching when targeting pressured bass. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- This technique works well in the California Delta and Lake Guntersville where giant bass live in brush and thick grass. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Skirt colors like Alabama Bream or Bluegill are recommended when panfish are present, while shad colors work when bass chase those species. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Black, white, black/blue, and craw colors are generally the best bass jig colors. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
+- Bluegill and shad colors are effective in bodies of water where these species are the primary forage. [outdoorlife.com](https://www.outdoorlife.com/gear/best-bass-jigs/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - When (water temperature) gets to 60, 50 degrees is when it (really shines. (louisianasportsman.com)
 > - Honestly, most of the time, I have never fished deeper than 4 feet, and most of the time 2 to 3 feet. (louisianasportsman.com)
 > - December in our area can be good with any kind of jig (louisianasportsman.com)
+> - Late spring through early fall provides peak conditions when vegetation reaches full density and bass position in thick cover (fieldandstream.com)
+> - Focus on irregularities like isolated patches, hard edges, and vegetation transitions rather than uniform cover. (fieldandstream.com)
+> - the best time to flip jigs in thick cover is May through October. This is when shallow-water vegetation like lily pads, water willow, and coontail reaches its peak across most of the country. (fieldandstream.com)
+> - Heavy jigs are most effective during late spring through early fall when dense patches, vast fields, and hard edges perfectly position bass for a jig bite. (fieldandstream.com)
+> - Natural colors, like Black, Black/Blue, PB&J, and Green Pumpkin variations, are hard to beat for nearly every scenario you may face during a day on the water (tacklewarehouse.com)
+> - Crawfish and bluegill tend to play a big part of bass forage during Pre-Spawn (tacklewarehouse.com)
+> - They work 12 months out of the year, in a wide variety of water clarities, all depths, and for every species of bass (outdoorlife.com)
+> - I’ve learned that depending on pressure, water clarity and local forage, a few simple tweaks can make a big difference. (outdoorlife.com)
+> - I find it exceptional when flipping and pitching for pressured bass. (outdoorlife.com)
+> - On fisheries like the California Delta or Lake Guntersville, where giant bass live in the darkness of brush and thick grass (outdoorlife.com)
+> - Try Alabama Bream, Bluegill, or War Mouth when panfish are around, and rely on one of the shad-colored versions when bass are chasing those species. (outdoorlife.com)
+> - The best bass jig colors are black, white, black/blue, and craw colors. (outdoorlife.com)
+> - But bluegill colors and shad colors are also great in bodies of water where they are the primary forage. (outdoorlife.com)
 
 ## Florida notes
 
@@ -299,6 +393,9 @@ source_count: 5
 > - Louisiana Sportsman - Greg Hackney's Hack Attack jig: https://www.louisianasportsman.com/fishing/bass-fishing/greg-hackneys-hack-attack-jig-works-wonders-on-bass/ (quality: medium)
 > - Sportsman's Warehouse - Strike King Hack Attack Flipping Jig: https://www.sportsmans.com/fishing-gear-supplies/lures-bait/fishing-jigs-rigs/strike-king-hack-attack-flipping-skirted-jig/p/p1364274 (quality: medium)
 > - Tackle Warehouse - Strike King Greg Hackney Hack Attack Jig (product page + customer reviews): https://www.tacklewarehouse.com/Strike_King_Greg_Hackney_Hack_Attack_Jig/descpage-GHHAJ.html (quality: medium)
+> - fieldandstream.com: https://fieldandstream.com/fishing/how-to-flip-a-jig (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/flipping-jig-patterns-techniques.html (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/gear/best-bass-jigs/ (quality: medium)
 
 ---
 

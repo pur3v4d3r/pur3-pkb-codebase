@@ -49,9 +49,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 17
+claim_count: 58
 ai_claim_count: 14
-source_count: 6
+source_count: 9
 ---
 # Senko Dead-Sticking
 
@@ -62,7 +62,7 @@ source_count: 6
 [**Technique**:: Senko Dead-Sticking]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 17]
+[**Cited-claims**:: 58]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -74,17 +74,53 @@ source_count: 6
 
 - Newby rigs the 5-inch Senko Texas style without weight nearly always. (90 percent) [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Dead-sticking or light jigging is usually enough to get bites on a wacky rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- The wacky rig is tied by placing a 3/0 Owner Mosquito live-bait hook through the worm's midsection. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- An O-ring rig uses a 1/4-inch inside diameter O-ring placed around the worm's midsection to secure the hook. (1/4 inch) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- To install the O-ring rig, spread the ring with pliers and slip the hook underneath so it is belted at the eye. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Using an O-ring helps keep the Senko worm intact and durable during multiple strikes. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A Texas-rigged Senko is matched with a 1/4-to 5/8-ounce bullet sinker for flipping into dense cover. (1/4 ounce) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Varying the hook size allows the angler to adjust the sinking speed of the Senko to match the depth and mood of the fish. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A Senko is rigged on a light 1/4-ounce Texas rig for effective shallow water fishing. (1/4 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Senkos should be fished weightless to allow them to fall naturally and attract bass. [bassonline.com](https://bassonline.com/successful-fall-bass-fishing-florida/)
+- Wacky Senkos are used as a primary presentation for targeting spawning bass on flats. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - When Newby fishes a Senko, he rigs the 5-inch size Texas style without a weight 90 percent of the time. (majorleaguefishing.com)
 > - Typically, either dead sticking or lightly jigging your wacky rig will be enough to get some bites (outdoorlife.com)
+> - fixing a 3/0 Owner Mosquito live-bait hook at the worm’s midsection. This allows both ends of the bait to dance and flutter freely. (fieldandstream.com)
+> - placing a 1/4-inch (inside diameter) O-ring around the worm’s midsection like a belt. (fieldandstream.com)
+> - Use needle-nose pliers to spread the O-ring, then slip a 3/0 Owner Mosquito live-bait hook underneath so that it’s belted to the worm just at the eye. (fieldandstream.com)
+> - Using an O ring helps keep your senko worm intact and more durable during multiple strikes. (fieldandstream.com)
+> - Yamamoto matches a Texas-rigged Senko with a 1/4-to 5/8-ounce bullet sinker when he flips and pitches the bait into dense grass (fieldandstream.com)
+> - By varying the hook size, you can make the worm sink faster or slower to match the mood and depth of the fish. (fieldandstream.com)
+> - Rigging a Senko on a light, ¼-ounce Texas rig and fishing it through shallow areas can be extremely effective. (fieldandstream.com)
+> - To get the best results with Senkos, use them weightless to let them fall naturally and attract bass. (bassonline.com)
+> - The go-to spring pattern is targeting spawning flats with wacky Senkos and weightless flukes. (fishusa.com)
 
 ## Gear and specs
 
 - Bright braid helps you see the small line jump on slack-line bites. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- A 5-inch Senko or YUM Dinger worm is recommended for this technique. (5 inches) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A very small split shot can be added to the line 12 inches above the hook to control depth. (12 inches) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A Gamakatsu Finesse Weedless hook is recommended for wacky-rigging Senkos because its built-in weedguard is effective. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A 6- to 8-inch straight-tail Senko is preferred over a ribbon-tail because it exhibits more erratic movements when twitched. (6-8 inch) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Filling the reel only two-thirds full minimizes line twist by preventing fluorocarbon line from popping off the spool in coils. (two-thirds full) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A 7-foot 2-inch medium action spinning rod is recommended for making long, accurate casts with the rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- A lightweight spinning reel with a high-speed gear ratio is ideal for quickly picking up slack after a bite. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- Gary Yamamoto Senko stick baits are preferred because their high salt content adds action and increases fall rate. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- A 6'10" to 7' medium spinning rod is recommended for working wacky rigs in clear water. (6'10"–7' length) [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Brightly colored braided fishing lines are preferred to provide high visibility for easier bite detection, as weightless worms often get bit when falling slowly on a slackline, and a small jump in the line is the only indicator. (tacklewarehouse.com)
+> - Many lure companies have introduced Senko spin-offs ranging from 3 to 7 inches, but the 5-inch models work best. (fieldandstream.com)
+> - you can add a very small split shot to the line about 12 inches above the hook to get the worm down. (fieldandstream.com)
+> - The hook in the photo, by the way, is a Gamakatsu Finesse Weedless model, that comes with a built-in weedguard that actually works. I have never found a better hook for wacky-rigging. (fieldandstream.com)
+> - He typically opts for a 6- to 8-inch straight-tail worm, which he says exhibits more erratic movements than a ribbon-tail when twitched. (fieldandstream.com)
+> - Yelas minimizes this by filling his reel only two-thirds full, which keeps the fluorocarbon line from popping off the spool in coils. (fieldandstream.com)
+> - At 7 feet, 2 inches and a medium action, this rod is specifically designed for making long, accurate casts with a wacky rig. (outdoorlife.com)
+> - I would recommend going with a lightweight spinning reel that offers a high-speed gear ratio. That will be important for quickly picking up the slack in your line (outdoorlife.com)
+> - I’ve almost exclusively used a Gary Yamamoto Senko . The high salt content in their soft plastic stick bait just seems to add more action and increases the fall rate (outdoorlife.com)
+> - Finesse: 6'10"–7' medium spinning rods for wacky rigs, shaky heads, and drop shots in clear water. (fishusa.com)
 
 ## Retrieve and presentation
 
@@ -95,6 +131,12 @@ source_count: 6
 - Rod held level and pointed to the side of the bait after the cast. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Alton Jones drops it, lets it quiver, pulls it ahead and, if ignored, hot-cranks it and kills it. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
 - Let it fall to the bottom then inch it slowly. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/best-ways-to-rig-a-senko/)
+- The retrieve involves dropping the bait slowly to let it quiver on the bottom, then pulling it ahead and letting it fall. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- If the initial presentation is ignored, the angler should hot-crank the worm several feet to trigger reflex strikes. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Let the bait sink freely on controlled slack line, responding with a hard hookset when the line jumps. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- If no strike occurs, glide the bait by raising the rod tip, then lower it to let the bait perform a short swan dive. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- After letting the worm sink until almost out of sight, gently twitch the rod tip to make the worm shoot sideways to trigger strikes. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Allowing a green plastic worm to sit motionless for up to two minutes before retrieving can trigger strikes. (2 minutes) [bassonline.com](https://bassonline.com/successful-fall-bass-fishing-florida/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - I normally dead-stick the bait for 30 to 45 seconds (majorleaguefishing.com)
@@ -104,15 +146,29 @@ source_count: 6
 > - After casting the Senko, Newby holds his rod level with the water and points it nearly 90 degrees to the side of the bait. (majorleaguefishing.com)
 > - Should bass ignore this, he hot-cranks the worm several feet and kills it, triggering reflex strikes. (fieldandstream.com)
 > - Let the bait fall all the way to the bottom on the initial cast, then inch it slowly along the bottom. (outdoorlife.com)
+> - dropping it slowly and letting it quiver on the bottom. Then I repeatedly pull the bait ahead and let it fall. (fieldandstream.com)
+> - he hot-cranks the worm several feet and kills it, triggering reflex strikes. (fieldandstream.com)
+> - let it sink freely on controlled slack line (a tight line will pull the bait ahead unnaturally). When you see the line jump or move, respond with a hard hookset (fieldandstream.com)
+> - If no strike occurs on the initial drop, glide the Senko ahead by raising the rod tip. Then lower the tip to let the bait perform a short swan dive (fieldandstream.com)
+> - If they aren’t, let the worm sink until it’s almost out of sight, then gently twitch your rod tip to make the worm shoot sideways. (fieldandstream.com)
+> - Allowing a green plastic worm to sit for up to two minutes before retrieving can also trigger strikes. (bassonline.com)
 
 ## Common mistakes
 
 - Strikes come on the fall or while the bait rests, so watch the line since bites are not felt. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
 - Yamamoto never sets the hook when casting a Senko, letting the bass hook itself. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
+- The standard wacky rig often fails because the hook rips through the bait, ruining it after a single catch. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Overfishing the presentation should be avoided; if no rise occurs after a couple of twitches, the worm should be reeled in quickly to try new cover. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Rigging the worm perfectly straight is essential to prevent it from rolling over during twitches, which causes major line twist. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Anglers should avoid sticking to one motion and instead be willing to try different actions with the rod throughout the day. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The strike may come on the initial fall or when the bait rests on the bottom. (majorleaguefishing.com)
 > - Gary Yamamoto slams bass with the conventional cross-their-eyes hookset when he flips and pitches a Senko, but he never sets the hook when he casts the bait. (majorleaguefishing.com)
+> - One bass is about all you get with the standard wacky rig senko worm because the hook rips through the bait and ruins it. (fieldandstream.com)
+> - Don’t overfish it,” Yelas cautions. “If you don’t get a rise out of a bass after a couple of twitches, reel the worm back in quickly and try another piece of cover. (fieldandstream.com)
+> - You also have to rig the worm perfectly straight; otherwise it’ll roll completely over when you twitch it—a major cause of line twist. (fieldandstream.com)
+> - it’s important to keep an open mind and be willing to try introducing different actions to the bait throughout the day. You never know, you might just find a special motion (outdoorlife.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -121,6 +177,17 @@ source_count: 6
 - Weightless wacky worm is a pick for lethargic, spooky bass unwilling to chase. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 - Used where fish are heavily pressured. [majorleaguefishing.com](https://majorleaguefishing.com/?p=157861)
 - Cast to shallow cover; grass tops about 6 ft down. (6 ft) [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
+- The weightless Texas rig works best in clear to somewhat stained water and is less effective in muddy water. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Senkos are deadly around shallow shoreline cover such as stumps, laydown trees, and patchy grass, requiring casts directly to the cover. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Bass typically move to cover in 8 to 12 feet of water to recuperate and feed on easy prey after spawning. (8 to 12 feet) [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- Fishing around dock pilings and laydowns during the post-spawn can provide some of the best fishing of the year. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- The technique works well when larger bass are guarding fry in the shallows and treat the bait as an intruder. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/)
+- Soft plastic stick baits like Senkos are highly effective for catching large bass in Florida. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Winter is a popular time for Florida bass fishing, with many fish bedding from November to February. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Florida bass are sensitive to cold, and a single cold night can drastically drop water temperatures and shut down the bite. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Anglers should schedule winter fishing days during a warming trend with nightly lows stabilizing in the 60s. (60s Fahrenheit) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- High winds create rough fishing conditions on flat Florida lakes due to a lack of terrain to block the wind. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Bass in Florida prefer sunny weather conditions for optimal activity. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - works best for me in clear water, but I catch bass with it in stained water, too (majorleaguefishing.com)
@@ -128,6 +195,26 @@ source_count: 6
 > - the weightless wacky worm is a great alternative for picking apart areas when the fish are lethargic, spooky, or unwilling to chase. (tacklewarehouse.com)
 > - Most often, I use it where the fish have been hammered and have seen about every other lure there is. (majorleaguefishing.com)
 > - Newby casts the Senko to any shallow cover that holds bass, such as visible aquatic vegetation, laydowns, boat docks and submerged grass that tops out as deep as 6 feet or so beneath the surface. (majorleaguefishing.com)
+> - The weightless Texas rig is an all-day tactic that works best in clear to somewhat stained water. It’s not as effective in muddy water. (fieldandstream.com)
+> - No matter how you rig them, these worms are deadly around shallow shoreline cover, such as stumps, laydown trees, and patchy grass. Cast right to the cover, not past it. (fieldandstream.com)
+> - the bass head to the first piece of cover they can find in 8 to 12 feet of water to recuperate and feed on easy prey. (outdoorlife.com)
+> - That’s why fishing a wacky rig during the post spawn around dock pilings and laydowns can be some of the best fishing you’ll experience all year. (outdoorlife.com)
+> - When your bait approaches the small school of baby bass, the fry-guarding bigger bass will treat the bait like an intruder and eat it to protect their offspring. (outdoorlife.com)
+> - Soft plastic stick baits like Senkos have boated countless big bass in Florida for me over the years. (fieldandstream.com)
+> - From November to February, non-resident anglers pour into the state to escape the cold and pursue bass that are often bedding. (fieldandstream.com)
+> - A lot of the water in Florida is shallow, so just a single cold night, or especially two, can drop the water temperatures drastically and shut the bite down. (fieldandstream.com)
+> - If you’re looking to schedule a day to go fishing in the winter, try to go a few days into a warming trend, looking for nightly lows to stabilize in the 60s before hitting the water. (fieldandstream.com)
+> - High winds make for rough fishing on the flat lakes scattered throughout the state. With little terrain to block the wind, beware of big waves on the water. (fieldandstream.com)
+> - A little cloud cover and a nice breeze aren’t a bad thing, but the bass like it sunny in Florida. (fieldandstream.com)
+
+## Florida notes
+
+- Senkos are listed as a staple soft plastic lure for Florida bass fishing across all seasons. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Wacky Senkos are a recommended technique for Lake Kissimmee in Florida during spring. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Soft Plastics (Florida Staple) When: All seasons, adaptable to multiple rigs. How: Texas-rigged worms , Senkos wacky-style, or Carolina rigs for deeper structure. (fishusa.com)
+> - Lake Kissimmee is part of the Kissimmee Chain and features massive vegetation lines, offshore hydrilla patches, and classic Florida spawning bays. The go-to spring pattern is targeting spawning flats with wacky Senkos and weightless flukes. (fishusa.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -275,6 +362,9 @@ source_count: 6
 > - Outdoor Life: 6 of the Best Ways to Rig a Senko (Bassmaster pro): https://www.outdoorlife.com/story/fishing/best-ways-to-rig-a-senko/ (quality: medium)
 > - Outdoor Life: How to Fish a Wacky Rig: https://www.outdoorlife.com/fishing/how-to-fish-a-wacky-rig/ (quality: medium)
 > - Tackle Warehouse: Weightless Wacky Worm Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html (quality: high)
+> - fieldandstream.com: https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth (quality: medium)
+> - bassonline.com: https://bassonline.com/successful-fall-bass-fishing-florida/ (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/florida-bass-fishing/ (quality: medium)
 
 ---
 

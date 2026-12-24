@@ -16,7 +16,7 @@ link-related:
 ---
 # Plugin workflows
 
-Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Related: [[dashboard-charts|Charts]], [[dashboard-tasks|Tackle tasks]], [[dashboard-trips|Trip logs]], [[template-trip-log]], [[dashboard-which-technique|Which technique]].
+Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Day-to-day use: [[guide-using-ai-and-quickadd|How to use the AI and QuickAdd features]]. Related: [[dashboard-charts|Charts]], [[dashboard-tasks|Tackle tasks]], [[dashboard-trips|Trip logs]], [[template-trip-log]], [[dashboard-which-technique|Which technique]].
 
 > [!abstract] What this adds
 > Phase 5 adds a plugin layer on top of the inventory and technique notes: a guided trip log (Templater), a local-model helper (QuickAdd script), charts (Charts + Dataview), a private task list (Tasks), and optional one-click buttons (Commander). Phase 5 already added three QuickAdd choices ("Fishing: trip log", "Fishing: ask local model", "Fishing: tackle task") and enabled Charts and Tasks; backups of the old settings are `quickadd/data.json.bak_p5` and `community-plugins.json.bak_p5` in `.obsidian`. The steps below say what each choice does and how to rebuild it if you move this folder.

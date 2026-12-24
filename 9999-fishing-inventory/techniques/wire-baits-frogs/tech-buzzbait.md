@@ -59,9 +59,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 28
+claim_count: 81
 ai_claim_count: 14
-source_count: 5
+source_count: 6
 ---
 # Buzzbait
 
@@ -72,7 +72,7 @@ source_count: 5
 [**Technique**:: Buzzbait]
 [**Family**:: Wire Baits and Frogs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 28]
+[**Cited-claims**:: 81]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -92,6 +92,17 @@ source_count: 5
 - Trailer adds weight and area, easier to cast/skip. [majorleaguefishing.com](https://majorleaguefishing.com/tips/the-buzz-is-back/)
 - Soft-plastic trailer adds casting weight, surface lift and action. [tacklewarehouse.com](https://www.tacklewarehouse.com/learning-center/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
 - Louder baits for aggressive fish/wind; subtle for calm. [majorleaguefishing.com](https://majorleaguefishing.com/?p=161522)
+- Adding a soft plastic trailer increases overall weight for easier casting and provides a more visible bite target for fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Toads and swimbaits are the most common trailer shapes, while bulkier lures like lizards or brush hogs are better for aggressive feeding or low light. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Trailer hooks with hard plastic rigging sleeves keep the hook in a fixed position and prevent it from impeding the action of soft plastic trailers. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Removing the skirt creates a streamlined presentation that reduces drag and improves casting distance in windy conditions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Applying super glue to the nose of a soft plastic trailer secures it firmly and improves its longevity on the hook. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A traditional buzzbait consists of a single prop on a bent arm positioned over a jighead, hook, and skirt. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- Adding a trailer hook to the back of a buzzbait helps convert near-miss strikes into solid hookups. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A single trailer hook is recommended for fishing around heavy cover, while a treble hook is better for open water or isolated cover. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A special C-shaped bend is added to the wire's front corner where the lure is tied to the line. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- Anglers can customize buzzbaits by removing the skirt and replacing it with a soft-plastic toad, craw, or minnow to alter the lure's profile. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- Using a bulkier or thicker soft-plastic replacement slows the buzzbait's sink rate, making it easier to keep the lure on the surface. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - there are essentially four types of buzzbaits: a traditional buzzbait, a buzzbait with a clacker, a double-prop buzzbait, and a buzzbait/soft plastic combo. (fieldandstream.com)
@@ -102,6 +113,17 @@ source_count: 5
 > - It adds weight and surface area to the bait, which makes it easier to cast and skip. (majorleaguefishing.com)
 > - Trailers provide added weight for casting, help the buzzbait stay up on the surface, and provide additional action. (tacklewarehouse.com)
 > - louder, more obnoxious buzzbaits are favored for aggressive fish or windy conditions. The subtler variations work well in calm conditions. (majorleaguefishing.com)
+> - Adding a soft plastic trailer to a buzzbait is almost always a good idea regardless of the situation, as they increase overall weight for easier casting and provide the fish with a more visible bite target (tacklewarehouse.com)
+> - Toads and swimbaits are probably the most common buzzbait trailer shapes, but if the fish are feeding aggressively or you are fishing during low light, try using something bulkier like a lizard or brush hog (tacklewarehouse.com)
+> - Trailer hooks with hard plastic rigging sleeves will keep the hook in a fixed position and prevent it from impeding the action of your soft plastic trailers (tacklewarehouse.com)
+> - Removing the skirt can be a good option for a more streamlined presentation in clear water or pressured situations and will also help reduce drag for improved casting distance during windy conditions. (tacklewarehouse.com)
+> - Try adding a dab of super glue to the nose of your soft plastic trailer to firmly lock it in place, improve its longevity, and save you some rigging time on the water. (tacklewarehouse.com)
+> - A traditional buzzbait has a single prop on a bent arm, positioned over a jighead, hook, and skirt. (fieldandstream.com)
+> - A trailer hook can also be added to the back of a buzzbait to increase your hookup ratio. Bass are notorious for slapping or boiling on a buzzbait but not getting it. (fieldandstream.com)
+> - A single trailer hook can be used, and is recommended for fishing around cover. If you’re fishing your bait out in the open or near isolated cover, you can also use a treble hook (fieldandstream.com)
+> - The final key component of a buzzbait is a special C-shaped bend added to the wire’s front corner where the lure should be tied to the line. (fishing.scoutlife.org)
+> - Many anglers like to customize their buzzbaits by removing the skirt and replacing it with a soft-plastic toad, craw or minnow lure. This changes the lure’s profile in the water. (fishing.scoutlife.org)
+> - Generally, the bulkier or thicker the plastic lure, the slower the buzzbait sinks, which makes it easier to get the lure on the surface and keep it there. (fishing.scoutlife.org)
 
 ## Gear and specs
 
@@ -110,6 +132,22 @@ source_count: 5
 - Medium-heavy/heavy baitcasting rod; typical braid 50-65 lb. (50-65 lb) [majorleaguefishing.com](https://majorleaguefishing.com/?p=161522)
 - Longer rod with full handle for long accurate casts. [tacklewarehouse.com](https://www.tacklewarehouse.com/learning-center/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
 - High-speed reel for getting blade turning and covering water. [tacklewarehouse.com](https://www.tacklewarehouse.com/learning-center/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A medium-heavy or heavy power rod with a fast taper is ideal for most buzzbait fishing situations. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A lighter power rod offers better control and casting when fishing open water or using a finesse buzzbait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A heavier rod provides the power necessary to cast accurately and pull fish away from thick cover like sticks and grass. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Most frog rods can also be used effectively as buzzbait rods to maintain a versatile tackle lineup. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A casting reel with an 8:1 to 9:1 gear ratio is recommended to cover water efficiently and engage the blades quickly. (8:1 – 9:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A 7:1 gear ratio may be preferred by some anglers to keep the buzzbait moving slower across the surface. (7:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Using a 200-size casting reel provides sufficient line capacity for long casts, especially when using heavier line. (200 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- A 40- to 50-pound braid provides a good balance of strength and castability for most buzzbait situations. (40-50 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Anglers should increase braid strength to 65 pounds when targeting fish around very heavy or nasty cover. (65 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Heavier 1/2-ounce buzzbaits are difficult to keep on the surface unless they feature dual props to provide extra lift. (1/2 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A 1/4-ounce buzzbait with a smaller prop is preferred when fishing around smaller baitfish like shad in the fall. (1/4 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A 3/8-ounce buzzbait is a recommended starting weight for general bass fishing. (3/8 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- Professional anglers prefer a heavy-power baitcasting rod and reel combo for fishing buzzbaits. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- Braided line with a test strength between 50 and 65 pounds is recommended for most buzzbait scenarios. (50-65 pound test) [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- Monofilament line should be at least 20-pound test if used instead of braided line. (20 pound test) [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- The angle of the top wire arm is critical for tracking, and small bends to the left or right can cause the bait to run off to one side. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Half-ounce is probably the most common buzzbait size. There are also 3/8- and 1/4-ounce models. (majorleaguefishing.com)
@@ -117,6 +155,22 @@ source_count: 5
 > - A medium-heavy or heavy baitcasting rod works best for throwing buzzbaits. (majorleaguefishing.com)
 > - Most anglers prefer a longer rod with a full handle for buzzbaits, as the extra length helps with making long and accurate casts. (tacklewarehouse.com)
 > - A high-speed gear ratio is essential for buzzbait fishing. (tacklewarehouse.com)
+> - for most situations, a medium-heavy or heavy power rod with a fast taper is ideal (tacklewarehouse.com)
+> - When fishing open water or using a finesse buzzbait, opting for a lighter power rod is going to offer better control and casting (tacklewarehouse.com)
+> - If you're faced with thick cover or using a bulky double buzzbait, a heavier rod will provide the power necessary to cast accurately and pull fish away from sticks and grass (tacklewarehouse.com)
+> - if you want your lineup to remain as versatile as possible, most frog rods also double as a buzzbait rod (tacklewarehouse.com)
+> - you'll want to use a casting reel with an 8:1 – 9:1 gear ratio so you can cover water efficiently and get the blades moving with the first turn of the reel handle (tacklewarehouse.com)
+> - Some anglers may prefer a 7:1 gear ratio to keep the buzzbait moving a little slower across the surface (tacklewarehouse.com)
+> - Try using a 200-size casting reel so you have plenty of capacity to make long casts, especially if you intend on using heavier line (tacklewarehouse.com)
+> - Under most circumstances, 40- to 50-lb braid provides a good blend of strength and castability for a buzzbait setup (tacklewarehouse.com)
+> - you can go ahead and up-size to 65 lb when targeting fish around really nasty cover (tacklewarehouse.com)
+> - It’s rare for me to use a 1/2-ounce buzzbait, since these heavier baits are harder to keep on top. That is, unless you’re using a double-prop bait. (fieldandstream.com)
+> - Anytime I’m fishing around smaller baitfish, like in the fall, for example, when the shad are small, I’ll drop back to a 1/4-ounce bait, which usually comes with a smaller prop. (fieldandstream.com)
+> - Start with a 3/8-ounce bait and go up or down from there if needed. (fieldandstream.com)
+> - A buzzbait can be fished on any type of conventional rod and reel – spinning, baitcasting or spin-casting – but a heavy-power baitcasting rod-and-reel combo is the top choice of the pros. (fishing.scoutlife.org)
+> - Braided fishing line is best in most scenarios because it’s very strong and doesn’t stretch. Use 50- to 65-pound test. (fishing.scoutlife.org)
+> - Monofilament line works well too, but it needs to be strong. Use 20-pound test. (fishing.scoutlife.org)
+> - The angle of the top wire arm is critical in how a buzzbait tracks on the surface. Tweaking it slightly to the left or right can cause the bait to run off to one side. (fishing.scoutlife.org)
 
 ## Retrieve and presentation
 
@@ -125,6 +179,12 @@ source_count: 5
 - Pause before setting the hook. [majorleaguefishing.com](https://majorleaguefishing.com/tips/the-buzz-is-back/)
 - After a miss, pause and let it sink. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 - Night: largest, slowest buzzbait; a double-prop is an option. [tacklewarehouse.com](https://www.tacklewarehouse.com/learning-center/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Buzzbaits sink when they hit the water, and action is created by reeling the lure across the surface. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Single-prop buzzbaits with a plastic quad blade buzz subtly across the surface, while those with large double blades and clackers are noisier. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Double-prop buzzbaits are loud and aggressive but offer more lift, allowing them to be reeled slowly across the surface. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Inline buzzbaits provide a more weedless approach that allows anglers to fish deeper into cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Varying retrieve speed and pumping the reel handle triggers reaction bites from bass that follow the lure closely. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Anglers should begin retrieving immediately after the cast lands to bring the sinking lure back to the surface quickly. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Cast it out, and as soon as it lands, start a fast retrieve to get the blade turning. (majorleaguefishing.com)
@@ -132,13 +192,27 @@ source_count: 5
 > - Another key to buzzbait success: Be patient with the hookset. (majorleaguefishing.com)
 > - If it bumps the bait and misses the hook, sometimes pausing to let the buzzbait sink down can convince the bass to strike again. (fishing.scoutlife.org)
 > - Try using the largest and slowest moving buzzbait you can when fishing after dark. (tacklewarehouse.com)
+> - they are one of the few topwater lures that sink when they hit the water, and action is created by reeling the lure across the surface (tacklewarehouse.com)
+> - Single-prop buzzbaits built with a plastic quad blade will subtly buzz across the surface, while single-prop buzzbaits with a large double blade and clacker may be some of the noisier options on the market (tacklewarehouse.com)
+> - Double-prop buzzbaits can be loud and aggressive, but they also offer more lift so they can be reeled slowly across the surface (tacklewarehouse.com)
+> - an inline buzzbait provides a more weedless approach that allows you to fish deeper into cover (tacklewarehouse.com)
+> - Bass are curious predators and will often follow closely behind the buzzbait before committing, so you should always vary your retrieve speed and pepper in a few pumps of the reel handle to trigger that reaction bite. (tacklewarehouse.com)
+> - When the bait lands, it’ll begin to sink, so the retrieve needs to begin immediately. Crank the reel quickly to bring the buzzbait back up to the surface. (fishing.scoutlife.org)
 
 ## Common mistakes
 
 - Bass often swipe; use a trailer hook and hesitate on the bite. [majorleaguefishing.com](https://majorleaguefishing.com/?p=161522)
+- Switching to 20- to 25-pound fluorocarbon or mono can improve hook-up ratios if braid causes the lure to pull away too quickly on strikes. (20-25 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Removing the soft plastic trailer completely can create more hook gap to improve hook-up ratios if bites are being missed. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- If a bass swipes at the lure and misses the hook, pausing to let the buzzbait sink can convince the fish to strike again. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- If a buzzbait is not tracking a straight line, the wire arm should be bent slightly to bring the lure back to center. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Be prepared because bass are notorious for swiping at a buzzbait, rather than engulfing the entire lure. (majorleaguefishing.com)
+> - if you find yourself pulling the lure away from fish too quickly when they strike, try switching from braid to 20- to 25-lb fluorocarbon or mono to slow reaction time and improve your hook-up ratio (tacklewarehouse.com)
+> - if you are missing a lot of bites, you may need to remove your soft plastic trailer completely to create more hook gap before attaching your sleeved trailer hook or a stinger treble hook (tacklewarehouse.com)
+> - If it bumps the bait and misses the hook, sometimes pausing to let the buzzbait sink down can convince the bass to strike again. (fishing.scoutlife.org)
+> - If the bait isn’t tracking a straight line, make small adjustments by bending the wire arm to bring it back to center. (fishing.scoutlife.org)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -151,6 +225,22 @@ source_count: 5
 - Loose cover: willow grass, reeds, bushes, dock posts, timber. [majorleaguefishing.com](https://majorleaguefishing.com/?p=161522)
 - Single hook guarded by arm/blade makes it fairly snag-resistant. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 - Skipping a buzzbait under docks. [majorleaguefishing.com](https://majorleaguefishing.com/tips/the-buzz-is-back/)
+- Buzzbaits are effective for covering shallow water and taking on miles of shoreline efficiently. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- The squeak and churning acoustics of a buzzbait are proven to infuriate bass and flush them out of cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- High-contrast color patterns are generally best for buzzbaits to help fish quickly spot and track the lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Solid white and black buzzbaits are long-standing favorites that work well regardless of season, water clarity, or time of day. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Shiny chrome or gold blades provide added flash and attraction when the sun is high in the sky. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- During the post-spawn, buzzbaits effectively imitate feeding or distressed bluegills to trigger bites from fry-guarding bass. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Buzzbaits are highly effective topwater lures when fish are shallow near submerged grass, flooded bushes, or standing timber. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html)
+- Traditional buzzbaits are effective from spring through fall when there is wind, cloud cover, or low light. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- Silver blades, heads, and translucent skirts are better suited for clear water, while intermediate colors work in dingy water. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- Black buzzbaits with black props are effective at night and during the daytime in summer. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- White skirts with chartreuse heads and gold blades are effective in muddy water conditions. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- Silver heads with shad-pattern skirts are preferred for stained to clearer water conditions. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A 1/4-ounce buzzbait with a white skirt and silver prop is suitable for fall fishing. (1/4 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- A 1/4-ounce buzzbait with a bluegill skirt and gold blade works well in summer when fish are feeding on bluegill. (1/4 ounce) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait)
+- The buzzbait is effective for fishing along shallow shorelines at a fast pace. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
+- Trailer hooks are recommended for most conditions unless the lure is being fished through extremely heavy cover. [fishing.scoutlife.org](https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - as long as the water is about 55 degrees or warmer (majorleaguefishing.com)
@@ -162,6 +252,22 @@ source_count: 5
 > - scattered willow grass, reeds, flooded bushes, dock posts and standing timber. (majorleaguefishing.com)
 > - a buzzbait can usually slip through grass and woody branches without snagging. (fishing.scoutlife.org)
 > - If you come across the dock, I can skip the buzzbait under the walkway or even under the little pontoon floats (majorleaguefishing.com)
+> - One of the best tools for effectively covering shallow water, buzzbaits allow anglers to take on miles of shoreline efficiently (tacklewarehouse.com)
+> - the obnoxious squeak and churning acoustics of a buzzbait are proven to infuriate bass and flush them out of cover (tacklewarehouse.com)
+> - Color selection for buzzbaits can be subjective or specific to a particular body of water, but generally speaking, it's best to stick to high-contrast color patterns so fish can quickly spot and track down your lure. (tacklewarehouse.com)
+> - Over the years, solid white and black colored buzzbaits have emerged as long-standing favorites no matter the season, water clarity, time of day, or any other factors you may be considering. (tacklewarehouse.com)
+> - Buzzbaits with shiny chrome or gold blades deliver added flash and attraction when the sun gets high, while painted-blade buzzbaits can provide some added distinction in low light or dirty waters. (tacklewarehouse.com)
+> - During the post-spawn, a buzzbait is great at imitating a feeding or distressed bluegill, so try experimenting with some green pumpkin and chartreuse combinations to trigger bites from fry-guarding bass during the spawn. (tacklewarehouse.com)
+> - Anytime you have submerged grass, flooded bushes, standing timber, or any kind of overhanging cover, the buzzbait is a highly effective and versatile topwater lure that should not be ruled out when the fish are shallow. (tacklewarehouse.com)
+> - These are great baits to use from spring through fall anytime there’s a little wind, cloud cover, or low light. (fieldandstream.com)
+> - Silver blades, silver heads, and translucent or natural color skirts work better in clear water. Look for something in between when fishing in dinghy water. (fieldandstream.com)
+> - Black buzzbaits with black props work well at night and are a good choice during the daytime in the summer, too. (fieldandstream.com)
+> - I keep a 3/8-ounce Lunker Lure with a white skirt and a chartreuse head and gold blade on in muddy water. (fieldandstream.com)
+> - When I’m in stained to clearer water, I like the 3/8-ounce Damiki MTB Noisy B clacker buzzbait with a silver head and a shad patter skirt. (fieldandstream.com)
+> - In the fall, I’ll go with a 1/4-ounce/white skirt/silver prop combo. (fieldandstream.com)
+> - In the summer, when the fish are on bluegill and mayfly hatches, I’ll sometimes go with a 1/4-ounce/bluegill skirt/gold blade combo. (fieldandstream.com)
+> - The buzzbait is a fantastic lure for fishing along a shallow shoreline at a fast pace, whether fished from a canoe, kayak or boat, or by walking the shoreline. (fishing.scoutlife.org)
+> - Unless the lure is being fished through extremely heavy cover, leave the trailer hook on to bait. (fishing.scoutlife.org)
 
 ## Deep dive (AI-generated analysis)
 
@@ -288,6 +394,7 @@ source_count: 5
 > - Tackle Warehouse Learning Center - Summer Night Buzzbait Patterns & Techniques: https://www.tacklewarehouse.com/learning-center/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html (quality: medium)
 > - Field & Stream - How to fish a buzzbait: https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/how-to-fish-a-buzzbait (quality: medium)
 > - Scout Life - Bass Angler Tackle Box: Buzzbaits: https://fishing.scoutlife.org/bass-anglers-tackle-box-buzzbaits/ (quality: low)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/buzzbait-patterns-techniques-for-bass-fishing.html (quality: medium)
 
 ---
 

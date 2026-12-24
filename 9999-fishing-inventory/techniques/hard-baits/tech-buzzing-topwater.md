@@ -48,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 10
-claim_count: 19
+claim_count: 82
 ai_claim_count: 13
-source_count: 5
+source_count: 10
 ---
 # Buzzing Topwater (Pop-R Style)
 
@@ -61,13 +61,26 @@ source_count: 5
 [**Technique**:: Buzzing Topwater (Pop-R Style)]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 10]
-[**Cited-claims**:: 19]
+[**Cited-claims**:: 82]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]]
 > - water: clear
 > - cover: grass-edges, stumps, docks
 > - forage: bluegill, shad
+
+## Rigging and setup
+
+- Bending barbs down on the lures reduces the chance of injuring fish that are intended for release. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist)
+- The lure features a cupped mouth designed to be blooped or chugged. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The lure features a boot-shaped tail designed to gurgle in various ways, from a steady pitter-patter to a hard-charging thump. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The frog's legs should not be trimmed when using this specific retrieve method. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - I like to bend barbs down on these lures to reduce the chance of injuring fish that you want to release (1source.basspro.com)
+> - Cupped mouth can be “blooped” or chugged (outdoorlife.com)
+> - That’s because the boot-shaped tails can be made to gurgle in all sorts of seductive ways, from a steady pitter-patter to a hard-charging thump. (outdoorlife.com)
+> - With this retrieve, I do not trim the frog’s legs, and I still move the lure with the rod, not the reel. (myfwc.com)
 
 ## Gear and specs
 
@@ -77,6 +90,18 @@ source_count: 5
 - Sinking fluorocarbon is a poor choice for poppers. [flwfishing.com](https://www.flwfishing.com/tips/2015-09-23-poppers-for-matted-grass)
 - The original Pop-R P60 is 2 1/2 in and 1/4 oz, light enough to appeal to fussy fish yet castable on baitcasting gear. (0.25 oz) [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
 - The Heddon Torpedo's aerodynamic shape lets anglers make long accurate casts. [tacklewarehouse.com](https://www.tacklewarehouse.com/Heddon_Torpedo_Propbait/descpage-HT.html)
+- The recommended lure is the P71 Pop-R, which is 3 1/8 inches long and weighs 9/16 ounce. (3 1/8 inches) [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- The lure is constructed from butyrate to provide a low-pitched rattle and specific resting posture. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Shad-like colors such as Silver/Black, Bone, and Tennessee Shad are recommended for fishing the shad spawn. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- The P71 Pop-R weighs 9/16 ounce and is built from butyrate to create a low-pitched rattle and specific action. (0.5625 ounce) [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- A six and a half to seven foot medium action rod with a limber tip is recommended for fishing this topwater lure. (6.5-7 feet) [ontheline.beehiiv.com](https://ontheline.beehiiv.com/p/tips-for-the-classic-rebel-pop-r-by-mark-bilbrey)
+- Heavy 12 to 15 pound test monofilament line performs best with the recommended medium action soft tip rod. (12-15 lb test) [ontheline.beehiiv.com](https://ontheline.beehiiv.com/p/tips-for-the-classic-rebel-pop-r-by-mark-bilbrey)
+- A rod of 6-7 feet with a flexible tip but enough mid-section stiffness to drive the hook home is recommended. (6-7 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist)
+- The Shower Blows topwater plug comes in sizes of 77.7, 105, 125, and 150 millimeters. (77.7-150 mm) [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The Shower Blows features a built-in tungsten weight system that aids casting distance and creates a fish-attracting knock. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Mono line is often the best choice for topwater baits because it floats, though heavy braid is preferred for frogs. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- A recommended setup for frog fishing includes a seven-foot four-inch medium-heavy to heavy action rod with a high-speed reel. (7'4" length) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Conventional anglers can effectively cover water using paddle-tailed plastic buzzbaits for topwater bass fishing. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - I throw these baits on medium-light to medium power, medium-action rods loaded with 10-pound braided line, which allows for incredible casting distances. (midwestoutdoors.com)
@@ -85,6 +110,18 @@ source_count: 5
 > - Sinking fluorocarbon is no good. (flwfishing.com)
 > - the P60 Pop-R is 2 1/2 inches long and weighs 1/4 ounce. (lurenet.com)
 > - The aerodynamic shape allows anglers to perform long distance casts with ease and precision. (tacklewarehouse.com)
+> - Blaylock’s Pop-R of choice for spring bass fishing is the P71 Pop-R , which is 3 1/8 inches long, weighs 9/16 ounce, and is built from butyrate. (lurenet.com)
+> - The butyrate construction is important for a low-pitched rattle and for the lure’s resting posture and action. (lurenet.com)
+> - Shad-like colors, such as Silver/Black, Bone and Tennessee Shad, are the ticket for fishing the shad spawn. (lurenet.com)
+> - the P71 is built from butyrate to create a low-pitched rattle and the right action. Its 9/16-ounce weight makes it easy to cast accurately. (lurenet.com)
+> - With a six and a half to seven foot medium action rod with a limber tip is the best for these top water lures (ontheline.beehiiv.com)
+> - The medium action soft tip performs even better with a heavy 12 –15 lb test monofilament line (ontheline.beehiiv.com)
+> - Use a rod of 6-7 feet with a flexible tip, but enough stiffness in the mid-section to drive the hook home (1source.basspro.com)
+> - Sizes: 77.7, 105, 125 and 150 millimeters (outdoorlife.com)
+> - There’s also a built-in tungsten weight system which helps casting distance and creates a fish-attracting knock for times when sight feeding alone is not the ticket. (outdoorlife.com)
+> - Mono floats and is often the best choice for topwater baits. The exception is frogs, where heavy braid is the best option. (outdoorlife.com)
+> - I like a seven-foot four-inch, medium-heavy to heavy action rod with a high speed reel loaded with 50 to 65 lb braided line for frog fishing. (myfwc.com)
+> - Conventional anglers can cover a lot of water with paddle-tailed plastic buzzbaits. (myfwc.com)
 
 ## Retrieve and presentation
 
@@ -95,6 +132,25 @@ source_count: 5
 - Tackle Warehouse says the Torpedo works at any retrieve speed, so vary speed and cadence until a pattern emerges. [tacklewarehouse.com](https://www.tacklewarehouse.com/Heddon_Torpedo_Propbait/descpage-HT.html)
 - One MLF pro's popper sequence: short chugs, a long pause, then a steady retrieve all the way back to the boat. [flwfishing.com](https://www.flwfishing.com/tips/2015-09-23-poppers-for-matted-grass)
 - For shad-spawn bass, keep a Pop-R moving with snaps and sweeps and a tight line, moving forward more than walking. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Anglers should use roll casts or sidearm deliveries to land the lure gently in tight spots near cover. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Twitching the lure a few times makes it walk in place, and if no strike occurs, the angler should reel back and recast. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Anglers can vary rod movements and line tightness to make the lure walk, pop, or chug to trigger different bass reactions. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- A chug is created with a longer, slower rod sweep to imitate feeding fish and orient bass toward the bait. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- After a chug, pause the lure briefly, then pop it or walk it with a few twitches to imitate a baitfish. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Cast into tight spots, work the lure through the prime zone, then reel it back quickly to cast to the next target. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- For bass in ambush mode on gravel bars, use quick presentations with a mix of short snaps and harder splashes. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- The correct wrist action on the rod tip is the secret to creating the pop, chug, and spitting water effects. [ontheline.beehiiv.com](https://ontheline.beehiiv.com/p/tips-for-the-classic-rebel-pop-r-by-mark-bilbrey)
+- In warm water, the time between pops should be shortened, while longer pauses are better as water cools in fall. [ontheline.beehiiv.com](https://ontheline.beehiiv.com/p/tips-for-the-classic-rebel-pop-r-by-mark-bilbrey)
+- Anglers often rely too heavily on a pop-and-pause cadence, making noise and then resting the lure. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Casting parallel to docks or sea walls keeps the popper in the strike zone throughout the cast. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Effective retrieve methods include chugging slowly, moving quickly to create commotion, or letting the lure sit and wiggle. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- The lure can be worked by letting ripples dissipate and slowly popping it, or by skipping it along the surface to mimic a fast-fleeing shad. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The Shower Blows plug is best worked by skittering it at high speeds when bass are chasing schooled-up baitfish. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The Sprinker tail rotates on a free-spinning swivel when reeled at any consistent speed, creating sound that attracts fish from afar. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Anglers can trim the extra-long legs of the SPRO Bronzeye to be short or uneven to improve walking ability. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- A steady and fairly fast presentation is the most common retrieve style used when fishing a frog across floating vegetation. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- The lure is moved using the rod rather than the reel, with the rod tip kept down and continually jerking. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- The 'walk the frog' technique is used to create strikes in open water, under overhanging trees, next to brush, or under docks. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - If you cast out a popper and reel it back quickly (without popping), its scooped mouth will still grab water and throw it out to sides. (outdoorlife.com)
@@ -104,28 +160,108 @@ source_count: 5
 > - Deadly at any rate of retrieval, the Heddon Torpedo is best utilized through varying your speed and cadence (tacklewarehouse.com)
 > - I often start out with a few short chugs, one long pause and then a steady retrieve all the way back to the boat (flwfishing.com)
 > - The Pop-R should keep moving with a mix of quick snap and sweeps and the line kept tight so the bait moves forward, more so than walking. (lurenet.com)
+> - The weight is important because he wants to be able to make highly accurate casts, often with roll cast or sidearm delivery that allows the lure to land very gently in tight spots that are close to cover. (lurenet.com)
+> - I cast to a high-percentage spot and then twitch it a few times to make it walk in place,” Blaylock said. “If nothing hits it, I reel back and cast to the next target.” (lurenet.com)
+> - By varying rod movements and line tightness, he can make a Pop-R walk, pop or chug, and within any of those basic presentations are wide variances in sharpness and lengths of movements and in the speed of the overall presentation. (lurenet.com)
+> - The chug, which is accomplished with a longer, slower sweep of the rod, imitates feeding fish to get bass’ attention and cause them to orient toward the bait. (lurenet.com)
+> - Then he’ll pause it for a moment and pop it or walk it with a few twitches to imitate a baitfish. (lurenet.com)
+> - He casts into tight spots and works his lure through what he considers he prime zone, and then he reels it back quickly and casts to the next target he has chosen. (lurenet.com)
+> - Bass feeding on gravel bars or holding behind ledges in shoal areas tend to be in ambush mode, so quick presentations with a mix of short snaps and harder splashes typically produce the best results. (lurenet.com)
+> - The secret to correctly getting the Pop-R to create the “pop” and “chug” sound and the “spitting water” effect is all in the action of the wrist as you move the rod tip (ontheline.beehiiv.com)
+> - In warm water shorten the time between the pops, and as the water cools down near fall longer pauses between pops produces better results (ontheline.beehiiv.com)
+> - The thing is, anglers lean too heavily into a pop-and-pause cadence; make a little noise, give it a little rest. (outdoorlife.com)
+> - By casting parallel to a dock or sea wall, each chug of your popper will keep it in the strike zone, giving any bass in the area a chance to eat it throughout the entirety of your cast. (outdoorlife.com)
+> - You can chug it slowly, speedily move it to create commotion, or simply letting it sit and wiggle will still produce bites. (outdoorlife.com)
+> - You can throw it out, let the ripples dissipate, and then slowly pop it, or alternatively, you can skip it along the surface like a fast-fleeing shad. (outdoorlife.com)
+> - Multiple topwaters in one package, the Shower Blows can be walked or popped, but it’s best when skittered at high speeds for bass chasing schooled-up baitfish. (outdoorlife.com)
+> - Reeled at any consistent speed, the tail rotates on a free-spinning swivel, and creates a sound that calls fish from afar. (outdoorlife.com)
+> - The living rubber legs match the many colors and are left extra-long so that you can trim them to your liking—some anglers like them short or uneven for better walking abilities. (outdoorlife.com)
+> - The type of retrieve most often used with a frog is a steady and fairly fast presentation across floating and matted vegetation. (myfwc.com)
+> - I still move the lure with the rod, not the reel. The rod tip is down and continually jerking. (myfwc.com)
+> - With this setup I can “walk the frog” to create numerous strikes in open water, underneath overhanging trees, next to brush or under docks. (myfwc.com)
 
 ## Common mistakes
 
 - Over-relying on pop-and-pause is a common limitation. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/)
 - Two-treble prop baits are not weed-friendly; fish them in weed-free water. [midwestoutdoors.com](https://midwestoutdoors.com/?p=236486)
 - Big prop baits can spook bass in clear water where smaller props draw them. [midwestoutdoors.com](https://midwestoutdoors.com/?p=236486)
+- A common mistake is failing to miniaturize surface lures when bass are in a finicky or skittish mood. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist)
+- A common error is assuming a popper needs time to call fish in from a distance, leading to excessive pausing. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Using a trailing lure that is too heavy can be a mistake when rigging the up-and-down popper setup. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Anglers should be cautious near dock poles because bass often retreat to shade quickly after striking. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Using the lure year-round is not ideal in most locations. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Anglers should use long-nosed pliers because the hard topwater lure often lodges deep in the back of the fish's throat. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The Jackall Gavacho does not perform as well in really thick vegetation because its cupped face does not come through cover as cleanly as a pointed head. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Using a noisy lure can give bass fair warning and act as a turnoff if the goal is a reaction bite. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - anglers lean too heavily into a pop-and-pause cadence; make a little noise, give it a little rest. (outdoorlife.com)
 > - These baits that often have two sets of trebles are not weed-friendly, so weed-free waters are your target areas. (midwestoutdoors.com)
 > - smaller prop baits have a more positive draw than the more intense action of large propped (midwestoutdoors.com)
+> - But for some reason, many anglers don't carry this miniaturization over to their surface lure fishing. That's a big mistake. (1source.basspro.com)
+> - The mistake anglers make is thinking a popper needs time to call fish in from a distance, so we pop a bit and stop. (outdoorlife.com)
+> - Now you can add a trailing lure to the leader, but the trick is making sure it’s not too heavy. (outdoorlife.com)
+> - Pay close attention when fishing near docks though, as bass will likely try to eat the popper and return to shade quickly, and dock poles aren’t typically very forgiving. (outdoorlife.com)
+> - Not ideal 12 months out of the year in most places (outdoorlife.com)
+> - Just make sure you invest in a good set of long-nosed pliers because you’ll often find this hard topwater lure in the back of your fish’s throat. (outdoorlife.com)
+> - The only time it doesn’t shine is in really thick vegetation because the cupped face doesn’t come through cover as cleanly as the pointed head of a walking frog. (outdoorlife.com)
+> - On the flip side, if you’re aiming for a reaction bite, it can also give them fair warning, a possible turnoff. (outdoorlife.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - Pop-R bite heats up in spring, when bass are shallow near cover. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
 - Small props stand out on small waters. [midwestoutdoors.com](https://midwestoutdoors.com/?p=236486)
 - Poppers excel when bass roam grass edges hunting bait pushed shallow. [flwfishing.com](https://www.flwfishing.com/tips/2015-09-23-poppers-for-matted-grass)
+- During the shad spawn, bass feed heavily at first light around riprap, hard-bottom areas, and points. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Spring is when creek and river topwater action heats up, making it ideal for popping over shoals and gravel bars. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Downsizing to a Teeny Pop-R is recommended for many moving water situations to produce more fish, including bonus species. [lurenet.com](https://www.lurenet.com/blog/topwater-fishing-strategies-how-to-fish-the-rebel-pop-r-for-spring-bass/)
+- Anglers should target situations where bass are holding at depths of six feet or less. (6 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist)
+- Effective cover targets include flats, points, shoals, shelves, vegetation edges, stumps, rocks, riprap, docks, and bridge pilings. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist)
+- In clear water, overly aggressive chugging can scare fish, so gentle nudges are preferred to attract them. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- This technique is recommended for use during the spring and summer seasons. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- The Shower Blows is ideal for largemouth and spotted bass herding blueback herring, a technique recognized by anglers in the Carolinas. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- The Deps Slither K is recommended for times when a standard-sized frog is too much for finicky fish. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Water clarity and sky conditions significantly impact how the lure's color is perceived by the bass. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Darker colors are recommended for dark water, while lighter colors are better suited for clear water. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Bass are known to eat topwater baits from spring through fall. [outdoorlife.com](https://www.outdoorlife.com/how-to-tackle-topwater-bass/)
+- Bass can be caught on frogs in various covers including rocks, sea walls, grass, laydowns, and even open water without visible cover. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Frogs can be successfully fished in open water without the need for matted grass or lily pads. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Surface lure fishing works best when water temperature is at least 70 degrees. (70 degrees) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Anglers should target shallow depths less than five feet for surface action. (5 feet) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Bass are more likely to feed and strike during weather changes such as barometric drops or approaching storms. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- A warming trend following a cold front can influence bass to feed. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Spring has extra virtues that make it especially good, though, along with being the time when the Pop-R bite first heats up each year. (lurenet.com)
 > - Small prop baits also seem to stand out on small bodies of water. (midwestoutdoors.com)
 > - They are especially good this time of year when bass are roaming the edges of grass and hunting for schools of bait that are pushing shallow. (flwfishing.com)
+> - Bass stack up and feed heavily when shad are spawning, usually at first light, around riprap or hard-bottom areas and often atop points. (lurenet.com)
+> - Spring is also the time when creek and river topwater action heats up, and there’s no better way to summon stream smallmouths and spotted bass to the surface than by popping a Pop-R over shoals and gravel bars and in eddies. (lurenet.com)
+> - for many moving water situations, downsizing slightly to a Teeny Pop-R will produce more fish, possibly including a mix of “bonus species.” (lurenet.com)
+> - Look for situations where bass are 6 feet deep or less. (1source.basspro.com)
+> - Flats, points, shoals, shelves, vegetation edges, stumps, rocks, riprap, docks and bridge pilings are all good targets. (1source.basspro.com)
+> - When fish are tuned into bugs, too aggressive of a chug can scare them faster than attract them, especially in clear water. (outdoorlife.com)
+> - A popper is a must-have topwater lure for any serious angler looking to get in on the topwater action this spring and summer. (outdoorlife.com)
+> - anglers in the Carolinas recognized that they’re also ideal for when largemouth and spotted bass are herding blueback herring. (outdoorlife.com)
+> - There are times when a standard-sized frog is too much for finicky fish, and that’s when you want the Slither K. (outdoorlife.com)
+> - Either way, remember that water clarity and sky conditions will impact how a “perfect” color is perceived. (outdoorlife.com)
+> - Use darker colors in dark water, lighter colors in clear water, and forage-specific colors when bass are keyed on a specific food source. (outdoorlife.com)
+> - Bass eat topwater baits from spring through fall. (outdoorlife.com)
+> - Because I have caught bass on rocks, sea walls, grass, laydowns, and even in open water without any visible cover, I want to put everything in my favor that I can when that strike comes. (myfwc.com)
+> - Although they certainly work great in the heavy stuff, you really don’t need matted grass or lilly pads—you really don’t need any type of cover at all. I have a lot of success throwing frogs in open water. (myfwc.com)
+> - You need warm water, 70 degrees and up for your best surface-lure fishing. (myfwc.com)
+> - Target shallow depths less than five feet and focus on ambush points—a stump, rock or any type of a grassy point. (myfwc.com)
+> - Another condition that causes bass to feed quite often is weather change, such as a barometric drop, an approaching storm or possibly cloud cover which moved in—all of which affect atmospheric pressure and temperature. (myfwc.com)
+> - Another thing that could influence bass to feed would be a warming trend after a cold front. (myfwc.com)
+
+## Florida notes
+
+- Bass can be caught on frogs year-round in Florida waters. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Canals in Florida lakes are effective spots for frog fishing because bass relate to them year-round and are attracted to the cooler water found there. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - I catch bass on frogs 12 months out of the year here in Florida. (myfwc.com)
+> - Canals are common structural features in many of Florida’s lakes, and the bass relate to the canals year round. Bass are attracted by the cooler water that can be found in the canals, especially in the warmer months. (myfwc.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -268,6 +404,11 @@ source_count: 5
 > - MLF - Poppers for Matted Grass: https://www.flwfishing.com/tips/2015-09-23-poppers-for-matted-grass (quality: high)
 > - MidWest Outdoors - Small-Prop Revival: https://midwestoutdoors.com/?p=236486 (quality: medium)
 > - Tackle Warehouse - Heddon Torpedo: https://www.tacklewarehouse.com/Heddon_Torpedo_Propbait/descpage-HT.html (quality: high)
+> - ontheline.beehiiv.com: https://ontheline.beehiiv.com/p/tips-for-the-classic-rebel-pop-r-by-mark-bilbrey (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/6189/4-tiny-topwaters-finicky-bass-cant-resist (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-popper/ (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/how-to-tackle-topwater-bass/ (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/ (quality: medium)
 
 ---
 

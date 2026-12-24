@@ -45,9 +45,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 17
+claim_count: 52
 ai_claim_count: 15
-source_count: 5
+source_count: 8
 ---
 # Slow-Sink Shad (Suicide Shad Style)
 
@@ -58,7 +58,7 @@ source_count: 5
 [**Technique**:: Slow-Sink Shad (Suicide Shad Style)]
 [**Family**:: Swimbaits and Flukes]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 17]
+[**Cited-claims**:: 52]
 
 ## Rigging and setup
 
@@ -69,6 +69,13 @@ source_count: 5
 - Solid (not hollow) body, classic Basstrix-like shape. [tackletour.com](https://tackletour.com/reviewbigbitesuicideshad.html)
 - Swimbait heads are easy but not weedless. [tackletour.com](https://tackletour.com/reviewbigbitesuicideshad.html)
 - Reviewer also used it as a trailer on jigs, spinnerbaits, buzzbaits. [tackletour.com](https://tackletour.com/reviewbigbitesuicideshad.html)
+- Finesse paddle tails can be rigged on swimbait heads, ball heads, extra-wide gap hooks, or drop shot rigs. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Weedless belly weighted hooks are preferred for fishing through brush, grass, or heavy vegetation to prevent snags. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Weighted swimbait hooks often feature a spinner blade on the belly to add flash and vibration to the presentation. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- For marking schools of fish in deeper water, paddle tails can be rigged on the back of a Tokyo rig or wobble head. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Apply glue to the nose of the swimbait and the inside of the jig head to secure the paddle tail. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Add a stinger hook extending toward the back of the paddle tail to reduce short strikes from non-committal fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- To rig a paddle tail swimbait with an exposed top hook, slide the hook into the nose and poke it through the back so the base rests against the nose. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Suicide Shad features a super thin tail section and round paddle tail that will swim with the slowest retrieve. (landbigfish.com)
@@ -78,6 +85,13 @@ source_count: 5
 > - Where the Suicide Shad differs from the Basstrix is that this bait isn't hollow. (tackletour.com)
 > - Swimbait heads are an easy way to rig baits like this but they are not weedless (tackletour.com)
 > - as a trailer on jigs, spinnerbaits and buzzbaits (tackletour.com)
+> - Anytime the fish appear to be keyed in on smaller baitfish, a finesse paddle tail is a great option, offering anglers endless light-line rigging options, including swimbait heads, ball heads, small extra-wide gap hooks, or even on a drop shot. (tacklewarehouse.com)
+> - When fishing areas with brush, grass, or heavy vegetation, weedless belly weighted hooks are often a great choice, as they come through wood, grass, and all kinds of cover with ease. (tacklewarehouse.com)
+> - Weighted swimbait hooks are also commonly offered with a spinner blade attached to the belly to add an extra element of flash and vibration to your presentation. (tacklewarehouse.com)
+> - If you are marking schools of fish holding in deeper water, consider alternate rigging methods like using your jig rod and rigging a paddle tail on the back of a Tokyo rig or wobble head. (tacklewarehouse.com)
+> - To better secure your paddle tail to your swimbait head, add a little glue to the nose of your swimbait and the inside of the jig head. (tacklewarehouse.com)
+> - Put simply, a stinger hook is an additional single or treble hook that extends toward the back of your paddle tail to reduce short strikes from non-committal fish. (tacklewarehouse.com)
+> - To rig this style yourself, simply slide the hook into the nose of the bait and poke the hook through the back so the base of the hook lays against the nose of the bait. (mysterytacklebox.com)
 
 ## Gear and specs
 
@@ -86,6 +100,16 @@ source_count: 5
 - Available in 3.5, 5 and 7 inch. (3.5, 5, 7 in) [landbigfish.com](https://www.landbigfish.com/BigBiteBaits/Suicide-Shad-Swimbait)
 - Walleye angler: heavier jig heads for deeper structure and current. [anglingedge.com](https://anglingedge.com/big-paddle-tails-walleyes/)
 - Match jig weight to depth, current, speed. [anglingedge.com](https://anglingedge.com/big-paddle-tails-walleyes/)
+- A 7'3" to 7'6" medium-power, fast-tapered spinning rod is ideal for finesse paddle tails to allow quick tip loading for hooksets. (7'3"-7'6" feet) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- A 1000 to 3000 size spinning reel is recommended for this light-line finesse tactic to balance line capacity and casting comfort. (1000-3000 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- A casting reel with a 7:1 gear ratio allows for variable retrieve speeds, while a 6:1 ratio helps anglers slow down their presentation. (7:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Casting reels in the 150 to 200 size range provide sufficient line capacity for long casts and fishing deeper water with mid-size baits. (150-200 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- For targeting suspended fish, a straight fluorocarbon setup in the 6 to 10 pound range provides a faster fall rate to reach depth quickly. (6-10 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Twelve-pound fluorocarbon line is considered the standard sweet spot for fishing most standard-size paddle tail swimbaits. (12 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Use 2- to 4-inch paddle tail swimbaits when bass are keyed in on fry and small baitfish. (2-4 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Use 5-, 6-, or 7-inch swimbaits when bass are chasing larger threadfin or shiner. (5-7 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Lead head weights of one-eighth and one-quarter ounce are considered most appropriate for swimming grub applications. (1/8 and 1/4 ounce) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
+- Grubs with ribbed bodies are ideal for swimming because the ribs move water and create subtle vibrations that attract bass. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Owner's Twistlock JigRig in 2/0 for the 3.5" Suicide Shad and 4/0 for the 5.5" (tackletour.com)
@@ -93,31 +117,77 @@ source_count: 5
 > - Sizes: 3.5": 5 per pack 5": 4 per pack 7": 2 per pack (landbigfish.com)
 > - Heavier jig heads become essential when fishing deeper structure, stronger current (anglingedge.com)
 > - your jig weight should match the depth, current, and speed you want to fish (anglingedge.com)
+> - A slightly longer 7'3"–7'6" medium-power, fast-tapered spinning rod would be ideal, as it allows the rod tip to load up quickly for positive hooksets. (tacklewarehouse.com)
+> - Any 1000–3000 size spinning reel can be used here based on preference; just try to balance your line capacity with a reel size that you feel comfortable using to make repeated casts. (tacklewarehouse.com)
+> - A casting reel with a 7:1 gear ratio allows you to speed up or slow down your retrieve when needed, but if you tend to fish a little fast, a 6:1 gear ratio is a great choice when you need to force yourself to slow down. (tacklewarehouse.com)
+> - Line capacity is crucial for making long casts and fishing deeper water, so look for a casting reel in the 150–200 size when using mid-size paddle tails to allow you to make a long cast and fish it deeper when needed. (tacklewarehouse.com)
+> - In certain situations, like when you're targeting suspended fish, a straight fluorocarbon setup provides a faster rate of fall that helps small baits reach their targeted depth a little quicker. Any fluorocarbon in the 6- to 10-lb range should suffice for such scenarios. (tacklewarehouse.com)
+> - Most anglers prefer the translucent properties of fluorocarbon line in the 8- to 20-lb range, with 12 lb being the sweet spot for a 'standard' size paddle tail in most situations. (tacklewarehouse.com)
+> - If bass are keyed in on fry and small baitfish, the smaller 2- to 4-inch paddle tail swimbaits are a good starting point. (tacklewarehouse.com)
+> - If bass are chasing down larger threadfin or shiner, opting for larger 5-, 6- and even 7-inch swimbaits will like be the key for success. (tacklewarehouse.com)
+> - I find 1/8 and 1/4 ounce lead heads to be most appropriate for swimming grub use. (1source.basspro.com)
+> - Grubs with a ribbed body, like Bass Pro Shops Squirmin' Grub , are ideal, as the ribs move a bit of water, possibly giving off subtle bass-attracting vibrations. (1source.basspro.com)
 
 ## Retrieve and presentation
 
 - Thin-tailed solid paddle tails keep action at slowest speeds (different bait; illustrates category). [majorleaguefishing.com](https://majorleaguefishing.com/uncategorized/2015-11-25-fishing-101-soft-plastic-swimbaits/)
 - 3.5 in paddle tail gives modest vibration; source is walleye-focused. [anglingedge.com](https://anglingedge.com/big-paddle-tails-walleyes/)
+- Reel the lure close to the bottom to ensure it stays within the strike zone. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Use a quick retrieve with erratic pauses when fishing shallower in warmer water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Fish deeper with a slower, more deliberate retrieve during winter when fish are slow and lethargic. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- The optimal retrieve method is slow rolling the bait near the bottom, as most baitfish stay low in the water column. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- The lure can be worked at various speeds, including slow rolling, popping, or burning across the surface in shallow areas. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- A straight, steady retrieve is the most productive method for working a swimming grub, allowing the fish to track the bait easily. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The ribbed Keitech has a very thin tail and paddle, for plenty of action even at the slowest retrieve speed. (majorleaguefishing.com)
 > - The 3.5-inch profile is an ideal meal size, while the paddle tail creates just enough vibration and natural swimming action to trigger fish without overwhelming them. (anglingedge.com)
+> - Typically, the key to getting bites involves focusing on reeling the lure close to the bottom, so you'll want to have some bottom contact during your retrieve to ensure the lure is staying within the strike zone. (tacklewarehouse.com)
+> - When fishing the bait shallower in warmer water, a quick retreive involving erratic pauses will provide the inconsistency and speed necessary to get fish to bit. (tacklewarehouse.com)
+> - In the dead of winter when fish are slow and lethargic, fishing deeper with a slower, more deliberate retrieve is your best bet at conjuring a bite. (tacklewarehouse.com)
+> - A paddle tail swimbait is very versatile, but works best when slow rolled near the bottom. While it is common to see baitfish at the top of the water, most of the time they stick to the bottom. (mysterytacklebox.com)
+> - You can slow roll the bait on the bottom, pop the bait as you reel it in, and even burn the bait across the top of the water in shallow areas. (mysterytacklebox.com)
+> - Typically I've found a straight retrieve, one easy to track by the fish, to be most productive. (1source.basspro.com)
 
 ## Common mistakes
 
 - Hook slots reduce snags and raise hookup ratio on solid paddle tails. [majorleaguefishing.com](https://majorleaguefishing.com/uncategorized/2015-11-25-fishing-101-soft-plastic-swimbaits/)
+- Anglers should trim off about a quarter inch of the grub's head and re-rig it when it gets torn up from bites to continue catching fish. (quarter inch) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - hook slots on some models prevent snags and increase hookup ratio (majorleaguefishing.com)
+> - As the bait gets torn up from bass bites, neatly trim off about a quarter inch of the grub's head and re-rig it. (1source.basspro.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - 3.5 in class works when bass key on small baitfish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/paddle-tail-swimbait-patterns-techniques.html)
 - Solid paddle tails fish deep or shallow, through grass/wood, skipped under docks. [majorleaguefishing.com](https://majorleaguefishing.com/uncategorized/2015-11-25-fishing-101-soft-plastic-swimbaits/)
+- Finesse paddle tails are effective when fish are keyed in on smaller baitfish, while mid-size tails match medium-sized forage like threadfin shad. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Use translucent colors with flake when the sun is high or the water is gin clear. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Translucent, flake-heavy colors are most effective in clear water and bright conditions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Solid colors like black, white, or chartreuse create a stronger profile in low-light or stained water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Matching the bait color to the season and primary forage helps increase bite rates. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html)
+- Paddle tail swimbaits are effective year-round in any water conditions because they imitate baitfish better than other lures. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- White is a recommended starting color for paddle tail swimbaits as it mimics natural shad that fish are willing to eat. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- The technique is most effective during late winter and early spring when bass are actively feeding near spawn time. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- The lure performs best when bass are feeding on schooling baitfish, are schooled in open water, or are holding on points. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- The technique is adaptable and effective in deep water, shallow water, on points, in open water, and on structure. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig)
+- Swimming grubs perform especially well in slightly stained water rather than clear water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Anytime the fish appear to be keyed in on smaller baitfish, a finesse paddle tail is a great option (tacklewarehouse.com)
 > - They can be fished deep or shallow, through grass or wood, skipped under docks, or on an umbrella rig. (majorleaguefishing.com)
+> - Anytime you have threadfin shad, baitfish, or any kind of medium-sized forage in your waters, upsizing your paddle tail to a 'standard' or mid-size swimbait in the 4" to 6" range not only matches the hatch but also opens the door for bigger bites. (tacklewarehouse.com)
+> - Translucent colors with flake will excel when the sun is high or the water is gin clear, but when fishing low-light conditions or heavily stained water, solid colors like black, white, or chartreuse tend to create a better profile for the fish to zero in on. (tacklewarehouse.com)
+> - Translucent, flake-heavy colors excel in clear water and bright conditions (tacklewarehouse.com)
+> - solid colors like black, white, or chartreuse create a stronger profile in low-light or stained water (tacklewarehouse.com)
+> - matching your color to the season and primary forage can help you get more bites (tacklewarehouse.com)
+> - Paddle tail swimbaits are bass catchers year round, in any water conditions. Simply put, they imitate the look and feel of baitfish better than anything else. (mysterytacklebox.com)
+> - If you have no idea what the natural baitfish are in the body of water you are fishing, white is always a good starting point. White is an excellent natural shad color that fish are almost always willing to eat. (mysterytacklebox.com)
+> - the paddle tail swimbait shines during late winter through early spring months. Fish are actively feeding during this time, especially as the pre-spawn /spawn nears. (mysterytacklebox.com)
+> - A paddle tail swimbait works best during three main times; when bass are feeding on schooling baitfish, schooled up in open water, and when on points. (mysterytacklebox.com)
+> - Deep, shallow, on points, open water, and even on structure, the swimbait is one of the best moving baits you can use. (mysterytacklebox.com)
+> - This is especially true in slightly stained water (as opposed to clear water). (1source.basspro.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -266,6 +336,9 @@ source_count: 5
 > - Major League Fishing: Fishing 101: Soft-Plastic Swimbaits: https://majorleaguefishing.com/uncategorized/2015-11-25-fishing-101-soft-plastic-swimbaits/ (quality: high)
 > - TackleTour: Big Bite Baits Suicide Shad review: https://tackletour.com/reviewbigbitesuicideshad.html (quality: medium)
 > - Tackle Warehouse: Paddle Tail Swimbaits Gear Guide: https://www.tacklewarehouse.com/bass-fishing/paddle-tail-swimbait-patterns-techniques.html (quality: high)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/paddle-tail-swimbait-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/paddle-tail-swimbaits-rig (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass (quality: medium)
 
 ---
 

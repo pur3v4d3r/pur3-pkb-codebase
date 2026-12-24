@@ -51,9 +51,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 14
-claim_count: 26
+claim_count: 40
 ai_claim_count: 13
-source_count: 7
+source_count: 9
 ---
 # Slow-Sink Stickbait
 
@@ -64,7 +64,7 @@ source_count: 7
 [**Technique**:: Slow-Sink Stickbait]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 14]
-[**Cited-claims**:: 26]
+[**Cited-claims**:: 40]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -76,9 +76,11 @@ source_count: 7
 ## Rigging and setup
 
 - Sinking stickbaits can be fished like a jig or worm: cast, feel it down, strike on the drop. [mossyoak.com](https://www.mossyoak.com/node/9708)
+- Anglers successfully used a soft plastic stick bait rigged in a wacky style during the tournament. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - You can fish these types of baits almost like a jig or worm. Make a long cast, feel it down, and an active bass may strike on the drop. (mossyoak.com)
+> - Tenth-place Jake Whitaker and seventh-place Gerald Swindle put a wacky-rigged soft plastic stick bait to work this week. (si.com)
 
 ## Gear and specs
 
@@ -87,6 +89,9 @@ source_count: 7
 - Guide Jimmy Mason uses 15 lb copolymer for walking baits. (15 lb) [lurenet.com](https://www.lurenet.com/blog/advanced-guide-to-walking-the-dog-for-fall-topwater-bass/)
 - Stickbaits are best on medium-action rods around 6'8". (6.8 ft) [mossyoak.com](https://www.mossyoak.com/node/9708)
 - The Super Zara Spook is 4 1/2 in and 3/4 oz. (0.75 oz) [lurenet.com](https://www.lurenet.com/blog/advanced-guide-to-walking-the-dog-for-fall-topwater-bass/)
+- A medium or medium-heavy baitcasting combo is recommended for executing the walk-the-dog technique effectively. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- Anglers should use a round line between 6-9 and 7-0 paired with a baitcasting reel having a gear ratio around 7:1. (7 1) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- A medium or medium-heavy power rod is recommended for effective walking the dog. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - with medium to medium-heavy power and a moderate to moderate-fast taper. (tacklewarehouse.com)
@@ -94,6 +99,9 @@ source_count: 7
 > - His line of choice is 15-pound Vicious copolymer. (lurenet.com)
 > - Avid stickbait anglers usually prefer a rod that is around six foot eight inches long. (mossyoak.com)
 > - the Super Zara Spook is 4 1/2 inches long and weighs 3/4 ounce. (lurenet.com)
+> - A medium or medium heavy baitcasting combo is best for walking the dog. (monsterbass.com)
+> - Use a round between 6-9 and 7-0 and pair it with a baitcast reel in a gear ratio around 7:1. (monsterbass.com)
+> - Instead, use a medium or medium heavy rod in the 7-foot range . These rods are the right length for most anglers to be able to work them with the tip down. (monsterbass.com)
 
 ## Retrieve and presentation
 
@@ -109,6 +117,10 @@ source_count: 7
 - In dead winter, soft twitches then a 20-25 count pause; early spring, snap twice and pause 2-5 seconds. (20-25 count) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/twitch-twitch-pause)
 - Weighted slow-sinking jerkbait: one of two ways Cody Murray fishes it. [majorleaguefishing.com](https://majorleaguefishing.com/?p=161534)
 - For suspended fish he may use pauses as long as a minute. (1 min) [majorleaguefishing.com](https://majorleaguefishing.com/?p=161534)
+- Developing a consistent rhythm in how you work the rod tip is essential for translating movement into a rhythmic bait pattern. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- To start the walk, reel up slack until the line tightens, then give the rod tip a quick downward twitch of about 3 or 4 inches. (3.5 inches) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- The retrieve involves lifting the rod tip to a downward position, taking up slack, and twitching the rod down to sweep the bait left and right. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- The bait should sweep from side to side in a cadence that takes only one or two seconds per cycle. (2 seconds) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - allow the water to displace and let the rings settle away from your bait for 3-6 seconds. (tacklewarehouse.com)
@@ -123,15 +135,23 @@ source_count: 7
 > - In the dead of winter, I might softly twitch the bait twice and let it sit for as long as a 20- to 25-count (mysterytacklebox.com)
 > - Murray essentially fishes a weighted jerkbait two ways. One is with a slow-sinking, very patient retrieve. (majorleaguefishing.com)
 > - Sometimes I can crank it down, and then it might be a pause as long as a minute, and I can catch them. (majorleaguefishing.com)
+> - There needs to be a rhythm to how you work your rod tip, which will translate to your bait moving in a rhythmic pattern. (monsterbass.com)
+> - As soon as the line starts to tighten, give your rod tip a quick downward twitch, moving the tip about 3 or 4 inches. (monsterbass.com)
+> - lift your rod tip back up slightly to its starting (downward) position while simultaneously taking up the slack with your reel. As your line tightens, give the rod another quick twitch downward. This should send the bait in the other direction. (monsterbass.com)
+> - it should only take a second or two for your bait to sweep left and then back right. So, it will be a little tricky to get the hang of this to start with. (monsterbass.com)
 
 ## Common mistakes
 
 - Suspending stickbaits must be checked for true suspension before use. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fish-suspending-stickbait-winter-bass)
 - A suspending bait that suspends in 45F water can float at 77F because cold water is denser. [mossyoak.com](https://www.mossyoak.com/node/9708)
+- Using a light or heavy power rod makes it difficult to execute the technique effectively. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- Fluorocarbon line should be avoided because its sinking nature makes effective topwater walking nearly impossible. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Getting the lure to suspend properly is a key to success. (mysterytacklebox.com)
 > - Cold water is denser than warmer, thinner water and will hold the bait down. (mossyoak.com)
+> - If you try to walk the dog with a light or heavy power rod, you’ll have a really hard time. (monsterbass.com)
+> - And be sure not to use fluorocarbon, as walking a topwater effectively is almost impossible with this sinking line. (monsterbass.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -141,6 +161,9 @@ source_count: 7
 - Stickbaits are thought of as a fairly clear water lure. [mossyoak.com](https://www.mossyoak.com/node/9708)
 - Silent walkers help with pressured fish, cold fronts, clear or slick-calm water; rattling/knocking for off-color or chop. [lurenet.com](https://www.lurenet.com/blog/advanced-guide-to-walking-the-dog-for-fall-topwater-bass/)
 - Cody Murray looks for a weighted jerkbait bite when water falls below 50F. (50 F) [majorleaguefishing.com](https://majorleaguefishing.com/?p=161534)
+- This technique is particularly effective when fishing around isolated cover such as stumps, dock posts, grass clumps, and tree tops. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- The technique can be used around various types of cover as well as in open water. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog)
+- The tournament took place in early spring with colder than normal temperatures in Florida. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - topwater walking baits are known for producing around these seasons and throughout the summer when bass are up shallow spawning and feeding on anything that swims. (tacklewarehouse.com)
@@ -149,6 +172,16 @@ source_count: 7
 > - Stick baits are usually thought of as a fairly clear water lure. (mossyoak.com)
 > - For heavily pressured fish, cold front conditions, extra clear water or slick-calm water, a silent walking bait, like the new Super Zara Spook, can provide a distinct advantage. (lurenet.com)
 > - Murray starts to look for a jerkbait bite when the water temperature drops below 50 degrees (majorleaguefishing.com)
+> - when fishing around isolated cover like stumps, dock posts, grass clumps and tree tops, walking a topwater through these high percentage areas give the bass time to eat the bait (monsterbass.com)
+> - Once you get the hang of it, you can walk the dog using a variety of baits around all sorts of cover, and in open water. (monsterbass.com)
+> - With early spring, colder than normal Florida temps, it looks like there was some scrambling and plan changing going on. (si.com)
+
+## Florida notes
+
+- The techniques were tested on the St. Johns River in Florida during the Bassmaster Elite event. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - The 2025 Bassmaster Elite at St. Johns River showcased a wide mix of proven pre-spawn, spawn and post-spawn bass fishing techniques (si.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -286,6 +319,8 @@ source_count: 7
 > - Mystery Tackle Box - Twitch, Twitch, Pause: https://mysterytacklebox.com/blogs/fish-tales/twitch-twitch-pause (quality: low)
 > - MLF - Sinking a Staysee for Winter Bass: https://majorleaguefishing.com/?p=161534 (quality: medium)
 > - Tackle Village - Walking the Dog Lures: https://tacklevillage.com/walking-the-dog-lures/ (quality: low)
+> - monsterbass.com: https://monsterbass.com/blogs/fishing-tips/how-to-walk-the-dog (quality: medium)
+> - www.si.com: https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river (quality: medium)
 
 ---
 

@@ -119,7 +119,8 @@ def extract_page(tech, url, text):
         except Exception as e:
             print("   chunk error", str(e)[:60]); continue
         for c in cl:
-            q = c["quote"].strip()
+            q = re.sub(r"\s+", " ", c["quote"]).strip()
+            c["quote"] = q
             if not (40 <= len(q) <= 300) or norm(q) not in page_norm:
                 continue
             if REG.search(c["text"]) or REG.search(q) or "\ufffd" in q:

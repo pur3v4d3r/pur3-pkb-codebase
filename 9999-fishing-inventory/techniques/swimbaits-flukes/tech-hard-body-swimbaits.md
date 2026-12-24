@@ -54,9 +54,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 26
+claim_count: 85
 ai_claim_count: 15
-source_count: 7
+source_count: 13
 ---
 # Hard-Body Swimbaits
 
@@ -67,7 +67,7 @@ source_count: 7
 [**Technique**:: Hard-Body Swimbaits]
 [**Family**:: Swimbaits and Flukes]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 26]
+[**Cited-claims**:: 85]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -80,21 +80,63 @@ source_count: 7
 
 - Multi-jointed swimbaits typically carry two treble hooks on the belly. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
 - The 6th Sense Trace is a 4-piece multi-jointed bait offered in floating, slow-sinking and fast-sinking versions. [6thsensefishing.com](https://6thsensefishing.com/blogs/6th-sense-pro-tips/building-your-6th-sense-justin-royal-the-trace)
+- Multi-joint swimbaits usually have two to three joints that enable the body segments to move side to side during retrieval. (2 to 3 joints) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- A weighted EWG hook with a screw lock and exposed point makes hollow body swimbaits weedless for shallow cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- A common rigging method involves attaching the swimbait to a jig head or ball head jig. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Using a swimbait jig head with a screw lock is recommended to improve the durability of the bait. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Solid body swimbaits can be rigged with a weighted EWG hook with a screw lock, which is best for 4 to 6 inch baits for weedless fishing. (4-6 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Pre-rigged swimbaits contain an internal weight that balances the bait to prevent spinning or rolling over during retrieval. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- When using a solid body swimbait as a trailer on a spinnerbait, bladed jig, or swim jig, the colors should match. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Hollow body swimbaits collapse around the hook when grabbed, which facilitates solid hook sets. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Hollow body swimbaits collapse around the hook when a fish grabs the bait, which facilitates solid hook sets. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Hard-body swimbaits consist of two to six segments connected by hinged joints. (2-6 segments) [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- The Gambler Ace swimbait is rigged with a 1/4 oz weight and a 4/0 Owner hook. (1/4 oz) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Attach a sinker stopper to the line to keep the weight against the swim bait. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - These baits are generally equipped with 2 treble hooks on the bottom side of the bait (mysterytacklebox.com)
 > - available in floating, slow sinking, and fast sinking models, which means you can keep this bait in the strike zone (6thsensefishing.com)
+> - Baits in this category typically have 2 to 3 joints that allow the body segments to swim side to side during retrieve. (mysterytacklebox.com)
+> - The second option for rigging is to use a weighted EWG hook with a screw lock and the hook point texposed. This will make it weedless to fish around shallow cover (mysterytacklebox.com)
+> - The first way to rig a solid body is with a swimbait Jig Head/Ball Head Jig. (mysterytacklebox.com)
+> - Use a swimbait jig head with a screw lock to improve the durability of your swimbait. (mysterytacklebox.com)
+> - You can also rig a solid body with a weighted EWG hook with a screw lock. It’s best to use this on 4 - 6 inch baits to make them weedless for fishing shallow cover. (mysterytacklebox.com)
+> - No matter the hook, they all have an internal weight that impacts the depth at which they should be fished, which keeps the bait balanced so that they don’t spin or roll over. (mysterytacklebox.com)
+> - If you’re using a solid body swimbait as a trailer on a spinnerbait, bladed jig, or swim jig, you’ll want the colors to match. (mysterytacklebox.com)
+> - Hollow bodied swimbaits collapse around the hook when a fish grabs the bait, making for solid hook sets. (1source.basspro.com)
+> - Another advantage is the hollow body collapses around the hook when a fish grabs the bait, making for solid hook sets. (1source.basspro.com)
+> - The lures with hard bodies have two to six segments connected by hinged joints. (huk.com)
+> - a Gambler Ace available at Bass Pro Shops with a 1/4 oz weight and a 4/0 Owner hook (myfwc.com)
+> - first add a sinker stopper to your line (this allows the weight to remain against the swim bait at all times) (myfwc.com)
 
 ## Gear and specs
 
 - Bomber Jointed Wake Minnow: 5 3/8 in, 3/4 oz. (3/4 oz) [develop.bassmaster.com](https://develop.bassmaster.com/gear/news/gear-review-bomber-lures-jointed-wake-minnow/)
 - Medium-heavy to heavy rods with moderate-fast actions suit big baits. [north40.com](https://north40.com/blog/the-big-bait-blueprint-glide-baits-wake-baits-and-the-hunt-for-trophy-bass)
 - Moderate reel ratios around 5.1:1-6.3:1 suit slow, steady big-bait retrieves. [north40.com](https://north40.com/blog/the-big-bait-blueprint-glide-baits-wake-baits-and-the-hunt-for-trophy-bass)
+- Solid body swimbaits typically range in length from 3 to 5 inches and often feature paddle tails for swimming action. (3-5 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Jig head weights for solid body swimbaits can range from 1/16 ounce up to 1 ounce depending on fishing depth. (1/16-1 oz) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Line-through swimbaits typically range from 4 to 7 inches and often have a weight molded into the head and body. (4-7 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Weighted shanks on swimbait hooks act as a keel to keep the bait swimming straight and bolster its action during the fall. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- The most popular sizes for swimbaits range from six to twelve inches in length. (6-12 inches) [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- A recommended setup includes a 7'3" heavy or medium-heavy rod paired with an 8:0.1 gear ratio reel. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Use a medium-fast to fast reel spooled with at least 65 lb-test braided line. (65 lb-test) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- A 6/0 EWG hook is recommended for rigging the Gambler Big EZ Swimbait. (6/0 hook size) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+- Anglers commonly use 65- or 80-pound braided line when fishing swimbaits around really thick cover. (65-80 pound) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - At 5 3/8 inches long, the Jointed Wake Minnow weighs 3/4 ounce (develop.bassmaster.com)
 > - choose medium-heavy to heavy-power models with moderate to fast actions, depending on the size and style of bait you (north40.com)
 > - A moderate gear ratio of around 5.1:1–6.3:1 can be ideal for slower, steady presentations. (north40.com)
+> - Solid body swimbaits vary greatly in design, but most of them range from 3 to 5 inches. Some have smooth finishes, others are ribbed, some have eyes, and others don’t. That said, most have some type of paddle tail on the end for kicking and swimming action. (mysterytacklebox.com)
+> - The jig head can be as light as 1/16oz up to 1oz, depending on the depth you’re fishing. (mysterytacklebox.com)
+> - Line-through swimbaits are great shallow water options when you want a slow retrieval speed and are targeting larger than average fish because most of these baits come in the 4 - 7 inch range. They typically have a weight molded into the head and body of the swimbait (mysterytacklebox.com)
+> - Many swimbait-specific hooks also feature weighted shanks. The lead acts as a keel to keep the bait swimming straight. It also bolsters the soft-plastics swimming action and tail kick during the fall. (1source.basspro.com)
+> - There are multiple sizes of swimbaits, but the most popular sizes are between 6”-12” long. (huk.com)
+> - My arsenal for this style of fishing is a Fitzgerald Rods Stunner HD Series 7'3" Hvy or a 7'3" Med-Hvy both paired with Abu Garcia STX 8:0.1 gear ratio reels. (myfwc.com)
+> - Spool your medium-fast to fast reel with a minimum of 65 lb-test braided line (myfwc.com)
+> - Gambler Big EZ Swimbait in Copperfield on 6/0 EWG Hook (fieldandstream.com)
+> - Then use the 65- or 80-pound braid for really thick cover applications, like punching, flipping a jig, or bombing a Gambler Big EZ Swimbait around a shallow flat. (fieldandstream.com)
 
 ## Retrieve and presentation
 
@@ -109,6 +151,26 @@ source_count: 7
 - Jointed wake minnow: rod up and medium retrieve keeps it just under the surface. [develop.bassmaster.com](https://develop.bassmaster.com/gear/news/gear-review-bomber-lures-jointed-wake-minnow/)
 - Reeling faster with the rod tip low pushes the jointed wake bait a few inches deeper. [develop.bassmaster.com](https://develop.bassmaster.com/gear/news/gear-review-bomber-lures-jointed-wake-minnow/)
 - Wake baits depend on cadence: too fast blows out the action. [north40.com](https://north40.com/blog/the-big-bait-blueprint-glide-baits-wake-baits-and-the-hunt-for-trophy-bass)
+- Line-through swimbaits excel at slow retrieval speeds, making them suitable for colder water conditions in spring and fall. (45-65 °F) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Position yourself to cast the bait parallel to dock pilings, and get the bait under the dock if the height allows. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Cast the bait parallel to the bank when fishing rip rap to keep the bait in the strike zone for the longest duration. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Retrieve the bait over the top of submergent vegetation, counting down to keep it right above or tickling the top of the plants. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Paddle or boot tails on jighead swimbaits kick and wobble during the retrieve to move water and create vibration. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- On slack line, the fluttering blade and flapping tail of a spinner-rigged swimbait create a tempting falling action. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- The hollow body design of these swimbaits provides an extremely lifelike swimming motion in the water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Certain swimbait designs feature billed lips to help the lures dive and bolster their side-to-side action. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide)
+- Anglers should retrieve swimbaits slowly to imitate the swimming pattern of larger prey fish. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Hard swimbaits should be fished using the same techniques as topwater plugs. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Hard body swimbaits should be retrieved slowly to allow them to sink slightly below the surface. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Multi-jointed swimbaits create a wide, smooth trail through the water due to their segmented design. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Glide swimbaits produce a broader swim path and an S-shaped motion because they are wider than single-jointed models. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Fishing large bass with swimbaits requires patience and slow casting and retrieval, often through weeds. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- When using the EZ Swimmer, cast past the cover and slowly swim the bait close to it under the surface. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- For the Gambler Ace, cast just past the cover and drag it up to the cover while lightly twitching the bait. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Wait for the bass to fully engulf the lure and feel a tick before setting the hook. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- During the shad spawn in May and the fall feed in October, swim jigs are effective reaction baits. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
+- In the tailrace below the dam, heavier swimbaits score when discharge is up and current seams stack fish. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
+- At creek mouths, walkers and swimbaits should be thrown across the opening during early and late light. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Their shape, buoyancy, and number of joints determine how tightly or widely they move. (tacklewarehouse.com)
@@ -122,15 +184,41 @@ source_count: 7
 > - A rod-up posture and a medium retrieve allows the bait to sashay barely below the surface. (develop.bassmaster.com)
 > - Wind the bait faster with the rod tip low and the Jointed Wake Minnow pushes a few inches deeper. (develop.bassmaster.com)
 > - The key with wake baits is cadence. Too fast and you can blow out the action. (north40.com)
+> - Since line-through swimbaits excel at slow retrieval speeds, it makes them a great option for use when the water is colder in the Spring and Fall (45 - 65°F) (mysterytacklebox.com)
+> - Position yourself so that you can cast the bait parallel to the dock pilings . If the dock is high enough that you can get the bait under the dock , even better. (mysterytacklebox.com)
+> - To fish rip rap effectively, you want to cast your bait parallel to the bank, as this will keep your bait in the strike zone the longest. (mysterytacklebox.com)
+> - Retrieve the bait over the top of vegetation like coontail, pondweed, eelgrass, hydrilla, and milfoil. Remember to count down your bait to keep it right above or tickling the top of the vegetation. (mysterytacklebox.com)
+> - During the retrieve, these wide appendages kick and wobble, moving water and putting out plenty of vibration. (1source.basspro.com)
+> - On slack line the bait's fall is painfully tempting thanks to its fluttering blade and flapping tail. (1source.basspro.com)
+> - The hollow body gives baits an extremely lifelike swimming motion in the water. It's design also accommodates a wider hook gap. (1source.basspro.com)
+> - Certain designs feature billed lips to help lures dive and bolster their side-to-side action. (1source.basspro.com)
+> - The larger the fish, the slower it tends to swim. As you aim to imitate the swim pattern of bass prey, you must reel in the swimbait slowly. (huk.com)
+> - If you're wondering how to fish a swimbait in place of other lures, use hard swimbaits the same way you would topwater plugs. (huk.com)
+> - These lures are meant to be cast out and reeled in slowly. You can let them sink a little below the surface on the retrieve. (huk.com)
+> - With the different segments, multi-jointed swimbaits create a wide, smooth trail through the water. (huk.com)
+> - Glide swimbaits are wider than single-jointed swimbaits. The width results in a broader swim path and an S-shaped motion. (huk.com)
+> - Fishing for large bass with a swimbait takes patience and perseverance. With slow casting and retrieval, often through weeds, it’s easy to get frustrated with the swimbait technique. (huk.com)
+> - When I'm fishing the EZ Swimmer, I cast way past the isolated cover and slowly swim the bait close to the cover under the surface. (myfwc.com)
+> - When I'm fishing the Gambler Ace, I cast just past the isolated cover and drag it up to the cover, where I like to lightly twitch the bait. (myfwc.com)
+> - Once the bass engulfs the swim bait—do not immediately set the hook—allow the bass to take the lure for a few seconds (waiting for the “tick” feel) then set the hook with authority (myfwc.com)
+> - Chatterbaits and swim jigs are go-to reaction baits during the shad spawn in May and the fall feed in October. (fishusa.com)
+> - Below the dam, current seams and eddies stack fish when discharge is up. Heavier spinnerbaits, swimbaits, and jigs score here. (fishusa.com)
+> - Early and late, throw walkers and swimbaits across the mouth. When the sun gets high, pitch to dark spots (fishusa.com)
 
 ## Common mistakes
 
 - Treble-hooked hard swimbaits are not snagless; fish next to cover, not through it. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
 - Siemantel: with a big lure holding several hooks, waiting after a bite only gives the fish time to throw it. [themeateater.com](https://www.themeateater.com/fish/freshwater/meat-hooks-smashing-big-bass-swimbait-myths)
+- Anglers should avoid fishing hard body swimbaits through cover because they use treble hooks and are not snagless. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Fishing line-through swimbaits in heavy cover should be avoided because the belly treble hook creates a high risk of getting snagged. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Avoid allowing slack in the line once you begin reeling in the fish. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - They need to be fished next to cover, not through it. (mysterytacklebox.com)
 > - Waiting only gives the fish more time spit or shake the lure. (themeateater.com)
+> - Remember that these baits have treble hooks, so they’re not snagless. They need to be fished next to cover, not through it. (mysterytacklebox.com)
+> - Because they have a treble hook on the belly, they can’t be fished in heavy cover without risk of getting snagged. (mysterytacklebox.com)
+> - Hang on and do not allow any slack once you start reeling it in (myfwc.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -142,6 +230,20 @@ source_count: 7
 - Pulling a jointed wake bait past a stump, log or drain pipe should draw a resident big bass. [develop.bassmaster.com](https://develop.bassmaster.com/gear/news/gear-review-bomber-lures-jointed-wake-minnow/)
 - Slow wake baits call fish up from far away around shallow grass, flats and docks. [north40.com](https://north40.com/blog/the-big-bait-blueprint-glide-baits-wake-baits-and-the-hunt-for-trophy-bass)
 - Low-light windows (early, late, cloudy, summer nights) suit wake baits. [north40.com](https://north40.com/blog/the-big-bait-blueprint-glide-baits-wake-baits-and-the-hunt-for-trophy-bass)
+- Hard-body swimbaits are effective for targeting larger bass that are looking to feed on a big meal. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Hard body swimbaits perform best in spring when fish spawn shallow and in fall when fish feed on baitfish. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Hard body swimbaits are recommended for use when water temperatures are between 50 and 70 degrees Fahrenheit. (50-70 °F) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Solid body swimbaits are versatile enough to be used throughout the entire year regardless of water temperature. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Select a silvery or white finish if shad are the primary forage, or a bluegill pattern if bluegill are the primary forage. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/swimbait-sensation-everything-to-know-about-using-swimbaits-for-bass)
+- Topwater swimbaits are effective in the early morning or evening when water conditions are calm. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Less buoyant swimbaits that sink or dive are better suited for deep, clear water. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Swimbaits work well near underwater drop-offs that have ample cover, such as grass. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- Paddle tail swimbaits are effective for fishing in weeds where bass like to hide. [huk.com](https://huk.com/blogs/news/how-fish-swimbait)
+- This technique works year-round in Florida, with spring and summer being the best times due to spawning activity. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Bass spawn in isolated cover like lily pads, reeds, hydrilla, or Kissimmee grass from January through April. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Swim baits are effective for power fishing in thick, heavy cover. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Swimming shad type baits are effective for catching largemouth bass on the Ocklawaha River during the spring spawning season. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/ocklawaha-river)
+- Swim jigs work well when hydrilla and eelgrass top out, requiring anglers to tick the tops of the vegetation. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Hard body swimbaits are rigid-bodied swimbaits that are single or multi-jointed to produce a realistic swimming action. (tacklewarehouse.com)
@@ -152,6 +254,27 @@ source_count: 7
 > - Pulling this bait past a stump, log or drain pipe should bring the resident (develop.bassmaster.com)
 > - Around shallow grass, flats, docks, and other cover, a slow-moving wake bait can call a fish up from surprisingly far away. (north40.com)
 > - Early mornings, evenings, cloudy days, and summer nights can be prime time for wake baits when big fish are willing to look up. (north40.com)
+> - They’re a great choice for targeting larger bass looking to feed up on a big meal. (mysterytacklebox.com)
+> - they’re best in the spring when fish are up shallow to spawn and in the fall when fish are feeding on baitfish before the winter cold rolls in. (mysterytacklebox.com)
+> - As for water temps, try using them when the water is between 50°F and 70°F. (mysterytacklebox.com)
+> - Due to the versatility of solid body swimbaits, they can be used throughout the entire year, no matter the water temperature. (mysterytacklebox.com)
+> - If shad are the primary forage, select a bait with a silvery/white finish. If it’s bluegill, pick the bluegill pattern. (mysterytacklebox.com)
+> - Use a topwater swimbait in the early morning or evening when the water is calm. (huk.com)
+> - Less buoyant swimbaits that sink or dive are better for deep, clear water. (huk.com)
+> - Look for underwater drop-offs that have ample cover, like grass. Place the swimbait near the cover, and the bass will come to you. (huk.com)
+> - Paddle tails are excellent for fishing in the weeds, where some bass like to hide. (huk.com)
+> - In Florida, bass can be caught casting to isolated cover year round, but spring and summer are the best times to catch a trophy because of the spawn. (myfwc.com)
+> - January through April bass will spawn in isolated cover like lily pads, reeds, hydrilla or Kissimmee grass. (myfwc.com)
+> - When we hear someone say Lake Okeechobee, we immediately associate it with fishing thick, heavy cover and “power fishing”. Power fishing can be very productive, and one very effective lure is the swim bait (myfwc.com)
+> - Spring means that the time for catching Largemouth Bass on the Ocklawaha River is here. Fish will be spawning, and bass are readily available. Anglers using weedless soft plastics, Texas rigged worms or swimming shad type baits can produce good results. (myfwc.com)
+> - chatterbaits and swim jigs when hydrilla and eelgrass top out. The key is ticking the tops of the vegetation — don't plow through it. (fishusa.com)
+
+## Florida notes
+
+- The article identifies Florida as a premier state for catching trophy largemouth bass due to heavy cover and big fish. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Florida is a premier state for catching trophy bass . The largemouth bass here are big and mean and have the advantage of heavy cover. (fieldandstream.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -297,6 +420,12 @@ source_count: 7
 > - Best Swimbaits for Bass 2026 (Outdoor Life): https://www.outdoorlife.com/gear/best-swimbaits-bass-2026/ (quality: medium)
 > - Building your 6th Sense: Justin Royal + The Trace (6th Sense, manufacturer): https://6thsensefishing.com/blogs/6th-sense-pro-tips/building-your-6th-sense-justin-royal-the-trace (quality: medium)
 > - Hard Body Swimbaits (Tackle Warehouse): https://www.tacklewarehouse.com/catpage-SWMBTHRD.html (quality: high)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/5177/sorting-out-swimbaits-buyers-guide (quality: medium)
+> - huk.com: https://huk.com/blogs/news/how-fish-swimbait (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/ (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/sites-forecasts/ne/ocklawaha-river (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/ (quality: medium)
+> - fieldandstream.com: https://fieldandstream.com/stories/fishing/freshwater-fishing/florida-bass-fishing-5-tips-for-largemouth (quality: medium)
 
 ---
 

@@ -50,9 +50,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 10
-claim_count: 21
+claim_count: 76
 ai_claim_count: 4
-source_count: 4
+source_count: 12
 ---
 # Popper
 
@@ -63,7 +63,7 @@ source_count: 4
 [**Technique**:: Popper]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 10]
-[**Cited-claims**:: 21]
+[**Cited-claims**:: 76]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-summer|summer]], [[moc-season-post-spawn|post-spawn]], [[moc-season-spawn|spawn]]
@@ -77,11 +77,23 @@ source_count: 4
 - A loop knot increases action and lets the popper move more freely. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Start with a feathered treble matching the popper color. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - A dressed rear treble adds lifelike pulsation. [fieldandstream.com](https://www.fieldandstream.com/gear/topwater-bass-fishing-tips)
+- A popper features a scooped, concave mouth that grabs water when twitched, spitting it forward and out to the sides to create surface commotion. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/)
+- Swapping stock hooks for sharper, sturdier ones can increase the hookup ratio. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Adding a red treble hook near the gills can create the illusion of a bleeding baitfish to increase drawing power. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Sticky-sharp hooks are mandatory on topwater baits to handle quick-striking and lunging fish effectively. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Split rings are mandatory on topwater baits to allow hook movement and reduce the chance of fish throwing the lure. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Poppers feature a cupped face designed to create water displacement and noise when jerked. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Additionally, tying on your popper with a loop knot can help increase its action and make it walk more freely. (tacklewarehouse.com)
 > - Try starting with a feathered treble that complements the color of your popper. (tacklewarehouse.com)
 > - Adding a dressed (feathered) treble to the rear position enhances the bait with lifelike pulsation. (fieldandstream.com)
+> - A scooped, concave mouth grabs the water when we twitch, spitting it forward and out to the sides. This surface commotion fires up all manner of predatory gamefish. (outdoorlife.com)
+> - The stock hooks on hardbaits are usually not the best, so it can be advantageous to swap them out for sharper, sturdier hooks to increase your hookup ratio. (tacklewarehouse.com)
+> - Adding a red treble to the front hook near the gills, or both the front and back, can create the illusion of a bleeding baitfish and increase the drawing power (tacklewarehouse.com)
+> - When dealing with quick-striking and lunging fish, sticky-sharp hooks are mandatory on all of your baits. (1source.basspro.com)
+> - Split rings are mandatory on all topwater baits, as the freedom of movement they provide the hooks means less chance of a fish throwing your lure. (1source.basspro.com)
+> - Poppers are a type of topwater bait that has a cupped face. They’re designed to be jerked on the retrieve, creating a pop of water as well as a lot of noise. (mysterytacklebox.com)
 
 ## Gear and specs
 
@@ -91,6 +103,19 @@ source_count: 4
 - Sinking line fouls the bait and hurts its action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Braid for sensitivity with mono leader as shock absorber. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Popper 2-3.5 in, about 1/4-1/2 oz. (2-3.5 in; 1/4-1/2 oz in) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- A small, soft-plastic finesse style bait or grub works well as a trailing lure on the short leader attached to the popper. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/)
+- Standard-sized poppers typically weigh between 1/4 and 1/2 ounce. (1/4 to 1/2 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- A medium to medium-heavy power rod with a moderate to fast taper provides the best hookup ratio with treble hooks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Baitcasting reels in the 70 to 100 size range are recommended for their lightweight and compact nature. (70-100 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- A gear ratio of 7.0:1 to 8.0:1 is preferred for casting reels to allow quick line pickup. (7.0:1 to 8.0:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- For finesse setups, a 2000 to 3000 size spinning reel or BFS reel is suitable for casting small poppers. (2000-3000 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Use a 15- to 30-lb braid or 10- to 20-lb monofilament mainline for standard 1/4-oz to 1/2-oz poppers. (15-30 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Avoid sinking lines like fluorocarbon because they can foul the bait and reduce natural action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Choose a popper between 2 and 3.5 inches in length and weighing around 1/4oz to 1/2oz for most fishing needs. (2-3.5 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Poppers are one of several recommended styles of topwater baits to keep in an ample supply. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- A 6'10" to 7'3" medium-heavy rod is recommended for fishing topwater lures like poppers. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Monofilament line in the 12 to 15 pound test range is suggested for topwater walking baits and poppers. (12-15 lb) [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Eight- to ten-weight flyfishing outfits are suitable for throwing big poppers and turning big bass from cover. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Shorter rod lengths ranging from 6’6” to 7’0” are considered the best practice. (tacklewarehouse.com)
@@ -99,6 +124,19 @@ source_count: 4
 > - Sinking lines can foul up your bait and reduce your ability to impart the natural action that attracts fish. (tacklewarehouse.com)
 > - Braid increases sensitivity, and the monofilament leader absorbs shock when a monster bass takes hold of your bait. (tacklewarehouse.com)
 > - Choose a popper between 2 to 3.5 inches in length and weighing around 1/4oz to 1/2oz. (tacklewarehouse.com)
+> - A small, soft-plastic finesse style bait or grub works well. By keeping the leader short, you reduce the odds of it tangling on the popper’s belly hook (outdoorlife.com)
+> - a casting rod is perfect for standard-sized poppers ranging from 1/4 to 1/2 oz. (tacklewarehouse.com)
+> - A medium to medium-heavy power rod with a moderate to fast taper will give you the best hookup ratio with treble hooks (tacklewarehouse.com)
+> - The lightweight, compact size of 70–100 baitcasting reels makes them comfortable to palm and perfect for casting and working poppers. (tacklewarehouse.com)
+> - A casting reel with a 7.0:1 to 8.0:1 gear ratio is often preferred to help you pick up your line quickly. (tacklewarehouse.com)
+> - For a finesse setup, a 2000- to 3000-size spinning reel or BFS reel allows you to cast small finesse poppers with distance and accuracy. (tacklewarehouse.com)
+> - A 15- to 30-lb braid or 10- to 20-lb monofilament mainline will do the trick for a standard 1/4-oz to 1/2-oz popper (tacklewarehouse.com)
+> - avoid using fluorocarbon or any other line that sinks. Sinking lines can foul up your bait and reduce your ability to impart the natural action (tacklewarehouse.com)
+> - Choose a popper between 2 to 3.5 inches in length and weighing around 1/4oz to 1/2oz. A popper in this size range will be the best for most of your popper fishing needs. (tacklewarehouse.com)
+> - Make sure you have an ample supply of different styles of topwater baits — including buzzbaits , poppers, chuggers, cigar-style, wake baits, toads and frogs . (1source.basspro.com)
+> - Topwater/Moving Baits: 6'10"–7'3" medium-heavy rods; 6.3–7.3:1 baitcasters or 3000-size spinning reels. (fishusa.com)
+> - Monofilament (12–15 lb) for topwater walking baits and poppers. (fishusa.com)
+> - Eight- through 10-weight flyfishing outfits can handle throwing big poppers and deerhair bugs, and turning big bass from cover. (myfwc.com)
 
 ## Retrieve and presentation
 
@@ -108,6 +146,17 @@ source_count: 4
 - Change cadence (slower/faster) to find what works that day. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Pause matters: fish can inspect the bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Vary cadence because fish moods change. [onthewater.com](https://onthewater.com/pro-tips-for-topwater-largemouth-bass-lures)
+- Anglers often rely too heavily on a pop-and-pause cadence, making noise and then resting the lure. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Casting parallel to a dock keeps the popper in the strike zone with each chug, allowing bass to eat it throughout the cast. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Poppers can be worked by chugging slowly, moving quickly to create commotion, or letting them sit and wiggle to produce bites. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Anglers often rely on a pop-and-pause cadence, making noise and then resting the lure, which is described as deadly but not the only effective method. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/)
+- Short, constant twitches with a semi-slack line can create a walking action with the popper. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- A common popper retrieve pattern involves casting, letting rings disperse, then repeating a pop-pop-pause sequence. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Wait a few extra seconds until you feel weight on the line before setting the hook to ensure the bass has the lure securely in its mouth. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Anglers should vary their retrieve cadence by experimenting with quick pops, pauses, and different speeds to trigger strikes. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-tips-better-popper-fishing)
+- The recommended retrieve involves casting out and popping the bait back with rests in between, avoiding a super fast retrieve. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- Ploppers are worked with a steady retrieve without pauses or rod jerks. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- The popper is worked using a chugging retrieve action over pads and grass mats. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Anglers can work a popper with a basic “twitch, twitch, pause” that mimics the action of a dying or struggling baitfish. (tacklewarehouse.com)
@@ -116,15 +165,32 @@ source_count: 4
 > - Try slowing down, speeding up, or changing the cadence to find out what works best for the fish on any given day. (tacklewarehouse.com)
 > - When paused, fish are able to come close and inspect the bait (tacklewarehouse.com)
 > - Always vary the cadence because fish moods change. (onthewater.com)
+> - anglers lean too heavily into a pop-and-pause cadence; make a little noise, give it a little rest. (outdoorlife.com)
+> - By casting parallel to a dock or sea wall, each chug of your popper will keep it in the strike zone, giving any bass in the area a chance to eat it throughout the entirety of your cast. (outdoorlife.com)
+> - You can chug it slowly, speedily move it to create commotion, or simply letting it sit and wiggle will still produce bites. (outdoorlife.com)
+> - anglers lean too heavily into a pop-and-pause cadence; make a little noise, give it a little rest. It’s deadly, no doubt, but there are other ways to cash in (outdoorlife.com)
+> - Short, constant twitches with a semi-slack line can even create a walking action with a popper, as most poppers today are designed long enough and shaped appropriately (tacklewarehouse.com)
+> - cast popper out, let surface rings disperse, pop-pop, pause, pop-pop, pause, pop-pop, pause, repeat (1source.basspro.com)
+> - getting into the habit of waiting those few extra seconds until you feel weight on the end of your line before hitting the fish, will result in a dramatic increase in landed fish. (1source.basspro.com)
+> - Start out with a quick “pop-pop-pause”, and then insert longer pauses, harder or softer pops, and even extremely slow or fast retrieves (mysterytacklebox.com)
+> - When fishing these baits, you don’t want to do a super fast retrieve. Simply cast it out, and pop the bait back towards you with rests in between. (mysterytacklebox.com)
+> - With ploppers, your plan should be to cast them out, do a steady retrieve back to you, and repeat. You don’t have to mix in pauses or jerk your rod at all (mysterytacklebox.com)
+> - Walk-the-dog with a spook, chug with a popper, or work a hollow-body frog over pads and grass mats. (fishusa.com)
 
 ## Common mistakes
 
 - Popping a bit then stopping is a common mistake; the hooks hang just below the surface when still (Outdoor Life). [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper.md)
 - Too aggressive a chug can scare fish in clear water. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper.md)
+- Anglers should be careful near docks because bass may return to shade quickly and dock poles are not forgiving. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Overusing the same topwater bait regardless of conditions is a disadvantage that should be avoided. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Anglers should pause the lure near open holes in vegetation because bass often strike when the lure stops moving. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The mistake anglers make is thinking a popper needs time to call fish in from a distance, so we pop a bit and stop. (outdoorlife.com)
 > - When fish are tuned into bugs, too aggressive of a chug can scare them faster than attract them, especially in clear water. (outdoorlife.com)
+> - Pay close attention when fishing near docks though, as bass will likely try to eat the popper and return to shade quickly, and dock poles aren’t typically very forgiving. (outdoorlife.com)
+> - if you are consistently tossing the same bait day after day, regardless of conditions, then breaking the curse is in your best interest. (1source.basspro.com)
+> - Pause near open holes in vegetation — bass often strike on the stop. (fishusa.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -132,12 +198,61 @@ source_count: 4
 - Low light: early morning or evening. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
 - Poppers suit targeted presentations: dock edges, submerged structure. [fieldandstream.com](https://www.fieldandstream.com/gear/topwater-bass-fishing-tips)
 - Docks and sea walls are good places to start. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper.md)
+- Poppers are recommended as a must-have topwater lure for serious anglers during spring and summer. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-popper/)
+- Poppers are effective for catching bass near cover such as docks and sea walls where fish ambush prey. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/)
+- Poppers are effective for targeting bass from post-spawn through the end of fall. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Solid white, black, or dark colors are best for low-light or dirty-water situations to create a noticeable silhouette. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Translucent or chrome colors are recommended for ultra-clear water and sunny days to reflect sunlight. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Water temperatures between 60 and 80 degrees are generally best for fishing a popper as bass are more active. (60-80 degrees) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Low light conditions such as early morning, late evening, overcast skies, or shaded areas are optimal for fishing a popper. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/popper-patterns-techniques-for-bass-fishing.html)
+- Hot weather periods and slop are conditions that encourage surface bites. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Bass can be caught on the surface when suspended in mid-lake depths or positioned over humps. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Fish have been observed striking surface baits from depths of more than 25 feet. (25 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering)
+- Poppers are effective for catching bass from the post-spawn period through the fall season. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-tips-better-popper-fishing)
+- Poppers work well around specific cover types such as shade lines, docks, laydowns, and stumps. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-tips-better-popper-fishing)
+- Poppers are most effective when fishing in shallow cover such as docks, rocks, laydowns, or grass clumps. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- Topwater baits are best used from late spring until fall when water temperatures are 55 degrees Fahrenheit or above. (55 degrees Fahrenheit) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- These lures work well during early morning, evening, or any time the water is especially calm. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- Poppers are ideal for fishing in shallow water or areas where bass are suspended towards the surface. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- Ploppers are effective when fished along points or near submerged cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers)
+- This technique is most effective during early mornings, late evenings, and on overcast days. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+- Topwater poppers are effective around grass lines when bass are actively feeding on sunfish or bluegill. [bassonline.com](https://bassonline.com/st-johns-river-fishing-tips/)
+- Best surface lure fishing requires warm water temperatures of 70 degrees and up. (70 degrees) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+- Target shallow depths less than five feet and focus on ambush points like stumps, rocks, or grassy points. (5 feet) [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Generally water temperatures between 60 and 80 degrees is the best for fishing a popper. (tacklewarehouse.com)
 > - Low light conditions are the best time to fish a popper, early morning or later in the day when the sun is going down. (tacklewarehouse.com)
 > - Poppers are best for targeted presentations like mayfly hatches, dock edges, and submerged structure. (fieldandstream.com)
 > - Areas like docks or sea walls can be a great place to start. (outdoorlife.com)
+> - A popper is a must-have topwater lure for any serious angler looking to get in on the topwater action this spring and summer. (outdoorlife.com)
+> - Areas like docks or sea walls can be a great place to start. This largemouth fell victim to a popper along the edge of a floating dock. (outdoorlife.com)
+> - Cast over areas of submerged grass, vegetation, trees, and structure to efficiently target bass post-spawn through the end of fall. (tacklewarehouse.com)
+> - In low-light or dirty-water situations, a solid white, black, or dark color will make a more noticeable silhouette for fish to see at the top of the water column. (tacklewarehouse.com)
+> - For ultra-clear water and sunny days, a translucent color may be the best option, or maybe even a chrome variation that reflects sunlight down in the water (tacklewarehouse.com)
+> - Generally water temperatures between 60 and 80 degrees is the best for fishing a popper. Bass tend to be more active and willing to bite topwater baits in this temperature range. (tacklewarehouse.com)
+> - Low light conditions are the best time to fish a popper, early morning or later in the day when the sun is going down. Also overcast conditions or in shaded areas will help bass key-in and bite a surface bait like a popper. (tacklewarehouse.com)
+> - Hot weather periods and slop are also conducive to surface bites. (1source.basspro.com)
+> - Suspended fish, found amongst the mid-lake depths, or those positioned over humps can provide tremendous topwater action (1source.basspro.com)
+> - I have had fish torpedo upwards from 25-plus feet of water to blast a Spook or prop bait (1source.basspro.com)
+> - Poppers are one of the few lures that’s effective post-spawn through the fall, and catches both size and numbers of bass. (mysterytacklebox.com)
+> - use it any time you come across a likely looking spot – like a shade line, dock, laydown, or stump. (mysterytacklebox.com)
+> - You’ll want to use poppers when fishing in shallow cover. Think about places like docks, rocks, laydowns, or grass clumps. (mysterytacklebox.com)
+> - Typically, these lures are best used from late spring until fall , as the water temperatures this time of year are in the sweet spot of 55 degrees Fahrenheit or above. (mysterytacklebox.com)
+> - Topwater baits can be especially effective during early morning, evening, or any other time of day when the water is especially calm. (mysterytacklebox.com)
+> - They’re an ideal choice to use when you’re fishing in areas of shallow water or in areas where you think bass are suspended towards the surface. (mysterytacklebox.com)
+> - Anywhere along points or submerged cover can be a great place to throw a plopper out. (mysterytacklebox.com)
+> - When: Early mornings, late evenings, and overcast days. (fishusa.com)
+> - Bass feeding on sunfish or bluegill? Use bluegill-patterned swimbaits or topwater poppers around grass lines for explosive strikes. (bassonline.com)
+> - You need warm water, 70 degrees and up for your best surface-lure fishing. (myfwc.com)
+> - Target shallow depths less than five feet and focus on ambush points—a stump, rock or any type of a grassy point. (myfwc.com)
+
+## Florida notes
+
+- Largemouth bass are plentiful in Florida, inhabiting lakes, ponds, rivers, creeks, springs, and mud puddles. [myfwc.com](https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Largemouth are plentiful in Florida, inhabiting just about every lake, pond, river, creek, spring, and mud puddle across the state. (myfwc.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -266,6 +381,14 @@ source_count: 4
 > - Field & Stream topwater tips: https://www.fieldandstream.com/gear/topwater-bass-fishing-tips (quality: medium)
 > - Outdoor Life: how to fish a topwater popper: https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper.md (quality: medium)
 > - OnTheWater: pro tips for topwater: https://onthewater.com/pro-tips-for-topwater-largemouth-bass-lures (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-popper/ (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-topwater-popper/ (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/5191/ten-commandments-topwatering (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/3-tips-better-popper-fishing (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/dibble/topwater-bait-overview-poppers-ploppers-and-walkers (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/florida-bass-fishing/ (quality: medium)
+> - bassonline.com: https://bassonline.com/st-johns-river-fishing-tips/ (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/fishing-tips/protipsbass/ (quality: medium)
 
 ---
 

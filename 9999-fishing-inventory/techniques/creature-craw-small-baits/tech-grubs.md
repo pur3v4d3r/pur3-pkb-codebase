@@ -49,9 +49,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 23
+claim_count: 54
 ai_claim_count: 16
-source_count: 6
+source_count: 9
 ---
 # Grubs / Curly-Tails
 
@@ -62,7 +62,7 @@ source_count: 6
 [**Technique**:: Grubs / Curly-Tails]
 [**Family**:: Creature, Craw and Small Baits]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 23]
+[**Cited-claims**:: 54]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -78,6 +78,13 @@ source_count: 6
 - For maximum action, rig a curly-tail grub so the tail bend is opposite to the hook bend (usually down). [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
 - On a Carolina rig, switch from an offset worm hook to an EWG hook for grubs or creature baits. [fieldandstream.com](https://www.fieldandstream.com/stories/fishing/freshwater-fishing/carolina-rig-fishing-for-bass)
 - Grubs are among the soft plastics that can be fished on a Carolina rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/carolina-rig.md)
+- When the bait is torn up by bites, trim off about a quarter inch of the head and re-rig it to continue catching fish. (quarter inch) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
+- The most effective rigging method uses a lighter jighead hook with an exposed hook configuration. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- A Texas rig is an effective alternative that provides a weedless presentation for fishing in vegetation. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- Rigging a curly-tailed grub on a lead head jig is considered the most classic and versatile presentation for this lure. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- Texas rigging a grub is an effective method for fishing in snaggier cover such as grass and wood. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- When flipping a twelve-inch worm around shallow vegetation and heavy cover, a Texas rig with a mega 11/0 worm hook helps avoid snags and short bites. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- For dragging rocky shorelines or casting to deep offshore structure, a Carolina rig or magnum shaky head enhances bottom contact feel and provides increased action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - A grub fished on a round jig is a deadly bottom-contact presentation for any bass. (1source.basspro.com)
@@ -87,6 +94,13 @@ source_count: 6
 > - To get maximum action out of a curly-tail grub rig it so that the bend in the tail is in the opposite direction of the bend in the hook. (develop.bassmaster.com)
 > - Use an offset worm hook for thin baits like finesse worms; switch to EWG for grubs or creature baits. (fieldandstream.com)
 > - you can fish any soft plastic bait including, but not limited to, worms, swimbaits, crawfish imitators, and grubs (outdoorlife.com)
+> - As the bait gets torn up from bass bites, neatly trim off about a quarter inch of the grub's head and re-rig it. (1source.basspro.com)
+> - The most effective way to rig a grub is to use a lighter jighead-style hook (1/8 oz. or 1/4 oz.) and fish it with an exposed hook. (mysterytacklebox.com)
+> - Another easy, but effective way to rig a grub is a simple Texas rig. This way allows you to be more versatile as it is weedless. (mysterytacklebox.com)
+> - Probably the most classic grub presentation, the lead head jig is also the most versatile. (mysterytacklebox.com)
+> - Texas rigging a grub is a great way to fish snaggier cover like grass and wood. (mysterytacklebox.com)
+> - If you’re flipping a twelve-inch worm around shallow vegetation and heavy cover you may need to Texas-rig a mega 11/0 worm hook just to avoid snags and short bites. (tacklewarehouse.com)
+> - if you’re dragging long stretches of rocky shoreline or casting to deep offshore structure, a Carolina rig or magnum shakey head will enhance bottom contact feel and provide increased action as it deflects off hard cover. (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -95,6 +109,12 @@ source_count: 6
 - Iaconelli carries ball heads between 1/16 and 1/4 oz at all times. (1/16-1/4 oz) [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-1/)
 - He fishes grubs on light-action spinning tackle for casting accuracy. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
 - Light line gives light grubs better action. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
+- Grubs with ribbed bodies are ideal because the ribs move water and create subtle vibrations that attract bass. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
+- Anglers should spool their reels with lighter line ranging from 6 to 10 pounds of test. (6-10 lb) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- Grubs are soft plastic baits typically available in sizes ranging from 2 to 4 inches. (2-4 inches) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- For a Texas-rigged grub, use a light sinker and a thin wire 1/0 or 2/0 EWG hook. (1/0 or 2/0 hook size) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- When using 20lb test or heavier line, a 200-size casting reel is recommended to accommodate the larger line diameter. (20lb test) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Anglers should size the hook to match the worm and consider using a light-wire option to boost hook penetration and hooking ability after long casts. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Common bass grub sizes range from 3 to 6 inches. (1source.basspro.com)
@@ -102,6 +122,12 @@ source_count: 6
 > - I carry heads between 1/16 and 1/4 ounce in my boat at all times. (develop.bassmaster.com)
 > - I think you get better casting accuracy with a light-action spinning rod and reel. (develop.bassmaster.com)
 > - Light test-weight line is an advantage, too. It gives them better action. (develop.bassmaster.com)
+> - Grubs with a ribbed body, like Bass Pro Shops Squirmin' Grub , are ideal, as the ribs move a bit of water, possibly giving off subtle bass-attracting vibrations. (1source.basspro.com)
+> - This rod should be paired up with a 6:4:1 gear ratio (or slower) reel and spooled with lighter 6 lb – 10lb line. (mysterytacklebox.com)
+> - A grub is a soft plastic bait that comes in a variety of sizes – 2”– 4”. (mysterytacklebox.com)
+> - Use a light sinker, and a thin wire 1/0 or 2/0 EWG hook, and slowly work the grub along weed lines, laydowns and boat docks. (mysterytacklebox.com)
+> - If you’re using 20lb test or more, a 200-size casting reel offers more line capacity to accommodate larger diameter fishing lines. (tacklewarehouse.com)
+> - Always size the hook to the size of the worm and consider using a light-wire option to boost hook penetration and hooking ability at the end of a long cast. (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
@@ -112,6 +138,14 @@ source_count: 6
 - Let the grub fall to depth (about a foot per second) then reel it straight back; steady and horizontal, no jerking. (1 ft/s) [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
 - A steady, horizontal retrieve is his default. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
 - Boot-tail grubs give less action but more thump and water displacement than curly tails. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
+- A straight retrieve is the most productive method, allowing the fish to easily track the bait's movement. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
+- For exposed hook rigs, cast out, let the bait sink a few feet, then slowly crank with twitches and pauses. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- When fishing weedless, pop the grub out of grass or vegetation and let the tail action attract bites. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- Adjusting the weight of the jig head allows anglers to effectively fish the grub in water depths ranging from 2 to 40 feet. (2 to 40 feet) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- The slender body and large ribbon tail deliver erratic tail-thumping action and snag-free performance ideal for navigating deep water structure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Offshore curly tail worm fishing uses a retrieve pattern similar to a football jig, involving dragging, hopping, and pausing. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Removing the peg from the weight allows the sinker to settle before the worm, enabling a rod tip pop to create erratic tail action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- In deeper water, anglers can use lift and fall stroking retrieves or drag the worm on a shaky head using a rod or trolling motor. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Most anglers fish grubs near bottom. Once baits have sunk to the floor retrieves can range from quick hops to slow-dragging along bottom. (1source.basspro.com)
@@ -121,6 +155,14 @@ source_count: 6
 > - you can estimate the rate of fall at one foot per second (develop.bassmaster.com)
 > - A steady, horizontal retrieve is the way to go. (develop.bassmaster.com)
 > - I use a boot-tail when I want to get less action but, at the same time, I want to get more thump and water displacement. (develop.bassmaster.com)
+> - Typically I've found a straight retrieve, one easy to track by the fish, to be most productive. (1source.basspro.com)
+> - You want to cast out, let it sink down a few feet, and then start slowly cranking (adding some twitches and pauses along the way). (mysterytacklebox.com)
+> - If one was to fish it weedless, you could pop it out of some grass or other vegetation and let the tail do all the work for you and attract some bites. (mysterytacklebox.com)
+> - By changing the weight of the head, you can effectively fish a grub in water from 2 to 40 feet deep. (mysterytacklebox.com)
+> - the slender body and large ribbon tail of a curly worm delivers erratic tail-thumping action and snag-free performance that’s ideal for navigating deep water structure (tacklewarehouse.com)
+> - Offshore curly tail worm fishing is much like fishing a football jig – drag, hop, pause, repeat. (tacklewarehouse.com)
+> - When the weight is unpegged, the sinker settles on the bottom before the plastic, and with a hard pop of the rod tip, the worm snaps back towards the sinker and creates erratic tail action (tacklewarehouse.com)
+> - If you’re fishing deeper water, you can also experiment with lift and fall stroking retrieves or dragging the curly tail worm on a shakey head using your rod or trolling motor. (tacklewarehouse.com)
 
 ## Common mistakes
 
@@ -134,11 +176,31 @@ source_count: 6
 - Grubs work in deep clear and shallow muddy water. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-1/)
 - Iaconelli says grubs catch fish in cold, warm or hot water. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-1/)
 - Boot-tail thump helps fish find the bait in heavily stained or muddy water and low light. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/)
+- This technique is especially effective in slightly stained water rather than clear water. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/6223/how-fish-twister-tail-grub-bass)
+- Grub fishing is particularly effective when the bite gets tough. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs)
+- A jig-headed grub is suitable for swimming around shoreline timber or hopping along offshore rocky structure. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- The weightless surface technique is particularly effective during mayfly hatches, on pressured urban fish, and on pond bass. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub)
+- The curly tail worm is traditionally a summer technique for targeting bass sheltering in laydowns, brush piles, deep points, and offshore structure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- The added movement of the curled tail helps fish locate the bait in stained water or when an active presentation is effective. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Darker worm shades are often used in low-light conditions to provide more contrast underwater and make the bait easier to locate. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Green pumpkin is a reliable color choice that performs well in practically any fishing condition. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Popular curly tail worm colors include purple, brown, red, and black variations like junebug, plum, red bug, blue fleck, and black n blue. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
+- Curly tail worms are compatible with both shallow and deep-water fishing applications. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Deep and clear is good grub water. So is shallow and muddy. (develop.bassmaster.com)
 > - Cold water, warm water or hot water makes no difference. (develop.bassmaster.com)
 > - help fish find it in heavily stained or muddy water and under lowlight conditions (develop.bassmaster.com)
+> - This is especially true in slightly stained water (as opposed to clear water). (1source.basspro.com)
+> - they can still be super effective when the bite gets tough. (mysterytacklebox.com)
+> - Try swimming one around shoreline timber, or hopping one along offshore rocky structure. (mysterytacklebox.com)
+> - This technique can be deadly during mayfly hatches, on super pressured urban fish, and on pond bass . (mysterytacklebox.com)
+> - the curly tail worm is traditionally a summer technique for targeting bass taking shelter in laydowns, brush piles, deep points, offshore structure, or channel swings near cover (tacklewarehouse.com)
+> - Their added movement helps fish locate the bait in stained water or when an active presentation is effective. (tacklewarehouse.com)
+> - so darker shades are often used to provide more contrast underwater and make them easy to locate. (tacklewarehouse.com)
+> - Green pumpkin is a stand-by color that performs in practically any condition (tacklewarehouse.com)
+> - some of the most popular curly tail worm colors are purple, brown, red and black variations like junebug, plum, red bug, blue fleck, and black n blue. (tacklewarehouse.com)
+> - Compatible with shallow or deep-water fishing applications, curly tail worms present opportunities for anglers of all skill levels (tacklewarehouse.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -275,6 +337,9 @@ source_count: 6
 > - Bassmaster: Ike, Fishing grubs, part 1: https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-1/ (quality: high)
 > - Bassmaster: Ike, Fishing grubs, part 2: https://develop.bassmaster.com/how-to/news/ike-fishing-grubs-part-2/ (quality: high)
 > - Outdoor Life: Carolina rig: https://www.outdoorlife.com/fishing/carolina-rig.md (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/grub-fishing-101-catch-fish-grubs (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/3-best-ways-rig-curly-tailed-grub (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/curly-tail-worm-patterns-techniques-for-bass-fishing.html (quality: medium)
 
 ---
 

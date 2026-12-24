@@ -52,9 +52,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 28
+claim_count: 76
 ai_claim_count: 13
-source_count: 3
+source_count: 10
 ---
 # Weightless Fluke / Super Fluke
 
@@ -65,7 +65,7 @@ source_count: 3
 [**Technique**:: Weightless Fluke / Super Fluke]
 [**Family**:: Swimbaits and Flukes]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 28]
+[**Cited-claims**:: 76]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]]
@@ -83,6 +83,22 @@ source_count: 3
 - For bed fishing, a nail weight in the nose plus a drop-shot hook exiting the back creates a nose-down, exposed-hook rig. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
 - Weightless Texas rig: run the hook through the nose and out the belly, point barely emerging. [tacklevillage.com](https://tacklevillage.com/?p=2015268)
 - With an EWG hook, run the shaft fully through and reskin the point to be weedless in heavy vegetation. [tacklevillage.com](https://tacklevillage.com/?p=2015268)
+- The Texas rig is incredibly weedless and effective around roaming baitfish or shallow bass, using EWG swimbait hooks or offset round bend worm hooks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- The weight of the hook significantly affects the sink rate, so anglers should experiment with different hook and bait combinations to adjust fall speed. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Adding a large crane swivel 12 to 18 inches above the bait provides heft to the presentation. (12 to 18 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Burying nail weights into the belly of the soft plastic adds weight directly to the bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- The Fluke is typically fished weightless, requiring a rod with a light tip for casting but enough backbone to set the hook. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Light wire extra wide gap hooks offer better lift in shallow water, while heavier gauge hooks help the fluke sink. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Nose-hooking the fluke with a drop shot hook can improve hook-up ratios in open water situations. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Twisting a CPS spring into the nose and rigging the hook through the wire holds the hook firmly in place. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Inserting nail weights into the head or belly section improves castability and increases sinking rates. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Inserting a nail weight near the front of the lure causes it to fall slowly nose first. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips)
+- A stinger hook can be created by pinching an open eye siwash bait hook onto the main hook and securing it with plastic tubing. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips)
+- Run the main line through the eyelet of one swivel and tie the second swivel to the end of the main line. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The leader on the top swivel should have about 8 to 10 inches of line between the swivel and the hook. (8-10 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The leader on the bottom swivel should have about 12 to 14 inches of line between the swivel and the hook. (12-14 inches) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The different leader lengths allow one bait to swim slightly in front of the other to create erratic action and prevent collisions. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The soft-plastic jerkbaits are attached to the hooks using a Texas rig configuration. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - keep your presentation weedless by Texas-rigging your Fluke on an extra wide gap hook (tacklewarehouse.com)
@@ -94,6 +110,22 @@ source_count: 3
 > - drive the point of the hook through the back of the lure, just before the tail, and allow it to exit, creating an exposed hook (zoombait.com)
 > - Simply run your straight or offset hook through the nose of the fluke until the point of your hook is barely emerging on the belly of the fluke. (tacklevillage.com)
 > - be sure to run the hook shaft all the way through the Zoom super fluke or other bait and reskin it to make it weedless when fishing in heavy vegetation (tacklevillage.com)
+> - This rigging is incredibly weedless and especially effective around roaming baitfish or shallow bass. There are a couple of different hook types that you can use to Tex-pose a soft-plastic jerkbait, including EWG swimbait hooks and offset round bend worm hooks (tacklewarehouse.com)
+> - The weight of your hook can greatly affect the rate at which your bait sinks, so play around with different hook/bait combinations when you want a faster/slower rate of fall (tacklewarehouse.com)
+> - Adding a large crane swivel 12” to 18” above your bait will also provide some heft to your presentation. (tacklewarehouse.com)
+> - You can also add weight directly to the bait by burying a couple of nail weights into the belly of your soft-plastic jerkbait. (tacklewarehouse.com)
+> - A Fluke is typically fished weightless, so you want to choose a rod with a light enough tip to cast very little weight, but also with plenty of backbone to drive and set the hook. (tacklewarehouse.com)
+> - Light wire EWG hooks in shallow water offer better lift, while a heavier gauge superline EWG will add weight and help the Fluke sink (tacklewarehouse.com)
+> - In open water situations nose-hooking the Fluke with your favorite drop shot hook can often provide better hook-up ratios (tacklewarehouse.com)
+> - twist a CPS spring into the nose and rig your hook through the wire so that it holds firmly in place (tacklewarehouse.com)
+> - For better castability and faster sinking rates insert nail weights into the head or belly section of the Fluke (tacklewarehouse.com)
+> - Stick the nail through the jerkbait’s cavity near the front of the lure if you want the lure to fall slowly nose first. (mysterytacklebox.com)
+> - create a stinger by pinching an open eye siwash bait hook onto the larger hook and adding a piece of plastic tubing to hold the stinger in place. (mysterytacklebox.com)
+> - Start by running the main line through the eyelet of a swivel. Next, tie the second swivel to the end of the main line. (tacklewarehouse.com)
+> - When complete, you want the leader on the top swivel to have about 8"–10” of line between the swivel and the hook. (tacklewarehouse.com)
+> - On the bottom swivel that is attached to the main line, you want to have about 12"–14” of line between the swivel and the hook. (tacklewarehouse.com)
+> - The allows the one bait to swim slightly in front of the other to create a more erratic action and prevent the baits from running into each other. (tacklewarehouse.com)
+> - The last step is to Texas rig your soft-plastic jerkbaits...and you're ready to fish! (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -103,6 +135,21 @@ source_count: 3
 - Fluorocarbon keeps the fluke deeper; mono lifts it in very shallow water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/fluke-patterns-techniques.html)
 - Colors: white, pearl or shad for natural look. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/fluke-patterns-techniques.html)
 - Post-spawn, bluegill-mimic colors (green pumpkin, watermelon) when panfish are primary forage. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/fluke-patterns-techniques.html)
+- A rod with a softer tip section and enough backbone is ideal for casting weightless soft jerkbaits and setting wide-gap hooks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Most light-duty jig and worm rods are suitable for fishing soft-plastic jerkbaits. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers typically prefer rods ranging from 6 feet 8 inches to 7 feet 3 inches for better handling and less fatigue. (6'8" to 7'3" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- A 70- to 150-size baitcasting reel with a gear ratio of 7.0:1 or higher is recommended for quickly picking up line between twitches. (70-150 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- For finesse fishing with smaller baits, a 2500- to 3000-size spinning reel is a good starting point. (2500-3000 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Anglers often use 10 to 17 pound test fluorocarbon line to keep the bait invisible and help it sink beneath the surface. (10-17 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- A braided mainline paired with a fluorocarbon leader is a solid choice for combining castability, strength, and sensitivity. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Most anglers prefer a smaller casting reel in the 100 to 150 size range for better handling, though 200-size may be needed for larger lines. (150 reel size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Monofilament line is suggested for extremely shallow water because it provides lift. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- A leader line of 6-pound test or 30-pound strength Spiderwire is recommended for use with a barrel swivel. (6 pound test) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips)
+- Recommended gear includes a 7'0" to 7'6" medium-heavy fast-action spinning rod and a 2500-3000 size spinning reel. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The main line should be 10 to 20 pound test braided line spooled on the reel. (10-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- Braid is recommended for the double-Fluke rig because its lack of stretch allows for efficient manipulation of both baits simultaneously. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- Braid provides superior hooksetting ability at any distance and offers a high strength-to-diameter ratio for extreme castability. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- A 7-foot to 7-foot-6-inch medium-heavy, fast-action casting rod is a suitable setup for working a double-Fluke rig. (7'0"–7'6" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - with a Medium to Medium Heavy power that you would typically use for a Texas-rig or senko will work great for fishing the Fluke (tacklewarehouse.com)
@@ -111,6 +158,21 @@ source_count: 3
 > - The sinking nature of fluorocarbon will also keep the Fluke down when you are trying to fish deeper in the water column. (tacklewarehouse.com)
 > - you can stick with White, Pearl, or Shad patterns to keep your presentation natural (tacklewarehouse.com)
 > - try using Green Pumpkin or Watermelon variations to better mimic these fish (tacklewarehouse.com)
+> - Soft-plastic jerkbaits are often rigged weightless, so the ideal rod needs a softer tip section to effectively cast these lightweight baits coupled with enough backbone to properly set an extra-wide-gap hook. (tacklewarehouse.com)
+> - Luckily, most light-duty jig and worm rods also excel with soft-plastic jerkbaits, so there's a good chance you already own a rod that will work. (tacklewarehouse.com)
+> - For rod length, most anglers typically prefer rods ranging from around 6'8" to 7'3" for better handling and less fatigue. (tacklewarehouse.com)
+> - In most scenarios, a 70- to 150-size baitcasting reel with a slightly faster 7.0:1 gear ratio or higher is a great choice to help you quickly pick up line in between twitches (tacklewarehouse.com)
+> - If you’re going the finesse route, any 2500- to 3000-size spinning reel is a great place to start. (tacklewarehouse.com)
+> - Most anglers rely on the stealth of a 10–17lb fluorocarbon line for its ability to remain nearly invisible underwater and to help a soft jerkbait sink beneath the surface (tacklewarehouse.com)
+> - a braided mainline in conjunction with a fluorocarbon leader also makes a solid choice for its potent combination of castability, strength, and sensitivity (tacklewarehouse.com)
+> - Most anglers prefer a smaller casting reel in the 100- to 150-size range for better handling, however you may need to step up to a 200-size to get adequate line capacity with larger diameter fishing lines. (tacklewarehouse.com)
+> - monofilament line will provide the lift needed to fish in extremely shallow water (tacklewarehouse.com)
+> - attach a leader line of 6-pound test/30-pound strength Spiderwire to the swivel and Fluke. (mysterytacklebox.com)
+> - 7’0"–7’6” medium-heavy, fast-action spinning rod 2500–3000-size spinning reel with 10–20-lb braided main line (tacklewarehouse.com)
+> - 2500–3000-size spinning reel with 10–20-lb braided main line (tacklewarehouse.com)
+> - Braid is suggested for the double-Fluke rig because its lack of stretch makes it easier and more efficient to manipulate both baits simultaneously (tacklewarehouse.com)
+> - braid gives you superior hooksetting ability at any distance, while its strength-to-diameter ratio and extreme castability also make it a great choice for this rig (tacklewarehouse.com)
+> - a 7'0"–7'6" medium-heavy, fast-action casting setup also works just fine (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
@@ -120,6 +182,10 @@ source_count: 3
 - Near riprap with spawning shad, cast up against cover and twitch aggressively. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
 - Off main-lake points, cast either side and work it just under the surface. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
 - If bass won't come to the surface, let the weightless rig sink a couple of feet. [tacklevillage.com](https://tacklevillage.com/?p=2015268)
+- A fast gear ratio can make it easier to overwork the bait, so anglers should adjust their cadence based on fish reaction. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Adding weight to the bait is advantageous when fishing slightly deeper or when fish are reacting to a quick-falling bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Bites often occur when working the bait on a slack line, requiring a high-speed gear ratio to tighten the line for hook sets. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- The baits are rigged weightless or lightly weighted to achieve a darting, erratic retrieve action. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Fish the Fluke with a similar twitch, twitch, pause retrieve much like a Jerkbait (tacklewarehouse.com)
@@ -128,6 +194,10 @@ source_count: 3
 > - cast a weightless Super Fluke right up the cover, then aggressively twitch the lure back to the boat (zoombait.com)
 > - Make casts to either side of the point and work the lure back, just under the surface. (zoombait.com)
 > - let your rig sink a couple of feet into the water to really get the bass to take notice (tacklevillage.com)
+> - Keep in mind that a fast gear ratio can make it easier to overwork the bait, so always be mindful of your cadence and try to adjust it based on how the fish are reacting. (tacklewarehouse.com)
+> - when you want to fish slightly deeper or fish are reacting to a quick-falling bait, it can be advantageous to add weight (tacklewarehouse.com)
+> - Often your bites will come when you are working the bait on a slack line, so using a high-speed gear ratio will also allow you to get the line tight quickly so you can set the hook. (tacklewarehouse.com)
+> - Soft jerkbaits are slender baitfish imitations designed for a darting, erratic retrieve. Rig them weightless or lightly weighted (tacklewarehouse.com)
 
 ## Common mistakes
 
@@ -144,6 +214,18 @@ source_count: 3
 - Zoom rates weightless Super Fluke a top post-spawn option. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
 - Pre-spawn: target stumps, debris, laydowns. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
 - Shad spawning near riprap banks is a weightless-fluke window. [zoombait.com](https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/)
+- Soft-plastic jerkbaits are popular for use with forward-facing sonar or for efficiently searching shallow water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Use baitfish-inspired colors matching the hatch, adjusting to transparent or darker variations based on water clarity. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- When fish feed heavily on baitfish during pre-spawn and spawn months, use bright colors like bubblegum or chartreuse. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- Spotting small forage like bluegill or crappie suggests cycling through darker colors like green pumpkin or junebug. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html)
+- The technique is highly effective during the post-spawn period for provoking fry-guarding bass and imitating spawning or dying shad. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- Green Pumpkin or Watermelon colors are effective in later Spring months when bluegills and panfish are the primary forage. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html)
+- The soft jerkbait is considered a quiet, subtle bait that is effective in clear water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips)
+- The soft jerkbait is effective when bass are prowling the shallows in open water or near shoreline cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips)
+- The rig is designed to target bass around shallow cover, vegetation, or schooling baitfish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- The rig is most effective in late summer through fall when bass actively school and chase baitfish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html)
+- Flukes are recommended for use when bass are feeding on shad spawns near the surface. [bassonline.com](https://bassonline.com/st-johns-river-fishing-tips/)
+- A fluke was credited as a successful lure during early spring in Florida when temperatures were colder than normal. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - During the Post-Spawn the slow fluttering and gliding action of a fluke is highly effective at provoking fry guarding bass (tacklewarehouse.com)
@@ -152,6 +234,25 @@ source_count: 3
 > - There are few better post-spawn options available (zoombait.com)
 > - Use the lure to target cover such as stumps, debris, laydowns (zoombait.com)
 > - when the shad are spawning near riprap banks (zoombait.com)
+> - these relatively simple soft plastics create an enticing injured-baitfish imitation that’s become exceedingly popular for use with forward-facing sonar or anglers who need to efficiently search shallow water. (tacklewarehouse.com)
+> - start with baitfish-inspired colors that match the hatch and adjust to transparent or darker variations based on the water clarity. (tacklewarehouse.com)
+> - When the fish are feeding heavily on baitfish during the pre-spawn and spawn months, experiment with bright colors like bubblegum or chartreuse (tacklewarehouse.com)
+> - If you happen to spot small forage like bluegill or small crappie, start cycling through darker colors, like green pumpkin and junebug. (tacklewarehouse.com)
+> - During the Post-Spawn the slow fluttering and gliding action of a fluke is highly effective at provoking fry guarding bass, as well as, imitating spawning or dying shad. (tacklewarehouse.com)
+> - During the later Spring months bluegills and panfish move shallow to spawn and often become the primary forage of hungry Post-Spawn bass, so try using Green Pumpkin or Watermelon variations (tacklewarehouse.com)
+> - Although it’s considered a quiet, subtle bait for clear water, the soft jerkbait can be productive in stained water by adding sound to its repertoire. (mysterytacklebox.com)
+> - The soft jerkbait can be an extremely effective lure when bass are prowling the shallows where it can be twitched near the surface in open water or allowed to fall into any shoreline cover. (mysterytacklebox.com)
+> - Rig them weightless or lightly weighted to target bass around shallow cover, vegetation, or schooling baitfish. (tacklewarehouse.com)
+> - we really like throwing it in late summer through fall when bass start to actively school and chase baitfish on many bodies of water (tacklewarehouse.com)
+> - Spot a shad spawn? Throw chrome crankbaits, white swim jigs, or flukes—these mirror baitfish fleeing near the surface. (bassonline.com)
+> - With early spring, colder than normal Florida temps, it looks like there was some scrambling and plan changing going on. There were more one-of-a-kind lures mentioned in this Top 10 than normal. Apart from the four lure styles mentioned above, the top finishers also credited a fluke (si.com)
+
+## Florida notes
+
+- The technique is specifically cited as effective in Lake Kissimmee, a Florida water body. [fishusa.com](https://www.fishusa.com/learn/florida-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Lake Kissimmee is part of the Kissimmee Chain and features massive vegetation lines, offshore hydrilla patches, and classic Florida spawning bays. (fishusa.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -299,6 +400,13 @@ source_count: 3
 > - Tackle Village: How to Rig a Fluke: https://tacklevillage.com/?p=2015268 (quality: low)
 > - Tackle Warehouse: Fluke Patterns & Techniques: https://www.tacklewarehouse.com/bass-fishing/fluke-patterns-techniques.html (quality: high)
 > - Zoom Bait: 4 Techniques For Successfully Fishing The Zoom Super Fluke: https://zoombait.com/2013/05/4-techniques-for-successfully-fishing-the-zoom-super-fluke/ (quality: high)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/soft-plastic-jerkbait-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/fluke-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/soft-jerkbait-tips (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-double-fluke-rig.html (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/florida-bass-fishing/ (quality: medium)
+> - bassonline.com: https://bassonline.com/st-johns-river-fishing-tips/ (quality: medium)
+> - www.si.com: https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river (quality: medium)
 
 ---
 

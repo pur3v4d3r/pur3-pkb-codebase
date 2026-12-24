@@ -56,9 +56,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 25
-claim_count: 21
+claim_count: 82
 ai_claim_count: 16
-source_count: 4
+source_count: 9
 ---
 # Mid-Depth Crankbait
 
@@ -69,7 +69,7 @@ source_count: 4
 [**Technique**:: Mid-Depth Crankbait]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 25]
-[**Cited-claims**:: 21]
+[**Cited-claims**:: 82]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
@@ -101,6 +101,27 @@ source_count: 4
 - Bill size predicts depth: bigger and longer bills dive deeper. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
 - Larger baits with a lip in line with the body dive deeper. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/how-deep-can-you-go/)
 - A 2000 study found 8 lb ran 20% deeper than 14 lb; 20 lb ran 10% shallower. [develop.bassmaster.com](https://develop.bassmaster.com/how-to/news/how-deep-can-you-go/)
+- The medium diving crankbaits discussed in this guide are designed to dive between 5 and 15 feet. (5 to 15 ft) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Medium diving crankbaits generally weigh between 3/8 and 5/8 ounces, so the rod's lure rating should accommodate this weight range. (0.375 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- A 100 to 200 size baitcasting reel with a 6:1 to 7:1 gear ratio is recommended for controlling retrieve speed and maintaining consistent pressure. (6:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Casting reels with large paddle handles are preferred to help secure the angler's grip throughout the retrieve. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Twelve pound test line is a versatile starting point for most medium diving crankbait scenarios. (12 lb test) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Using a thinner line diameter with a mid-depth crankbait typically results in the lure running deeper in the water column. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- Crankbait anglers typically use 10 to 14-pound test line to achieve the desired combination of action and depth. (10-14 pound test) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- A recommended starting point for mid-depth crankbait fishing is 12-pound test fluorocarbon line, adjusted heavier or lighter based on depth needs. (12 pound test) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- Choosing a lighter line for mid-depth crankbaits increases casting distance. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- A one-inch bill on a crankbait is designed to dive to a depth of approximately ten feet. (10 feet) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- 12- to 15-pound line is suitable for most prespawn cranking situations in the mid-depth zone. (12-15 pounds) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Line strength should be scaled down to 8- or 10-pound test when fishing in clear water where bass stage deeper. (8-10 pounds) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Using thinner line, such as 10- to 12-pound test, enables plugs to reach depths of 20 to 25 feet. (20-25 feet) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Shad-pattern hues like Tennessee shad and baby threadfin shad, featuring blue backs and pearl sides, work best for bass feeding in creeks and coves. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- Large square bills are recommended to match the size of shad, with Tennessee shad or black back and chartreuse sides being the best colors. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- Deep-diving crankbaits are designed to reach depths of 20 feet or more under ideal conditions. (20 feet) [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Light line is required to allow the lure to achieve its maximum depth. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Deep diving crankbaits feature large bills and generally work best in baitfish colors and patterns. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Shad color lures work best with light bottoms and dark tops. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Use 15-pound braid to cast farther and pull fish from rocky and woody cover. (15 pounds) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
+- A 10-pound fluorocarbon leader attached to braided mainline provides stealth in particularly clear water. (10 pounds) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - medium diving crankbaits that dive 5 to 15 ft (tacklewarehouse.com)
@@ -115,35 +136,136 @@ source_count: 4
 > - The diving depth of the lure can be roughly determined by the size of the bill; the bigger and longer, the deeper it will dive. (tacklewarehouse.com)
 > - Larger baits and baits on which the diving lip comes straight out of the lure on more or less the same plane as the body of the lure will typically dive deeper (develop.bassmaster.com)
 > - they determined that 8-pound line would cause a crankbait to dive 20 percent deeper than on 14-pound test, and that 20-pound line would make the same crankbait dive 10 percent shallower than 14-pound test. (develop.bassmaster.com)
+> - For the this article, we will focus on medium diving crankbaits that dive 5 to 15 ft, providing specific gear recommendations (tacklewarehouse.com)
+> - Medium diving crankbaits typically weigh between 3/8 and 5/8 oz, so when selecting the power of your cranking rod, just be sure the crankbait you want to use falls somewhere in the middle of the rod's lure rating. (tacklewarehouse.com)
+> - A 100- to 200-size baitcasting reel sporting a 6:1 – 7:1 gear ratio will help creep your plug back to the boat, while also providing the versatility to speed up or slow down your retrieve speed to match the mood of the fish. (tacklewarehouse.com)
+> - If possible, look for a casting reel with large paddle handles when selecting a cranking reel to help better secure your grip throughout the retrieve. (tacklewarehouse.com)
+> - 12-lb test is a great place to start for almost every scenario, but keep in mind smaller diameter fishing lines help your crankbait dive deeper (tacklewarehouse.com)
+> - The thinner the line diameter (smaller pound test) you choose for fishing your mid-depth crankbaits, the deeper they typically run. (mysterytacklebox.com)
+> - Crankbait fishermen typically use anywhere from 10-14-pound test line to achieve the desired combo of action and depth. (mysterytacklebox.com)
+> - A good rule of thumb is to start with 12-pound test fluorocarbon fishing line and go heavier or lighter depending upon depth. (mysterytacklebox.com)
+> - Also, remember that a lighter line will increase your casting distance. (mysterytacklebox.com)
+> - while a plug with a 1-inch bill will dive to about 10 feet deep (mysterytacklebox.com)
+> - Using 12- to 15-pound line works well for most prespawn cranking situations for bass in the mid-depth zone. (mysterytacklebox.com)
+> - However you might have to scale down to 8- or 10-pound test when fishing in clear water where prespawn bass stage a little deeper. (mysterytacklebox.com)
+> - Since line diameter affects a crankbait’s diving capability, use thinner line such as 10- to 12-pound test to enable your plugs to reach depths of 20 to 25 feet. (mysterytacklebox.com)
+> - Shad-pattern hues such as Tennessee shad and baby threadfin shad (blue back and pearl sides) work best for bass feeding in the creeks and coves. (mysterytacklebox.com)
+> - Selecting large square bills will usually match the size of the shad in these areas. The best colors for square bills are Tennessee shad or black back and chartreuse sides. (mysterytacklebox.com)
+> - Manufacturers design some of these lures to dive to depths of 20 feet or more under ideal conditions. (aa-fishing.com)
+> - Light line is required to allow the lure to achieve its maximum depth. (aa-fishing.com)
+> - Deep diving crankbaits have large bills and generally work best in baitfish colors and patterns. (aa-fishing.com)
+> - Shad color-lures work best with light bottoms and dark tops. (aa-fishing.com)
+> - it’s best to use 15-pound braid so that you can cast farther and pull fish from rocky and woody cover. (monsterbass.com)
+> - If the water is particularly clear, you can use a 10-pound fluorocarbon leader with the braided mainline for stealth. (monsterbass.com)
 
 ## Retrieve and presentation
 
 - Vary cadence: pop or sweep the rod tip, crawl it over cover, or burn-and-pause. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
 - Bites come when the bait deflects off cover erratically. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
 - Stop or rip the bait occasionally. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
+- Slow and steady retrieves utilize the natural action of the crankbait, but varying cadence can unlock better patterns. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Bottoming the lure causes it to kick up silt and microorganisms, creating a trail of visual distress that attracts bass. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- Fishing the crankbait at a very fast speed helps cover more water and triggers instinctive strikes from bass. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- Square bill crankbaits can be slowly cranked through shallow brush when water is still cold in early spring. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- In warm water, square bills can be retrieved at high speeds to tick tops of weed beds or deflect off stumps and logs. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Wide wobbling crankbaits should be cranked down to the bottom to deflect off rocks, imitating crawfish. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Retrieving thin-sided crankbaits at high speeds triggers strikes from prespawn bass in clear water when temperatures rise into the low 50s. (50 degrees) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Shad-imitating crankbaits should be worked over the tops and edges of standing timber and along windy banks with baitfish. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Making a long cast past the target allows the crankbait to dive deep enough to hit the sweet spot mid-retrieve. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- When fishing brush piles in early fall, run the lure 12 to 15 feet deep and retrieve it as slowly as a worm or jig. (12-15 feet) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- As water gets colder later in the fall, the lure should be cranked slower and a smaller square bill should be used. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- Make long casts or troll to achieve maximum depth. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Cast across points and extended flats allowing the lure to bump bottom or bounce off cover. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- For bottom bumping, use deep-diving crankbaits in darker colors to create a contrast with the bottom. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Make long casts or troll to get the lure to the desired depth allowing it to bump and bounce. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- To fish the tops of trees, grass or other cover at mid-range depths, you can use a deep-diving crankbait or a lipless crankbait. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- With either lure it is crucial that the lure be bumping into the tops of the cover. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Casting close to the bank allows the bait to start in shallow water and stay near the bottom as it dives. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Try popping or sweeping your rod tip while reeling, crawling it over cover slowly, or using a burn-and-pause technique called speed reeling. (tacklewarehouse.com)
 > - Crankbaits are notorious for getting bit when they deflect off cover erratically (tacklewarehouse.com)
 > - Another method that can get good results is to stop the lure occasionally during the retrieve, or giving it a good rip from time to time. (tacklewarehouse.com)
+> - The natural action of a crankbait will get bites with slow and steady retrieves, but just like many hard baits, you'll want to experiment with imparting additional action (tacklewarehouse.com)
+> - This tactic also causes the crankbait to kick up silt, dirt, and microorganisms, leaving behind a trail of visual distress that is irresistible to bass. (mysterytacklebox.com)
+> - Vandam fishes very fast and covers lots of water , and trigger many strikes with his feverish reeling. The idea behind this is to put your bait in front of as many fish as possible while not giving them the opportunity to think about or analyze your bait. (mysterytacklebox.com)
+> - The short bill crankbait can be slowly cranked through shallow brush when the water is still cold in the early spring (mysterytacklebox.com)
+> - It can also be retrieved at high speeds to tick the tops of submerged weed beds or deflect off of stumps and logs in warm water (mysterytacklebox.com)
+> - Since wide wobbling crankbaits best imitate crawfish , you should crank your plug down to the bottom to deflect it off the rocks. (mysterytacklebox.com)
+> - Retrieving a thin-sided crankbait at high speeds triggers strikes from prespawn bass on clear-water lakes when the water temperature rises into the low 50s. (mysterytacklebox.com)
+> - Work the shad-imitating crankbait over the tops and around the edges of standing timber and along windy banks where baitfish are present. (mysterytacklebox.com)
+> - Making a long cast past your target will enable the crankbait to dive deep enough to hit the sweet spot in the middle of your retrieve. (mysterytacklebox.com)
+> - try probing brush piles with deep-diving crankbaits you can run 12 to 15 feet deep into brush piles close to drop-offs. Crank the lure down into the piles and then just work it as slow as you would a worm or jig through the brush. (mysterytacklebox.com)
+> - As the water gets colder later in the fall, crank the lure slower and scale down to a smaller square bill. (mysterytacklebox.com)
+> - Make long casts or troll to achieve maximum depth. (aa-fishing.com)
+> - Cast across points and extended flats allowing the lure to bump bottom or bounce off cover. (aa-fishing.com)
+> - For bottom bumping, use deep-diving crankbaits in darker colors to create a contrast with the bottom. (aa-fishing.com)
+> - Make long casts or troll to get the lure to the desired depth allowing it to bump and bounce, creating noise and disturbance to attract bass. (aa-fishing.com)
+> - To fish the tops of trees, grass or other cover at mid-range depths, you can use a deep-diving crankbait or a lipless crankbait. (aa-fishing.com)
+> - With either lure it is crucial that the lure be bumping into the tops of the cover. (aa-fishing.com)
+> - while also casting close to the bank. This will start your bait off in shallow water so it can stay near the bottom as it begins to dive down (monsterbass.com)
 
 ## Common mistakes
 
 - Flat-sided tight-wobble baits for cold/pressured water; round wide-wobble for warm active fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- If fish are not reacting to color changes, anglers should switch between rattling and silent crankbaits to alter acoustics. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- If you are not touching bottom, switch to a deeper-diving crankbait, go to lighter line or make longer casts. [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The more subtle tight-pitched action of a flat-sided crankbait is often preferred for cold and highly pressured waters, while the wide-wobbling action of round crankbaits is associated with warmer waters and active fish. (tacklewarehouse.com)
+> - Lastly, if the fish aren't reacting better to a change in color, consider switching up acoustics by changing from rattling to silent. (tacklewarehouse.com)
+> - If you are not touching bottom, switch to a deeper-diving crankbait, go to lighter line or make longer casts. (aa-fishing.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - Medium divers produce year-round. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
 - Natural colors in clear water, solid/fluorescent when clarity is poor. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
 - Chartreuse highlights after heavy rain in stained or dirty water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Medium diving crankbaits are effective for catching bass throughout the year. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- The lure's wobbling action imitates distressed baitfish and fleeing crustaceans to attract bass. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- During colder winter months when fish are lethargic, anglers may use a 5:1 gear ratio to force a slower retrieve while maintaining winding pressure. (5:1 gear ratio) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Flat-sided crankbaits with subtle action are preferred for cold and highly pressured waters. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Round crankbaits with wide-wobbling action are associated with warmer waters and active fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Crawfish and baitfish patterns are the most common color styles for crankbaits, though bluegill patterns are effective if sunfish are prevalent. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Natural and translucent colors are recommended for clear waters, while solid or fluorescent colors work better in poor clarity. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- Mid-depth crankbaits are most effective during transitional periods when bass are moving between deep and shallow water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits)
+- Medium-diving crankbaits are most effective in spring when water temperatures reach the upper 40s to low 50s. (40-50 degrees) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Bass are often found on the deepest part of a bluff or the transition to a flat during early prespawn. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- Medium divers perform best when prespawn bass move to chunk rock shorelines or transition areas with pea gravel. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits)
+- In early fall, when water temperatures are between 70 and 80 degrees, deep-diving crankbaits are effective for probing brush piles near drop-offs. (70-80 degrees) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- Bass migrate from deep to shallow water in early autumn and return to deep water by early winter, making crankbaits effective during this transition. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- A rocky channel bank next to a flat with laydown logs is an ideal spot for throwing square-bill crankbaits for fall bass. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- In colder late fall water, bass move off flats and laydowns to stay strictly on the rocks of the channel bank. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass)
+- Look for tops of trees or brush at 10 or 15 deep, over deeper water. (10 feet) [aa-fishing.com](https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html)
+- Bass often hold in the 4- to 10-foot depth range during the fall season. (4-10 feet) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
+- Transition banks with a 45-degree slope are ideal locations for using medium diving crankbaits. (45 degrees) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
+- Crankbait fishing often slows considerably when water temperatures drop into the 50s during late fall. (50s degrees) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
+- Squarebill crankbaits are specifically recommended for use around heavy cover in shallow areas. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - medium diving crankbaits provide a lot of opportunities to catch fish throughout the year (tacklewarehouse.com)
 > - you'll want to focus on natural and translucent colors in clear waters and switch to solid or more fluorescent colors when the water clarity is poor. (tacklewarehouse.com)
 > - Crankbaits with bright chartreuse highlights are a great choice after a heavy rain, as they will help bass locate your plug in stained or extremely dirty waters. (tacklewarehouse.com)
+> - A powerful tool for catching bass year-round, medium diving crankbaits help anglers cover large chunks of water efficiently (tacklewarehouse.com)
+> - The wobbling action of a crankbait provides universal appeal for all species of bass and is highly effective at imitating distressed baitfish, fleeing crustaceans (tacklewarehouse.com)
+> - During the colder winter months, fish can become lethargic and less willing to chase, so some anglers will drop down to the 5:1 range to force themselves to really slow down while still being able to maintain consistent winding pressure. (tacklewarehouse.com)
+> - The more subtle tight-pitched action of a flat-sided crankbait is often preferred for cold and highly pressured waters, while the wide-wobbling action of round crankbaits (tacklewarehouse.com)
+> - while the wide-wobbling action of round crankbaits is associated with warmer waters and active fish. If you are getting some bites but only hooking fish on the rear treble hook (tacklewarehouse.com)
+> - Crawfish and baitfish patterns are probably the two most common color styles when it comes to crankbaits, but don't overlook bluegill or sunfish patterns if you suspect they are prevalent in the waters you are fishing. (tacklewarehouse.com)
+> - As a general rule of thumb, you'll want to focus on natural and translucent colors in clear waters and switch to solid or more fluorescent colors when the water clarity is poor. (tacklewarehouse.com)
+> - These cranks are typically used in transitional periods when bass are making their way either to or from deep or shallow water. (mysterytacklebox.com)
+> - When the water temperature reaches the upper 40- to low 50-degree range in the spring, medium-diving crankbaits start to shine in my part of the country. (mysterytacklebox.com)
+> - Early prespawn bass can be taken on these crankbaits along the deepest part of a bluff and as the water continues to warm the other end of the bluff connecting to a flat becomes the best spot to crank. (mysterytacklebox.com)
+> - Medium divers hit their prime when prespawn bass move to chunk rock shorelines or transition areas where the banks change from big rocks to pea gravel. (mysterytacklebox.com)
+> - In the early fall when the water temperature still hovers in the 70- to 80-degree range, try probing brush piles with deep-diving crankbaits you can run 12 to 15 feet deep into brush piles close to drop-offs. (mysterytacklebox.com)
+> - Bass migrate from deep to shallow water in the early stages of autumn and then back to the deep again by early winter. So crankbaits become effective lures during this season because anglers can fish these baits at various depths. (mysterytacklebox.com)
+> - A rocky channel bank next to a flat with laydown logs is an ideal spot to throw square-bill crankbaits for fall bass. (mysterytacklebox.com)
+> - Bass move off the flats and laydowns then, and stay strictly on the rocks of the channel bank. (mysterytacklebox.com)
+> - Look for tops of trees or brush at 10 or 15 deep, over deeper water. (aa-fishing.com)
+> - Bass often hang in the 4- to 10- foot range in the fall. (monsterbass.com)
+> - These banks are often rocky and have a 45-degree slope to them, which makes them perfect for a medium diving crankbait. (monsterbass.com)
+> - As the fall wears on and the water temps drop into the 50s, the crankbait fishing often slows considerably. (monsterbass.com)
+> - Use shallow running crankbaits up near the bank and out on shallow flats, selecting squarebills in particular around heavy cover. (monsterbass.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -293,6 +415,11 @@ source_count: 4
 > - Crankbait Buyer Guide (Bass Pro Shops 1Source): https://1source.basspro.com/news-tips/fishing-tackle/5350/crankbait-buyers-guide (quality: medium)
 > - Crankbaits guide (Tackle Warehouse): https://www.tacklewarehouse.com/guides/crankbaits.html (quality: high)
 > - How deep can you go? (Bassmaster, Ken Duke): https://develop.bassmaster.com/how-to/news/how-deep-can-you-go/ (quality: high)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/mid-depth-crankbaits (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/everything-ever-wanted-know-crankbaits (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/fall-cranking-tips-crankbaits-for-fall-bass (quality: medium)
+> - www.aa-fishing.com: https://www.aa-fishing.com/aa-bass-mid-depths-deep-crankbaits.html (quality: medium)
+> - monsterbass.com: https://monsterbass.com/blogs/fishing-tips/three-great-crankbaits-for-fall-fishing (quality: medium)
 
 ---
 

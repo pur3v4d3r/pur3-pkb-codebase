@@ -49,9 +49,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 26
+claim_count: 80
 ai_claim_count: 15
-source_count: 4
+source_count: 10
 ---
 # Drop Shot
 
@@ -62,7 +62,7 @@ source_count: 4
 [**Technique**:: Drop Shot]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 26]
+[**Cited-claims**:: 80]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-winter|winter]]
@@ -78,6 +78,16 @@ source_count: 4
 - Tag (hook-to-weight) distance is typically 12 to 24 inches. (12-24 in) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - A Texas Parks & Wildlife angler ties the hook roughly 14-16 inches above the end of the line. (14-16 in) [tpwmagazine.com](https://tpwmagazine.com/archive/2005/mar/skillbuilder/)
 - Lengthen the leader in deep, clear water. [tpwmagazine.com](https://tpwmagazine.com/archive/2005/mar/skillbuilder/)
+- Using a Palomar knot and passing the tag end through the hook eye before attaching the weight creates a livelier, horizontal presentation. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- Nose hooking is the most common method for drop shot fishing as it maximizes the tail action and movement of the bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- When using a craw-style lure, a shorter leader provides a more natural look by keeping the bait closer to the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- Anglers typically use a size 2 to size 1/0 drop shot hook for standard presentations. (2 to 1/0 hook size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A size 1 to size 1/0 worm hook is an alternative choice depending on the bait used. (1 to 1/0 hook size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- The rig consists of a small lead or tungsten weight at the line's end with a hook and soft plastic bait positioned 8 to 12 inches above it. (8 to 12 inches) [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- When using braid with a fluorocarbon leader, attach the leader to the braid using an FG knot or an Alberto knot. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Tie the hook to the leader using a Palomar knot, threading the leader back through the hook eye to keep the hook oriented vertically. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Attach the drop shot weight to the bottom of the line using a line clip or a simple clinch knot. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Tie a size 1-2 drop shot hook to the line end with a Palomar knot, leaving about a foot of tag. (1-2 hook size) [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The Palomar Knot is the easiest and best knot for rigging a drop shot. (tacklewarehouse.com)
@@ -86,6 +96,16 @@ source_count: 4
 > - Typically, the distance between the hook and the weight on your drop shot rig should be somewhere between 12" and 24". (tacklewarehouse.com)
 > - I usually tie a worm hook about 14 to 16 inches above the end of the line with a Palomar knot. (tpwmagazine.com)
 > - In deep, clear water, I increase the leader length. (tpwmagazine.com)
+> - When tying up your drop shot using the Palomar knot, pass the tag end of your line back through the hook-eye before attaching your drop shot weight for a livelier and more horizontal presentation (tacklewarehouse.com)
+> - The most common rigging method for drop-shot fishing is nose hooking, as it provides the best way to maximize the tail action and movement of your bait. (tacklewarehouse.com)
+> - When drop shotting a craw-style lure, a shorter leader will provide a more natural look by keeping the bait closer to the bottom (tacklewarehouse.com)
+> - For a standard drop shot, most anglers will utilize a size 2 to size 1/0 drop shot hook (tacklewarehouse.com)
+> - or a a size 1 to 1/0 worm hook, depending on the type of bait that is being used on the drop shot. (tacklewarehouse.com)
+> - In essence, a drop shot is anchored by a small lead or tungsten weight at the end of the line. About 8 to 12 inches above the weight is a small hook and a soft plastic worm or minnow. (outdoorlife.com)
+> - If you’re fishing with a braid to fluorocarbon leader, you’ll need to attach the fluorocarbon to the braid. Use either an FG knot , or an Alberto knot . (outdoorlife.com)
+> - Thread your hook 8 to 12 inches above the bottom of your fluorocarbon leader, then using a Palomar knot , tie on the hook. A quick tip: thread the end of the leader back through the eye of the hook (top to bottom) before putting on the weight. This will keep the hook straight up and down. (outdoorlife.com)
+> - Using the line clip, or a simple clinch knot , attach your drop shot weight to the bottom of the line. (outdoorlife.com)
+> - Start with tying a size 1-2 drop shot hook on to the end of your line with a Palomar knot, leaving about a foot of tag on the knot (dwr.virginia.gov)
 
 ## Gear and specs
 
@@ -97,6 +117,25 @@ source_count: 4
 - 6-10 lb fluorocarbon leader in the lightest size workable. (6-10 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - Chartreuse-tailed worms help when fish need help finding the lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - Favorite drop shot lures imitate a minnow. [outdoorlife.com](https://www.outdoorlife.com/fishing/drop-shot/)
+- Anglers should use a sensitive spinning rod between 6 feet 10 inches and 7 feet 3 inches long for optimal control and leverage. (6'10" to 7'3" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A medium-light or medium-powered rod blank is recommended for fighting fish and absorbing head shakes. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A fast or extra-fast rod tip is preferred to deliver quick hooksets and increased penetration, even in deep water. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A split grip handle may provide increased sensitivity due to additional blank exposure compared to a full handle. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A braided mainline of 12 to 15 pounds is recommended to provide a visual strike indicator for subtle bites. (12-15 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- Anglers should start with a 3/16 ounce drop shot weight and adjust based on wind and depth. (3/16 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- A recommended drop shot rod is approximately 7 feet long with a fast or extra-fast action and medium-light or medium power. (7 feet) [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The rod should have plenty of bend to handle the finesse nature of the tactic and the use of light line. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- A high-quality reel drag is essential for fighting and landing large bass on light line. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Cylindrical drop shot weights are recommended for fishing around grass because they slide through emergent vegetation without getting caught. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Teardrop weights are preferred for rocky structures as their shape prevents them from sticking between rocks, unlike cylindrical weights. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Ball-shaped weights are best for pea gravel or mud bottoms because they slide along the bottom to keep the bait in position. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Anglers often use spinning reels with a braid-to-fluorocarbon leader setup for drop shot fishing. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/)
+- Use a quarter-ounce weight for shallow water and up to three-quarters ounce for deep water or current. (0.25-0.75 ounce) [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- A five-inch straight worm in a green color is a recommended starting bait. (5 inch) [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- Anglers often use six to ten pound test fluorocarbon line for this technique. (6-10 lb) [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- Use spinning gear with a sensitive rod and light line to detect subtle bites. [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- The angler used a finesse worm for the drop shot presentation. [develop.bassmaster.com](https://develop.bassmaster.com/elite/news/cory-johnston-crushes-the-competition-at-the-st-johns-river/)
+- Jay Przekurat used a Strike King Baby Z-Too soft plastic bait on a drop shot rig to catch a key fish. [si.com](https://www.si.com/onsi/fishing/bass-fishing/final-day-bassmaster-elite-st-johns-river-bill-lowen-wins-second-elite-trophy)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Start with a drop shot weight around 3/16 oz in size and adjust from there (tacklewarehouse.com)
@@ -107,6 +146,25 @@ source_count: 4
 > - Top it off with a 6- to 10-lb fluorocarbon leader in the lightest size you can get away with (tacklewarehouse.com)
 > - worms with a chartreuse tail are often a deadly option when the fish need help finding the lure. (tacklewarehouse.com)
 > - With that, my favorite drop shot lures typically imitate a minnow. (outdoorlife.com)
+> - Look for the most sensitive spinning rod you can get your hands on, and also one in the 6’10” to 7’3” range, which will provide the perfect balance of control and leverage (tacklewarehouse.com)
+> - A medium-light or medium-powered blank is excellent for fighting fish and absorbing angry head shakes (tacklewarehouse.com)
+> - a fast or extra-fast tip delivers quick hooksets and increased penetration, even in deep water (tacklewarehouse.com)
+> - some would argue that the additional blank exposure from a split grip handle can provide increased sensitivity (tacklewarehouse.com)
+> - Start with a high-vis braided mainline from 12- to 15-lb to provide a visual strike indicator for slack line or subtle bites. (tacklewarehouse.com)
+> - Start with a drop shot weight around 3/16 oz in size and adjust from there depending on how windy it is and the depth you are fishing. (tacklewarehouse.com)
+> - look for a rod that’s about 7’ long, has a fast or extra-fast action, and a medium-light or medium power. (outdoorlife.com)
+> - You want a rod that has plenty of bend since this is a finesse tactic that requires light line. (outdoorlife.com)
+> - A high-quality drag is going to make a world of difference when it comes to fighting and landing big bass on light line. (outdoorlife.com)
+> - Cylindrical weights work best when fishing a drop shot around grass. The cylinder weight seems to slide through young, emergent grass without getting caught up like a teardrop or ball weight does. (outdoorlife.com)
+> - Teardrop weights are a go-to when fishing a drop shot around big rock structures, the teardrop shape helps keep the weight from sticking between rocks, where cylindrical weights tend to sink down in. (outdoorlife.com)
+> - Ball shaped drop shot weights seem to work best when fishing around pea gravel or mud. In these areas, the weight will slide along the bottom well and help you keep your bait in position (outdoorlife.com)
+> - Avid bass anglers often fish spinning reels with a braid-to-fluorocarbon leader. (outdoorlife.com)
+> - we typically recommend ¼-ounce weight for shallower fishing and all the way up to ¾-ounce for deep water fishing or water with current (dwr.virginia.gov)
+> - A good place to start would be a five-inch straight worm in a green (dwr.virginia.gov)
+> - Anglers often target smallmouth and largemouth bass using six- to 10-lb fluorocarbon lines (dwr.virginia.gov)
+> - Use spinning gear with a sensitive rod and light line to detect subtle bites (dwr.virginia.gov)
+> - Johnston said he caught those fish by flipping various worms and creature baits and drop shotting a finesse worm. (develop.bassmaster.com)
+> - On Day 4, Przekurat started in the canals, but later returned to Salt Springs and added a key fish on a dropshot with a Strike King Baby Z-Too. (si.com)
 
 ## Retrieve and presentation
 
@@ -115,6 +173,16 @@ source_count: 4
 - Long pauses give sluggish bass time to find the bait. [tpwmagazine.com](https://tpwmagazine.com/archive/2005/mar/skillbuilder/)
 - Drop to suspended marks spotted on the fishfinder. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - Post-spawn: long casts along a drop-off, slowly dragging or gently jigging. [outdoorlife.com](https://www.outdoorlife.com/fishing/drop-shot/)
+- To impart action, hold the rod loose and shake the lure on a slack line while keeping the weight in constant contact with the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- If bites are not occurring, try deadsticking the lure by leaving it stationary in place, then reeling it in a few feet and repeating the process. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- When using a swimbait, pull the drop shot along the bottom to maximize the tail action of the lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- For actively feeding bass, use a jigging action by lifting the rod tip and reeling up slack to make the rig lift and fall a few feet. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- During the spawn, cast close to the bed and shimmy the bait at eye level using slight twitches of the rod tip. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The drop shot should be worked slowly with patience, ensuring slack is kept out of the line to detect subtle bites. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The rig can be fished vertically or cast out and slowly worked back to the boat, similar to a Texas rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/)
+- Strike detection involves watching the line for streaking to the left or right, as not every bite will jump the line or send a jolt down the rod. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/)
+- Keep the weight on the bottom and gently shake the rod tip rather than dragging it. [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- Adjust the leader length to match the fish's position in the water column. [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Generally speaking, you want to shake the drop shot on a slack line with the weight maintaining constant bottom contact (tacklewarehouse.com)
@@ -122,17 +190,29 @@ source_count: 4
 > - Long pauses between hops gives sluggish bass time to find the bait and decide to eat it. (tpwmagazine.com)
 > - unless you are dropping down to suspended marks that you have spotted on your fishfinder. (tacklewarehouse.com)
 > - Make long casts along the drop off and slowly drag or gently jig the rig back to you. (outdoorlife.com)
+> - Generally speaking, you want to shake the drop shot on a slack line with the weight maintaining constant bottom contact, unless you are dropping down to suspended marks that you have spotted on your fishfinder. (tacklewarehouse.com)
+> - if you haven’t been bit in some time, try “deadsticking” your drop shot by leaving it in place without moving it, reeling it in a few feet and repeating. (tacklewarehouse.com)
+> - with a swimbait, consider pulling the drop shot along the bottom to maximize the tail action. (tacklewarehouse.com)
+> - I’ve found success by adding more of a jigging action to the rig when fishing a drop shot around actively feeding bass as well. With this, you can lift your rod tip and reel up the slack, causing your rig to lift off the bottom and fall back down a few feet from the initial cast. (outdoorlife.com)
+> - you can cast it close to their bed and simply shimmy that bait at eye level with slight twitches of your rod tip. (outdoorlife.com)
+> - Since it’s a finesse technique, remember to have patience, work it slow, and keep the slack out of your line. (outdoorlife.com)
+> - The rig can be fished vertically, or cast out and slowly worked back to the boat similar to a Texas rig. (outdoorlife.com)
+> - Not every bite will jump your line or be hard enough to send a jolt down your rod, but if your line starts streaking off to the right or left of where you cast it, it’s a safe bet that a hungry bass is on the other end. (outdoorlife.com)
+> - Shake, don’t drag—let the weight sit on the bottom while gently shaking the rod tip (dwr.virginia.gov)
+> - Adjust leader length depending on where the fish are positioned in the water column (dwr.virginia.gov)
 
 ## Common mistakes
 
 - Over-working the lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - Moving it too fast gets it ignored. [tpwmagazine.com](https://tpwmagazine.com/archive/2005/mar/skillbuilder/)
 - Keep slack and line control in check. [outdoorlife.com](https://www.outdoorlife.com/fishing/drop-shot/)
+- Anglers should not expect every bite to send a jolt down the rod, as drop shot bites are often subtle. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - try not to get carried away with constantly shaking, twitching, and ultimately overworking your lure. (tacklewarehouse.com)
 > - If you move it too fast, the bass will ignore it. (tpwmagazine.com)
 > - Since it’s a finesse technique, remember to have patience, work it slow, and keep the slack out of your line. (outdoorlife.com)
+> - Not every bite will send a jolt down your rod, but typically, when a bass bites a drop shot, you’ve got a great chance of getting a hook into the roof of their mouth. (outdoorlife.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -140,12 +220,45 @@ source_count: 4
 - Clarity and local forage drive color choice. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
 - Most bass live along the bottom year-round. [outdoorlife.com](https://www.outdoorlife.com/fishing/drop-shot/)
 - In vegetation, go more weedless. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- The drop shot is considered an excellent year-round technique that performs best in clear water and pressured fisheries. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- Wacky-rigging drop shot baits is recommended during warmer months when fish are active and feeding aggressively. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- During colder months, it is important to slow down the presentation and use scent markers to add attraction to the bait. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- In dirty water, low-light conditions, or overcast weather, use baits with vibrant color accents like a chartreuse tail to help fish find the lure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- On bright days with bluebird skies, use soft-plastic baits with flake to capture sun reflection and attract fish attention. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/drop-shot-patterns-techniques-for-bass-fishing.html)
+- The technique originated in clear water impoundments in California where bass had learned to avoid other lures due to high pressure. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The drop shot is effective year-round and works in various locations across the country, including Texas and New York. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- Post-spawn drop shot fishing works well when water temperatures are in the high 60s to low 70s and bait fish stage in the middle water column. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The drop shot is effective for catching bass during the spawn period. [outdoorlife.com](https://outdoorlife.com/fishing/drop-shot)
+- The technique works well around bottom cover such as boulders, laydowns, and ledges where bass ambush baitfish. [outdoorlife.com](https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/)
+- Small shad or minnow-style baits are effective in clearer lakes. [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- Worm-style plastics perform better in stained or pressured environments. [dwr.virginia.gov](https://dwr.virginia.gov/blog/drop-shotting-in-virginia/)
+- Cold temperatures in February on the St. Johns River in Florida made the expected bedding bite less productive for bass. [si.com](https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - During the colder months, it becomes even more important to slow things down (tacklewarehouse.com)
 > - As always, water clarity and your local forage will play a big role in determining the best color for each situation (tacklewarehouse.com)
 > - Most bass live along the bottom throughout the year, that’s where the cover is. (outdoorlife.com)
 > - When fishing areas with vegetation and other types of cover, you may need to adopt a more weedless approach (tacklewarehouse.com)
+> - the drop shot is an excellent year-round technique that excels in clear water and pressured fisheries (tacklewarehouse.com)
+> - Experiment with wacky-rigging your drop shot baits during the warmer months of the year. When the fish are active and feeding more aggressively, there are times when the added action of a wacky rig can outperform standard rigging methods. (tacklewarehouse.com)
+> - During the colder months, it becomes even more important to slow things down, so many anglers will use scent markers to add some color and attraction to the belly or tail of their drop-shot bait (tacklewarehouse.com)
+> - When fishing dirty water, low-light conditions, or overcast weather, try using drop-shot baits with vibrant color accents; worms with a chartreuse tail are often a deadly option when the fish need help finding the lure. (tacklewarehouse.com)
+> - On bright days with bluebird skies, try using soft-plastic baits with flake to capture the reflection of the sun and the attention of the fish. (tacklewarehouse.com)
+> - By most accounts, the drop shot got its start out West in the clear water impoundments of California. These highly pressured bodies of water have plenty of giant bass, but after years of seeing every jig, jerkbait, crankbait , and swimbait out there, they learned to avoid them. (outdoorlife.com)
+> - The drop shot has since become a staple in most bass boat decks any time of year. It’s a technique that any serious bass angler knows how to rig and when to throw. I’ve thrown the drop shot all around the country, from Texas to New York, and I’ve found that it works everywhere. (outdoorlife.com)
+> - this early-summer time frame brings water temperatures in the high 60’s to low 70’s and the bait fish will be staging in the middle of the water column (outdoorlife.com)
+> - Learn how to rig and fish a drop shot to catch more bass during the spawn—learn tips on gear, technique, and timing for success. (outdoorlife.com)
+> - Whether it’s a boulder, a laydown, or a ledge, these ambush predators are able to hide and attack unsuspecting bait fish as they swim by or are carried past in current. (outdoorlife.com)
+> - Small shad or minnow-style baits work exceptionally well in clearer lakes (dwr.virginia.gov)
+> - while worm-style plastics stand out in more stained or pressured environments (dwr.virginia.gov)
+> - the tournament started as another “polar vortex’ blew through Florida. The fish were further along in their spawning cycle, but cold temperatures made the expected bedding bite less productive. (si.com)
+
+## Florida notes
+
+- The technique was employed during a tournament held on the St. Johns River in Florida. [develop.bassmaster.com](https://develop.bassmaster.com/elite/news/cory-johnston-crushes-the-competition-at-the-st-johns-river/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - PALATKA, Fla. — Cory Johnston fished a full tournament. But with all due respect to nine other talented and worthy Top 10 competitors, he could’ve slept in the final day and still won the MAXAM Tire Bassmaster Elite at St. Johns River. (develop.bassmaster.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -288,6 +401,12 @@ source_count: 4
 > - Tackle Warehouse: How to Rig a Drop Shot: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-drop-shot-for-bass-fishing.html (quality: high)
 > - Texas Parks & Wildlife Magazine: Skillbuilder (2005): https://tpwmagazine.com/archive/2005/mar/skillbuilder/ (quality: medium)
 > - Outdoor Life: Drop shot: https://www.outdoorlife.com/fishing/drop-shot/ (quality: medium)
+> - outdoorlife.com: https://outdoorlife.com/fishing/drop-shot (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/fishing/how-to-fish-a-drop-shot-rig-spawning-bass/ (quality: medium)
+> - dwr.virginia.gov: https://dwr.virginia.gov/blog/drop-shotting-in-virginia/ (quality: medium)
+> - www.si.com: https://www.si.com/onsi/fishing/bass-fishing/top-5-bass-baits-for-february-in-florida-best-lures-bassmaster-elite-st-johns-river (quality: medium)
+> - develop.bassmaster.com: https://develop.bassmaster.com/elite/news/cory-johnston-crushes-the-competition-at-the-st-johns-river/ (quality: medium)
+> - www.si.com: https://www.si.com/onsi/fishing/bass-fishing/final-day-bassmaster-elite-st-johns-river-bill-lowen-wins-second-elite-trophy (quality: medium)
 
 ---
 

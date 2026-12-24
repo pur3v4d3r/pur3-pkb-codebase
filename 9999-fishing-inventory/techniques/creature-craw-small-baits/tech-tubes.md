@@ -24,11 +24,30 @@ link-related:
 technique_slug: tubes
 family: creature-craw-small-baits
 flagship: false
-seasons: []
-clarities: []
-depth_min_ft: null
-depth_max_ft: null
-cover: []
+seasons:
+- pre-spawn
+- spawn
+- post-spawn
+- summer
+- fall
+- winter
+clarities:
+- clear
+- stained
+- muddy
+depth_min_ft: 1
+depth_max_ft: 30
+cover:
+- shallow-grass
+- submerged-grass
+- grass-edges
+- docks
+- stumps
+- wood
+- laydowns
+- points
+- rock
+- open-water
 forage:
 - crawfish
 - shad
@@ -42,9 +61,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 15
+claim_count: 81
 ai_claim_count: 15
-source_count: 5
+source_count: 9
 ---
 # Tube Baits
 
@@ -55,7 +74,14 @@ source_count: 5
 [**Technique**:: Tube Baits]
 [**Family**:: Creature, Craw and Small Baits]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 15]
+[**Cited-claims**:: 81]
+
+> [!key-claim] At a glance (from cited sources)
+> - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
+> - water: clear, stained, muddy
+> - depth: 1 to 30 ft
+> - cover: shallow-grass, submerged-grass, grass-edges, docks, stumps, wood, laydowns, points, rock, open-water
+> - forage: crawfish, shad, bluegill
 
 ## Rigging and setup
 
@@ -65,6 +91,17 @@ source_count: 5
 - On an internal tube jig, wet the head, slide it up until the eyelet reaches the top of the tube, push the line tie through, then push the hook point out the bottom so the tube lies straight. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
 - Iaconelli says a conventional tube snags easily and only spirals on the fall; the stupid tube rig is totally weedless and glides toward the bottom. [majorleaguefishing.com](https://majorleaguefishing.com/?p=59794)
 - Cons of the plain internal-jig tube rig: it snags easily on weeds and rocks and is difficult to rig weedless. [tacklevillage.com](https://tacklevillage.com/how-to-rig-a-tube/)
+- The jig head is slid into the tube's cavity, and the line tie is poked through the shell to attach the line. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Insert a small piece of sponge into the tube cavity to hold scent and release a trail slowly. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- To rig a tube on an internal jig head, slide the wetted head up the tube until the eyelet reaches the top, then push the hook point through the bottom so it is exposed. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- A correctly rigged tube jig should appear completely straight, with the hook eye exiting the top and the hook point protruding from the bottom of the tube. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- The tube features a hollow center that allows for simple hook insertion, and a weight is attached to jig the bait through the water. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- To rig a classic tube jig, push the weight to the top half and thread the eyelet through the front so the hook exits the bottom. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- You can rig a tube using either a classic tube jig or an EWG hook that is sized correctly for the specific tube. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Anglers should moisten the jig head before inserting the hook to reduce friction and prevent tearing the soft plastic tube. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The line tie is exposed by pressing fingers on both sides of the eye to push it through the tube body. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The Stupid Tube rig is a hybrid technique that combines the action of an exposed-hook tube with the weedless ability of a Texas rig. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The rig uses a special tube jig head that aligns the line-tie and hook point to allow for snag-free rigging. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - To get started, you simply need your favorite 3- to 4.5-inch Tube bait and a weighted EWG Tube Jig with a 60-degree line tie. (tacklewarehouse.com)
@@ -73,6 +110,17 @@ source_count: 5
 > - Start by wetting your jig head and sliding it up your tube until the eyelet reaches the very top of the tube. (mysterytacklebox.com)
 > - The stupid tube rig glides gently toward the bottom as it falls. That gives it a completely different look. (majorleaguefishing.com)
 > - Snags easily on weeds and rocks (tacklevillage.com)
+> - This lead-molded or tungsten jig head is slid into the cavity of the body, at which point the line tie is poked through the shell in order to attach to your line. (1source.basspro.com)
+> - Stuff a small piece of sponge into the tube cavity and fill with scent. The sponge will hold the liquid longer, slowly releasing a scent trail. (1source.basspro.com)
+> - Start by wetting your jig head and sliding it up your tube until the eyelet reaches the very top of the tube. Then, push the linetie through the plastic, exposing the eyelet. Next, find your hook point and push it through the bottom of the tube so it’s exposed. (mysterytacklebox.com)
+> - If rigged correctly, the tube will be completely straight. It will have a hook eye coming out of the top of the tube, followed by a hook point protruding from the bottom of the tube. (mysterytacklebox.com)
+> - The hollow of the tube works for simple rigging of a hook. Overall, it’s a simple, but highly functional design. In combination with the tube, a weight is used to jig the tube through the water (outdoorempire.com)
+> - To rig a classic tube jig, simply shove the weight up from the bottom of the tube to weigh the top half of the tube. Then push the eyelet through the front of the tube so that the hook sticks out the bottom with the eyelet at the top. (outdoorempire.com)
+> - You can use a classic tube jig , or an EWG hook sized correctly for the tube that you are using. (outdoorempire.com)
+> - To reduce friction and the risk of tearing your soft plastic, moisten the head of the Jig before proceeding. (tacklewarehouse.com)
+> - Once you have located the eye, simply press your fingers on both sides of the eye in order to push it through the body and expose your jig’s line tie. (tacklewarehouse.com)
+> - Stupid Tube Rigging is hybrid bass fishing technique that combines the action of an exposed-hook tube with the weedless ability of a Texas rig. (tacklewarehouse.com)
+> - Uses a special tube jig head that aligns the line-tie and hook point for snag-free rigging. (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -80,37 +128,147 @@ source_count: 5
 - For a 3.5-inch tube, one pro uses a 2/0 1/8-ounce insider-style jighead. [fieldandstream.com](https://www.fieldandstream.com/fishing/four-must-know-soft-bait-rigs)
 - The jig head for a stupid tube needs a 60-degree line tie, not 90-degree, with an EWG hook or a round-bend long-shank hook. [majorleaguefishing.com](https://majorleaguefishing.com/?p=59794)
 - Texas-rigged tubes: a 3/0 or 4/0 wide gap hook with 1/8 to 3/8 oz bullet weights. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- The top three recommended jig head weights for smallmouth fishing are 1/8, 1/4, and 3/8 ounces. (1/8, 1/4, 3/8 ounces) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- A 1/8 ounce weight is recommended for water depths between zero and ten feet. (1/8 ounce) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Hooks should be wide-gapped and chemically sharpened to allow for increased penetration when setting the hook. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Use superlines for tube baits to improve sensitivity and hook sets. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Use tubes with tough plastic noses to hold hooks in place because skipping is an abusive presentation. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Insert a worm weight between 1/16 and 1/4 ounce into the tube body and peg it with a toothpick. (1/16 to 1/4 ounce) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Use a spinning reel because its stationary spool lets line unravel without tangles from the irregular pull of a skipping bait. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Use 12- to 17-pound-test fluorocarbon or 20- to 30-pound-test braid for strength and abrasion resistance. (12-17 / 20-30 pound-test) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- A 5'4" G. Loomis spinning rod with a fast tip is recommended for skipping tubes due to its quick loading and unloading action. (5'4" length) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Tube jig heads typically feature a bulbous weight located at the top, positioned just below the hook eye to facilitate natural movement. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Smaller tubes work better with a spinning reel because it provides more finesse and control over the jigging motion. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Heavier braided line allows casting smaller baits further and reeling in fish easily, but it is more visible in crystal clear waters. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- A fluorocarbon leader is recommended at the end of the line to protect against abrasion caused by active jigging along the bottom. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Three and a half inch tubes are versatile for many bass, though longer or shorter tubes may be needed for massive bass or finesse fishing. (3.5 inches) [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- A tube hook with a 60-degree line tie is ideal for Stupid Tube Rigs. (60 degrees) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - To get started, you simply need your favorite 3- to 4.5-inch Tube bait and a weighted EWG Tube Jig with a 60-degree line tie. (tacklewarehouse.com)
 > - A small internal jighead works best for rigging plastic tube baits. (fieldandstream.com)
 > - You’ll need one with a 60-degree line tie, NOT a 90-degree line tie. (majorleaguefishing.com)
 > - I like to use ⅛-⅜ oz bullet weights, they will cover you in most situations but add or remove weight depending on conditions you’re facing. (mysterytacklebox.com)
+> - For smallmouth fishing, the top three weights for jig heads are 1/8, 1/4 and 3/8 of an ounce. (1source.basspro.com)
+> - water between 0 and ten feet (1/8 ounce) (1source.basspro.com)
+> - Hooks should be wide-gapped and chemically sharpened, allowing for increased penetration when setting the hook. (1source.basspro.com)
+> - Try one of the "superlines" when fishing tubes. Sensitivity and hooks sets will be greatly improved. (1source.basspro.com)
+> - As skipping is an abusive presentation, use tubes with tough plastic noses to hold hooks in place. (1source.basspro.com)
+> - insert a worm weight between 1/16 to 1/4 ounce into the tube's body. With a worm weight insert a tooth pick horizontally, and behind it, to peg it in place. (1source.basspro.com)
+> - Spinning reels ' stationary spools let line unravel without tangles from the irregular surge-and-bounce pull of line from a skipping bait. (1source.basspro.com)
+> - You'll want to use 12- to 17-pound-test fluorocarbon or 20- to 30-pound-test braid for their strength and abrasion resistance. (1source.basspro.com)
+> - I use a 5'4" G. Loomis (SJR642) spinning rod specifically designed for skipping baits. It has a fast tip that loads with a snap of the wrist, and unloads quickly enough to propel tubes. (1source.basspro.com)
+> - Tube jig heads typically have a bulbous weight at the top, sitting just below the hook eye. The weight provides a natural fall on descent, and realistic hopping action upon retrieval. (mysterytacklebox.com)
+> - A smaller tube will work better with a spinning reel as it gives you more finesse and control over the jigging motion to dance the tube through the water. (outdoorempire.com)
+> - Typically, a heavier braided line allows you to cast smaller baits further and still reel in any size fish with ease. However, a heavier line can be much more visible when fishing in crystal clear waters (outdoorempire.com)
+> - At the end of your line, use a fluorocarbon leader before rigging up the tube. Since tube fishing is a highly active process, you’ll want to protect your line from the abrasion that’s unavoidable when jigging around the bottom of the water. (outdoorempire.com)
+> - Some 3.5” tubes are good for a lot of different bass, but you may want to pick up some longer and shorter ones for massive bass and finesse fishing. (outdoorempire.com)
+> - A tube hook with a 60-degree line tie is ideal for Stupid Tube Rigs. (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
 - On a wobble head, make long casts to rocks, humps, shell beds, let it fall on slack line, then drag it slowly. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
 - A weightless tube can be twitched to walk like a walking bait, useful when fish have seen many senkos or flukes. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Work the tube by lifting the rod to move the bait inches or a foot or two, then letting it rest on the bottom. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Detect strikes by watching for taps or movement on the line, as fish may spit the bait quickly. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Drag the tube across the bottom in intervals of six inches to one foot, reeling out slack after each pull. (6 inches) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Front-weighted tubes nose dive in a tight spiral, while center-weighted tubes shimmy or glide in a larger horizontal circle. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- To initiate a skip, keep 6 to 12 inches of line between the rod tip and the bait before starting the cast. (6 to 12 inches) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Snap the rod tip forward as the tube completes half a rotation, aiming for the tip to unload when the tube is three-quarters rotated. (3/4 rotation) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- For penetrating leafy branches, aim the tube in front of the leaves so it breaks through after the first bounce. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- After the bait enters the water under cover, let it rest for several seconds before giving it a few slow pulls. (several seconds) [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- The weight on a tube jig head creates a natural fall during descent and produces a realistic hopping action when retrieved. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Anglers can work a tube jig by swimming it, hopping it, or dragging it along the bottom. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Cast the tube out, let it sink to the bottom, then work it with hops and snaps while pausing sporadically to trigger strikes. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- The basic retrieve involves letting the tube fall to the bottom, then hopping and snapping it with quick, short motions to imitate a swimming fish. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Bites are most likely to be triggered during brief pauses between jerking and snapping motions rather than while the bait is in constant motion. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- When using a drop shot rig, the technique involves jigging the tube in one specific spot multiple times rather than moving it around the water column. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- The skipping technique requires keeping the rod at a low angle to pull the tube quickly across the bottom with minimal vertical movement. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Tube fishing is focused on the bottom of the water column where bass tend to live. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Snapping, jerking, and skipping are common techniques because baitfish and crawfish move quickly between hiding spots. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- The rig provides a weedless design that slides cleanly through rocks, grass, and heavy cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
+- The bait falls with a natural horizontal glide instead of a tight spiral. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Start slowly dragging it back to you while your bait deflects of cover and structure. (mysterytacklebox.com)
 > - With quick twitches to your rod tip you can get your tube to have a underwater ‘walk the dog’ action. (mysterytacklebox.com)
+> - It is now simply a matter of rod lifts and snaps, sending your jig upwards mere inches or a foot or two, and allowing it to come to rest once again on bottom. (1source.basspro.com)
+> - Pay close attention to your line for any taps or movement, as this will signify a hit from a fish. Smallmouth can suck up a jig and spit it out in the blink of an eye (1source.basspro.com)
+> - cast your tube out, let it fall to the bottom and then proceed to drag or pull your bait in 6-inch to a foot intervals. After each pull, reel up any slack line (1source.basspro.com)
+> - A front-weighted tube will nose dive in a tight spiral, while a center-weighted one will shimmy or glide in a larger circle in a horizontal position. (1source.basspro.com)
+> - To skip a tube, start with 6 to 12 inches of line between your rod tip and the bait. Begin a side arm cast and point the rod tip slightly downward (1source.basspro.com)
+> - As the tube completes half a rotation, snap the rod tip forward. In an ideal cast, the rod tip should unload as the tube completes 3/4 of the rotation. (1source.basspro.com)
+> - Aim the tube in front of the branches so that it breaks through the leaves after the first bounce. To get a higher bounce, either raise the rod tip slightly (1source.basspro.com)
+> - Let the bait rest for several seconds to see if any bass are holding under the tree, then give it a few slow pulls. (1source.basspro.com)
+> - The weight provides a natural fall on descent, and realistic hopping action upon retrieval. (mysterytacklebox.com)
+> - You can swim it, hop it, or drag it. Each technique has caught fish in the past and should work in the future. (mysterytacklebox.com)
+> - start by casting it out and allowing it to sink naturally. Once it’s settled on the bottom, produce a series of hops and snaps to mimic the movement of a swimming fish. Remember to pause sporadically to entice strikes. (outdoorempire.com)
+> - Once the tube reaches the bottom, fish it like a regular jig, hopping and snapping along the bottom with quick, short motions. The goal is to move the jig up and down along the bottom to imitate a fish swimming along. (outdoorempire.com)
+> - In between the jerking and snapping, make sure you include a brief pause. This is when the bite is most likely to be triggered, rather than when in motion. (outdoorempire.com)
+> - When rigged up with a drop shot, you will jig the tube in one spot multiple times rather than moving around as much. (outdoorempire.com)
+> - When skipping, you will keep your rod at a low angle, and use that low angle to pull the tube quickly across the bottom without much movement up and down. (outdoorempire.com)
+> - This technique is focused on the bottom of the water, where bass tend to live. (outdoorempire.com)
+> - Snapping, jerking, and skipping are the most common techniques when going after bass, as the baitfish and crawfish bass love tend to move quickly from hiding spot to hiding spot. (outdoorempire.com)
+> - Stupid Tube rigging provides a weedless design that slides cleanly through rocks, grass, and heavy cover. (tacklewarehouse.com)
+> - Falls with a natural horizontal glide instead of a tight spiral. (tacklewarehouse.com)
 
 ## Common mistakes
 
 - A tube that is not rigged perfectly straight will catch fewer bass. [majorleaguefishing.com](https://majorleaguefishing.com/?p=59794)
 - If you do not feel bottom on a tube jig, go up in weight; if constantly snagging, go down. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Avoiding solid hooksets is a mistake because the jumping nature of smallmouth bass creates opportunities for thrown hooks. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Avoid losing fish by periodically checking the line and hook for dulling or fraying caused by contact with rocks. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- If the casting angle is too high, the tube will sink, splash heavily, or bounce on too high an arc to continue skipping. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- If the rig is continually getting snagged, the angler should try moving down to a lighter weight or using a tube jig with a weed guard. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - A perfectly straight tube will catch a lot more bass. (majorleaguefishing.com)
 > - If you’re not feeling bottom, move up a weight and if you’re constantly getting snagged, move down. (mysterytacklebox.com)
+> - Solid hooksets are mandatory when chasing smallies, as the jumping nature of these fish will allow more opportunities for thrown hooks. (1source.basspro.com)
+> - These will come into contact with rocks and snags often, dulling hooks and fraying line. Periodic checks will lesson the chance of losing a big fish. (1source.basspro.com)
+> - If the angle is too high, the tube will likely sink, make a big splash, or bounce on too high of an arc to bounce again. (1source.basspro.com)
+> - If you’re continually getting snagged up, try moving down a weight, or using a tube jig with a weed guard. (mysterytacklebox.com)
 
 ## Conditions: season, clarity, depth, temperature
 
 - Texas-rigged tubes: use craw colors in spring then switch to baitfish-like colors; fish flooded timber, laydowns, brush, docks, points. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Natural hues such as brown, smoke, white, and green are mainstays, with gaudier hues used when water conditions dictate it. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Drop shot rigs are most effective in deep water, typically between twelve and thirty feet. (12 feet) [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Increase the size of the tube bait when water temperatures warm or when fish are aggressive. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies)
+- Fluorocarbon is virtually invisible in the water, making it the better choice for clear lakes. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Skipping tubes is effective in clear, shallow water because it causes minimal splash and allows casting from a distance. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Bass are attracted to skipped tubes because the action mimics baitfish or something scurrying across the water. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- Skipping tubes requires calm or ripple water conditions, as rough water prevents the bait from skipping properly. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- This technique is effective for getting tubes under docks with minimal clearance between the structure and the water. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- The tube jig rig is effective for fishing in open water or offshore environments. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- In the spring, use craw-colored tubes, and switch to baitfish colors as the season progresses to match local forage. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Weightless tubes are effective for targeting fish pushed up shallow near the bank or suspended over deeper water. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits)
+- Tube fishing is suitable for use almost any time of the year, allowing anglers to target bass in various seasonal conditions. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- The bait is designed to mimic small forage species like shad, crawfish, or golden shiners, which are favorites of bass. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- When fish are lethargic in colder waters, dragging the tube slowly along the bottom is more effective than moving it quickly. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- Natural color tubes are recommended for winter fishing, while brighter colors like chartreuse and neons work better in summer. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- In the fall, deep purples, reds, silver, gold, and pumpkin seed colors are effective choices for tube baits. [outdoorempire.com](https://outdoorempire.com/how-to-fish-a-tube-jig/)
+- This rig is effective for fishing tubes around cover such as docks, grass lines, wood, or under boats where large bass lurk. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Fish around flooded timber, laydowns brush piles, docks, points or transition areas. (mysterytacklebox.com)
+> - Natural hues such as brown, smoke, white, and green are mainstays on my rods, with a nod being given to gaudier hues when water conditions dictate it. (1source.basspro.com)
+> - Drop shot rigs can be fished in a variety of water depths, although their real forte is deep water. (Water between twelve and thirty-feet are the norm.) (1source.basspro.com)
+> - Upsize your tubes when the water warms or if fish are in an aggressive mood. (1source.basspro.com)
+> - Fluorocarbon is virtually invisible in the water, making it the better choice for clear lakes. (1source.basspro.com)
+> - Done properly, skipping causes minimal splash and you can skip baits from a far. This makes it a good option in clear, shallow water. (1source.basspro.com)
+> - Bass appear attracted to the skipped tube as it mimics the fleeting tactics of baitfish or something scurrying across the water. (1source.basspro.com)
+> - Skipping requires calm or ripple water conditions. You can't skip rocks well in rough water and the same applies to tubes. (1source.basspro.com)
+> - This type of cast is perfect for getting under docks with minimal space between them and the water. (1source.basspro.com)
+> - This rig works well fishing tube baits in open water, or when fished offshore. (mysterytacklebox.com)
+> - In the Spring of the year, I like to Texas rig a craw colored tube, as the season progresses I’ll switch up to colors more resembling bait fish. (mysterytacklebox.com)
+> - a weightless tube is a great way to target fish, whether they’re pushed up shallow close to the bank or if they’re suspended over deeper water (mysterytacklebox.com)
+> - Knowing how to fish a tube jig allows you to bring bass home almost any time of the year. There’s always a time and a place for tube fishing. (outdoorempire.com)
+> - The tube can easily imitate a shad, crawfish, or golden shiner, all favorites of many bass species. (outdoorempire.com)
+> - When fish are lethargic, typically in colder waters, you want to drag the tube slowly along the bottom rather than moving quickly. Sometimes a fish wants an easy target, rather than a difficult chase. (outdoorempire.com)
+> - Natural tones are often the best colors for winter whereas brighter, more vibrant colors like chartreuse and neons can be great in summer. (outdoorempire.com)
+> - In the fall use deep purples and reds as well as silver, gold, and pumpkin seed. (outdoorempire.com)
+> - The Stupid Tube allows you to more effectively fish a Tube around cover such as docks, grass lines, wood, or under boats where the biggest bass tend to lurk. (tacklewarehouse.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -224,6 +382,17 @@ source_count: 5
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Waters with matching cited cover
+
+- [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, shallow-grass, stumps, submerged-grass, wood)
+- [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, shallow-grass, stumps, submerged-grass, wood)
+- [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, laydowns, shallow-grass, stumps, submerged-grass, wood)
+- [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: grass-edges, laydowns, shallow-grass, stumps, submerged-grass, wood)
+- [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, rock, shallow-grass, submerged-grass)
+- [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, rock, shallow-grass, submerged-grass)
+- [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
+- [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
+
 ## Related techniques
 
 - [[tech-grubs|Grubs / Curly-Tails]]
@@ -247,6 +416,10 @@ source_count: 5
 > - Field & Stream: Four Must-Know Soft Bait Rigs: https://www.fieldandstream.com/fishing/four-must-know-soft-bait-rigs (quality: medium)
 > - Mystery Tackle Box: 5 Ways To Rig a Tube: https://mysterytacklebox.com/blogs/fish-tales/5-ways-rig-tube-baits (quality: medium)
 > - Tackle Village: How to Rig a Tube Bait: https://tacklevillage.com/how-to-rig-a-tube/ (quality: low)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/fishing-tackle/7229/tube-bait-basics-smallies (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass (quality: medium)
+> - outdoorempire.com: https://outdoorempire.com/how-to-fish-a-tube-jig/ (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/how-to/how-to-rig-a-stupid-style-tube-for-bass-fishing.html (quality: medium)
 
 ---
 

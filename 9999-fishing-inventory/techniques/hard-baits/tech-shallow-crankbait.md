@@ -48,9 +48,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 25
-claim_count: 21
+claim_count: 50
 ai_claim_count: 13
-source_count: 6
+source_count: 11
 ---
 # Shallow Crankbait
 
@@ -61,7 +61,7 @@ source_count: 6
 [**Technique**:: Shallow Crankbait]
 [**Family**:: Hard Baits]
 [**Baits-in-vault**:: 25]
-[**Cited-claims**:: 21]
+[**Cited-claims**:: 50]
 
 > [!key-claim] At a glance (from cited sources)
 > - water: clear, stained
@@ -72,10 +72,12 @@ source_count: 6
 
 - Floating crankbaits suit weedy or cluttered water because a pause lets them float up off the snag. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5350/crankbait-buyers-guide)
 - Because most crankbaits float, slack line often floats a hung bait free; try that before yanking. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
+- Silent crankbaits are designed to mimic a distressed shad or minnow swimming cautiously. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Floating crankbaits are useful when fishing water that has heavy concentrations of weeds, or water that is strewn with timber or bottom clutter. (1source.basspro.com)
 > - It is often enough to give the line plenty of slack and the lure will float out of the snag it is in, especially when it is just the bill that is hung up. (tacklewarehouse.com)
+> - Think of a silent bait as a distressed shad or minnow — cautiously swimming yet attempting not to be noticed. (1source.basspro.com)
 
 ## Gear and specs
 
@@ -87,6 +89,13 @@ source_count: 6
 - Heavy fluorocarbon 15-20 lb for abrasion resistance in cover. (15-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/squarebill-crankbait-patterns-techniques-for-bass-fishing.html)
 - Braid in grass or soft cover helps snap the bait free. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/squarebill-crankbait-patterns-techniques-for-bass-fishing.html)
 - Going to 17 lb lets a crankbait run higher above submerged vegetation. (17 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html)
+- For fishing in 4 feet of water, use a crankbait that runs 4 to 6 feet deep to reach the bottom without excessive snagging risk. (4 feet) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer)
+- For fishing 8 to 10 feet of water on breaks, a crankbait that dives to 12 feet is easier to get down to the bottom than shallower models. (12 feet) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer)
+- Use a short- or square-billed crankbait with heavy line to run through shallow cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Select 20- to 25-pound test line for running short-bill crankbaits over weeds or brush. (20-25 pound test) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Match the heavy line with a 7-foot heavy-action rod and high-speed baitcast reel. (7 foot) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- The depth a crankbait dives is determined by the design of its plastic lip. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/)
+- White, shad, firetiger, and crayfish are popular color choices for crankbaits. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - It will generally dive 1 to 5 feet and is primarily used for very shallow water, weed-infested water or for fish that are high in the water column. (1source.basspro.com)
@@ -97,6 +106,13 @@ source_count: 6
 > - Heavy fluorocarbon line in the 15lb-20lb range offers increased abrasion-resistance needed to navigate heavy cover without damaging your line. (tacklewarehouse.com)
 > - When you encounter grass or soft cover, you may consider adapting by switching to a no-stretch braided line to help snap the squarebill free from vegetation. (tacklewarehouse.com)
 > - you may want to go as heavy as 17-lb test when fishing around wood and other types of abrasive cover, or if you need your crankbait to run higher in the water column above submerged vegetation. (tacklewarehouse.com)
+> - You don’t want to use a 10-foot diver for instance if you’re fishing in 4 feet of water. Instead, one of these 4- to 6- foot divers is perfect (monsterbass.com)
+> - Even if you’re only fishing in 8 to 10 feet of water, the Seeker 12 (which dives to 12 feet) is easier to get down to the bottom. (monsterbass.com)
+> - By combining heavy line with a short- or square-billed crankbait you can run your lure through the same shallow cover where most anglers throw a spinnerbait. (mysterytacklebox.com)
+> - Heavy tackle is required for running the short-bill crankbait over weeds or through brush so select 20- to 25-pound test line (mysterytacklebox.com)
+> - matched with a 7-foot heavy-action rod and high-speed baitcast reel. (mysterytacklebox.com)
+> - The design of the plastic lip determines how deep the lure dives, and anglers can adjust their choice of baits based on water depth. (myfwc.com)
+> - Popular colors are white, shad, firetiger (green striped with orange underside) and crayfish. (myfwc.com)
 
 ## Retrieve and presentation
 
@@ -105,6 +121,10 @@ source_count: 6
 - Cast past a stump or rock, crank smoothly, and let the bait deflect off it; that mimics a wounded baitfish. [thefisherman.com](https://www.thefisherman.com/article/freshwater-bass-shallow-cranking-long-island/)
 - A crankbait should contact something: bottom, rock, brush or stumps. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
 - Stopping or ripping the bait occasionally changes the action and draws strikes. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
+- Burning a shallow running crankbait down into specific pieces of cover on a break is an effective way to generate strikes in summer. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer)
+- The lure runs less than one foot deep, making it ideal for ticking tops of submerged vegetation. (1 foot) [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Trigger reaction strikes by swiftly cranking the lure over weeds. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- The key retrieve technique is to tick the tops of the vegetation rather than plowing through it. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - By speed cranking, you are normally keeping the crankbait, especially shallow running models just above the weeds. (thefisherman.com)
@@ -112,15 +132,21 @@ source_count: 6
 > - Banging your crank will imitate a wounded or dying baitfish. (thefisherman.com)
 > - a crankbait is a contact lure. That means the bait should contact something on the retrieve; the bottom, a rock ledge, brush or stumps, or other cover or structure. (tacklewarehouse.com)
 > - Another method that can get good results is to stop the lure occasionally during the retrieve, or giving it a good rip from time to time. (tacklewarehouse.com)
+> - Burning a shallow running crankbait down into that cover is a great way to generate a strike in the summer. (monsterbass.com)
+> - Since it runs less than 1 foot deep, the lure is ideal for ticking the tops of submerged vegetation (mysterytacklebox.com)
+> - You can trigger reaction strikes by swiftly cranking the lure over the weeds (mysterytacklebox.com)
+> - The key is ticking the tops of the vegetation — don't plow through it. (fishusa.com)
 
 ## Common mistakes
 
 - Running a hard bait into the middle of topped-out hydrilla is futile; fish it along the edge. [louisianasportsman.com](https://www.louisianasportsman.com/?p=45001)
 - Bait depth must match the strike zone; fish in grass will not move far for a bait. [louisianasportsman.com](https://www.louisianasportsman.com/?p=45001)
+- Cranking too fast will cause the lure to hang up; reel slowly to feel limbs and stop before hitting cover hard. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - tossing a hard bait with two exposed trebles into the middle of a topped-out hydrilla bed is little more than an exercise in futility. (louisianasportsman.com)
 > - Experiment with bait sizes and diving depths until you consistently hit the strike zone. (louisianasportsman.com)
+> - If you crank it too fast it will hang up, but reeling slow allows you to feel the lure coming up on limbs and stop the retrieve before it hits the cover too hard. (mysterytacklebox.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -128,12 +154,49 @@ source_count: 6
 - Natural colors for clear water, bold colors for stained. [1source.basspro.com](https://1source.basspro.com/news-tips/fishing-tackle/5350/crankbait-buyers-guide)
 - Best targets: grass edges, stumps, rocks, riprap, wood, brush tops. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/squarebill-crankbait-patterns-techniques-for-bass-fishing.html)
 - Pick a medium or shallow runner for shallow cover so it stays up where bass are. [tacklewarehouse.com](https://www.tacklewarehouse.com/guides/crankbaits.html)
+- Shallow cranking is effective in summer when water temperatures exceed 90 degrees, provided the fish are holding in 1 to 10 feet of water. (90 degrees) [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer)
+- Bass are less spooky in low visibility, making stained or muddy water easier to fish shallow than super clear water. [monsterbass.com](https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer)
+- Silent crankbaits are effective when fish are skittish and spooked by excessive movement or action. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass)
+- These baits perform well in excessively skinny water, particularly when the water is crystal clear. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass)
+- Silent crankbaits are a good choice for pressured fish in shorelines that have been heavily fished. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass)
+- Cold front conditions or simply cold water are patterns where silent cranks hold their own. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass)
+- This tactic works best in clear water on cloudy, windy days during the fall. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Retrieving a flat short-bill crankbait through shallow wood is effective in late fall and early spring. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- The tactic works best on bright, sunny days when bass position tight to the cover. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Laydowns and stumps in creek backs and along flats are ideal targets for shallow cranking. [mysterytacklebox.com](https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers)
+- Lipless crankbaits are effective around deeper hydrilla edges and holes in Florida lakes like Lake Toho. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/)
+- Lake Tarpon features consistently warm, shallow water with an average depth of approximately eight feet. (8 feet) [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/)
+- Largemouth Bass congregate in small alcoves along the western shoreline of Lake Tarpon. [myfwc.com](https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/)
+- Lipless cranks and flat-sided cranks are recommended for grass reaction bait fishing during cooler months. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
+- Lipless cranks and flat-sides are effective for fishing outer grass edges during the prespawn season. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Cloudy, even rainy days afford great opportunities for grass cranking, as fish are more likely to be roaming the edges as opposed to hunkered deep. (louisianasportsman.com)
 > - Natural Colors are useful for clear-water conditions, while bold colors such as chartreuse and firetiger excel in stained water. (1source.basspro.com)
 > - targeting defined structure like grass edges, stumps, rocks, riprap, wood, stick-ups, and running it over the tops of brush and vegetation will often yield the best results. (tacklewarehouse.com)
 > - When you're fishing shallow cover select a medium or shallow running crankbait that will stay up where the bass are and can run through the cover, striking limbs and stumps along the way. (tacklewarehouse.com)
+> - even when the water temps top out over 90 degrees, you can still catch bass in 1 to 10 feet of water if you know what to look for (monsterbass.com)
+> - Bass tend to be a little less spooky in low visibility situations. This makes it a easier to catch bass shallow in stained to muddy water, as opposed to super clear water. (monsterbass.com)
+> - I like to toss a silent crank when fish are skittish. Those days when any unfounded movement or action will spook them. (1source.basspro.com)
+> - This is especially true when dealing with excessively skinny water. More so if that skinny water is crystal clear. (1source.basspro.com)
+> - When shorelines have been beat up from angler pressure — especially after a tournament or busy weekend — fish will often still respond to this natural and subtle lure choice. (1source.basspro.com)
+> - Cold front conditions, or simply cold water, is another pattern where silent cranks definitely hold their own. (1source.basspro.com)
+> - This tactic works best in clear water on cloudy, windy days during the fall. (mysterytacklebox.com)
+> - Slowly retrieving a flat short-bill crankbait through shallow wood is an effective tactic for catching bass in late fall and early spring. (mysterytacklebox.com)
+> - The tactic works best on bright, sunny days when bass position tight to the cover. (mysterytacklebox.com)
+> - Laydowns and stumps in the backs of creeks and along flats are ideal shallow cranking targets. (mysterytacklebox.com)
+> - Anglers typically do well on Toho fishing offshore hydrilla edges and deeper holes within the hydrilla. Lipless crankbaits, speed worms, and vibrating jigs are popular choices around the deeper hydrilla. (myfwc.com)
+> - Lake Tarpon has consistently warm, shallow water, with plenty of aquatic vegetation skirting its densely vegetated shoreline. The average depth is approximately eight feet (myfwc.com)
+> - We also recommend exploring the western shoreline of Lake Tarpon, where small alcoves congregate Largemouth Bass. (myfwc.com)
+> - Lipless cranks and flat-sided cranks in cooler months; chatterbaits and swim jigs when hydrilla and eelgrass top out. (fishusa.com)
+> - In prespawn, fish the outer grass edges with lipless cranks and flat-sides. (fishusa.com)
+
+## Florida notes
+
+- The guide describes Rodman Reservoir in north-central Florida as a location where these tactics are applied. [fishusa.com](https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/)
+
+> [!evidence]- Source wording (verbatim, verified against the page)
+> - Rodman Reservoir is a flooded river swamp impounded on the Ocklawaha River in north-central Florida. (fishusa.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -280,6 +343,7 @@ source_count: 6
 - [[tech-lipless-crankbait|Lipless Crankbait / Rattle Trap]]
 - [[tech-spinnerbait|Spinnerbait (Slow-Roll and Burn)]]
 - [[tech-deep-diving-crankbait|Deep-Diving Crankbait]]
+- [[tech-suspending-jerkbait|Suspending Jerkbait]]
 
 > [!attention]- Not found / dropped
 > - Florida-specific shallow crankbait sourcing (no fetchable source said Florida)
@@ -293,6 +357,11 @@ source_count: 6
 > - Crankbaits guide (Tackle Warehouse): https://www.tacklewarehouse.com/guides/crankbaits.html (quality: high)
 > - Medium Diving Crankbait Gear Guide (Tackle Warehouse): https://www.tacklewarehouse.com/bass-fishing/gear-guides/medium-diving-crankbait-patterns-techniques.html (quality: high)
 > - Getting cranky (Louisiana Sportsman): https://www.louisianasportsman.com/?p=45001 (quality: medium)
+> - monsterbass.com: https://monsterbass.com/blogs/fishing-tips/3-ways-to-catch-bass-cranking-shallow-in-the-summer (quality: medium)
+> - 1source.basspro.com: https://1source.basspro.com/news-tips/bass/6627/go-silent-with-crankbaits-largemouth-bass (quality: medium)
+> - mysterytacklebox.com: https://mysterytacklebox.com/blogs/fish-tales/shallow-cranking-tips-bank-anglers (quality: medium)
+> - myfwc.com: https://myfwc.com/fishing/freshwater/sites-forecasts/black-bass/ (quality: medium)
+> - www.fishusa.com: https://www.fishusa.com/learn/rodman-reservoir-bass-fishing/ (quality: medium)
 
 ---
 

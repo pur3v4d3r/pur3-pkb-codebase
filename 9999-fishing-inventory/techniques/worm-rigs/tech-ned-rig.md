@@ -51,9 +51,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 34
+claim_count: 86
 ai_claim_count: 12
-source_count: 5
+source_count: 8
 ---
 # Ned Rig
 
@@ -64,7 +64,7 @@ source_count: 5
 [**Technique**:: Ned Rig]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 34]
+[**Cited-claims**:: 86]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-winter|winter]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -80,6 +80,21 @@ source_count: 5
 - Choose a weedless Ned head or an exposed-hook head. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
 - Rigging is very quick. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
 - One pro cut a 5-inch stickbait in half onto a 1/16 oz mushroom head. [onthewater.com](https://onthewater.com/using-the-deadly-ned-rig)
+- The standard Ned rig consists of a mushroom jig head paired with a 3-inch stick bait. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Thread the soft plastic onto the hook until the hook is one-third of the way into the lure. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Slide the rigged portion of the bait up the hook so it sits flush against the jig head. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Ensure the soft plastic is aligned straight with the shank of the hook. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Tie the Ned rig to the line using a Palomar knot. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Heavy-duty jig head hooks are preferred to prevent shank bending during long fishing sessions, with Z-Man Pro ShroomZ cited as a reliable option. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Z-Man Finesse TRD and Roboworm Ned Worm are popular soft plastic baits used for Ned rigging, with the TRD credited for popularizing the technique. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Slide the rigged portion of the bait up the hook so it sits flush against the jig head and aligns with the shank. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- Use a Palomar knot to tie the Ned rig to the fishing line. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- For fishing in thick cover, a weedless Ned rig option like the NedlockZ EWG is recommended to reduce snags. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- Traditional Ned-style jig heads feature an exposed hook for excellent hook-up ratios but are prone to hanging up easily. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The Ned rig requires perfectly straight rigging to achieve the best action and prevent the worm from spiraling on the fall. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- A weedless variation is created by Tex-posing the tail of a Ned worm with a small offset hook and adding a nail weight. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The standard construction uses a 2- to 3-inch soft-plastic stick bait threaded on a flat or mushroom-shaped jig head. (2-3 inches) [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- The Ned rig pairs small plastic worms or craws with a light mushroom-style head to allow the bait to float off the bottom. [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Run the hook point through the center of the nose of the soft-plastic body. (fieldandstream.com)
@@ -87,6 +102,21 @@ source_count: 5
 > - Select either a weedless Ned head or one with an exposed hook. (fieldandstream.com)
 > - A Ned rig should take no more than a minute to be ready to fish, it’s quick and simple. (outdoorlife.com)
 > - He cut a 5-inch Strike King Zero stickbait in half and rigged it on a 1/16-ounce Gopher Mushroom Head Jig (onthewater.com)
+> - The standard Ned rig is a mushroom jig head paired with a 3-inch stick bait. (outdoorlife.com)
+> - Take your small soft plastic stick bait and thread it onto the hook until the hook is about ⅓ of the way into the lure. (outdoorlife.com)
+> - Pop the hook out of the side and slide the rigged portion up the hook to the jig head. It should sit flush against the jig head (outdoorlife.com)
+> - the soft plastic should be in line with the shank of the hook. Basically, make sure it’s straight. (outdoorlife.com)
+> - Using a Palomar knot , tie on the Ned rig. (outdoorlife.com)
+> - I prefer heavy-duty hooks on my jig heads to avoid bends in the shank after a long day on the water. I tip my cap again to the team over at Z-Man for their Pro ShroomZ . (outdoorlife.com)
+> - I’d be remiss not to mention the Z-Man Finesse TRD , as Z-Man is widely credited with making the Ned rig a household name. Another option that I’ve had a lot of success with is the Roboworm Ned Worm (outdoorlife.com)
+> - Pop the hook out of the side and slide the rigged portion up the hook to the jig head. It should sit flush against the jig head, and the soft plastic should be in line with the shank of the hook. (outdoorlife.com)
+> - Using a Palomar knot, tie on the Ned rig. (outdoorlife.com)
+> - If you’re looking for a weedless ned rig option, the NedlockZ EWG is a great option for thick cover. (outdoorlife.com)
+> - While traditional Ned-style jig heads feature an exposed hook that provides excellent hook-up ratios, they’re also prone to hanging up easily (tacklewarehouse.com)
+> - The Ned rig requires perfectly straight rigging to achieve the best action, so be mindful when threading your soft plastics on the hook as a twisted-up Ned worm has a greater tendency to spiral on the fall (tacklewarehouse.com)
+> - Instead of using a traditional Ned jig head, try Tex-posing the tail of your Ned worm with a small offset worm hook and insert a nail weight to create a completely weedless presentation (tacklewarehouse.com)
+> - At its simplest, a Ned rig is just a 2- to 3-inch-long soft-plastic stick bait threaded on a flat or mushroom jig head with an exposed hook. (fieldandstream.com)
+> - The Ned rig is a finesse fishing technique that involves using small plastic worms, craws, or creatures paired with a light mushroom style head so it can easily float off the bottom. (lurenet.com)
 
 ## Gear and specs
 
@@ -100,6 +130,19 @@ source_count: 5
 - Braid 6-10 lb with 4-5 ft fluoro leader 6-12 lb. [onthewater.com](https://onthewater.com/using-the-deadly-ned-rig)
 - 10 lb braid example. (10 lb) [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
 - TRD uses a softer ElaZtech compound. [tacklewarehouse.com](https://www.tacklewarehouse.com/Z-Man_Finesse_TRD_8pk/descpage-ZMANTRD.html?BUTU18=1)
+- A 7-foot-4-inch spinning rod with an extra-fast tip, such as the G. Loomis IMX Pro, is recommended for better casting distance and bite sensitivity. (7 feet 4 inches length) [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- A braid-to-fluorocarbon leader setup is common, specifically using 10-pound Daiwa J-Braid for the main line and 8-pound Sunline FC for the leader. (10 pound) [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- A braid-to-fluorocarbon leader setup is common, specifically using 10-pound Daiwa J-Braid for the main line. (10 pound) [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- An 8-pound Sunline FC fluorocarbon leader is recommended to pair with braided line for the Ned rig. (8 pound) [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- Most anglers prefer a spinning rod between 6 feet 10 inches and 7 feet 4 inches to increase casting distance. (6'10" - 7'4" length) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Ned heads often utilize light-wire finesse hooks, requiring anglers to set drag before fishing and adjust it during fights. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Anglers typically use braided mainline in the 10- to 20-lb range paired with 4- to 10-lb fluorocarbon leaders for Ned rigs. (10-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Fluorocarbon leaders are used to disguise the presentation from wary predators while braided line provides zero stretch for sensitivity. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Leader lengths should be extended to 15 to 30 feet when fishing deep water in summer and winter. (15-30 feet) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The typical jig head weight for a Ned rig ranges from 1/16 to 1/8 ounce, adjusted based on depth and current. (1/16 to 1/8 oz) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Anglers can choose between a weedless Ned head or a standard head with an exposed hook for rigging. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- Soft plastic lure options for the rig include craws, bugs, grubs, leeches, and minnows, though the classic stick bait remains effective. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- The author recommends using an 1/8-ounce mushroom head jig to fish in various depths while maintaining bottom contact. (1/8 ounce) [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - The standard Ned rig is a mushroom jig head paired with a 3-inch stick bait. (outdoorlife.com)
@@ -112,6 +155,19 @@ source_count: 5
 > - Kehde uses 6-, 8-, and 10-pound braided line paired with a 4- to 5-foot fluorocarbon leader between 6 to 12 pounds. (onthewater.com)
 > - I like to go with 10-pound Daiwa J-Braid for my braided line. (outdoorlife.com)
 > - Made using an even softer version of Z Man's ElaZtech plastic (tacklewarehouse.com)
+> - A favorite of mine is the G. Loomis IMX Pro Ned Rig spinning rod. It’s a longer rod at 7 feet 4 inches, which allows for farther casts, but it also offers an extra fast tip (outdoorlife.com)
+> - I like to go with 10-pound Daiwa J-Braid for my braided line. As for the fluorocarbon leader, I lean on 8-pound Sunline FC . (outdoorlife.com)
+> - Avid bass anglers often fish spinning reels with a braid-to-fluorocarbon leader. I like to go with 10-pound Daiwa J-Braid for my braided line. (outdoorlife.com)
+> - As for the fluorocarbon leader, I lean on 8-pound Sunline FC . (outdoorlife.com)
+> - While opinions vary in terms of length, most prefer a longer spinning rod in the 6”10 – 7’4” range as the added length increases casting distance. (tacklewarehouse.com)
+> - Ned heads often utilize light-wire finesse hooks, so always set your drag before you start fishing and consider adjusting the drag pressure during the fight if needed (tacklewarehouse.com)
+> - brightly colored hi-vis braided lines in the 10- to 20-lb range paired with 4- to 10-lb fluorocarbon leaders fit the bill for most anglers (tacklewarehouse.com)
+> - Braided line offers zero stretch for greatly improved sensitivity, and the fluorocarbon leader works to disguise your presentation from wary predators (tacklewarehouse.com)
+> - consider extending your leader lengths anywhere from 15- to 30-feet when fish move to their summer and winter haunts (tacklewarehouse.com)
+> - Typically anywhere between a 1/16 to 1/8oz jig head. Adjust to a heavier or lighter weight based on your fishing depth, water current, and the rate of fall that you want your bait to have. (tacklewarehouse.com)
+> - Step 1: Select either a weedless Ned head or one with an exposed hook. Ned rigs are surprisingly snag-resistant around rocky cover, even with exposed hooks. (fieldandstream.com)
+> - There are hundreds of options, including craws, bugs, grubs, leeches, minnows, and more—but the classic Ned bait that looks like the tail end of a normal soft plastic stick bait still works really well. (fieldandstream.com)
+> - I always pair them up with an 1/8-ounce mushroom head jig. That size allows me to fish in almost all water depths if fished slow enough while still maintaining contact with the bottom. (lurenet.com)
 
 ## Retrieve and presentation
 
@@ -120,6 +176,12 @@ source_count: 5
 - Count down and keep it 6-12 in off bottom. (6-12 in) [onthewater.com](https://onthewater.com/using-the-deadly-ned-rig)
 - Subtle swim and glide. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6791/brian-latimer-breaks-down-how-and-where-fish-ned-rig-bass-video)
 - Straight swim also works. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6791/brian-latimer-breaks-down-how-and-where-fish-ned-rig-bass-video)
+- The rig is worked by slowly hopping or dragging it along the bottom. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Bites on a Ned rig are often subtle, feeling like a tick, so anglers must watch the line closely to detect when a bass swims off with the rig. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- The rig is typically worked very slowly, often by letting it soak on the bottom to trigger bites from lethargic fish. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Anglers can also drag or hop the Ned rig across the bottom to slowly cover water and generate bites. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Drag the rig slowly across the bottom while keeping the rod tip up at the 2 o'clock position to keep the bait standing up. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- The Ned rig can be fished in multiple ways, including slow like a football jig, hopping like a shaky head, or vertically with sonar. [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Keep your rod tip up at about the 2 o’clock position. (fieldandstream.com)
@@ -127,6 +189,12 @@ source_count: 5
 > - Cast and shake bait while counting it down to desired depth, with the aim to fish six to 12 inches off bottom. (onthewater.com)
 > - Latimer typically uses a subtle swim and glide retrieve. (1source.basspro.com)
 > - A straight swim is another deadly retrieve. (1source.basspro.com)
+> - Since you can slowly hop it or drag it along the bottom, imitating a crawfish fleeing, this theory makes the most sense to me. (outdoorlife.com)
+> - Sometimes, all you’ll feel is an incredibly subtle ‘tick’ and your line will start to move as the bass swims off with your rig. Paying attention to your line when fishing this finesse technique is critical (outdoorlife.com)
+> - Typically very slowly. Often letting a Ned rig soak on the bottom for a time will trigger bites from lethargic fish. (tacklewarehouse.com)
+> - Anglers can also drag or hop it across the bottom to slowly cover water and generate bites. (tacklewarehouse.com)
+> - drag it slowly across the bottom. Keep your rod tip up at about the 2 o’clock position. This will help the bait stand up and make the rig as weedless as possible (fieldandstream.com)
+> - I have personally caught fish on a Ned rig fishing it slow like a football jig, hopping like a shaky head, fishing vertically with sonar, and reeling like a swimbait (lurenet.com)
 
 ## Common mistakes
 
@@ -152,6 +220,24 @@ source_count: 5
 - Shorelines, points, grass beds, docks. [onthewater.com](https://onthewater.com/using-the-deadly-ned-rig)
 - Riprap is a good target. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6791/brian-latimer-breaks-down-how-and-where-fish-ned-rig-bass-video)
 - Imitates a clawless crawfish. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- The Ned rig is effective in semi-shallow environments, particularly near rock piles. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- The rig performs well in and around young, emergent grass like hydrilla or milfoil. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- Spring is recommended as a prime time to fish the Ned rig for high bite rates. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- The rig works effectively during both pre-spawn and post-spawn phases of the bass season. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- In spring, bass often stage in 8 to 12 feet of water on the first drop-off, making it a prime location for Ned rig fishing. (8 to 12 feet) [outdoorlife.com](https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/)
+- The rig can catch largemouth, smallmouth, and spotted bass even when fishing conditions are not optimal. [outdoorlife.com](https://www.outdoorlife.com/fishing/ned-rig-tips/)
+- The Ned rig is effective in cold weather, clear water, and highly pressured fisheries. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The technique is exceptionally effective for targeting smallmouth and spotted bass. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- Ned rigs excel when fished in deep water during the coldest and hottest months of the year. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The Ned rig is a finesse tactic suitable for clear water, post-frontal weather, and intense fishing pressure. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The Ned rig is a great cold water bait for when bass are less active and holding near the bottom. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The Ned rig mimics forage such as crawfish, gobies, and baitfish that bass love to feed on. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html)
+- The rig is effective because it mimics forage like crawfish and baitfish that bass actively hunt along the bottom. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- Weedless versions of the rig perform better in and around vegetation and wood, while exposed hooks work well in rocky cover. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- Target rocky points, humps, and bluffs for winter bass, shifting to 45-degree transition banks and seawalls during the pre-spawn. [fieldandstream.com](https://fieldandstream.com/gear/ned-rig-fishing-for-bass)
+- The Ned rig is effective in dirty water conditions, such as river systems with chocolate milk consistency, where traditional baits fail. [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
+- Anglers should focus on areas highly concentrated with bass, such as points, humps, ledges, brush piles, and spawning pockets in the spring. [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
+- The Ned rig is successful 12 months out of the year and in any water condition. (12 months) [lurenet.com](https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - But a Ned rig is at its best in the winter and early spring months, fished in deep, cold, clear water for lethargic bass. (fieldandstream.com)
@@ -165,6 +251,24 @@ source_count: 5
 > - The Ned rig catches bass from shorelines, points, grass beds, and docks (onthewater.com)
 > - Riprap is a really good place to target with a Ned rig. (1source.basspro.com)
 > - First, and my favorite, is that this rig resembles a crawfish that lost its claws (outdoorlife.com)
+> - the Ned rig is a proven winner in semi-shallow environments. My personal favorites are rock piles (outdoorlife.com)
+> - I’ve also had incredible success using the Ned rig in and around young, emergent grass like hydrilla or milfoil. (outdoorlife.com)
+> - if you’re looking for an unforgettable day where you can’t keep the bass off of your line, I’d recommend throwing it in the spring. (outdoorlife.com)
+> - Whether the bass are in their pre-spawn or post-spawn phase, the Ned rig is a proven winner in semi-shallow environments. (outdoorlife.com)
+> - In the spring, the prey bass tend to target can usually be found in 8 to 12 feet of water, congregating the bass on what most anglers call the ‘first drop-off.’ (outdoorlife.com)
+> - Even when fishing conditions aren’t optimal, this small bait still gets bites from largemouth, smallmouth, and spotted bass. (outdoorlife.com)
+> - Proven to consistently produce bites when many other techniques fall short, the Ned rig has become a staple finesse tactic for many anglers due to its sheer fish-catching ability in cold weather, clear water, and highly pressured fisheries. (tacklewarehouse.com)
+> - The Ned rig offers universal appeal for all species of bass and is exceptionally deadly for targeting smallmouth and spotted bass throughout the country (tacklewarehouse.com)
+> - Ned rigs excel when fished in deep water during the coldest and hottest months of the year, so consider extending your leader lengths anywhere from 15- to 30-feet (tacklewarehouse.com)
+> - The perfect choice for tough fishing conditions, the Ned rig is a must-have finesse offering for any angler faced with clear water, post-frontal weather, and intense fishing pressure! (tacklewarehouse.com)
+> - It is a great cold water bait or anytime when the bass are less active and are holding near the bottom. (tacklewarehouse.com)
+> - Ned rigs are a great tool for mimicking a wide range of forage that bass love to feed on, including crawfish, gobies, and baitfish. (tacklewarehouse.com)
+> - looking for crawfish, baitfish, and other forage. When a bass stumbles onto a Ned rig, the simple, non-threatening bait looks like an easy meal. (fieldandstream.com)
+> - That said, the weedless versions do work better in and around vegetation and wood. (fieldandstream.com)
+> - Rocky points, humps, and bluffs are all great areas to target winter bass with a Ned rig. As you move into the pre-spawn, start shifting your focus to 45-degree transition banks and seawalls. (fieldandstream.com)
+> - I have had success utilizing a YUM Ned Dinger in Black Blue Flake on river systems with chocolate milk water consistency when traditional baits wouldn't even get a nibble. (lurenet.com)
+> - focus on areas highly concentrated with bass such as points, humps, ledges, brush piles and spawning pockets in the spring. (lurenet.com)
+> - It’s beyond me how successful this little bait is 12 months out of the year, and in any water condition. (lurenet.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -309,6 +413,9 @@ source_count: 5
 > - On the Water - Using the Deadly Ned Rig: https://onthewater.com/using-the-deadly-ned-rig (quality: medium)
 > - Bass Pro 1Source - Brian Latimer Ned Rig: https://1source.basspro.com/news-tips/bass/6791/brian-latimer-breaks-down-how-and-where-fish-ned-rig-bass-video (quality: medium)
 > - Tackle Warehouse - Z-Man Finesse TRD: https://www.tacklewarehouse.com/Z-Man_Finesse_TRD_8pk/descpage-ZMANTRD.html?BUTU18=1 (quality: medium)
+> - www.outdoorlife.com: https://www.outdoorlife.com/story/fishing/steps-to-catching-bass-on-a-ned-rig/ (quality: medium)
+> - www.tacklewarehouse.com: https://www.tacklewarehouse.com/bass-fishing/gear-guides/ned-rig-patterns-techniques-for-bass-fishing.html (quality: medium)
+> - www.lurenet.com: https://www.lurenet.com/blog/a-complete-guide-to-ned-rigging-for-bass/ (quality: medium)
 
 ---
 

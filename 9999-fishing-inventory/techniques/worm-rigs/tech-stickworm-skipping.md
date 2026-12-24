@@ -49,9 +49,9 @@ model_categories:
 owned: yes-class
 inventory_status: owned-not-photographed
 baits_in_vault: 0
-claim_count: 19
+claim_count: 56
 ai_claim_count: 10
-source_count: 8
+source_count: 9
 ---
 # Stickworm Skipping Under Docks
 
@@ -62,7 +62,7 @@ source_count: 8
 [**Technique**:: Stickworm Skipping Under Docks]
 [**Family**:: Worm Rigs]
 [**Baits-in-vault**:: 0]
-[**Cited-claims**:: 19]
+[**Cited-claims**:: 56]
 
 > [!key-claim] At a glance (from cited sources)
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]]
@@ -72,9 +72,31 @@ source_count: 8
 ## Rigging and setup
 
 - A weightless Senko skips nicely under docks and overhanging branches. [majorleaguefishing.com](https://majorleaguefishing.com/?p=144775)
+- For wacky rigging, use a tool to install an O-ring dead center on the worm and slide the hook directly under the ring, not through the plastic. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- Texas-rigged stick worms have a side-to-side glide action as they descend, which differs from the shimmy of a wacky-rigged worm. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- For wacky rigging with flat weights, push the weight through the center of the worm and insert the hook under the clip to hold it in place. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- A drop shot setup allows the stick worm to stay off the bottom, providing action to entice strikes from spooky fish along deep weed lines or gravel flats. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- The Neko rig style involves running a nail weight in the head of the stick worm and using an O-ring to wacky rig it for a different action. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- A 3/0 Owner Mosquito live-bait hook is fixed at the worm's midsection to allow both ends to dance freely. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Needle-nose pliers are used to spread the O-ring, and the hook is slipped underneath so it is belted to the worm at the eye. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A plastic zip tie can be used instead of an O-ring to secure the hook in a wacky rig, making the setup more durable and easier to apply. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Worms can be hooked through the nose or sideways through the egg sac to allow the head and tail to dangle freely in a wacky style. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Rig the hook through the middle of the worm and use an O-ring or silicone tube to prevent the plastic from tearing easily. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Rig the hook point parallel with the worm for a weedless approach around heavy cover, or expose the hook point to improve hook-up ratios. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - He claims a Senko without a weight also skips nicely under docks and overhanging branches. (majorleaguefishing.com)
+> - The tool helps you install the O ring dead center on the worm. Then slide your hook directly under the O ring, not through the plastic of the bait. (midwestoutdoors.com)
+> - The Texas rigged bait has a side-to-side glide as it descends to the bottom. The wacky rigged bait has a tantalizing shimmy. (midwestoutdoors.com)
+> - Flat weights with a clip are pushed directly through the center of the worm. Insert the hook gets under the clip to hold in place. (midwestoutdoors.com)
+> - The worm is off bottom and provides plenty of action to entice strikes from otherwise spooky fish. You can fish the drop shot along deep weed lines or in open water on gravel flats (midwestoutdoors.com)
+> - Another way to rig a stick worm is Neko rig style. Run a nail weight in the head, use an O ring to wacky rig it. (midwestoutdoors.com)
+> - fixing a 3/0 Owner Mosquito live-bait hook at the worm’s midsection. This allows both ends of the bait to dance and flutter freely. (fieldandstream.com)
+> - Use needle-nose pliers to spread the O-ring, then slip a 3/0 Owner Mosquito live-bait hook underneath so that it’s belted to the worm just at the eye. (fieldandstream.com)
+> - You can substitute that plastic o-ring for a zip tie, making your Senko rigging practically bomb-proof. A plastic zip tie is also substantially easier to apply around the bait. (fieldandstream.com)
+> - You can also hook them through the nose or sideways through the egg sac so that the head and tail dangle freely (the latter is known as wacky-style). (fieldandstream.com)
+> - you'll need to rig your finesse hook through the middle of the worm. Unfortunately, this type of hook positioning also causes the plastic to tear easily, so to maximize the longevity of each worm use an O-ring or silicone tube to reinforce the worm (tacklewarehouse.com)
+> - Experiment with rigging your hook point parallel with the worm for a more weedless approach around heavy cover, or if you need to improve your hook-up ratios, rig the hook directly through the tubing to expose the hook point. (tacklewarehouse.com)
 
 ## Gear and specs
 
@@ -83,6 +105,15 @@ source_count: 8
 - A spinning reel works best for skip casts. [outdoorlife.com](https://www.outdoorlife.com/skipping-lure.md)
 - Yelas pairs a 6.5 ft medium spinning outfit and 10 lb fluorocarbon for skipping under overhanging cover. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
 - Braided mainline 15-20 lb with 8-12 lb fluorocarbon leader on spinning gear. (15-20 braid / 8-12 fluoro lb test) [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/wacky-rig-guide)
+- A 4/0 or 5/0 EWG hook is ideal for Texas rigging a stick worm. (4/0 or 5/0 hook size) [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- A very small split shot can be added to the line about 12 inches above the hook to get the worm down. (12 inches) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A Gamakatsu Finesse Weedless hook is recommended for wacky rigging because its built-in weedguard is effective. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A 6 to 8-inch straight-tail worm is preferred over a ribbon-tail because it exhibits more erratic movements when twitched. (8 inches) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Filling the reel only two-thirds full helps minimize line twist by preventing fluorocarbon line from popping off the spool in coils. (2/3 full) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- A 3000-size spinning reel or larger is preferred to pick up line quickly and provide cranking power for larger fish. (3000 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- When using casting gear, a 100-150 size reel with a 7:1 to 8:1 gear ratio is suggested for quick line retrieval. (100-150 size) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Anglers often use 10-20lb braided mainline for strength and hookset power, paired with an 8-15lb fluorocarbon leader for stealth. (10-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- For casting gear used around heavy cover or with larger worms, straight fluorocarbon line in 12-20lb test is commonly preferred. (12-20 lb) [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Spinning rods are often preferred for skipping weightless worms (tacklewarehouse.com)
@@ -90,6 +121,15 @@ source_count: 8
 > - A spinning reel works best for the job. (outdoorlife.com)
 > - The combination is perfect for skipping the bait under overhanging cover. (fieldandstream.com)
 > - braided mainline in the 15- to 20-pound range, with an 8- to 12-pound fluorocarbon leader (fieldandstream.com)
+> - For Texas rigging, a 4/0 or 5/0 EWG hook is ideal. (midwestoutdoors.com)
+> - you can add a very small split shot to the line about 12 inches above the hook to get the worm down. (fieldandstream.com)
+> - The hook in the photo, by the way, is a Gamakatsu Finesse Weedless model, that comes with a built-in weedguard that actually works. I have never found a better hook for wacky-rigging. (fieldandstream.com)
+> - He typically opts for a 6- to 8-inch straight-tail worm, which he says exhibits more erratic movements than a ribbon-tail when twitched. (fieldandstream.com)
+> - Yelas minimizes this by filling his reel only two-thirds full, which keeps the fluorocarbon line from popping off the spool in coils. (fieldandstream.com)
+> - Try using a 3000-size spinning reel or larger for weightless wacky worms, as every turn of the reel handle will pick up more line than spinning reels with a smaller spool, and the larger handle will also provide increased cranking power for big fish. (tacklewarehouse.com)
+> - If you prefer using casting gear for this technique, a 100-150-size casting reel with a 7:1 – 8:1 gear ratio will pick up line quickly and offer plenty of line capacity. (tacklewarehouse.com)
+> - Most anglers look for added strength of a no-stretch braided mainline in the 10-20lb range to deliver the power needed for positive hooksets and use fluorocarbon leaders of 8-15lb test to help disguise their presentation. (tacklewarehouse.com)
+> - When using casting gear, you are typically fishing a larger worm or around heavy cover, so most anglers prefer straight fluorocarbon in 12-20lb test and will choose line size based on water clarity, species, and thickness of the cover present. (tacklewarehouse.com)
 
 ## Retrieve and presentation
 
@@ -99,6 +139,12 @@ source_count: 8
 - Bass under cover typically eat it on the fall. [fieldandstream.com](https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/wacky-rig-guide)
 - Snap the wrist and arm forward together for momentum. [outdoorlife.com](https://www.outdoorlife.com/skipping-lure.md)
 - Low trajectory is critical; crouch if the bait pops up (tube-skipping article). [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- After resting on the bottom, shake the bait in place to trigger strikes from bass that watch the bait before hitting. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- Hop the bait back to the boat until it leaves the strike zone, then reel it in and make another cast to cover all nooks and crannies. [midwestoutdoors.com](https://midwestoutdoors.com/?p=185940)
+- The bait is dropped slowly to quiver on the bottom, then repeatedly pulled ahead and allowed to fall. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- To skip the bait under overhanging branches, use a sidearm cast to make the worm skitter across the surface and stay low. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Brightly colored braided line is preferred to detect bites, as a small jump in the line is the only indicator when the worm falls slowly. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Cast toward the target and let the worm fall slowly to the bottom, paying close attention to the line for bites during the descent. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - To skip a wacky rig, make a sidearm or roll cast, and release your bait close to the surface of the water. The goal is to have it ricochet along the surface like a flat rock would if you skipped it across a pond. (fieldandstream.com)
@@ -107,15 +153,29 @@ source_count: 8
 > - Bass under cover will typically eat it on the fall. (fieldandstream.com)
 > - Snap your wrist and arm forward simultaneously to provide the necessary momentum. (outdoorlife.com)
 > - If having difficulty keeping baits low, consider crouching, as a low trajectory is critical to this technique. (1source.basspro.com)
+> - After it is on the bottom for a bit, shake the bait in place. A lot of times, a big bass will watch the bait for a while before deciding to hit. (midwestoutdoors.com)
+> - Then hop the bait back to the boat until you feel it is out of the strike zone. Reel it in and make another cast. Make sure you hit every piece of cover and every nook and cranny. (midwestoutdoors.com)
+> - dropping it slowly and letting it quiver on the bottom. Then I repeatedly pull the bait ahead and let it fall. (fieldandstream.com)
+> - You use a sidearm cast, and you want the worm to smack the water in front of you with enough force that it skitters across the surface. This keeps it low so it’ll scoot under over-hanging tree branches and flooded bushes. (fieldandstream.com)
+> - Brightly colored braided fishing lines are preferred to provide high visibility for easier bite detection, as weightless worms often get bit when falling slowly on a slackline, and a small jump in the line is the only indicator. (tacklewarehouse.com)
+> - Cast towards your target, let the worm fall slowly to the bottom and pay close attention to your line. If you don't get bit as the worm is falling, give it a couple of hops off the bottom, reel up, and repeat. (tacklewarehouse.com)
 
 ## Common mistakes
 
 - Water slows the lure so the cast needs extra force. [outdoorlife.com](https://www.outdoorlife.com/skipping-lure.md)
 - Skipping needs calm or rippled water (tube article). [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
+- The standard wacky rig often results in only one catch because the hook rips through the bait and ruins it. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Using an O-ring prevents the bass from tearing into the worm, allowing the lure to be reused after a strike. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Overfishing the spot is a mistake; if a bass does not rise after a couple of twitches, the worm should be reeled back in quickly. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Rigging the worm imperfectly straight causes it to roll over when twitched, which is a major cause of line twist. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - Water slows the lure as it skips across the surface, so the angler must apply some force to the cast to impart more speed. (outdoorlife.com)
 > - Skipping requires calm or ripple water conditions. (1source.basspro.com)
+> - One bass is about all you get with the standard wacky rig senko worm because the hook rips through the bait and ruins it. (fieldandstream.com)
+> - When a bass strikes, it will bite the hook directly and not tear into the worm too much, and you can reuse the lure. (fieldandstream.com)
+> - Don’t overfish it,” Yelas cautions. “If you don’t get a rise out of a bass after a couple of twitches, reel the worm back in quickly and try another piece of cover. (fieldandstream.com)
+> - You also have to rig the worm perfectly straight; otherwise it’ll roll completely over when you twitch it”“a major cause of line twist. (fieldandstream.com)
 
 ## Conditions: season, clarity, depth, temperature
 
@@ -124,6 +184,13 @@ source_count: 8
 - Skipping causes minimal splash, good for clear shallow water. [1source.basspro.com](https://1source.basspro.com/news-tips/bass/6708/skipping-tubes-largemouth-bass)
 - Neko rig can also be skipped under docks. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html)
 - A weightless Texas-rigged Senko fishes in weed beds, pads, brush and under docks. [outdoorlife.com](https://www.outdoorlife.com/story/fishing/best-ways-to-rig-a-senko/)
+- This style performs best in shallow, mostly clear water around cover such as grass or rocky banks. [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- Weightless worms are effective for catching bass in water temperatures ranging from 60 to 75 degrees. (75 degrees) [fieldandstream.com](https://www.fieldandstream.com/fishing/catch-huge-spring-bass-wacky-style-weighted-senko-tactics)
+- The weightless wacky worm is effective for picking apart areas when fish are lethargic, spooky, or unwilling to chase moving baits. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Target shallow water areas with vegetation, deep water access near spawning grounds, docks, brush piles, or reeds. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Worms with less salt sink slower, which is ideal for skipping under docks and overhanging cover. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Green pumpkin is a versatile color that performs well in all types of water clarity. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
+- Use natural shad patterns with purple and orange accents in spring to match prominent forage like shad and bluegill. [tacklewarehouse.com](https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html)
 
 > [!evidence]- Source wording (verbatim, verified against the page)
 > - And the ease with which it can be skipped underneath docks, bushes, pontoons, and other cover makes it a deadly rig. (fieldandstream.com)
@@ -131,6 +198,13 @@ source_count: 8
 > - Done properly, skipping causes minimal splash and you can skip baits from a far. This makes it a good option in clear, shallow water. (1source.basspro.com)
 > - Up shallow, the Neko rig has a similarly wide variety of applications, and it can even be skipped underneath docks. (tacklewarehouse.com)
 > - It fishes well in weed beds, pads, brush and under docks. (outdoorlife.com)
+> - This style is excellent around almost any cover, such as grass or rocky banks, performing best in shallow, mostly clear water. (fieldandstream.com)
+> - Anybody can fish it, even a rank beginner, and it’ll catch bass in water temperatures ranging from 60 to 75 degrees. (fieldandstream.com)
+> - If you know you are around fish but can't get them to react to your moving baits, the weightless wacky worm is a great alternative for picking apart areas when the fish are lethargic, spooky, or unwilling to chase. (tacklewarehouse.com)
+> - Try targeting shallow water areas with vegetation, deep water access near spawning grounds, docks, brush piles, or reeds. (tacklewarehouse.com)
+> - The slower sinking action of worms with less salt is ideal for skipping under docks and overhanging cover, while worms packed with salt fall faster and allow anglers to work them more aggressively. (tacklewarehouse.com)
+> - Green pumpkin has a reputation for performing well throughout the country and in all types of water clarity, but typically you want to lean toward natural colors in clear water and switch to dark or bright variations for dirty water situations. (tacklewarehouse.com)
+> - As shad and bluegill start to become more prominent in shallow waters during the Spring, don't be afraid to introduce some natural shad patterns or colors with purple and orange accents to match the hatch. (tacklewarehouse.com)
 
 ## Deep dive (AI-generated analysis)
 
@@ -266,6 +340,7 @@ source_count: 8
 > - Outdoor Life: 6 of the Best Ways to Rig a Senko (Bassmaster pro): https://www.outdoorlife.com/story/fishing/best-ways-to-rig-a-senko/ (quality: medium)
 > - Tackle Warehouse: Neko Rig Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/neko-rig-patterns-techniques-for-bass-fishing.html (quality: high)
 > - Tackle Warehouse: Weightless Wacky Worm Gear Guide: https://www.tacklewarehouse.com/bass-fishing/gear-guides/weightless-wacky-worm-patterns-techniques-for-bass-fishing.html (quality: high)
+> - midwestoutdoors.com: https://midwestoutdoors.com/?p=185940 (quality: medium)
 
 ---
 
