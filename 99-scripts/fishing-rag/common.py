@@ -15,7 +15,8 @@ INDEX_DIR = Path(r"D:\01-projects\fishing-inventory\rag_index")
 OLLAMA = "http://localhost:11434"
 EMBED_MODEL = "bge-m3"
 ANSWER_MODEL = "qwen3.8:27b"
-SKIP_DIRS = {"_attachments", "_templates", "_scripts", "__fishing-inventory-mini-vault-codebase-packs"}
+SKIP_DIRS = {"_attachments", "_templates", "_scripts", "__fishing-inventory-mini-vault-codebase-packs",
+             "reports-and-reference-notes-by-gemeini-neon-high-thinking"}  # AI-written reports: kept out of the index so answers stay grounded in cited notes
 SKIP_TYPES = {"dashboard", "template"}
 SEASONS = ["winter", "pre-spawn", "spawn", "post-spawn", "summer", "fall"]
 CLARITIES = ["clear", "stained", "tannic", "muddy"]
