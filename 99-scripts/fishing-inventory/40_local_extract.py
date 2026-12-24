@@ -41,7 +41,16 @@ def fetch_text(url):
         time.sleep(wait)
     LAST[host] = time.time()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
-    raw = urllib.request.urlopen(req, timeout=25).read(3_000_000).decode("utf8", "replace")
+    resp = urllib.request.urlopen(req, timeout=25)
+    body = resp.read(3_000_000)
+    cs = resp.headers.get_content_charset()
+    try:
+        raw = body.decode(cs or "utf8")
+    except (UnicodeDecodeError, LookupError):
+        try:
+            raw = body.decode("utf8")
+        except UnicodeDecodeError:
+            raw = body.decode("cp1252", "replace")  # pages with 0x92/0xBD bytes: keep real characters, not U+FFFD
     raw = re.sub(r"(?is)<(style|script|nav|footer|header|form|noscript)[^>]*>.*?</\1>", " ", raw)
     raw = re.sub(r"(?i)</(p|div|li|h\d|tr|br)>", "\n", raw)
     txt = html.unescape(re.sub(r"(?s)<[^>]+>", " ", raw))
@@ -85,6 +94,21 @@ JSCHEMA = {"type": "object", "properties": {"verdicts": {"type": "array", "items
     "n": {"type": "integer"}, "verdict": {"type": "string", "enum": ["ok", "bad"]}}, "required": ["n", "verdict"]}}}, "required": ["verdicts"]}
 
 
+FRAC = {"\u00bc": "1/4", "\u00bd": "1/2", "\u00be": "3/4", "\u2153": "1/3", "\u2154": "2/3", "\u215b": "1/8"}
+
+
+def bad_numbers(text, quote):
+    """Numbers in the paraphrase must appear in the quote (unicode fractions normalised). Returns the offenders."""
+    q = quote
+    for k, v in FRAC.items():
+        q = q.replace(k, v)
+    q = re.sub(r"(\d)\s*[-\u2013]\s*(\d)", r"\1-\2", q)
+    t = text
+    for k, v in FRAC.items():
+        t = t.replace(k, v)
+    return [n for n in re.findall(r"\d+(?:[./]\d+)?", t) if n not in q]
+
+
 def extract_page(tech, url, text):
     page_norm = norm(text)
     found = []
@@ -98,7 +122,9 @@ def extract_page(tech, url, text):
             q = c["quote"].strip()
             if not (40 <= len(q) <= 300) or norm(q) not in page_norm:
                 continue
-            if REG.search(c["text"]) or REG.search(q):
+            if REG.search(c["text"]) or REG.search(q) or "\ufffd" in q:
+                continue
+            if bad_numbers(c["text"], q):
                 continue
             found.append(c)
     # dedupe by normalised quote
