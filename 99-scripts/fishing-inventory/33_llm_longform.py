@@ -50,7 +50,7 @@ CLICHE = re.compile(r"game changer|pro tip|it is crucial|make sure|whether you|i
 
 def chat(model, system, user, schema, seed, num_predict):
     body = {"model": model, "stream": False, "format": schema, "think": False,
-            "options": {"temperature": 0.5, "seed": seed, "num_ctx": 14336, "num_predict": num_predict},
+            "options": {"temperature": 0.5, "seed": seed, "num_ctx": 20480, "num_predict": num_predict},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     req = urllib.request.Request(OLLAMA, json.dumps(body).encode(), {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
@@ -76,17 +76,29 @@ def number_gate(text, blob):
 
 
 def gen_group(rec, group, head, cited, ai, seed):
-    user = (head + "\n\nCITED NOTES (trusted):\n" + "\n".join("- " + c for c in cited[:70]) +
+    user = (head + "\n\nCITED NOTES (trusted):\n" + "\n".join("- " + c for c in cited[:100]) +
             "\n\nAI_SUPPLIED NOTES (lower trust, use sparingly):\n" + "\n".join("- " + c for c in ai[:20]) +
             "\n\nWrite these sections, in this order, with exactly these headings:\n" +
             "\n".join(f"{i + 1}. {h}: {d}" for i, (h, d) in enumerate(group)) + "\nReturn JSON.")
-    return json.loads(chat(WRITER, SYS_W, user, WSCHEMA, seed, 4200))["sections"]
+    for k in range(3):  # intermittent early cut-off / malformed JSON: retry with a different seed instead of losing the technique
+        try:
+            return json.loads(chat(WRITER, SYS_W, user, WSCHEMA, seed + 1000 * k, 4200))["sections"]
+        except ValueError as e:
+            print("   writer JSON error (seed %d): %s" % (seed + 1000 * k, str(e)[:50]))
+    raise ValueError("writer JSON failed 3 times")
 
 
 def judge(rec, secs, head, cited, ai):
     lst = "\n\n".join(f"SECTION {i + 1} ({s['heading']}):\n{s['text']}" for i, s in enumerate(secs))
-    user = head + "\n\nCITED NOTES:\n" + "\n".join("- " + c for c in cited[:70]) + "\n\nAI_SUPPLIED NOTES (already rated plausible by a reviewer; facts from these count as supported):\n" + "\n".join("- " + c for c in ai[:20]) + "\n\n" + lst + "\n\nReturn a verdict for every section number."
-    v = json.loads(chat(JUDGE, SYS_J, user, JSCHEMA, 5, 1500))["verdicts"]
+    user = head + "\n\nCITED NOTES:\n" + "\n".join("- " + c for c in cited[:100]) + "\n\nAI_SUPPLIED NOTES (already rated plausible by a reviewer; facts from these count as supported):\n" + "\n".join("- " + c for c in ai[:20]) + "\n\n" + lst + "\n\nReturn a verdict for every section number."
+    for k in range(3):
+        try:
+            v = json.loads(chat(JUDGE, SYS_J, user, JSCHEMA, 5 + 100 * k, 1500))["verdicts"]
+            break
+        except ValueError as e:
+            print("   judge JSON error (seed %d): %s" % (5 + 100 * k, str(e)[:50]))
+    else:
+        raise ValueError("judge JSON failed 3 times")
     return {x["n"]: x for x in v}
 
 

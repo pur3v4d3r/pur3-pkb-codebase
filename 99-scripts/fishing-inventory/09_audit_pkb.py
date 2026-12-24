@@ -391,7 +391,7 @@ def main():
         for sec in (rec.get("ai_depth") or {}).get("sections", []):
             first = sec["text"][:120]  # 120 not 50: a section may open like a short cited claim without being a copy of it
             for ln in txt.splitlines():
-                if first in ln and not ln.lstrip().startswith(">"):
+                if first in ln and not ln.lstrip().startswith(">") and "](http" not in ln:  # a line with a source link is a cited claim the section happens to echo
                     add("ERROR", "technique-ai-callout", rec["technique_slug"], "ai_depth text outside callout: %s" % sec["heading"]); break
             if re.search(r"\b(bag limit|creel|size limit|slot limit|licen[sc]e|closed season)\b", sec["text"], re.I):
                 add("ERROR", "technique-regulation", rec["technique_slug"], "ai_depth text restates a regulation")
