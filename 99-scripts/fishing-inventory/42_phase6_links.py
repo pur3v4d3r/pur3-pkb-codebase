@@ -20,7 +20,7 @@ def k(s):
 
 def targets():
     known = {p.stem.lower(): p.stem for p in VAULT.rglob("*.md") if "node_modules" not in p.parts and "_pilot" not in str(p)}
-    for line in (P6 / "A3_expansion_terms.md").read_text(encoding="utf-8").splitlines():
+    for line in [l for f in sorted(P6.glob("A3*.md")) for l in f.read_text(encoding="utf-8").splitlines()]:
         if line.startswith("- "):
             known.setdefault(line[2:].strip(), line[2:].strip())
     for line in (P6 / "A1_link_triage.md").read_text(encoding="utf-8").splitlines():

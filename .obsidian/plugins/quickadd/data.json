@@ -2205,7 +2205,7 @@
         "apiKeyRef": "quickadd-ai-openai",
         "id": "openai",
         "lastModelSync": {
-          "at": 1798070164554
+          "at": 1798169766730
         }
       },
       {
@@ -2382,7 +2382,7 @@
           {
             "name": "gemini-4-carbon",
             "maxTokens": 1048576,
-            "maxOutputTokens": 32768,
+            "maxOutputTokens": 65536,
             "supportsTemperature": true,
             "releaseDate": "2026-11-10"
           },
@@ -2420,11 +2420,11 @@
         "apiKeyRef": "quickadd-ai-gemini",
         "id": "gemini",
         "lastModelSync": {
-          "at": 1798070164772
+          "at": 1798169766885
         }
       }
     ],
-    "lastModelAutoSyncAt": 1798070164772
+    "lastModelAutoSyncAt": 1798169766886
   },
   "migrations": {
     "migrateToMacroIDFromEmbeddedMacro": true,

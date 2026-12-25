@@ -57,7 +57,7 @@ print("reports relinked", rewrite(s.REPORTS, True))
 
 groups = {}
 group = None
-for line in (s.P6 / "A3_expansion_terms.md").read_text(encoding="utf-8").splitlines():
+for line in [l for f in sorted(s.P6.glob("A3*.md")) for l in f.read_text(encoding="utf-8").splitlines()]:
     if line.startswith("## "):
         group = line[3:].strip()
     elif line.startswith("- ") and line[2:].strip() in have:
@@ -75,6 +75,18 @@ body = "".join(f"## {g.capitalize()}\n\n" + "\n".join(f"- [[{x}]]" for x in sort
     f"created: '2026-12-24'\nmodified: '2026-12-24'\nlink-up: '[[moc-fishing-tackle-inventory]]'\n---\n# Fishing Permanent Notes\n\n"
     f"> [!abstract] {len(have)} concept notes. AI-generated from cited claims, report text and quoted web pages; provisional.\n\n"
     + body, encoding="utf-8", newline="\n")
+
+# notes the writer left without outgoing links get two neighbours from their topic group (the audit requires them)
+members = [sorted(v) for v in groups.values() if v]
+for f in NOTES.glob("*.md"):
+    t = f.read_text(encoding="utf-8")
+    if len(set(re.findall(r"\[\[([^\]|\\]+)", t.split("\n---\n", 1)[-1]))) >= 2:
+        continue
+    g = next(g for g in members if f.stem in g)
+    line = "**Same topic group:** " + " \u00b7 ".join(f"[[{g[(g.index(f.stem) + d) % len(g)]}]]" for d in (1, 2))
+    t = t.replace("\n## Sources", f"\n{line}\n\n## Sources", 1) if "\n## Sources" in t else t.rstrip() + f"\n\n{line}\n"
+    f.write_text(t, encoding="utf-8", newline="\n")
+    print("added neighbours", f.stem)
 
 stems = {p.stem.lower() for p in s.VAULT.rglob("*.md") if "node_modules" not in p.parts}
 dead = Counter()

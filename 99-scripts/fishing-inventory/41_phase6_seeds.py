@@ -41,7 +41,7 @@ def title(slug):
 def all_terms():
     new = [l.split("|")[4].strip() for l in (P6 / "A1_link_triage.md").read_text(encoding="utf-8").splitlines()
            if l.startswith("|") and l.split("|")[3].strip() in ("new", "merge")]
-    exp = [l[2:].strip() for l in (P6 / "A3_expansion_terms.md").read_text(encoding="utf-8").splitlines() if l.startswith("- ")]
+    exp = [l[2:].strip() for l in [l for f in sorted(P6.glob("A3*.md")) for l in f.read_text(encoding="utf-8").splitlines()] if l.startswith("- ")]
     return sorted(set(new + exp))
 
 

@@ -2,7 +2,7 @@
 # Phase 6 full run: seeds -> notes -> link fix -> fact check -> diagrams. Every stage skips finished work, so re-run to resume.
 export PYTHONUTF8=1
 HERE="$(cd "$(dirname "$0")" && pwd)"
-BATCH=2026-12-24-fishing
+BATCH="${1:-2026-12-24-fishing}"
 V="D:\\10_pur3v4d3r's-vault"
 SEEDS="$V\\999-report-organizing\\_extractor-output\\_synthetic-seeds\\$BATCH"
 OUT="$V\\9999-fishing-inventory\\permanent-notes"

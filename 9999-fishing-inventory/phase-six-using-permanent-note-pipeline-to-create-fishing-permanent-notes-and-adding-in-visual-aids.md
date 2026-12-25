@@ -44,3 +44,11 @@ D2 -> Report tlinks and about 150 new terms
 D3 -> Best models for the job I have a 4090 so no problem using models
 D4 -> Both if its feasable
 D5 -> Full but run in batches
+
+
+
+## Getting QUICKADD LLM FEATURES ON SURFACE PRO
+While we are waitng, I have a **Surface Pro 9 or 10** I cant remember which one exactly. I want to be able to use the **Quickadd LLM features** there as well. As it has *no where near* the capabilites of this machine with the 4090, I need another two macro/scripts written for a model that can run locally on that machine. As well as the ability to re-create the embeddings, so an embedding model is needed as well. 
+- I think the easiest way to accomplish this would be to have you write out a *session starter prompt* with **step by step guides** on how to create the  quickadd additions, download the appropriate models [embedding-and-chat], and then run the embedding model to create the proper embeddings on that machine [the-surface]. 
+- It should instrcut the new session of Claude Code on **exactly what to do** to replicate the quickadd features and to accomplish getting everything working on the surface.
+- Ill then upload the starter prompt to a new session of Claude Code running on the surface in VS code and it can handle everything.
