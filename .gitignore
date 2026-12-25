@@ -149,3 +149,7 @@ id_rsa.pub
 9999-fishing-inventory/_attachments/
 9999-fishing-inventory/_private/
 9999-fishing-inventory/**/*.webp
+
+
+# Claude Code local settings that can hold API keys
+.claude/config.json
