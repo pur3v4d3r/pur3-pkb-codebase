@@ -16,6 +16,7 @@ user-owned frontmatter (quantity, inventory_status, storage_location, confidence
 condition_notes) are read back from an existing note before regeneration. Idempotent.
 ASCII-only prints.
 """
+import os
 import importlib.util
 import json
 import re
@@ -130,6 +131,9 @@ def write(path, text):
     """Inside markdown table rows an unescaped | in [[target|alias]] splits the cell; escape it as \\|."""
     text = "\n".join(_TBL_LINK.sub(lambda m: "[[%s\\|%s]]" % (m.group(1), m.group(2)), ln) if ln.lstrip().startswith("|") else ln
                      for ln in text.split("\n"))
+    if path.is_relative_to(VAULT) and os.environ.get("FISHING_VISUALS") != "0":
+        import visuals  # set FISHING_VISUALS=0 to generate without them
+        text = visuals.apply(str(path.relative_to(VAULT)), text)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text, encoding="utf8", newline="\n")
 

@@ -17,6 +17,40 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] How to read this
 > Built from each model's recorded tactics profile (season and water clarity). Pick the season, then the clarity; the list shows models I own and how many lures of each. A model appears wherever its profile lists both. Models with no recorded tactics are not shown.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Coverage at a glance
+
+```text
+LURES PER CONDITION
+
+            clear       stained     muddy       tannic      
+Pre-Spawn   ▓▓▓ 245     ▓▓▓ 243     ▒▒▒ 87      ░░░ 7       
+Spawn       ░░░ 61      ░░░ 61      ░░░ 30      ░░░ 7       
+Post-Spawn  ▒▒▒ 168     ▒▒▒ 166     ░░░ 56      ░░░ 16      
+Summer      ▓▓▓ 223     ▓▓▓ 219     ▒▒▒ 87      ░░░ 16      
+Fall        ███ 343     ███ 335     ▒▒▒ 87      ░░░ 16      
+Winter      ░░░ 80      ░░░ 78      ░░░ 3           0
+```
+
+```chart
+type: bar
+labels: ["Pre-Spawn", "Spawn", "Post-Spawn", "Summer", "Fall", "Winter"]
+series:
+  - title: "Clear"
+    data: [245, 61, 168, 223, 343, 80]
+  - title: "Stained"
+    data: [243, 61, 166, 219, 335, 78]
+  - title: "Muddy"
+    data: [87, 30, 56, 87, 87, 3]
+  - title: "Tannic"
+    data: [7, 7, 16, 16, 16, 0]
+beginAtZero: true
+width: 80%
+```
+<!-- VISUALS-END -->
+
 ## Pre-Spawn
 
 **Clear water** (245 lures): [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] x15, [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15, [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3, [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1, [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7, [[6th-sense-cloud-9-c15|6th Sense Cloud 9 C15]] x2, [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16, [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2, [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30, [[bill-lewis-rat-l-trap|Bill Lewis Rat-L-Trap]] x2, [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1, [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] x1, [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]] x10, [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8, [[lucky-craft-pointer|Lucky Craft Pointer (SP / Deep Diver)]] x17, [[megabass-vision-110|Megabass Ito Vision 110]] x3, [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1, [[rapala-bx-brat-06|Rapala BX Brat 06]] x2, [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]] x10, [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9, [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7, [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3, [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52, [[strike-king-red-eyed-shad|Strike King Red Eyed Shad]] x21, [[strike-king-red-eyed-shad-2tap|Strike King Red Eyed Shad 2-TAP]] x7
