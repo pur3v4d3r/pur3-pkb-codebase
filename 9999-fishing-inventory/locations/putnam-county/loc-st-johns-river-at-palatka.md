@@ -14,13 +14,18 @@ link-up: '[[moc-region-north-florida]]'
 system: Lower St. Johns River, blackwater, slow tidal-influenced river; Palatka is at the southern end of the lower basin where the river narrows and turns shallower upstream toward Lake George
 counties:
 - Putnam
-claim_count: 15
-cover_tags: []
+claim_count: 20
+cover_tags:
+- docks
+- flats
+- ledges
+- open-water
+- submerged-grass
 ---
 # St. Johns River at Palatka
 
 > [!abstract] North Florida water
-> 15 cited facts; system: Lower St. Johns River, blackwater, slow tidal-influenced river; Palatka is at the southern end of the lower basin where the river narrows and turns shallower upstream toward Lake George; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 20 cited facts; system: Lower St. Johns River, blackwater, slow tidal-influenced river; Palatka is at the southern end of the lower basin where the river narrows and turns shallower upstream toward Lake George; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -37,8 +42,9 @@ cover_tags: []
 │               river narrows and turns shallower upstream     │
 │               toward Lake George                             │
 │ County        Putnam                                         │
-│ Cover         none cited                                     │
-│ Cited facts   15                                             │
+│ Cover         docks, flats, ledges, open-water,              │
+│               submerged-grass                                │
+│ Cited facts   20                                             │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -62,11 +68,32 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > It flows north from its headwaters.
 
+## Depth and structure
+
+- Fishing piers and a floating dock at James A. Goodwin Riverfront Park. ([source](https://palatka-fl.gov/Facilities/Facility/Details/James-A-Goodwin-Riverfront-Park-12))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > the park offers a kayak launch, boat and fishing piers, and a floating dock.
+- FWC (river-wide): target drop-offs near shallow bars. ([source](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > Anglers can also target edges of river banks, sharp bends, and drop-offs near shallow bars.
+- FWC (river-wide): crappie in deeper open water early in the season. ([source](https://myfwc.com/fishing/freshwater/sites-forecasts/ne/lower-st-johns-river-and-lakes/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > in the deeper, open water areas of the river
+- Local guide: bass on the river's shell flats and grass at Palatka. ([source](https://fishpalatka.com/waters/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > The main river through Palatka: bass on the shell flats and grass
+
 ## Water color and chemistry
 
 - St. Johns is a blackwater (tannin-stained) river ([source](https://en.wikipedia.org/wiki/St._Johns_River))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > Like all blackwater streams in Florida, the color of most of the St. Johns is black
+
+## Vegetation
+
+- Fenced eelgrass restoration enclosures lie between Palatka and Green Cove Springs (2024); eelgrass had collapsed after 2017, so natural beds are limited. ([source](https://stjohnsriverkeeper.org/wp-content/uploads/2024/07/2024-07-Florida-Sportsman-July-2024-Grass-Roots-Effort.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > 12 enclosures keep guard from Palatka to Green Cove Springs
 
 ## Fish community and forage
 
@@ -153,7 +180,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (docks, flats, ledges, open-water, submerged-grass) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is cited above.
+
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - matches: submerged-grass, flats, ledges, open-water
+- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - matches: submerged-grass, docks, flats, open-water
+- [[megabass-vision-110|Megabass Ito Vision 110]] x3 - matches: docks, open-water, submerged-grass
+- [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1 - matches: docks, open-water, submerged-grass
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - matches: submerged-grass, flats, ledges
+- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - matches: submerged-grass, ledges, flats
+- [[heddon-zara-puppy|Heddon Zara Puppy 3]] x2 - matches: submerged-grass, flats, docks
+- [[heddon-zara-spook|Heddon Zara Spook 4.5]] x23 - matches: flats, submerged-grass, docks
+- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - matches: docks, flats, open-water
+- [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] x3 - matches: docks, open-water, flats
+- [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] x9 - matches: submerged-grass, docks, flats
+- [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] x15 - matches: ledges, submerged-grass
 
 ## Before you go
 

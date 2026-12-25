@@ -545,11 +545,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, submerged-grass, wood)
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, submerged-grass, wood)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, submerged-grass, wood)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: docks, open-water, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, submerged-grass)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, submerged-grass)
 - [[loc-lake-george|Lake George]] (cited cover: docks, submerged-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, submerged-grass)
-- [[loc-orange-lake|Orange Lake]] (cited cover: docks, submerged-grass)
 
 ## Related techniques
 

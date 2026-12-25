@@ -14,13 +14,14 @@ link-up: '[[moc-region-north-florida]]'
 system: Upland sandhill acid seepage lake; Upper Etoniah Creek Basin, Trail Ridge Lake Region; park's main fishing/swimming lake
 counties:
 - Clay
-claim_count: 19
-cover_tags: []
+claim_count: 20
+cover_tags:
+- grass-edges
 ---
 # Little Lake Johnson
 
 > [!abstract] North Florida water
-> 19 cited facts; system: Upland sandhill acid seepage lake; Upper Etoniah Creek Basin, Trail Ridge Lake Region; park's main fishing/swimming lake; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 20 cited facts; system: Upland sandhill acid seepage lake; Upper Etoniah Creek Basin, Trail Ridge Lake Region; park's main fishing/swimming lake; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -35,8 +36,8 @@ cover_tags: []
 │               Etoniah Creek Basin, Trail Ridge Lake Region;  │
 │               park's main fishing/swimming lake              │
 │ County        Clay                                           │
-│ Cover         none cited                                     │
-│ Cited facts   19                                             │
+│ Cover         grass-edges                                    │
+│ Cited facts   20                                             │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -88,6 +89,12 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 - Lake Johnson long classified mesotrophic; park lakes other than Devil's Washbasin show rising nitrogen/phosphorus and falling clarity over 30 years ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > Lake Johnson is and has long been classified as mesotrophic.
+
+## Vegetation
+
+- Park plan: basin marsh occurs around much of Lake Johnson (Big and Little). Its extent depends on lake level, so it may be dry ground at low water. ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > The basin marsh occurs around much of Lake Johnson. The extent of this community depends on lake levels.
 
 ## Fish community and forage
 
@@ -176,7 +183,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (grass-edges) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is cited above.
+
+- [[6th-sense-curve-55|6th Sense Curve 55]] x4 - matches: grass-edges
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: grass-edges
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: grass-edges
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: grass-edges
+- [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] x20 - matches: grass-edges
+- [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19 - matches: grass-edges
+- [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] x44 - matches: grass-edges
+- [[strike-king-3xd|Strike King Pro Model 3XD]] x28 - matches: grass-edges
+- [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2 - matches: grass-edges
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - matches: grass-edges
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - matches: grass-edges
+- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - matches: grass-edges
 
 ## Connected and nearby waters
 

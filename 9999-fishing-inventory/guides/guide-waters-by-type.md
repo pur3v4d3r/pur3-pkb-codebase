@@ -58,14 +58,14 @@ NORTH FLORIDA WATERS
 
 | Water | Water type (as sourced) | Cited clarity or color | Gauge and level facts |
 |---|---|---|---|
-| [[loc-big-lake-johnson\|Big Lake Johnson]] | Upland sandhill acid seepage lake; partly private; Trail Ridge Lake Region | - | - |
+| [[loc-big-lake-johnson\|Big Lake Johnson]] | Upland sandhill acid seepage lake; partly private; Trail Ridge Lake Region | - | 1 |
 | [[loc-black-creek\|Black Creek]] | tributary of St. Johns River | Blackwater stream (+1 more) | - |
 | [[loc-devil-s-washbasin\|Devil's Washbasin]] | Small sinkhole lake inside park | - | - |
 | [[loc-doctors-lake\|Doctors Lake]] | St. Johns River via Doctors Inlet | - | - |
 | [[loc-gold-head-branch\|Gold Head Branch]] | Seepage stream feeding Lake Johnson; not a fishing water | - | - |
 | [[loc-kingsley-lake\|Kingsley Lake]] | Sinkhole lake on edge of Trail Ridge, no named inflow/outflow stated | Clear water, sandy basin | - |
 | [[loc-lake-asbury\|Lake Asbury]] | Community reservoir near Black Creek (tributary of St. Johns River); public access unconfirmed | - | - |
-| [[loc-little-lake-johnson\|Little Lake Johnson]] | Upland sandhill acid seepage lake; Upper Etoniah Creek Basin, Trail Ridge Lake Region; park's main fishing/swimming lake | Park's sandhill lakes are acidic (pH 3.9-6.0), very clear, nutrient-poor; Lake Johnson classed mesotrophic (+1 more) | 2 |
+| [[loc-little-lake-johnson\|Little Lake Johnson]] | Upland sandhill acid seepage lake; Upper Etoniah Creek Basin, Trail Ridge Lake Region; park's main fishing/swimming lake | Park's sandhill lakes are acidic (pH 3.9-6.0), very clear, nutrient-poor; Lake Johnson classed mesotrophic (+1 more) | 3 |
 | [[loc-nearby-keystone-heights-lakes\|Nearby Keystone Heights lakes]] | Regional lakes named in the park management plan for hydrology context only | - | 1 |
 | [[loc-pebble-lake\|Pebble Lake]] | Sinkhole lake inside park; highly fluctuating | - | - |
 | [[loc-ronnie-van-zant-memorial-park-pond\|Ronnie Van Zant Memorial Park pond]] | Unnamed county park pond (Clay Co.) with a trail around it and five fishing docks; bulkhead work for overflow and erosion; pond size, depth and type not stated | - | - |

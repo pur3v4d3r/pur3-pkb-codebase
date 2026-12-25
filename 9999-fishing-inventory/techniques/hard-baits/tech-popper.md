@@ -419,8 +419,8 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: laydowns, submerged-grass, wood)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, wood)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, submerged-grass)
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, points)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, submerged-grass)
+- [[loc-lake-george|Lake George]] (cited cover: docks, submerged-grass)
 
 ## Related techniques
 

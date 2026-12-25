@@ -494,7 +494,6 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, flats, points)
 - [[loc-lake-george|Lake George]] (cited cover: docks, rock, shallow-grass)
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, shallow-grass, stumps)
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, shallow-grass, stumps)
@@ -502,6 +501,7 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, shallow-grass, stumps)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, shallow-grass)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, shallow-grass)
+- [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, shallow-grass)
 
 ## Related techniques
 

@@ -14,14 +14,17 @@ link-up: '[[moc-region-north-florida]]'
 system: Small sinkhole lake inside park
 counties:
 - Clay
-claim_count: 3
-cover_tags: []
+claim_count: 5
+cover_tags:
+- grass-edges
+- open-water
+- submerged-grass
 fishable: false
 ---
 # Devil's Washbasin
 
 > [!abstract] North Florida water
-> 3 cited facts; system: Small sinkhole lake inside park; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 5 cited facts; system: Small sinkhole lake inside park; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -34,8 +37,8 @@ fishable: false
 ├──────────────────────────────────────────────────────────────┤
 │ System        Small sinkhole lake inside park                │
 │ County        Clay                                           │
-│ Cover         none cited                                     │
-│ Cited facts   3                                              │
+│ Cover         grass-edges, open-water, submerged-grass       │
+│ Cited facts   5                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -64,6 +67,15 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 - About 60 ft deep when measured in 1936 ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > At that time, Deer Lake was about 60 feet deep with a water level of 165.2 feet above MSL (USDI, NPS 1936b).
+- Open water area of about 3 acres. ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > Devil's Washbasin has an open water area of about 3 acres.
+
+## Vegetation
+
+- A fluctuating zone of emergent vegetation typically surrounds Devil's Washbasin and Sheeler Lake, with a narrow littoral zone dropping quickly to deep water. ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > A fluctuating zone of emergent vegetation and submersed grasses typically surrounds both lakes
 
 ## Not yet sourced
 

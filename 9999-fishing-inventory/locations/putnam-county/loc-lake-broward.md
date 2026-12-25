@@ -15,7 +15,8 @@ system: Putnam County lake with SJRWMD adopted minimum levels (rule 40C-8.031(4)
 counties:
 - Putnam
 claim_count: 10
-cover_tags: []
+cover_tags:
+- docks
 ---
 # Lake Broward
 
@@ -37,7 +38,7 @@ cover_tags: []
 │               Saturated / Semipermanently Flooded; SJRWMD    │
 │               publishes a lake-level graph for it            │
 │ County        Putnam                                         │
-│ Cover         none cited                                     │
+│ Cover         docks                                          │
 │ Cited facts   10                                             │
 └──────────────────────────────────────────────────────────────┘
 ```
@@ -130,7 +131,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (docks) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - matches: docks
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - matches: docks
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - matches: docks
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - matches: docks
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: docks
+- [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] x1 - matches: docks
+- [[rapala-bx-brat-06|Rapala BX Brat 06]] x2 - matches: docks
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: docks
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: docks
+- [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] x11 - matches: docks
+- [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]] x7 - matches: docks
+- [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52 - matches: docks
 
 ## Before you go
 

@@ -20,8 +20,13 @@ cover_tags:
 - flats
 - ledges
 - points
+fishable: false
+access: private
 ---
 # Kingsley Lake
+
+> [!warning] Private water
+> Treated as private: no public ramp or beach. The cited sources describe access only through Camp Blanding with a permit (see Public access).
 
 > [!abstract] North Florida water
 > 21 cited facts; system: Sinkhole lake on edge of Trail Ridge, no named inflow/outflow stated; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
@@ -174,21 +179,8 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-> [!info] How this list is made
-> It matches the cover and vegetation words cited above (docks, flats, ledges, points) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is cited above.
-
-- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - matches: flats, points, ledges
-- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - matches: flats, points, ledges
-- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - matches: ledges, points, flats
-- [[heddon-zara-puppy|Heddon Zara Puppy 3]] x2 - matches: points, flats, docks
-- [[heddon-zara-spook|Heddon Zara Spook 4.5]] x23 - matches: flats, docks, points
-- [[megabass-pop-x|Megabass Pop-X 2.5]] x3 - matches: docks, points, flats
-- [[mirr-o-lure-top-dog|MirrOlure Top Dog]] x2 - matches: flats, docks, points
-- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - matches: docks, points, flats
-- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - matches: docks, points, flats
-- [[river2sea-whopper-plopper-75|River2Sea Whopper Plopper 75]] x3 - matches: docks, points, flats
-- [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] x9 - matches: docks, points, flats
-- [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]] x15 - matches: ledges, points
+> [!info] Not matched
+> Private water, so no bait list is built.
 
 ## Before you go
 

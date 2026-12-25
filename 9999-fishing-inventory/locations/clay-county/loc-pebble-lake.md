@@ -15,7 +15,8 @@ system: Sinkhole lake inside park; highly fluctuating
 counties:
 - Clay
 claim_count: 3
-cover_tags: []
+cover_tags:
+- open-water
 fishable: false
 ---
 # Pebble Lake
@@ -34,7 +35,7 @@ fishable: false
 ├──────────────────────────────────────────────────────────────┤
 │ System        Sinkhole lake inside park; highly fluctuating  │
 │ County        Clay                                           │
-│ Cover         none cited                                     │
+│ Cover         open-water                                     │
 │ Cited facts   3                                              │
 └──────────────────────────────────────────────────────────────┘
 ```

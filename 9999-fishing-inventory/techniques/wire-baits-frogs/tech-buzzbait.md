@@ -452,8 +452,8 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: laydowns, shallow-grass, stumps, submerged-grass, wood)
 - [[loc-orange-lake|Orange Lake]] (cited cover: docks, lily-pads, shallow-grass, submerged-grass)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, stumps, wood)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: docks, flats, open-water, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, shallow-grass, submerged-grass)
-- [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, shallow-grass, submerged-grass)
 
 ## Related techniques
 

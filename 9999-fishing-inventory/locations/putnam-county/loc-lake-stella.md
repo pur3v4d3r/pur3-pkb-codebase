@@ -14,13 +14,15 @@ link-up: '[[moc-region-north-florida]]'
 system: Putnam County lake with SJRWMD adopted minimum levels (rule 40C-8.031(4)(kkkk)); categories Seasonally Flooded / Typically Saturated / Semipermanently Flooded; no SJRWMD lake-level graph found on the hydrologic data page
 counties:
 - Putnam
-claim_count: 10
-cover_tags: []
+claim_count: 12
+cover_tags:
+- docks
+- grass-edges
 ---
 # Lake Stella
 
 > [!abstract] North Florida water
-> 10 cited facts; system: Putnam County lake with SJRWMD adopted minimum levels (rule 40C-8.031(4)(kkkk)); categories Seasonally Flooded / Typically Saturated / Semipermanently Flooded; no SJRWMD lake-level graph found on the hydrologic data page; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 12 cited facts; system: Putnam County lake with SJRWMD adopted minimum levels (rule 40C-8.031(4)(kkkk)); categories Seasonally Flooded / Typically Saturated / Semipermanently Flooded; no SJRWMD lake-level graph found on the hydrologic data page; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -37,8 +39,8 @@ cover_tags: []
 │               Semipermanently Flooded; no SJRWMD lake-level  │
 │               graph found on the hydrologic data page        │
 │ County        Putnam                                         │
-│ Cover         none cited                                     │
-│ Cited facts   10                                             │
+│ Cover         docks, grass-edges                             │
+│ Cited facts   12                                             │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -58,6 +60,18 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 - Nearest gauge listed on the access-site page is Dunns Creek near Satsuma (7.6 mi away) - a nearby gauge, not a lake gauge ([source](https://howsyourriver.com/access_sites/lake-stella-public-boat-ramp))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > Dunns Creek near Satsuma, FL, 7.6 mi away: 11.81 ft and falling, much above normal for today.
+
+## Depth and structure
+
+- Private docks at Hallie's Landing on Lake Stella (private property). ([source](https://britonthemove.com/crescent-city-florida/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > While the Landing has private docks
+
+## Vegetation
+
+- Travel guide describes coves and marshy edges. ([source](https://britonthemove.com/crescent-city-florida/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > Lake Stella has coves, marshy edges, and greenery
 
 ## Public access
 
@@ -133,7 +147,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (docks, grass-edges) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: grass-edges, docks
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: grass-edges, docks
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: docks, grass-edges
+- [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] x44 - matches: grass-edges, docks
+- [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2 - matches: grass-edges, docks
+- [[heddon-chug-n-spook|Heddon Chug'N Spook]] x2 - matches: docks, grass-edges
+- [[megabass-pop-x|Megabass Pop-X 2.5]] x3 - matches: grass-edges, docks
+- [[mirr-o-lure-top-dog|MirrOlure Top Dog]] x2 - matches: docks, grass-edges
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - matches: docks
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - matches: docks
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - matches: docks
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - matches: docks
 
 ## Before you go
 

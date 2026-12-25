@@ -556,14 +556,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, ledges, points)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: docks, ledges, open-water)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, ledges)
 - [[loc-lake-george|Lake George]] (cited cover: docks, ledges)
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, ledges)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, ledges)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks)
-- [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks)
-- [[loc-newnans-lake|Newnans Lake]] (cited cover: docks)
+- [[loc-lake-broward|Lake Broward]] (cited cover: docks)
+- [[loc-lake-grandin|Lake Grandin]] (cited cover: docks)
 
 ## Related techniques
 

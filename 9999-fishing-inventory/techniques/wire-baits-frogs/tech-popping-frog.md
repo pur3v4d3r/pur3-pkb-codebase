@@ -413,7 +413,7 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, laydowns, shallow-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, grass-edges, shallow-grass)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass)
-- [[loc-orange-lake|Orange Lake]] (cited cover: docks, grass-edges, shallow-grass)
+- [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, grass-edges, shallow-grass)
 
 ## Related techniques
 

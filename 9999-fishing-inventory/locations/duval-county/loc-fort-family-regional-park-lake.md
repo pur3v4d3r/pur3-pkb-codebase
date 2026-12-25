@@ -15,7 +15,8 @@ system: City park freshwater lake/pond; FWC lists a 'Baymeadows' FMA pond in Duv
 counties:
 - Duval
 claim_count: 8
-cover_tags: []
+cover_tags:
+- lily-pads
 ---
 # Fort Family Regional Park lake
 
@@ -35,7 +36,7 @@ cover_tags: []
 │               'Baymeadows' FMA pond in Duval (match to this  │
 │               park not proven)                               │
 │ County        Duval                                          │
-│ Cover         none cited                                     │
+│ Cover         lily-pads                                      │
 │ Cited facts   8                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
@@ -128,7 +129,13 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (lily-pads) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[heddon-zara-spook|Heddon Zara Spook 4.5]] x23 - matches: lily-pads
+- [[rebel-pop-r|Rebel Pop-R (P60) 2.5]] x9 - matches: lily-pads
+- [[river2sea-whopper-plopper-110|River2Sea Whopper Plopper 110]] x7 - matches: lily-pads
+- [[river2sea-whopper-plopper-90|River2Sea Whopper Plopper 90]] x9 - matches: lily-pads
 
 ## Before you go
 

@@ -391,9 +391,9 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: ledges, rock)
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: ledges, wood)
 - [[loc-trout-river|Trout River]] (cited cover: rock, wood)
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: ledges)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: ledges)
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: wood)
+- [[loc-newnans-lake|Newnans Lake]] (cited cover: wood)
 
 ## Related techniques
 

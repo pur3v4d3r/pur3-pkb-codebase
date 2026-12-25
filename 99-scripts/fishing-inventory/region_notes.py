@@ -71,6 +71,12 @@ def canon(name):
     return ("loc-" + kebab(short_name(name)), short_name(name))
 
 
+PRIVATE = {  # slug -> access note. Private water: never suggested (fishable: false). Remove the entry if the owner gets access.
+    "loc-lake-asbury": "Private: the lot owners' association reserves access for residents (see Public access).",
+    "loc-kingsley-lake": "Treated as private: no public ramp or beach. The cited sources describe access only through Camp Blanding with a permit (see Public access).",
+}
+
+
 REFUTED_LEADS = ("losco", "palmetto leaves")  # scouting leads the sources did not support as fishing waters; listed under "not found" instead
 
 
@@ -87,10 +93,13 @@ def merge_waters(caches):
             for co in w.get("counties", []) or []:
                 if co not in cur["counties"]:
                     cur["counties"].append(co)
-            have = {x.get("quote", "")[:80] for x in cur["claims"]}
+            have = {x.get("quote", "")[:80]: x for x in cur["claims"]}
             for cl in w["claims"]:
                 if cl.get("quote", "")[:80] not in have and cl.get("url") and cl.get("text"):
-                    cur["claims"].append(cl); have.add(cl.get("quote", "")[:80])
+                    cur["claims"].append(cl); have[cl.get("quote", "")[:80]] = cl
+                elif cl.get("cover_tags") and cl.get("quote", "")[:80] in have:
+                    old = have[cl["quote"][:80]]  # same quote already filed (e.g. under access, or for a second cover type)
+                    old["cover_tags"] = sorted(set(old.get("cover_tags", [])) | set(cl["cover_tags"]))
             for u in w.get("agency_links", []) or []:
                 if u not in cur["agency_links"]:
                     cur["agency_links"].append(u)
@@ -130,8 +139,11 @@ def build(ctx, caches):
         return tgt[:5]
 
     def box_matches(w):
-        text = " ".join((c["text"] + " " + c.get("quote", "")) for c in w["claims"] if c.get("field") in ("cover", "vegetation", "depth", "other", "hazard"))
+        text = " ".join((c["text"] + " " + c.get("quote", "")) for c in w["claims"] if not c.get("cover_tags") and c.get("field") in ("cover", "vegetation", "depth", "other", "hazard"))
         hit = defaultdict(list)
+        for c in w["claims"]:  # researched claims carry checked labels; use those, not the keyword guess below
+            for t in c.get("cover_tags", []):
+                hit[t].append(t)
         for rx, toks in COVER_KEYS:
             m = re.search(rx, text, re.I)
             if m:
@@ -155,12 +167,15 @@ def build(ctx, caches):
         t = fm_block({"type": "fishing-location", "tags": ["fishing", "fishing/location", "fishing/region/north-florida"],
                       "aliases": [w["name"]], "status": "seedling", "certainty": "provisional",
                       "created": TODAY, "modified": TODAY, "link-up": f"[[{REGION_MOC}]]",
-                      "system": w.get("system") or "", "counties": w["counties"], "claim_count": len(w["claims"]),
+                      "system": (re.sub("public access unconfirmed", "private, residents only", w.get("system") or "") if slug in PRIVATE else w.get("system") or ""), "counties": w["counties"], "claim_count": len(w["claims"]),
                       "cover_tags": sorted(box_matches(w)[1]),
-                      **({"fishable": False} if slug in NON_FISHING else {})})
+                      **({"fishable": False} if slug in NON_FISHING or slug in PRIVATE else {}),
+                      **({"access": "private"} if slug in PRIVATE else {})})
         t += f"# {w['name']}\n\n"
+        if slug in PRIVATE:
+            t += f"> [!warning] Private water\n> {PRIVATE[slug]}\n\n"
         t += (f"> [!abstract] North Florida water\n> {len(w['claims'])} cited facts"
-              + (f"; system: {w['system']}" if w.get("system") else "")
+              + (f"; system: {(re.sub('public access unconfirmed', 'private, residents only', w['system']) if slug in PRIVATE else w['system'])}" if w.get("system") else "")
               + (f"; counties: {', '.join(w['counties'])}" if w["counties"] else "")
               + ". Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.\n\n")
         used = set()
@@ -189,7 +204,9 @@ def build(ctx, caches):
             t += "## Not yet sourced\n\n" + "\n".join(f"- {g}" for g in gaps) + "\n\n"
         rows, hit = box_matches(w)
         t += "## What my box offers here\n\n"
-        if slug in NON_FISHING:
+        if slug in PRIVATE:
+            t += "> [!info] Not matched\n> Private water, so no bait list is built.\n\n"
+        elif slug in NON_FISHING:
             t += ("> [!info] Not matched\n> " + NON_FISHING[slug] + " No bait list is built for it; it is kept as context for the nearby fishing water.\n\n")
         elif rows:
             t += ("> [!info] How this list is made\n> It matches the cover and vegetation words cited above (" + ", ".join(sorted(hit)) +

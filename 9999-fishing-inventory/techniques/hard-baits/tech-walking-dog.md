@@ -477,12 +477,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: flats, points)
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: laydowns, wood)
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: laydowns, wood)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: laydowns, wood)
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: laydowns, wood)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: laydowns, wood)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: flats, open-water)
 - [[loc-trout-river|Trout River]] (cited cover: laydowns, wood)
 
 ## Related techniques

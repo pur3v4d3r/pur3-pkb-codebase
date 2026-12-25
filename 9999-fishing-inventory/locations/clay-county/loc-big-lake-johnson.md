@@ -14,13 +14,14 @@ link-up: '[[moc-region-north-florida]]'
 system: Upland sandhill acid seepage lake; partly private; Trail Ridge Lake Region
 counties:
 - Clay
-claim_count: 6
-cover_tags: []
+claim_count: 7
+cover_tags:
+- grass-edges
 ---
 # Big Lake Johnson
 
 > [!abstract] North Florida water
-> 6 cited facts; system: Upland sandhill acid seepage lake; partly private; Trail Ridge Lake Region; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 7 cited facts; system: Upland sandhill acid seepage lake; partly private; Trail Ridge Lake Region; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -34,8 +35,8 @@ cover_tags: []
 │ System        Upland sandhill acid seepage lake; partly      │
 │               private; Trail Ridge Lake Region               │
 │ County        Clay                                           │
-│ Cover         none cited                                     │
-│ Cited facts   6                                              │
+│ Cover         grass-edges                                    │
+│ Cited facts   7                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -58,6 +59,12 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 - Water flows from Little to Big Lake Johnson via a water-control structure/berm; flow can sheet over marsh at high water ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > In 1957, an 800-foot, L-shaped earthen berm (i.e., dam) was constructed across the natural narrow sandy ridge between the two lakes in an effort to completely separate them.
+
+## Vegetation
+
+- Park plan: basin marsh occurs around much of Lake Johnson (Big and Little). Its extent depends on lake level, so it may be dry ground at low water. ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > The basin marsh occurs around much of Lake Johnson. The extent of this community depends on lake levels.
 
 ## Public access
 
@@ -115,7 +122,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (grass-edges) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[6th-sense-curve-55|6th Sense Curve 55]] x4 - matches: grass-edges
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: grass-edges
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: grass-edges
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: grass-edges
+- [[strike-king-kvd-1-5-deep-squarebill|Strike King KVD 1.5 Deep Diver Squarebill]] x20 - matches: grass-edges
+- [[strike-king-kvd-1-5-flat-side|Strike King KVD 1.5 HC Flat Side Crankbait]] x19 - matches: grass-edges
+- [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] x44 - matches: grass-edges
+- [[strike-king-3xd|Strike King Pro Model 3XD]] x28 - matches: grass-edges
+- [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2 - matches: grass-edges
+- [[13-fishing-magic-man-m65|13 Fishing Magic Man 65]] x3 - matches: grass-edges
+- [[6th-sense-quake|6th Sense Quake Lipless Crankbait]] x30 - matches: grass-edges
+- [[lucky-craft-lv-500|Lucky Craft LV-500 Max]] x8 - matches: grass-edges
 
 ## Before you go
 

@@ -66,6 +66,9 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - Little Lake Johnson: Depth 11.6 ft measured in the western portion (Little Lake Johnson) in 1936 at lake level 93.7 ft MSL (historic, not current) ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
   > [!quote]- Source wording
   > In 1936, water depth measured in the western portion of the lake (i.e., Little Lake Johnson) was 11.6 feet when the lake level was at 93.7 feet above MSL (USDI, NPS 1936b).
+- Little Lake Johnson: Park plan: basin marsh occurs around much of Lake Johnson (Big and Little). Its extent depends on lake level, so it may be dry ground at low water. ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
+  > [!quote]- Source wording
+  > The basin marsh occurs around much of Lake Johnson. The extent of this community depends on lake levels.
 - Nearby Keystone Heights lakes: Park plan names Lake Brooklyn, Geneva, Cowpen and Grandin as below minimum lake levels in the same watershed; context only, no fishing info ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))
   > [!quote]- Source wording
   > (i.e., Lake Brooklyn, Lake Geneva, Lake Cowpen and Lake Grandin) whose minimum surface water levels have significantly declined below baseline of their required minimum lake level (MFL)

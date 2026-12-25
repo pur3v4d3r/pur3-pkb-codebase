@@ -25,7 +25,7 @@ INPUT[select(option(any, Any county), option(Alachua, Alachua), option(Clay, Cla
 ```
 
 ```meta-bind
-INPUT[select(option(any, Any cited cover), option(docks, docks), option(flats, flats), option(grass-edges, grass edges), option(laydowns, laydowns), option(ledges, ledges), option(lily-pads, lily pads), option(points, points), option(riprap, riprap), option(rock, rock), option(shallow-grass, shallow grass), option(stumps, stumps), option(submerged-grass, submerged grass), option(wood, wood), title(Cited cover word)):filter_water_cover]
+INPUT[select(option(any, Any cited cover), option(docks, docks), option(flats, flats), option(grass-edges, grass edges), option(laydowns, laydowns), option(ledges, ledges), option(lily-pads, lily pads), option(open-water, open water), option(points, points), option(riprap, riprap), option(rock, rock), option(shallow-grass, shallow grass), option(stumps, stumps), option(submerged-grass, submerged grass), option(wood, wood), title(Cited cover word)):filter_water_cover]
 ```
 
 ```dataviewjs

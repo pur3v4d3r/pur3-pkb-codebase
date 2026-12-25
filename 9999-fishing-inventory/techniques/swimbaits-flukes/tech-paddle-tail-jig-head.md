@@ -480,7 +480,7 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: flats, ledges, points)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: flats, ledges, open-water)
 - [[loc-lake-george|Lake George]] (cited cover: ledges, rock)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: ledges, rock)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: ledges)

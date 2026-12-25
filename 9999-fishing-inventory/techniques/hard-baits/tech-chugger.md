@@ -358,10 +358,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, laydowns)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, laydowns)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: docks, open-water)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks)
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks)
+- [[loc-lake-broward|Lake Broward]] (cited cover: docks)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks)
-- [[loc-lake-george|Lake George]] (cited cover: docks)
 
 ## Related techniques
 

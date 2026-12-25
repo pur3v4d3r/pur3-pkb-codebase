@@ -15,13 +15,14 @@ system: tributary of St. Johns River
 counties:
 - Duval
 - Clay
-claim_count: 5
-cover_tags: []
+claim_count: 7
+cover_tags:
+- docks
 ---
 # Ortega River
 
 > [!abstract] North Florida water
-> 5 cited facts; system: tributary of St. Johns River; counties: Duval, Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 7 cited facts; system: tributary of St. Johns River; counties: Duval, Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -34,8 +35,8 @@ cover_tags: []
 ├──────────────────────────────────────────────────────────────┤
 │ System        tributary of St. Johns River                   │
 │ County        Duval, Clay                                    │
-│ Cover         none cited                                     │
-│ Cited facts   5                                              │
+│ Cover         docks                                          │
+│ Cited facts   7                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -66,6 +67,15 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 - Runs from west side near Camp Milton to Duval/Clay line near Orange Park ([source](https://archive.metrojacksonville.com/article/2015-jun-the-forgotten-rivers-of-jacksonville))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > The Ortega River runs from the west side, near Camp Milton, to the Duval/Clay County line near Orange Park
+
+## Depth and structure
+
+- Stinson Park, by the Ortega River Bridge, has a boat dock with fishing available. ([source](https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/stinson-park))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > Boat Dock Car Parking Drinking Fountain Fishing Available
+- Floating dock at Stinson Park where the Ortega meets the St. Johns. ([source](https://explorethestjohns.com/location/stinson-park/))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > The floating dock and nonmotorized craft launch at the park allow access to the Ortega River and St. Johns River
 
 ## Water color and chemistry
 
@@ -123,7 +133,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (docks) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - matches: docks
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - matches: docks
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - matches: docks
+- [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]] x16 - matches: docks
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: docks
+- [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]] x1 - matches: docks
+- [[rapala-bx-brat-06|Rapala BX Brat 06]] x2 - matches: docks
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: docks
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: docks
+- [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] x11 - matches: docks
+- [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]] x7 - matches: docks
+- [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52 - matches: docks
 
 ## Connected and nearby waters
 

@@ -515,8 +515,8 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: grass-edges, submerged-grass, wood)
 - [[loc-black-creek|Black Creek]] (cited cover: grass-edges, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: grass-edges, submerged-grass)
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: flats, points)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: grass-edges, submerged-grass)
+- [[loc-lake-george|Lake George]] (cited cover: grass-edges, submerged-grass)
 
 ## Related techniques
 

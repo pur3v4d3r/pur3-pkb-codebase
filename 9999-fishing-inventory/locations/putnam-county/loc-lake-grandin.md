@@ -14,13 +14,16 @@ link-up: '[[moc-region-north-florida]]'
 system: Putnam County sandhill lake (see putnam cache for SJRWMD SJ2008-3 hydrology); this file adds HUC, NAVD levels and level-graph listing only
 counties:
 - Putnam
-claim_count: 18
-cover_tags: []
+claim_count: 21
+cover_tags:
+- docks
+- grass-edges
+- shallow-grass
 ---
 # Lake Grandin
 
 > [!abstract] North Florida water
-> 18 cited facts; system: Putnam County sandhill lake (see putnam cache for SJRWMD SJ2008-3 hydrology); this file adds HUC, NAVD levels and level-graph listing only; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
+> 21 cited facts; system: Putnam County sandhill lake (see putnam cache for SJRWMD SJ2008-3 hydrology); this file adds HUC, NAVD levels and level-graph listing only; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
 <!-- VISUALS-START -->
 ## Visual summary
@@ -35,8 +38,8 @@ cover_tags: []
 │               for SJRWMD SJ2008-3 hydrology); this file adds │
 │               HUC, NAVD levels and level-graph listing only  │
 │ County        Putnam                                         │
-│ Cover         none cited                                     │
-│ Cited facts   18                                             │
+│ Cover         docks, grass-edges, shallow-grass              │
+│ Cited facts   21                                             │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -69,11 +72,23 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > The lakes in the UECB have formed in solution depressions in the limestone.
 
+## Depth and structure
+
+- A real-estate listing mentions dock access near the public boat launch (weak source; listing may expire). ([source](https://www.lakehouse.com/lake-grandin-florida-lake-homes-for-sale-b3776.html))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > with public boat launch and dock access right at the end of the street.
+
 ## Vegetation
 
 - Shoreline: houses east and south; forested and nonforested wetlands northwest and west; deep marsh/shallow marsh/wet prairie communities mapped ([source](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/TP/SJ2008-3.pdf))
   > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
   > Lake Grandin is surrounded by residential development to the east and south, while the northwest and western lakeshore consists of a mixture of forested and nonforested wetlands (Figure 3 and Figure 4).
+- Maidencane-dominated part of the littoral zone at one transect (SJRWMD SJ2008-3; field data about 2005). ([source](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/TP/SJ2008-3.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > 80.1 ft NGVD was the average elevation of the maidencane-dominated portion of the littoral zone at Transect XS-2.
+- Southeast-shore transect ends at a floating pickerel weed edge (about 2005). ([source](https://static.sjrwmd.com/sjrwmd/secure/technicalreports/TP/SJ2008-3.pdf))
+  > [!quote]- Source wording (machine-extracted, may be lightly paraphrased)
+  > The floating pickerel weed edge was located at station greater than 85 ft. The community is dominated by floating pickerel weed.
 
 ## Public access
 
@@ -158,7 +173,21 @@ else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[
 
 ## What my box offers here
 
-No cover words were cited for this water, so nothing is matched yet.
+> [!info] How this list is made
+> It matches the cover and vegetation words cited above (docks, grass-edges, shallow-grass) to each model's recorded tactics.cover tags. It is a matching aid, not advice from the source. Clarity for this water is not cited, so check the water color before choosing colors (see [[guide-north-florida-water-types|North Florida water types]]).
+
+- [[megabass-pop-x|Megabass Pop-X 2.5]] x3 - matches: shallow-grass, grass-edges, docks
+- [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]] x15 - matches: docks, shallow-grass
+- [[13-fishing-scamp-1-5|13 Fishing Scamp 1.5]] x1 - matches: docks, shallow-grass
+- [[13-fishing-scamp-60|13 Fishing Scamp 60]] x7 - matches: docks, shallow-grass
+- [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]] x1 - matches: grass-edges, docks
+- [[strike-king-hybrid-hunter|Strike King Hybrid Hunter 3.5]] x3 - matches: grass-edges, docks
+- [[strike-king-hybrid-hunter-jr|Strike King Hybrid Hunter Jr. 3]] x4 - matches: docks, grass-edges
+- [[strike-king-kvd-1-0-squarebill|Strike King KVD 1.0 HC Squarebill (Silent)]] x11 - matches: docks, shallow-grass
+- [[strike-king-kvd-1-5-hard-knock-squarebill|Strike King KVD 1.5 Hard Knock Squarebill]] x7 - matches: shallow-grass, docks
+- [[strike-king-kvd-1-5-squarebill|Strike King KVD 1.5 HC Squarebill (Silent)]] x52 - matches: shallow-grass, docks
+- [[strike-king-kvd-2-5-squarebill|Strike King KVD 2.5 HC Squarebill (Silent)]] x44 - matches: grass-edges, docks
+- [[6th-sense-jerkbait|6th Sense Jerkbait (unidentified; Provoke 106 family candidate)]] x2 - matches: grass-edges, docks
 
 ## Before you go
 

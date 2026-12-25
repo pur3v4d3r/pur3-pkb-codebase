@@ -529,14 +529,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 ## Waters with matching cited cover
 
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: flats, ledges, points)
 - [[loc-lake-george|Lake George]] (cited cover: grass-edges, ledges, rock)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: grass-edges, ledges, rock)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: grass-edges, ledges)
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: grass-edges, ledges)
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: grass-edges, ledges)
+- [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: flats, ledges)
+- [[loc-big-lake-johnson|Big Lake Johnson]] (cited cover: grass-edges)
 - [[loc-black-creek|Black Creek]] (cited cover: grass-edges)
-- [[loc-doctors-lake|Doctors Lake]] (cited cover: grass-edges)
 
 ## Related techniques
 

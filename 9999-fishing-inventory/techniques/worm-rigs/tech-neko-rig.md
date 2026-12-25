@@ -455,13 +455,13 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 ## Waters with matching cited cover
 
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, laydowns, ledges, stumps)
-- [[loc-kingsley-lake|Kingsley Lake]] (cited cover: docks, flats, ledges, points)
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, ledges, rock)
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, grass-edges, laydowns, stumps)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, ledges, rock)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, laydowns, stumps)
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: grass-edges, laydowns, ledges, stumps)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, ledges)
+- [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, stumps)
 
 ## Related techniques
 
