@@ -67,6 +67,22 @@ depth_mode: unknown
 > - color-name-unconfirmed
 > - Scamp 60 print not legible on 6661; size from folder prior
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ██████░░░░░░░░░░░░  situational
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: clear/ghost smoky shad, grey-brown back, silver-pearl sides, red eye]

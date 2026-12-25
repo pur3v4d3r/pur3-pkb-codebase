@@ -63,6 +63,22 @@ depth_mode: surface
 > - color-name-unconfirmed
 > - top view only; could be the back of a chrome/black lure like _SKP6422: possible-same-lure: _SKP6421,_SKP6422
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: pearl white back, chrome cross-hatch sides, red mouth]

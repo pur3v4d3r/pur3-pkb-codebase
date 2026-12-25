@@ -63,6 +63,22 @@ depth_mode: variable-countdown
 > - eye differs from standard red eye: verify model
 > - color candidates (session 4, unverified): Gizzard Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: pearl white black purple back scales]

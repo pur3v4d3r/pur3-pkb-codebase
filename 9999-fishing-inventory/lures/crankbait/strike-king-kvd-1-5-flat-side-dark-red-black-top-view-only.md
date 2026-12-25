@@ -71,6 +71,22 @@ depth_mode: fixed-dive
 > - possible-same-colorway as _SKP6561 (dark red black bars) but not matched; kept separate
 > - bill shape wider than other bills in folder: verify model
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: dark red/black back (top view only)]

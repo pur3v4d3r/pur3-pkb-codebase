@@ -39,6 +39,36 @@ unverified_claim_count: 0
 [**Bait-class**:: paddle-tail-swimbait]
 [**Cited-claims**:: 2]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Gary Yamamoto                                  │
+│ Line          Zako Slim                                      │
+│ Class         paddle-tail-swimbait                           │
+│ Technique     jig-trailers                                   │
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - 3.5 inch length; small chatterbaits. (3.5 in) [yamamotobaits.com](https://www.yamamotobaits.com/products/zako-slim/)

@@ -67,6 +67,22 @@ depth_mode: unknown
 > - similar to black-purple-back-clear (6480/6481); confirm distinct
 > - chart-matched by agent (session 4); user may re-verify
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Purple Nurple]

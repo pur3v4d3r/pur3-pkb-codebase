@@ -39,6 +39,41 @@ unverified_claim_count: 0
 [**Bait-class**:: finesse-worm]
 [**Cited-claims**:: 1]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          KVD Perfect Plastics Ned Ocho                  │
+│ Class         finesse-worm                                   │
+│ Technique     ned-rig                                        │
+│ Seasons       ● pre-spawn ○ spawn ○ post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ███████████████·····
+            0 to 15 ft
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - KVD Perfect Plastics by Strike King. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/nocho)

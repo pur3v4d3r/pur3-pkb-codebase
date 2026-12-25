@@ -61,6 +61,22 @@ depth_mode: variable-countdown
 > - color-name-unconfirmed
 > - compare with _SKP6822 (similar pattern, black spot, 2-TAP): may be same colorway
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: white purple back red gill gold spot]

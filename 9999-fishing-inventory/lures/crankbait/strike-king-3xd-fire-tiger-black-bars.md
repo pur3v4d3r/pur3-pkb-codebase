@@ -79,6 +79,22 @@ depth_mode: fixed-dive
 > - hook colors vary across the 4 lures (red vs black vs silver front treble): verify factory vs swap
 > - chart-matched by agent (session 4); user may re-verify
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Firetiger]

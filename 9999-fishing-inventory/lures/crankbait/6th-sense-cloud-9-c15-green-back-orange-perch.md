@@ -72,6 +72,22 @@ depth_mode: fixed-dive
 > - C15 vs C10 size unconfirmed: bill (~230 px) marginally longer than C10 (~210 px)
 > - color candidates (session 4, unverified): Mud Gill
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: green back orange perch]

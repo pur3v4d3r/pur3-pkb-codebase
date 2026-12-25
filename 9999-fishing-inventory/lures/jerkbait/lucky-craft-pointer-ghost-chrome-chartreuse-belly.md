@@ -62,6 +62,22 @@ depth_mode: suspending-fixed
 > - color-name-unconfirmed
 > - color candidates (session 4, unverified): Ghost Minnow, Chartreuse Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ██████░░░░░░░░░░░░  situational
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: translucent ghost back, chrome sides, chartreuse belly]

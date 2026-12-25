@@ -59,6 +59,22 @@ depth_mode: surface
 > - model not confirmed: no stamp visible; Top Dog-style walking bait by shape only
 > - color-name-unconfirmed
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: pearl white, black eye]

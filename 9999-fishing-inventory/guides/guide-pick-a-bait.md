@@ -17,6 +17,35 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] How to use
 > Choose the bait type, then the depth you need to reach, then the water clarity. Depth comes only from cited specs; models without one are listed separately. Clarity comes from each model's recorded tactics.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+BAIT SELECTION GUIDE
+│
+├── Crankbaits
+│   ├── Surface to 3 ft: 13 Fishing Scamp 1.5 for all clarity levels
+│   ├── 4 to 8 ft: Strike King KVD 1.5/2.5 Silent Squarebills
+│   └── 9 to 14 ft: Strike King Pro Model 3XD and KVD Deep Diver
+│
+├── Jerkbaits
+│   ├── 4 to 8 ft: Megabass Ito Vision 110 for clear and stained water
+│   └── Depth not cited: Lucky Craft Pointer and 6th Sense Jerkbait
+│
+├── Lipless Crankbaits
+│   ├── 15 ft and deeper: Lucky Craft LV-500 Max for clear and stained
+│   └── Depth not cited: Strike King Red Eyed Shad and 6th Sense Quake
+│
+└── Topwater Baits
+    ├── Depth not cited: Heddon Zara Spook 4.5 and Megabass Pop-X
+    └── Depth not cited: River2Sea Whopper Plopper 75/90/110
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Crankbaits
 
 **Surface to 3 ft**

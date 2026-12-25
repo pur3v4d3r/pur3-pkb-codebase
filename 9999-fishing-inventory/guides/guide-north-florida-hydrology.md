@@ -127,6 +127,42 @@ link-up: '[[moc-fishing-tackle-inventory]]'
   > [!quote]- Source wording
   > Buffalo Bluff near Satsuma gauge, 4.5 mi away: 11.93 ft and falling, much above normal for today.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+NORTH FLORIDA HYDROLOGY & GAUGES
+│
+├── Tidal Influence & Flow
+│   ├── Tides affect water levels as far south as Lake George (106 miles
+│   │   away).
+│   ├── High tide during low river levels can cause the river to reverse its
+│   │   flow.
+│   └── Tidal rise is about 1.2 ft at Jacksonville and 1.2 ft at Palatka.
+│
+├── Salinity & Water Chemistry
+│   ├── Lower river salinity is variable, driven by tides and storm surge.
+│   ├── Average salinity near central Jacksonville is measured at 11.40 ppt.
+│   └── Saltwater springs feed into Lake George from recent geologic
+│       history.
+│
+├── Key Monitoring Stations
+│   ├── NOAA tide station 8720218 is at Bar Pilots Dock, St Johns River.
+│   └── USGS 02246500 monitors the St. Johns River at Jacksonville.
+│
+└── Lake Levels & Status
+    ├── Little Lake Johnson fishing is below potential due to low lake
+    │   levels.
+    ├── Lake Broward has adopted minimum levels (MFL) around 38.2-38.25 ft.
+    └── Lake Grandin has a drainage area of 3.71 sq mi and outlet to Etonia
+        Creek.
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Waters
 
 **Alachua County** (4)

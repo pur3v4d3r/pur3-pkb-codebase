@@ -71,6 +71,22 @@ depth_mode: suspending-fixed
 > - model slug invented: Vision 110 FX Tour Premium not in O6 table
 > - chart-matched by agent (session 4); user may re-verify
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Pumpkinseed]

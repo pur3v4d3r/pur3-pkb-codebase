@@ -67,6 +67,22 @@ depth_mode: fixed-dive
 > - color candidates: Chartreuse Black Back
 > - model reassigned from KVD 2.5 Wake Bait to KVD 1.5 Squarebill (user decision S5; folder misfiled)
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: chartreuse with black back, red gill slash]

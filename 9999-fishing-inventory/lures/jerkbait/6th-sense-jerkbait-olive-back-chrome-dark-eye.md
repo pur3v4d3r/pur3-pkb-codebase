@@ -68,6 +68,22 @@ depth_mode: fixed-dive
 > - possible-same-colorway-as-red-eye-item
 > - color candidates (session 4, unverified): Shad Hammer, Shad Scales, Threadfin Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive back, chrome-white sides, dark eye]

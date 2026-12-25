@@ -21,6 +21,42 @@ Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Day-to-day us
 > [!abstract] What this adds
 > Phase 5 adds a plugin layer on top of the inventory and technique notes: a guided trip log (Templater), a local-model helper (QuickAdd script), charts (Charts + Dataview), a private task list (Tasks), and optional one-click buttons (Commander). Phase 5 already added three QuickAdd choices ("Fishing: trip log", "Fishing: ask local model", "Fishing: tackle task") and enabled Charts and Tasks; backups of the old settings are `quickadd/data.json.bak_p5` and `community-plugins.json.bak_p5` in `.obsidian`. The steps below say what each choice does and how to rebuild it if you move this folder.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+OBSIDIAN FISHING PLUGIN SETUP
+│
+├── Trip Logging
+│   ├── Use Templater and QuickAdd to create structured trip logs in
+│   │   _private/trips/.
+│   ├── Logs include water, clarity, temperature, fish, lures, and
+│   │   techniques.
+│   └── Results are aggregated in dashboard-trips for per-water and per-lure
+│       rollups.
+│
+├── AI Query Tools
+│   ├── QuickAdd scripts allow asking a local Ollama model (qwen3.8:27b) for
+│   │   summaries or gaps.
+│   ├── RAG system indexes notes to answer questions about owned lures and
+│   │   techniques with citations.
+│   └── Answers are inserted as callouts and must be verified before acting
+│       on them.
+│
+└── Task & UI Management
+    ├── Tasks plugin tracks tackle maintenance via a dedicated task list
+    │   file.
+    ├── Commander plugin adds one-click buttons for trip logs and AI
+    │   queries.
+    └── Calendar plugin marks days with trip logs if linked from daily
+        notes.
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## What is installed and what is enabled
 
 Installed in this vault: Dataview, Meta-Bind, QuickAdd, Templater, Commander, Calendar, Charts, Tasks, Day Planner, Text Generator, Periodic Notes. Charts and Tasks were enabled in Phase 5; Text Generator is still off (enable it in Settings > Community plugins if you want it). [**Plugin-Layer**:: Dataview reads, Meta-Bind filters, Charts draws, Tasks tracks, Templater and QuickAdd create, Commander surfaces buttons]

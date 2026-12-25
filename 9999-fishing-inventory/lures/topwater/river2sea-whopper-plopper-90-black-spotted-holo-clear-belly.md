@@ -63,6 +63,22 @@ depth_mode: surface
 > - color-name-unconfirmed
 > - color candidates (session 4, unverified): T-1000, Abalone Shad, Terminator
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ██████░░░░░░░░░░░░  situational
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Black spotted silver-holographic back]

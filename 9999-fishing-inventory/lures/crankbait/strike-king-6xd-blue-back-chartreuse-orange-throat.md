@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - _SKP6889 filed in this folder with a later photo id (different shoot, mat at right edge): body about 7.4 cm on grid, matches 6XD size and colorway of _SKP6456; treated as a second 6XD lure, not a misfile. Compare _SKP6890 (5xd folder), same colorway but red front treble.
 > - chart-matched by agent (session 4); user may re-verify
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Powder Blue Back Char]

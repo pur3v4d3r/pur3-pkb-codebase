@@ -67,6 +67,22 @@ depth_mode: fixed-dive
 > - model-size C10-vs-C15 unresolved: long bill clipped at frame edge
 > - color candidates (session 4, unverified): Chartreuse Sungill, 4K Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: blue back pearl pink gill]

@@ -49,6 +49,8 @@ baits_in_vault: 0
 claim_count: 65
 ai_claim_count: 16
 source_count: 8
+filter_season: winter
+filter_clarity: clear
 ---
 # Hack Attack / Heavy Flipping Jig
 
@@ -68,6 +70,71 @@ source_count: 8
 > - water temperature: 50 to 60 F
 > - cover: wood, stumps, shallow-grass, submerged-grass, laydowns
 > - forage: crawfish
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ● clear             │
+│ Cover         wood, stumps, shallow-grass, submerged-grass,  │
+│               laydowns                                       │
+│ Forage        crawfish                                       │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ··██················
+            2 to 4 ft
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Flipping mats in summer"| A0["Expect the bite on the initial drop; set hook swiftly and powerfully."]
+  Q -->|"Fishing thick cover"| A1["Position close for short, precise pitches into the thickest parts."]
+  Q -->|"Water temp drops to 50-60F"| A2["Fish the jig as it really shines in this temperature range."]
+  Q -->|"Setting hook with slack line"| A3["Reel the slack out first to avoid losing the fish."]
+  Q -->|"Using overly stiff broomstick rods"| A4["Avoid them as they impede the accuracy of flips and pitches."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

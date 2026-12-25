@@ -68,6 +68,22 @@ depth_mode: fixed-dive
 > - bladed treble: verify aftermarket swap vs factory
 > - color candidates: Bluegill | Green Craw
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Dark green mottled back over chartreuse-yellow sides and belly]

@@ -60,6 +60,22 @@ depth_mode: variable-countdown
 > - color-name-unconfirmed
 > - Quake size/variant (standard vs slow-sink vs suspending) not determinable from photos
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: pink craw black bars]

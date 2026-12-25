@@ -60,6 +60,48 @@ regional_fit_clear: good
 
 [**Inventory**:: 9 colorways, 15 lures]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Spec card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ SPEC CARD                                                    │
+├──────────────────────────────────────────────────────────────┤
+│ Type          squarebill                                     │
+│ Length        2.375 in                                       │
+│ Weight        0.625 oz                                       │
+│ Buoyancy      floating                                       │
+│ Seasons       ● pre-spawn ● spawn ● post-spawn ○ summer ●    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+│ In my box     15 lures, 9 colorways                          │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Colors I carry
+
+```chart
+type: bar
+labels: ["chartreuse-bright", "black-blue", "shad-natural", "craw-red", "bluegill-green"]
+series:
+  - title: "Lures"
+    data: [4, 4, 4, 2, 1]
+beginAtZero: true
+width: 80%
+```
+
+### Colorways
+
+```dataviewjs
+const me = dv.current().model_slug;
+const items = dv.pages("#fishing/lure").where(p => p.model_slug === me);
+dv.table(["Colorway", "Family", "Qty", "Tannic", "Stained", "Clear"], items.sort(p => p.color_family).map(p =>
+  [p.file.link, p.color_family, p.quantity, p.regional_fit_tannic, p.regional_fit_stained, p.regional_fit_clear]));
+```
+<!-- VISUALS-END -->
+
 ## Specs
 
 | Spec | Value | Basis | Source |

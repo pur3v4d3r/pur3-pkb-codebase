@@ -43,6 +43,36 @@ unverified_claim_count: 0
 [**Bait-class**:: creature-bait]
 [**Cited-claims**:: 2]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Rage Hawg                                      │
+│ Class         creature-bait                                  │
+│ Technique     carolina-rig, creature-baits, texas-rig        │
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - The Strike King Rage Hawg is a versatile and highly effective fishing bait, designed with a slim profile to excel in a variety of techniques, including Carolina rigs and Texas rigs. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rghg)

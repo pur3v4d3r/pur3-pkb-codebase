@@ -22,6 +22,35 @@ cover_tags: []
 > [!abstract] North Florida water
 > 8 cited facts; system: City park freshwater lake/pond; FWC lists a 'Baymeadows' FMA pond in Duval (match to this park not proven); counties: Duval. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ FORT FAMILY REGIONAL PARK LAKE                               │
+├──────────────────────────────────────────────────────────────┤
+│ System        City park freshwater lake/pond; FWC lists a    │
+│               'Baymeadows' FMA pond in Duval (match to this  │
+│               park not proven)                               │
+│ County        Duval                                          │
+│ Cover         none cited                                     │
+│ Cited facts   8                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - Park is a 52-acre parcel bought in 2002 ([source](https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/all-parks/fort-family-regional-park))

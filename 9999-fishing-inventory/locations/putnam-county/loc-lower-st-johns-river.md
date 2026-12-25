@@ -32,6 +32,46 @@ cover_tags:
 > [!abstract] North Florida water
 > 34 cited facts; system: St. Johns River (flows north); counties: Putnam, St. Johns, Clay, Duval. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ LOWER ST. JOHNS RIVER (JACKSONVILLE TO PALATKA)              │
+├──────────────────────────────────────────────────────────────┤
+│ System        St. Johns River (flows north)                  │
+│ County        Putnam, St. Johns, Clay, Duval                 │
+│ Cover         docks, grass-edges, ledges, riprap, rock,      │
+│               shallow-grass, submerged-grass                 │
+│ Cited facts   34                                             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Connected and nearby
+
+```mermaid
+flowchart LR
+  A["Lower St. Johns River (Jacksonville to Palatka)"]
+  A --- N0["Lake George"]
+  A --- N1["Doctors Lake"]
+  A --- N2["Black Creek"]
+  A --- N3["Trout River"]
+  A --- N4["Ortega River"]
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - Lower basin drains 2,600 sq mi across Putnam, St. Johns, Clay, Duval ([source](https://en.wikipedia.org/wiki/St._Johns_River))

@@ -54,6 +54,8 @@ baits_in_vault: 0
 claim_count: 92
 ai_claim_count: 11
 source_count: 8
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Toad / Walking Frog
 
@@ -71,6 +73,66 @@ source_count: 8
 > - water: clear, stained
 > - cover: shallow-grass, grass-edges, lily-pads, wood, laydowns, bluff-walls, open-water
 > - forage: bluegill
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ Cover         shallow-grass, grass-edges, lily-pads, wood,   │
+│               laydowns, bluff-walls, open-water              │
+│ Forage        bluegill                                       │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Bass are buried in heavy cover or roaming flats"| A0["Swim toads to fish shorelines, flats, and sparse weed areas."]
+  Q -->|"Fish are wary and ignoring the bait"| A1["Push the suction cup backward to reduce pop and slide bait side to side."]
+  Q -->|"Bass are lethargic in cool water"| A2["Use a slower, larger twitch to create a wider, erratic action."]
+  Q -->|"Bass are active in warmer weather"| A3["Use a faster, smaller twitch to create a tighter back-and-forth action."]
+  Q -->|"Bass are following the bait to the boat"| A4["Look for movement behind the bait before yanking it out of the water."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

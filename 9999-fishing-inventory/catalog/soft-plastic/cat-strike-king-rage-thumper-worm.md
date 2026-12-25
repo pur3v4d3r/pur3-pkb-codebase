@@ -41,6 +41,36 @@ unverified_claim_count: 0
 [**Bait-class**:: plastic-worm]
 [**Cited-claims**:: 2]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Rage Thumper Worm                              │
+│ Class         plastic-worm                                   │
+│ Technique     carolina-rig, texas-rig                        │
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Even on a slow retrieve, Strike King. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgtw)

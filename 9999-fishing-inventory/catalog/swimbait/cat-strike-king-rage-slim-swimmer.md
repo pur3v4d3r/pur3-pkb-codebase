@@ -41,6 +41,36 @@ unverified_claim_count: 0
 [**Bait-class**:: paddle-tail-swimbait]
 [**Cited-claims**:: 2]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Rage Slim Swimmer                              │
+│ Class         paddle-tail-swimbait                           │
+│ Technique     paddle-tail-ewg, paddle-tail-jig-head          │
+│ Seasons       ● pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - For the ultimate setup, pair it with the Rage Swimmer Jighead to maximize performance and secure success on the water. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgslmsw)

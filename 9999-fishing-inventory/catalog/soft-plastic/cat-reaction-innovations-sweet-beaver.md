@@ -45,6 +45,37 @@ unverified_claim_count: 0
 [**Bait-class**:: beaver-style-creature-bait]
 [**Cited-claims**:: 4]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Reaction Innovations                           │
+│ Line          Sweet Beaver                                   │
+│ Class         beaver-style-creature-bait                     │
+│ Technique     beaver-style-baits, flipping, jig-trailers,    │
+│               pitching, texas-rig                            │
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ● tannic ● stained ● muddy ○ clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Maker calls it flagship bait; patented design. [reactioninnovations.com](https://www.reactioninnovations.com/sweet-beaver)

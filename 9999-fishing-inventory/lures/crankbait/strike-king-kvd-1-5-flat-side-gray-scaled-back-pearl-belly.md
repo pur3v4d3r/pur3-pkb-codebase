@@ -70,6 +70,22 @@ depth_mode: fixed-dive
 > - model-variant: KVD 1.5 Flat Side vs KVD 1.5 Deep not distinguishable from photos (no stamp); folder prior used
 > - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Blue Gizzard Shad]

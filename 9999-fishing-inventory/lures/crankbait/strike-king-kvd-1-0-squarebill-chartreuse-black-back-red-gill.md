@@ -75,6 +75,22 @@ depth_mode: fixed-dive
 > - duplicates: same colorway, same viewpoint repeated = 2 separate lures
 > - chart-matched by agent (session 4); user may re-verify
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Black Back/Chart]

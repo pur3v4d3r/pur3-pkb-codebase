@@ -64,6 +64,8 @@ baits_in_vault: 0
 claim_count: 81
 ai_claim_count: 15
 source_count: 9
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Tube Baits
 
@@ -82,6 +84,72 @@ source_count: 9
 > - depth: 1 to 30 ft
 > - cover: shallow-grass, submerged-grass, grass-edges, docks, stumps, wood, laydowns, points, rock, open-water
 > - forage: crawfish, shad, bluegill
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ● post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+│ Cover         shallow-grass, submerged-grass, grass-edges,   │
+│               docks, stumps, wood, laydowns, points, rock,   │
+│               open-water                                     │
+│ Forage        crawfish, shad, bluegill                       │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ·███████████████████
+            1 to 30 ft (scale stops at 20)
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Fish have seen many senkos or flukes"| A0["Twitch a weightless tube to walk it like a walking bait."]
+  Q -->|"Fish are lethargic in colder waters"| A1["Drag the tube slowly along the bottom rather than moving it quickly."]
+  Q -->|"Water is clear and shallow"| A2["Skip the tube to cause minimal splash and cast from a distance."]
+  Q -->|"Rig is continually getting snagged"| A3["Move down to a lighter weight or use a tube jig with a weed guard."]
+  Q -->|"You are not feeling bottom on the tube"| A4["Increase the weight of the tube jig."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

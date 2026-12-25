@@ -55,6 +55,48 @@ regional_fit_clear: good
 
 [**Inventory**:: 7 colorways, 7 lures]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Spec card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ SPEC CARD                                                    │
+├──────────────────────────────────────────────────────────────┤
+│ Type          plopper                                        │
+│ Length        4.375 in                                       │
+│ Weight        1 oz                                           │
+│ Buoyancy      unknown                                        │
+│ Seasons       ● pre-spawn ● spawn ● post-spawn ● summer ●    │
+│               fall ○ winter                                  │
+│ Water         ● tannic ● stained ● muddy ● clear             │
+│ In my box     7 lures, 7 colorways                           │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Colors I carry
+
+```chart
+type: bar
+labels: ["bone-white", "black-blue", "chrome-flash", "perch-firetiger", "shad-natural", "chartreuse-bright"]
+series:
+  - title: "Lures"
+    data: [2, 1, 1, 1, 1, 1]
+beginAtZero: true
+width: 80%
+```
+
+### Colorways
+
+```dataviewjs
+const me = dv.current().model_slug;
+const items = dv.pages("#fishing/lure").where(p => p.model_slug === me);
+dv.table(["Colorway", "Family", "Qty", "Tannic", "Stained", "Clear"], items.sort(p => p.color_family).map(p =>
+  [p.file.link, p.color_family, p.quantity, p.regional_fit_tannic, p.regional_fit_stained, p.regional_fit_clear]));
+```
+<!-- VISUALS-END -->
+
 ## Specs
 
 | Spec | Value | Basis | Source |

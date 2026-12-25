@@ -67,6 +67,22 @@ depth_mode: fixed-dive
 > - possible same colorway as 6496 (eye differs: red vs gold)
 > - color candidates (session 4, unverified): Shad Scales
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: pearl holo shad red eye]

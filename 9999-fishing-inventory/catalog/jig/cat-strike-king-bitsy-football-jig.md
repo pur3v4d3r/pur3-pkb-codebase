@@ -41,6 +41,36 @@ unverified_claim_count: 0
 [**Bait-class**:: football-jig]
 [**Cited-claims**:: 4]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Bitsy Football Jig                             │
+│ Class         football-jig                                   │
+│ Technique     finesse-jig, football-jig                      │
+│ Seasons       ● pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - A light weedguard helps reduce snags while still allowing solid hook penetration, even on long casts, while the banded skirt adds lifelike movement that bass can. [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/bfbj)

@@ -72,6 +72,22 @@ depth_mode: suspending-fixed
 > - bill length differs 6363 (long, deep-diver style) vs 6387 (short): possibly DD vs SP variants merged
 > - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Chartreuse Shad]

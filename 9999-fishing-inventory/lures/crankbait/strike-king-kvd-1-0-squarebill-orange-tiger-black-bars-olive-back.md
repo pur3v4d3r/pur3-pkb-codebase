@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - duplicates: same colorway, same viewpoint repeated = 2 separate lures
 > - color candidates (session 4, unverified): Chart Spring Craw, Fire Craw
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive/yellow back, black tiger bars, orange belly and throat]

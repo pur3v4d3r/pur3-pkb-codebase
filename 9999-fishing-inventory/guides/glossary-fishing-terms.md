@@ -63,6 +63,38 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 
 [**Weight transfer**:: A moving internal weight that shifts to the rear on the cast for distance and forward on the retrieve.]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+BASS BAIT GLOSSARY
+│
+├── Crankbait Features
+│   ├── Bill size and angle set depth and running width
+│   ├── Squarebill deflects off wood and rock
+│   └── Deep diver reaches deeper water than squarebill
+│
+├── Surface & Jerkbait
+│   ├── Chugger pushes water to make popping sounds
+│   ├── Jerkbait worked with sharp pulls and pauses
+│   └── Walking bait swings left and right rhythmically
+│
+├── Line & Rigging
+│   ├── Fluorocarbon is sinking and low-stretch
+│   ├── Loop knot allows bait to move more freely
+│   └── Bending line tie corrects bait running to one side
+│
+└── Behavior & Conditions
+    ├── Suspending bait hovers at running depth
+    ├── Post-spawn bass hold near cover and deeper edges
+    └── Match the hatch to forage like shad and bluegill
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Where these show up
 
 - [[moc-category-crankbait|Crankbaits]]

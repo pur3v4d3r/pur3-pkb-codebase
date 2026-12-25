@@ -65,6 +65,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - color candidates: Blue Gill-ish | Ghost bar pattern
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Blue-gray/pearl body with bold black vertical bars on back and sides]

@@ -39,6 +39,41 @@ unverified_claim_count: 5
 [**Bait-class**:: colorado-willow-spinnerbait]
 [**Cited-claims**:: 0]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Premier Plus Spinnerbait                       │
+│ Class         colorado-willow-spinnerbait                    │
+│ Technique     spinnerbait                                    │
+│ Seasons       ● pre-spawn ○ spawn ● post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ● tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ████████████████████
+            0 to 20 ft
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 No claim for this line could be re-verified against the live page; see the agent-reported leads below.

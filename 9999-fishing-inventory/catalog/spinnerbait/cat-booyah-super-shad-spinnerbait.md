@@ -39,6 +39,41 @@ unverified_claim_count: 0
 [**Bait-class**:: quad-blade-spinnerbait]
 [**Cited-claims**:: 4]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Booyah                                         │
+│ Line          Super Shad Spinnerbait                         │
+│ Class         quad-blade-spinnerbait                         │
+│ Technique     spinnerbait                                    │
+│ Seasons       ● pre-spawn ○ spawn ● post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ● tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ████████████████████
+            0 to 20 ft
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Quad blade profile mimics fleeing baitfish. [fishermanswarehouse.com](https://www.fishermanswarehouse.com/product/booyah-super-shad-spinnerbait)

@@ -43,6 +43,36 @@ unverified_claim_count: 0
 [**Bait-class**:: structure-jig]
 [**Cited-claims**:: 3]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Denny Brauer Structure Casting Jig             │
+│ Class         structure-jig                                  │
+│ Technique     flipping, jig-trailers, pitching               │
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ○ summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Designed with the help of renowned jig fisherman Denny Brauer, the Strike King Denny Brauer Structure Jig offers an increased strike-to-hookup ratio and decreased hang-ups. [strikeking.com](https://www.strikeking.com/en/shop/jigs--spoons/dbstj)

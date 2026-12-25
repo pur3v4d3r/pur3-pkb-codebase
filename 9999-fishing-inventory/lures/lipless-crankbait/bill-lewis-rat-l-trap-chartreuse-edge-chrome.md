@@ -63,6 +63,22 @@ depth_mode: variable-countdown
 > - model from shape and folder only; no legible stamp
 > - color candidates (session 4, unverified): Chrome Chartreuse
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████████████████  strong
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: chrome with chartreuse edge]

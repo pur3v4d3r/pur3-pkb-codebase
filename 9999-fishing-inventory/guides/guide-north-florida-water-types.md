@@ -18,6 +18,33 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] What this is
 > A rule-based rating of each model and color family for three water types common in North Florida. It is general practice, not a measurement: ratings come from each bait's cited traits (sound, depth, category) and its color family. Adjust after fishing and edit the rule table in `19_derive_fields.py`.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+NORTH FLORIDA WATER TYPES
+│
+├── Water Clarity
+│   ├── Tannic: tea-colored, low light, sound matters
+│   ├── Stained: green-brown, some visibility
+│   └── Clear: high visibility, natural finishes
+│
+├── Color Ratings
+│   ├── Black/Blue & Chartreuse: strong in tannic/stained
+│   ├── Shad/Natural & Chrome: strong in clear water
+│   └── Craw/Red: strong in tannic/stained, good in clear
+│
+└── Top Models
+    ├── Tannic: Squarebills, Lipless, Topwaters
+    ├── Clear: Jerkbait, Deep Diver, Vision 110
+    └── Stained: No models rated strong currently
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## The three water types
 
 - **Tannic**: tea- or coffee-colored water stained by tannins from leaves and cypress; common in blackwater rivers and cypress lakes. Light penetrates little, so sound, profile and contrast matter more than subtle finish.

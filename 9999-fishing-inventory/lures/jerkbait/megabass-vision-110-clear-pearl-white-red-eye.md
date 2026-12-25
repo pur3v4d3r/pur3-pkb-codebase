@@ -72,6 +72,22 @@ depth_mode: suspending-fixed
 > - possible-same-lure: _SKP6369,_SKP6370 (top view hooks flipped up; body similar)
 > - color candidates (session 4, unverified): Mat Stain Shad, GP Stain Reaction, French Pearl OB
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ██████░░░░░░░░░░░░  situational
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: clear pearl white, red eye]

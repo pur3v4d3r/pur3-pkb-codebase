@@ -41,6 +41,36 @@ unverified_claim_count: 0
 [**Bait-class**:: hollow-body-frog]
 [**Cited-claims**:: 5]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         SPRO                                           │
+│ Line          Bronzeye Frog 60                               │
+│ Class         hollow-body-frog                               │
+│ Technique     hollow-body-frog, popping-frog                 │
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ● summer ●    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Designed by Dean Rojas; leaner version of the larger Bronzeye. [rogerssportinggoods.com](https://rogerssportinggoods.com/spro-bronzeye-frog-60/)

@@ -44,6 +44,37 @@ unverified_claim_count: 0
 [**Bait-class**:: paddle-tail-swimbait]
 [**Cited-claims**:: 6]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Rage Swimmer                                   │
+│ Class         paddle-tail-swimbait                           │
+│ Technique     drop-shot, jig-trailers, paddle-tail-ewg,      │
+│               paddle-tail-jig-head                           │
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - The Strike King Rage Swimmer bass fishing lure is a soft plastic swimbait with a sleek nose cone, a softly ribbed body, and a thin, pancake-like tail. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgsw)

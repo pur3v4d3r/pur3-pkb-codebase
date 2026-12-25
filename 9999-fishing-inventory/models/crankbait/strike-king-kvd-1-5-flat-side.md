@@ -49,6 +49,53 @@ regional_fit_clear: good
 
 [**Inventory**:: 19 colorways, 19 lures]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Spec card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ SPEC CARD                                                    │
+├──────────────────────────────────────────────────────────────┤
+│ Type          flat-side                                      │
+│ Length        2.25 in                                        │
+│ Weight        0.375 oz                                       │
+│ Buoyancy      unknown                                        │
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ In my box     19 lures, 19 colorways                         │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ········██··········
+            8 to 10 ft
+```
+
+### Colors I carry
+
+```chart
+type: bar
+labels: ["shad-natural", "chartreuse-bright", "craw-red", "chrome-flash", "bluegill-green", "custom-specialty"]
+series:
+  - title: "Lures"
+    data: [7, 5, 4, 1, 1, 1]
+beginAtZero: true
+width: 80%
+```
+
+### Colorways
+
+```dataviewjs
+const me = dv.current().model_slug;
+const items = dv.pages("#fishing/lure").where(p => p.model_slug === me);
+dv.table(["Colorway", "Family", "Qty", "Tannic", "Stained", "Clear"], items.sort(p => p.color_family).map(p =>
+  [p.file.link, p.color_family, p.quantity, p.regional_fit_tannic, p.regional_fit_stained, p.regional_fit_clear]));
+```
+<!-- VISUALS-END -->
+
 ## Specs
 
 | Spec | Value | Basis | Source |

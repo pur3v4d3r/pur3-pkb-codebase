@@ -60,6 +60,22 @@ depth_mode: suspending-fixed
 > Colorway name is NOT confirmed; identification is medium.
 > - color-name-unconfirmed
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: full chrome, black scale back, red eye]

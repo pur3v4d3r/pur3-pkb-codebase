@@ -51,6 +51,8 @@ baits_in_vault: 0
 claim_count: 33
 ai_claim_count: 10
 source_count: 8
+filter_season: winter
+filter_clarity: clear
 ---
 # Soft Plastic Color Selection
 
@@ -66,6 +68,65 @@ source_count: 8
 > [!key-claim] At a glance (from cited sources)
 > - water: clear, stained, tannic, muddy
 > - forage: crawfish, bluegill, shad
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ○ winter                                  │
+│ Water         ● tannic ● stained ● muddy ● clear             │
+│ Cover         -                                              │
+│ Forage        crawfish, bluegill, shad                       │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Water is super clear"| A0["Use watermelon, translucent, or natural colors like green pumpkin."]
+  Q -->|"Visibility is a foot or less"| A1["Use spinnerbaits with chartreuse or yellow skirts."]
+  Q -->|"Water is muddy or overly stained"| A2["Use dark colors like black, brown, or junebug for contrast."]
+  Q -->|"Water is slightly stained"| A3["Use bright hues like red, orange, or chartreuse."]
+  Q -->|"Bass are not biting"| A4["Present a completely new or unnatural color to trigger bites."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Gear and specs
 

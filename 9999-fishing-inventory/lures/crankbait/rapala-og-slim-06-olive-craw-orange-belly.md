@@ -70,6 +70,22 @@ depth_mode: fixed-dive
 > - possible-same-lure: _SKP6873 (belly view, stamp) grouped with _SKP6874 by adjacency and cream craw belly; verify
 > - S5 spot-check: Session 4 high match (Rootbeer Crawdad) reverted - side-by-side with chart swatch did not match; possible-same-lure grouping also unresolved
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive craw orange belly]

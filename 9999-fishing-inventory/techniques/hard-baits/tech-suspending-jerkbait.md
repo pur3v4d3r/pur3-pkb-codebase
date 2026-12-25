@@ -51,6 +51,8 @@ baits_in_vault: 4
 claim_count: 142
 ai_claim_count: 14
 source_count: 16
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Suspending Jerkbait
 
@@ -70,6 +72,70 @@ source_count: 16
 > - water temperature: 40 to 55 F
 > - cover: docks, points, ledges, open-water
 > - forage: shad
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ○ spawn ○ post-spawn ○ summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ Cover         docks, points, ledges, open-water              │
+│ Forage        shad                                           │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ··████████··········
+            2 to 10 ft
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Water temp is 40-50F"| A0["Pause the bait for 5-20 seconds to allow strikes to occur."]
+  Q -->|"Water temp is in the upper 30s"| A1["Let the jerkbait sit motionless for about 15 seconds."]
+  Q -->|"Water is cold and fish are lethargic"| A2["Slow down retrieve, extend pauses, and use gentle 8-10 inch rod pulls."]
+  Q -->|"Water is warm and clear"| A3["Shorten pauses to 1-2 seconds and use faster, erratic rips."]
+  Q -->|"Fishing in 6 feet of water"| A4["Whip the rod hard 3-5 times immediately to get the lure to depth."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

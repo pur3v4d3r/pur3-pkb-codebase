@@ -54,6 +54,8 @@ baits_in_vault: 0
 claim_count: 73
 ai_claim_count: 16
 source_count: 11
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Hollow-Belly Swimbaits
 
@@ -72,6 +74,66 @@ source_count: 11
 > - water temperature: 60 to None F
 > - cover: shallow-grass, submerged-grass, grass-edges, docks
 > - forage: shad
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ● post-spawn ● summer ●    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ Cover         shallow-grass, submerged-grass, grass-edges,   │
+│               docks                                          │
+│ Forage        shad                                           │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Fish are schooling in open water"| A0["Cast over 30 ft, count down to 10, and wind slowly."]
+  Q -->|"Fishing rip rap along the bank"| A1["Cast parallel to the bank to keep bait in strike zone."]
+  Q -->|"Bait is near submergent vegetation"| A2["Count down to keep bait right above or tickling the top."]
+  Q -->|"Water is clear and shad are forage"| A3["Select a silvery or white finish to match the hatch."]
+  Q -->|"Water temperature is above 60 F"| A4["Use aggressive kicking tails for warmer water conditions."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

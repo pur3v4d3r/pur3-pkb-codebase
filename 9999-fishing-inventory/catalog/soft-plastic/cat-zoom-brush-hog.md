@@ -45,6 +45,37 @@ unverified_claim_count: 0
 [**Bait-class**:: creature-bait]
 [**Cited-claims**:: 3]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Zoom                                           │
+│ Line          Brush Hog                                      │
+│ Class         creature-bait                                  │
+│ Technique     carolina-rig, creature-baits, flipping,        │
+│               jig-trailers, texas-rig                        │
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - 6 inch length. (6 in) [zoombait.com](https://zoombait.com/brush-hog/)

@@ -28,6 +28,30 @@ Back to [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]. Setup and wir
 > [!warning] Read this first: AI answers are drafts
 > Local models make mistakes. Every AI answer is inserted as a callout labelled "may be wrong". Cited text in the guide (with a source link and a verified quote) is different from AI text; never treat AI text as a source. Check the cited notes before you spend money or change a rig because of an answer.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+AI & QUICKADD FOR BASS ANGLERS
+│
+├── Ask the vault
+│   ├── Ask questions with conditions like month, clarity, cover
+│   └── Use Fast for brainstorming or Verified to check citations
+│
+├── Local model notes
+│   ├── Summarize the open note into six key bullets
+│   └── Find gaps or convert trip logs into action bullets
+│
+└── Trip logs & tasks
+    ├── Log water, clarity, and best lures in a private folder
+    └── Create tackle tasks tagged for hooks, photos, or restock
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## 1. Ask the vault
 
 **The helper starts itself.** The first time you ask, QuickAdd launches `99-scripts/fishing-rag/server.py` in the background (it listens on your PC only), waits for it to load the index (10-30 seconds), then sends your question. It shuts itself down after 3 hours without a question. Ollama must also be running; if the local model app is open, it is. To start it by hand instead, run `python 99-scripts/fishing-rag/server.py` in a terminal.

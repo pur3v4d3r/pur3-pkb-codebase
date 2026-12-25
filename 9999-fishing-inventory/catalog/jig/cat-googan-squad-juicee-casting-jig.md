@@ -44,6 +44,36 @@ unverified_claim_count: 4
 [**Bait-class**:: casting-jig]
 [**Cited-claims**:: 0]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Googan Squad                                   │
+│ Line          Juicee Casting Jig                             │
+│ Class         casting-jig                                    │
+│ Technique     finesse-jig, flipping, pitching, swim-jig      │
+│ Seasons       ● pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 No claim for this line could be re-verified against the live page; see the agent-reported leads below.

@@ -20,6 +20,33 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!warning] Thin seasons
 > Few models list winter or spawn in their tactics, so those trays are short. That is a gap in the box or in the research, not a sign nothing works.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+TRAY LOADOUTS BY SEASON & CLARITY
+│
+├── Selection Method
+│   ├── Filter models by season and matching water clarity
+│   ├── Rank by regional-fit score, max two per bait type
+│   └── Select colorway with best rating for that clarity
+│
+├── Seasonal Coverage
+│   ├── Pre-Spawn, Spawn, Post-Spawn, and Summer seasons
+│   ├── Tannic, Stained, and Clear water clarity profiles
+│   └── Thin seasons like Spawn have fewer listed models
+│
+└── Tackle Types
+    ├── Lipless crankbaits, squarebill crankbaits, jerkbaits
+    ├── Topwater lures like Pop-R and Whopper Plopper
+    └── Specific depth ranges noted for some models
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Pre-Spawn
 
 ### Tannic water

@@ -26,6 +26,36 @@ cover_tags:
 > [!abstract] North Florida water
 > 16 cited facts; system: Unnamed county park pond (Clay Co.) with a trail around it and five fishing docks; bulkhead work for overflow and erosion; pond size, depth and type not stated; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ RONNIE VAN ZANT MEMORIAL PARK POND                           │
+├──────────────────────────────────────────────────────────────┤
+│ System        Unnamed county park pond (Clay Co.) with a     │
+│               trail around it and five fishing docks;        │
+│               bulkhead work for overflow and erosion; pond   │
+│               size, depth and type not stated                │
+│ County        Clay                                           │
+│ Cover         docks, laydowns, stumps, wood                  │
+│ Cited facts   16                                             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - Park (not pond) is 90 acres ([source](https://en.wikipedia.org/wiki/Ronnie_Van_Zant_Memorial_Park))

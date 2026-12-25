@@ -64,6 +64,22 @@ depth_mode: surface
 > - color candidates: Red Head Gold | Redhead Shad
 > - size: standard 4.5 in accepted by user (S5)
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: red head chartreuse back silver sides]

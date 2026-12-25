@@ -22,6 +22,36 @@ cover_tags: []
 > [!abstract] North Florida water
 > 3 cited facts; system: Small Putnam County lake near Interlachen (Baywood quad, ~72 ft MSL); hydrology, chemistry, depth, fish not found in any page read; counties: Putnam. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ LAKE IDA                                                     │
+├──────────────────────────────────────────────────────────────┤
+│ System        Small Putnam County lake near Interlachen      │
+│               (Baywood quad, ~72 ft MSL); hydrology,         │
+│               chemistry, depth, fish not found in any page   │
+│               read                                           │
+│ County        Putnam                                         │
+│ Cover         none cited                                     │
+│ Cited facts   3                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Public access
 
 - Access listing: ramp on Lake Ida (Putnam County) ([source](https://www.howsyourriver.com/access_sites/lake-ida-public-boat-ramp-1))

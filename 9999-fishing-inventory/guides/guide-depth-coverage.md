@@ -24,6 +24,36 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 | 9 to 14 ft | 5 | 80 |
 | 15 ft and deeper | 5 | 31 |
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+DEPTH COVERAGE: WHERE MY BOX CAN REACH
+│
+├── Depth Bands
+│   ├── Surface to 3 ft: 1 model, 1 lure
+│   ├── 4 to 8 ft: 14 models, 179 lures
+│   └── 9 to 14 ft: 5 models, 80 lures
+│
+├── Cited Depth Models
+│   ├── 25 models have a cited maximum depth
+│   ├── Includes Strike King KVD 1.5 HC Squarebill (52 lures)
+│   └── Includes Strike King Pro Model 3XD (28 lures)
+│
+├── Uncited Depth Models
+│   ├── 20 models lack a cited maximum depth
+│   └── Includes River2Sea Whopper Plopper series
+│
+└── Filling the Gap
+    ├── Depth figures listed only if retailer/maker states them
+    └── Add depth to model note's JSON source if found on package
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Models with a cited depth
 
 | Model | Min ft | Max ft | Lures |

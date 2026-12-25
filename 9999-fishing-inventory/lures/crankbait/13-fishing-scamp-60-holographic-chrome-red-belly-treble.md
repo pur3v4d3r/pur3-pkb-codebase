@@ -72,6 +72,22 @@ depth_mode: unknown
 > - Scamp 60 print only partly legible on 6669
 > - color candidates (session 4, unverified): Disco Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: silver-chrome with rainbow holographic foil, gold eye, black back]

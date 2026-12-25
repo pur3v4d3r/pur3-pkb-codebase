@@ -69,6 +69,22 @@ depth_mode: variable-countdown
 > - possible-same-lure: _SKP6840,_SKP6841 (6840 is top view, 6841 side view; assumed same lure)
 > - color candidates (session 4, unverified): Royal Chrome, Chrome Threadfin
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████████████████  strong
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: blue back chrome hex scale]

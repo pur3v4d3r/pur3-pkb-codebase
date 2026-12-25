@@ -23,6 +23,34 @@ fishable: false
 > [!abstract] North Florida water
 > 3 cited facts; system: Seepage stream feeding Lake Johnson; not a fishing water; counties: Clay. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ GOLD HEAD BRANCH                                             │
+├──────────────────────────────────────────────────────────────┤
+│ System        Seepage stream feeding Lake Johnson; not a     │
+│               fishing water                                  │
+│ County        Clay                                           │
+│ Cover         none cited                                     │
+│ Cited facts   3                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - All park surface waters are Outstanding Florida Waters, Class III; park provides no surface outflow to Etoniah Creek ([source](https://floridadep.gov/sites/default/files/Gold%20Head%20Branch%20-%20Park%20Chapter_1.pdf))

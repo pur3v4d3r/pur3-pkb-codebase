@@ -44,6 +44,37 @@ unverified_claim_count: 0
 [**Bait-class**:: craw-bait]
 [**Cited-claims**:: 2]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Strike King                                    │
+│ Line          Rage Craw                                      │
+│ Class         craw-bait                                      │
+│ Technique     carolina-rig, craw-baits, jig-trailers,        │
+│               texas-rig                                      │
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Exclusive design features 2 realistic pincers and a long, slender body engineered to create lots of turbulence. [strikeking.com](https://www.strikeking.com/en/shop/soft-baits/rgcrw)

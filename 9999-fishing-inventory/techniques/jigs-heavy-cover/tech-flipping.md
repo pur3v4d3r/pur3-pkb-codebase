@@ -56,6 +56,8 @@ baits_in_vault: 0
 claim_count: 159
 ai_claim_count: 13
 source_count: 22
+filter_season: pre-spawn
+filter_clarity: stained
 ---
 # Flipping
 
@@ -72,6 +74,66 @@ source_count: 22
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-spawn|spawn]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
 > - cover: wood, laydowns, stumps, shallow-grass, submerged-grass, docks
 > - forage: crawfish, bluegill
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ○ summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+│ Cover         wood, laydowns, stumps, shallow-grass,         │
+│               submerged-grass, docks                         │
+│ Forage        crawfish, bluegill                             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Line jumps or moves without a visible strike"| A0["Watch the line closely and be ready to set the hook immediately."]
+  Q -->|"Bait hangs up on sticks or reeds in heavy cover"| A1["Grab line between reel and guide, pull left, and lift rod tip to clear."]
+  Q -->|"Bass are holding tight to shallow cover or vegetation"| A2["Position boat outside cover and make short, precise flips or pitches."]
+  Q -->|"Bait needs to drop straight down into thick mats"| A3["Let line out as bait falls to prevent penduluming back toward you."]
+  Q -->|"Fish does not bite immediately after bait enters water"| A4["Shake or hop the lure for a second or two to trigger a strike."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

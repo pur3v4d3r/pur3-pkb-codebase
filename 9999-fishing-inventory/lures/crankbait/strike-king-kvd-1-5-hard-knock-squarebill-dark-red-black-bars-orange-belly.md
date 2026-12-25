@@ -70,6 +70,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - color candidates (session 4, unverified): Delta Red, Brown Org Belly Craw
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████████████████  strong
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: dark red back with black bars, orange belly]

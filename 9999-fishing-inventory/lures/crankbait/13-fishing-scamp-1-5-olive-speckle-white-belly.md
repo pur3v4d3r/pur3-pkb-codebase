@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - size 1.5 vs 60: confirm Scamp 1.5 is a distinct model
 > - color candidates (session 4, unverified): Olive Crush, Truffle Butter
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive-yellow back with black speckle, white belly, black spot and gold eye]

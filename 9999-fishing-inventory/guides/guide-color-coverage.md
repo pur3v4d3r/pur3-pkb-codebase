@@ -30,6 +30,38 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 | [[moc-color-custom-specialty\|Custom / Specialty]] | 14 | 1 | 6 | 1 | 22 |
 | [[moc-color-bone-white\|Bone / White]] | 10 | 2 | 0 | 9 | 21 |
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+COLOR COVERAGE BY BAIT TYPE
+│
+├── Top color families
+│   ├── Shad / Natural leads with 99 total lures
+│   ├── Chartreuse / Bright follows with 68 lures
+│   └── Bluegill / Green and Craw / Red have 51 and 50
+│
+├── Bait type distribution
+│   ├── Crankbaits hold the highest counts across all families
+│   ├── Topwater Baits range from 0 to 10 per family
+│   └── Jerkbaits are sparse, with many families having 0-6
+│
+├── Inventory gaps
+│   ├── No Jerkbaits in Bluegill / Green or Craw / Red
+│   ├── No Lipless Crankbaits in Bone / White
+│   └── No Topwater Baits in Craw / Red
+│
+└── Data caveats
+    ├── Zeros represent gaps in the box, not errors
+    ├── 256 colorway names remain unconfirmed
+    └── Families reflect visible finish, not official names
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Empty cells
 
 Bluegill / Green / Jerkbaits, Bone / White / Lipless Crankbaits, Craw / Red / Jerkbaits, Craw / Red / Topwater Baits.

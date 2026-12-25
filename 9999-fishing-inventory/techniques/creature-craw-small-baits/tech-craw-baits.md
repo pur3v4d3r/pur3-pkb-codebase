@@ -61,6 +61,8 @@ baits_in_vault: 0
 claim_count: 67
 ai_claim_count: 15
 source_count: 10
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Craw / Crawdad Baits
 
@@ -79,6 +81,67 @@ source_count: 10
 > - depth: ? to 20 ft
 > - cover: rock, riprap, points, bluff-walls, laydowns, stumps, docks, shallow-grass, submerged-grass, grass-edges
 > - forage: crawfish, bluegill
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ○ post-spawn ● summer ●    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ● muddy ● clear             │
+│ Cover         rock, riprap, points, bluff-walls, laydowns,   │
+│               stumps, docks, shallow-grass, submerged-grass, │
+│               grass-edges                                    │
+│ Forage        crawfish, bluegill                             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Dirty water with low visibility"| A0["Switch to dark opaque colors like black and blue."]
+  Q -->|"Clear water conditions"| A1["Use green pumpkin, watermelon, or pumpkinseed colors."]
+  Q -->|"Bass holding tight to tree limbs"| A2["Jig the rig into cover, lift out, and drop back down."]
+  Q -->|"No strike on the initial fall"| A3["Hop the creature along the bottom next to the cover."]
+  Q -->|"Fishing over matted grass or pads"| A4["Retrieve an unweighted craw briskly as a reaction bite."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

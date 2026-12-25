@@ -61,6 +61,22 @@ depth_mode: variable-countdown
 > - color-name-unconfirmed
 > - only a top view of this lure; confirm model is Red Eyed Shad and color from a side view
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████████████████  strong
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: red black crackle top view]

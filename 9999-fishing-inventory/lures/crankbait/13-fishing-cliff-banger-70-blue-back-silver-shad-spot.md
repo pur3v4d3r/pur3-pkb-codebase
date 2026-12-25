@@ -70,6 +70,22 @@ depth_mode: unknown
 > - similar to blue-back-pearl-shad (6458/6459); sides silver vs pearlescent lavender
 > - color candidates (session 4, unverified): Natty Light, Stunner, Fantasy Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: deep blue back and head, silver-white sides with faint chartreuse tint, white belly, black spot behind gill, gold eye]

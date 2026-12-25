@@ -68,6 +68,22 @@ depth_mode: fixed-dive
 > Colorway name is NOT confirmed; identification is medium.
 > - color-name-unconfirmed
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: metallic gold body, black head/back, brown scale print, black spot]

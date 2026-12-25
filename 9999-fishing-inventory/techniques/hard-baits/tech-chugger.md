@@ -50,6 +50,8 @@ baits_in_vault: 10
 claim_count: 39
 ai_claim_count: 13
 source_count: 9
+filter_season: summer
+filter_clarity: clear
 ---
 # Chugger
 
@@ -67,6 +69,65 @@ source_count: 9
 > - water: clear, stained
 > - cover: docks, open-water, laydowns
 > - forage: shad
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ○ pre-spawn ○ spawn ● post-spawn ● summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ Cover         docks, open-water, laydowns                    │
+│ Forage        shad                                           │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Fish follow but do not strike"| A0["Speed up, rip the lure, or dead stick it in place."]
+  Q -->|"Working long linear structure like banks"| A1["Cast parallel to keep the bait in the strike zone."]
+  Q -->|"Sunny day targeting single stumps"| A2["Cast to the shadowed side where bass hold."]
+  Q -->|"Clear water with fish tuned into bugs"| A3["Reduce chug aggression to avoid spooking fish."]
+  Q -->|"Rough water conditions with waves"| A4["Use a chugger or large popper with rattles."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

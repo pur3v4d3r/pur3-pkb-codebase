@@ -71,6 +71,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - color candidates (session 4, unverified): Sexified Chartreuse Shad, Shad-Treuse Scales
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive black back holo shad chartreuse]

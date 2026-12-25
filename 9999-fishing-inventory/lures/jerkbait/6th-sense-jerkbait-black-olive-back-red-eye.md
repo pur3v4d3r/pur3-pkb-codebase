@@ -66,6 +66,22 @@ depth_mode: fixed-dive
 > - model unknown: no model name on body, used 6th-sense-jerkbait
 > - color candidates (session 4, unverified): Shad Hammer, Shad Scales, Pro Blue Scales
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive-black back, chrome-white sides, red eye]

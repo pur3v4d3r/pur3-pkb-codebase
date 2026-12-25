@@ -72,6 +72,22 @@ depth_mode: fixed-dive
 > - possible-same-lure: _SKP6760,_SKP6761
 > - 6760 is top view and body looks narrower; verify model
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: chartreuse-yellow body speckled black on back and tail]

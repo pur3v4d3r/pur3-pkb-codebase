@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - possible-same-lure check advised: 6721 top back reads black vs 6722 blue back
 > - color candidates (session 4, unverified): Bluegill Spawn
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: blue bluegill orange belly]

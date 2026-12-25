@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - color candidates: Crush 100X names seen at retailers (Tackle Warehouse https://www.tacklewarehouse.com/6th_Sense_Crush_Squarebill_100X_Crankbait/descpage-6SC100X.html; J&H https://www.jandh.com/products/6th-sense-crush-100x-crankbait.html): none matched
 > - rear treble has white fiber tuft: verify dressing vs debris
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: navy back yellow dot shad]

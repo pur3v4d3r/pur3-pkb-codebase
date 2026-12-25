@@ -21,6 +21,36 @@ link-related:
 > [!abstract] How to read this
 > Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Where this sits in the year
+
+```text
+[PRE-SPAWN]  →  spawn  →  post-spawn
+  →  summer  →  fall  →  winter
+```
+
+### Techniques listed for this phase, by family
+
+```chart
+type: bar
+labels: ["hard-baits", "worm-rigs", "creature-craw-small-baits", "jigs-heavy-cover", "swimbaits-flukes", "wire-baits-frogs"]
+series:
+  - title: "Techniques"
+    data: [10, 8, 6, 6, 6, 4]
+beginAtZero: true
+width: 80%
+```
+
+```dataviewjs
+const phase = dv.current().file.name.replace("moc-season-", "");
+const t = dv.pages("#fishing/technique").where(p => Array.from(p.seasons || []).includes(phase));
+dv.table(["Technique", "Water", "Depth ft"], t.sort(p => p.family).map(p =>
+  [p.file.link, Array.from(p.clarities || []).join(", "), `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`]));
+```
+<!-- VISUALS-END -->
+
 ## Sourced regional notes
 
 - Lake Seminole (N. FL/GA line): bass in prespawn at 58-63F; en masse to bedding at ~62F early morning. ([source](https://www.in-fisherman.com/editorial/quest-for-florida-bass-giants/155314), pro/angler article)

@@ -67,6 +67,22 @@ depth_mode: suspending-fixed
 > - color-name-unconfirmed
 > - verify 6382 and 6386 are same colorway
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive perch bars, pearl belly, orange throat]

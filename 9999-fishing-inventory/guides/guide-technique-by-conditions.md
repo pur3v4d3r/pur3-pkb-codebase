@@ -17,6 +17,33 @@ link-up: '[[moc-fishing-techniques]]'
 > [!abstract] Overview
 > Which techniques have cited conditions for each season and water clarity. Only techniques with cited conditions appear; empty cells mean no source said so, not that the technique fails there.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+BASS TECHNIQUE BY CONDITIONS
+│
+├── Seasonal Application
+│   ├── Winter favors finesse rigs like Neko and Ned
+│   ├── Summer and Fall use topwater and swimbaits
+│   └── Pre-spawn and Spawn emphasize flipping and punching
+│
+├── Water Clarity Impact
+│   ├── Clear water supports a wide range of soft plastics
+│   ├── Muddy water relies on vibration like buzzbaits
+│   └── Tannic water limits options to swim jigs and spinnerbaits
+│
+└── Technique Categories
+    ├── Jigs include Football, Swim, and Bladed styles
+    ├── Soft plastics cover Wacky, Neko, and Texas rigs
+    └── Hard baits span crankbaits, jerkbaits, and topwater
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## By season
 
 ### Winter

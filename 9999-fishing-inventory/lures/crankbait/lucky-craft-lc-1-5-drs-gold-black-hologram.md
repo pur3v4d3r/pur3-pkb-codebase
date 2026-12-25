@@ -71,6 +71,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - possible-same-lure: _SKP6742 (top) and _SKP6743 (side) grouped as one lure by consecutive-id + gold colorway; confirm
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: gold black hologram]

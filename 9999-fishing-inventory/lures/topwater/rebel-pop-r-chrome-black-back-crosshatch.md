@@ -70,6 +70,22 @@ depth_mode: surface
 > - candidate: Silver/Black (listed on Tackle Warehouse, swatch not verified)
 > - color candidates (session 4, unverified): Silver/Black, Silver/Blue
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: black back, chrome cross-hatch sides, yellow eye]

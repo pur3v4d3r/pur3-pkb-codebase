@@ -65,6 +65,22 @@ depth_mode: unknown
 > Colorway name is NOT confirmed; identification is medium.
 > - color-name-unconfirmed
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ██████░░░░░░░░░░░░  situational
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: dark brown back, pearl/clear sides with lavender-olive tint, ghost belly, pale eye]

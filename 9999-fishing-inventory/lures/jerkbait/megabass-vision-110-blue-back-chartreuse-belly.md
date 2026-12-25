@@ -72,6 +72,22 @@ depth_mode: suspending-fixed
 > - possible-same-lure: _SKP6367,_SKP6368 (top back reads blue, side back reads black; chartreuse belly visible in both)
 > - color candidates (session 4, unverified): Elegy Bone, GP Chart Back
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: blue/black back, holographic silver sides, chartreuse belly]

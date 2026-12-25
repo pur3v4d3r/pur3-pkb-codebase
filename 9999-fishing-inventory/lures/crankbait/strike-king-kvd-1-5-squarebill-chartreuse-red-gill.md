@@ -67,6 +67,22 @@ depth_mode: fixed-dive
 > Colorway name is confirmed; identification is medium.
 > - color name chart-matched (session-4 agent candidate + local vision model agreement); not human-verified
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Black Back/Chart]

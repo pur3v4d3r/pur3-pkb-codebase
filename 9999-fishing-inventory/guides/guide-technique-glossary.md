@@ -17,6 +17,38 @@ link-up: '[[moc-fishing-techniques]]'
 > [!abstract] Overview
 > Every technique with its alternative names and one-line summary. Summaries are paraphrased from cited sources; see each note for the quotes.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+BASS TECHNIQUE GLOSSARY
+│
+├── Jigs & Heavy Cover
+│   ├── Bladed Jig: ChatterBait with vibrating blade
+│   ├── Football Jig: Dragged over hard bottom
+│   └── Flipping: Short-range quiet presentation
+│
+├── Worm Rigs
+│   ├── Texas Rig: Weedless with buried hook
+│   ├── Drop Shot: Bait floats off bottom
+│   └── Neko Rig: Nose-diving weighted stickbait
+│
+├── Swimbaits & Flukes
+│   ├── Glide Bait: Single-jointed S-turn swim
+│   ├── Hollow-Belly: Paddle-tail on weedless hook
+│   └── Weightless Fluke: Soft jerkbait in cover
+│
+└── Hard Baits
+    ├── Squarebill: Shallow runner deflects off cover
+    ├── Suspending Jerkbait: Twitch-and-pause retrieve
+    └── Walking the Dog: Zig-zag topwater retrieve
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Jigs and Heavy Cover
 
 - [[tech-bladed-jig|Bladed Jig (ChatterBait)]] (also: ChatterBait, vibrating jig, chatterbait): A bladed jig (e.g.

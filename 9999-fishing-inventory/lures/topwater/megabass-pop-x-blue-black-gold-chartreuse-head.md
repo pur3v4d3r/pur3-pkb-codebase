@@ -69,6 +69,22 @@ depth_mode: surface
 > - color-name-unconfirmed
 > - dressed rear treble: verify factory vs swap
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████████████████  strong
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: black/blue back, gold holographic sides, chartreuse head]

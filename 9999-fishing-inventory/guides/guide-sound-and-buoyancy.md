@@ -17,6 +17,33 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] Overview
 > Buoyancy is cited for 18 models and sound profile for 19 of 45. Only cited values are shown; the rest are unknown, not assumed.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+SOUND AND BUOYANCY
+│
+├── Buoyancy classes
+│   ├── Floating: 10 models, 73 lures
+│   ├── Sinking: 5 models, 68 lures
+│   └── Suspending: 3 models, 21 lures
+│
+├── Sound profiles
+│   ├── Rattle: 8 models, 58 lures
+│   ├── Silent: 6 models, 146 lures
+│   └── Multi-rattle-high: 2 models, 7 lures
+│
+└── Data coverage
+    ├── Buoyancy cited for 18 of 45 models
+    ├── Sound profile cited for 19 of 45 models
+    └── Unknown values are not assumed
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Buoyancy
 
 **floating** (10 models, 73 lures): [[13-fishing-cliff-banger-70|13 Fishing Cliff Banger 70]], [[13-fishing-jabber-jaw-60|13 Fishing Jabber Jaw 60]], [[6th-sense-crush-100x|6th Sense Crush 100X Squarebill]], [[livetarget-bluegill-crankbait|LiveTarget Bluegill Crankbait]], [[lucky-craft-lc-1-5-drs|Lucky Craft LC 1.5 DRS]], [[lucky-craft-lc-1-5-squarebill|Lucky Craft LC 1.5 Silent Squarebill]], [[megabass-dog-x-diamante|Megabass Dog-X Diamante 4-3/4]], [[rapala-bx-brat-06|Rapala BX Brat 06]], [[rapala-og-slim-06|Rapala OG Slim 06 (Ott's Garage Slim)]], [[tactical-bassin-dd-crank-75|Tactical Bassin DD Crank 75]]

@@ -64,6 +64,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - possible-same-colorway: _SKP6511 (lighter lime back, red front treble)
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: green back black fleck yellow belly]

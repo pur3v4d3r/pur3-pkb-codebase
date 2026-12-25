@@ -63,6 +63,22 @@ depth_mode: fixed-dive
 > - color-name-unconfirmed
 > - color candidates: Pearl White | Bone
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: Solid pearl white body with faint iridescent blue/lilac sheen]

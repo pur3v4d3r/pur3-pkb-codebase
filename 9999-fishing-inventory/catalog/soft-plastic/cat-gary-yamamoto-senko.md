@@ -45,6 +45,38 @@ unverified_claim_count: 0
 [**Bait-class**:: stick-worm]
 [**Cited-claims**:: 4]
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Bait card
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ CATALOG CARD (not yet inventoried)                           │
+├──────────────────────────────────────────────────────────────┤
+│ Brand         Gary Yamamoto                                  │
+│ Line          Senko                                          │
+│ Class         stick-worm                                     │
+│ Technique     neko-rig, senko-dead-sticking,                 │
+│               stickworm-skipping, wacky-rig,                 │
+│               weightless-texas-rig                           │
+│ Seasons       ● pre-spawn ○ spawn ● post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+*Seasons, water and depth are those of the technique, not tested for this product.*
+
+### Same category
+
+```dataviewjs
+const me = dv.current();
+dv.table(["Bait", "Brand", "Class"], dv.pages("#fishing/catalog").where(p => p.category === me.category && p.file.name !== me.file.name)
+  .sort(p => p.brand).map(p => [p.file.link, p.brand, p.bait_class]));
+```
+<!-- VISUALS-END -->
+
 ## What the maker says
 
 - Original soft-plastic stickbait. [yamamotobaits.com](https://www.yamamotobaits.com/products/4-senko/)

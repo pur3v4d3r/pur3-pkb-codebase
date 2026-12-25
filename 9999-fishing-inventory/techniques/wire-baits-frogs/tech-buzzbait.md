@@ -62,6 +62,8 @@ baits_in_vault: 0
 claim_count: 81
 ai_claim_count: 14
 source_count: 6
+filter_season: pre-spawn
+filter_clarity: stained
 ---
 # Buzzbait
 
@@ -81,6 +83,72 @@ source_count: 6
 > - water temperature: 55 to None F
 > - cover: shallow-grass, submerged-grass, wood, laydowns, docks, stumps, lily-pads, flats, open-water
 > - forage: bluegill, shad
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ● spawn ● post-spawn ● summer ●    │
+│               fall ○ winter                                  │
+│ Water         ● tannic ● stained ● muddy ● clear             │
+│ Cover         shallow-grass, submerged-grass, wood,          │
+│               laydowns, docks, stumps, lily-pads, flats,     │
+│               open-water                                     │
+│ Forage        bluegill, shad                                 │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ██████████··········
+            0 to 10 ft
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Lure sinks immediately after landing"| A0["Start winding immediately to bring it back to the surface"]
+  Q -->|"Bass follows closely but does not strike"| A1["Vary retrieve speed and pump the reel handle"]
+  Q -->|"Bass swipes at the bait and misses"| A2["Pause and let the buzzbait sink to trigger a second strike"]
+  Q -->|"Fishing in muddy water conditions"| A3["Use bright solid colors with gold blades"]
+  Q -->|"Lure is not tracking a straight line"| A4["Bend the wire arm slightly to bring the lure back to center"]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

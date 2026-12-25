@@ -73,6 +73,22 @@ depth_mode: fixed-dive
 > - possible-same-lure: _SKP6530,_SKP6531 (top vs side pairing assumed)
 > - color candidates (session 4, unverified): 4K Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: black gold sheen top gray shad]

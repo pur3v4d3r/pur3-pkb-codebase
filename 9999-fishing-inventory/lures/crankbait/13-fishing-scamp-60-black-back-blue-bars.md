@@ -67,6 +67,22 @@ depth_mode: unknown
 > - color-name-unconfirmed
 > - color candidates (session 4, unverified): Old Gregg, Rusty Bream
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ████████████░░░░░░  good
+clear    ██████░░░░░░░░░░░░  situational
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: black-green back, blue sides with dark vertical bars, black eye]

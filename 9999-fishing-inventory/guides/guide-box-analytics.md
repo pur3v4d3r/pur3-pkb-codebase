@@ -17,6 +17,34 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] What this shows
 > Counts computed from the recorded specs and tactics of every model in the box. Unknown values are counted as unknown, never guessed. Use it to decide what to research, what to buy, and what you already own twice.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+BOX GAPS AND REDUNDANCY
+│
+├── Depth coverage
+│   ├── 20 models lack recorded depth data
+│   └── 10 of the unknowns are topwater lures
+│
+├── Season and clarity
+│   ├── Winter and tannic water coverage is thin
+│   └── Fall has the highest model count at 35
+│
+├── Buoyancy types
+│   ├── 16 crankbaits have unknown buoyancy
+│   └── 9 topwater lures have unknown buoyancy
+│
+└── Redundancy candidates
+    ├── 3+ colorways of one model in one family
+    └── Different finishes may fish differently
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Depth coverage
 
 A model counts in every band its recorded depth range overlaps.

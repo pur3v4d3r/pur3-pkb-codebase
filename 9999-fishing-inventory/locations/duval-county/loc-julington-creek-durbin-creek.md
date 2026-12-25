@@ -24,6 +24,43 @@ cover_tags:
 > [!abstract] North Florida water
 > 7 cited facts; system: tributary of St. Johns River; counties: Duval, St. Johns. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ JULINGTON CREEK / DURBIN CREEK                               │
+├──────────────────────────────────────────────────────────────┤
+│ System        tributary of St. Johns River                   │
+│ County        Duval, St. Johns                               │
+│ Cover         lily-pads                                      │
+│ Cited facts   7                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Connected and nearby
+
+```mermaid
+flowchart LR
+  A["Julington Creek / Durbin Creek"]
+  A --- N0["Black Creek"]
+  A --- N1["Trout River"]
+  A --- N2["Ortega River"]
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - Formerly Julianton Creek ([source](https://en.wikipedia.org/wiki/Julington_Creek))

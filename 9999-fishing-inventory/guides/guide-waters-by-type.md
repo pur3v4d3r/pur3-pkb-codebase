@@ -18,6 +18,33 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 > [!abstract] What this shows
 > One row per water note: the water type as the sources describe it, the cited clarity or color, and how many gauge, lake-level or drainage facts are cited (see [[guide-north-florida-hydrology|North Florida hydrology and gauges]]). A dash means no source read states it; it is never guessed. Use [[guide-north-florida-water-types|North Florida water types]] for what each clarity means for bait choice.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### At a glance
+
+```text
+NORTH FLORIDA WATERS
+│
+├── Water Types
+│   ├── Sandhill acid seepage lakes (e.g., Little Lake Johnson)
+│   ├── Sinkhole lakes (e.g., Sheeler Lake, Kingsley Lake)
+│   └── St. Johns River tributaries and blackwater streams
+│
+├── Clarity and Color
+│   ├── Very clear, oligotrophic water (Sheeler Lake, ~20 ft clarity)
+│   ├── Turbid, nutrient-rich water (Newnans Lake)
+│   └── Blackwater stained by tannins (St. Johns River, Black Creek)
+│
+└── Gauge and Level Facts
+    ├── SJRWMD adopted minimum levels (Lake Broward, Lake Stella)
+    ├── Lake-level graphs published by SJRWMD (Lake Grandin, Broward)
+    └── Gauge data cited for specific locations (St. Johns at Palatka)
+```
+
+*AI-summarised from this guide and checked by a second model.*
+<!-- VISUALS-END -->
+
 ## Alachua County
 
 | Water | Water type (as sourced) | Cited clarity or color | Gauge and level facts |

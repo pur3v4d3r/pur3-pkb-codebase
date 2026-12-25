@@ -30,6 +30,43 @@ cover_tags:
 > [!abstract] North Florida water
 > 12 cited facts; system: Orange Creek Basin; Alachua County; Little Lochloosa sub-area; counties: Alachua. Source wording sits in the collapsed boxes (machine-extracted, may be lightly paraphrased); anything not listed was not found in a citable source. Check the Public access section: not every water here is open to the general public.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water profile
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ LOCHLOOSA LAKE                                               │
+├──────────────────────────────────────────────────────────────┤
+│ System        Orange Creek Basin; Alachua County; Little     │
+│               Lochloosa sub-area                             │
+│ County        Alachua                                        │
+│ Cover         docks, grass-edges, laydowns, lily-pads,       │
+│               shallow-grass, stumps, submerged-grass, wood   │
+│ Cited facts   12                                             │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### Connected and nearby
+
+```mermaid
+flowchart LR
+  A["Lochloosa Lake"]
+  A --- N0["Orange Lake"]
+```
+
+### Techniques that match this water's cover
+
+```dataviewjs
+const cover = Array.from(dv.current().cover_tags || []);
+const rows = dv.pages("#fishing/technique").array().map(p => [p, Array.from(p.cover || []).filter(c => cover.includes(c))])
+  .filter(r => r[1].length).sort((a, b) => b[1].length - a[1].length).slice(0, 12);
+if (!rows.length) dv.paragraph("No cited cover to match.");
+else dv.table(["Technique", "Matching cover"], rows.map(r => [r[0].file.link, r[1].join(", ")]));
+```
+<!-- VISUALS-END -->
+
 ## Overview and size
 
 - 5,700-acre FMA ([source](https://myfwc.com/fishing/freshwater/sites-forecasts/nc/lochloosa-lake))

@@ -66,6 +66,22 @@ depth_mode: fixed-dive
 > - top-view-only: colorway/belly not visible
 > - possible-same-lure: _SKP6441,_SKP6446 (gold-olive back)
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: black gold olive back top view]

@@ -78,6 +78,22 @@ depth_mode: fixed-dive
 > - 4 same-viewpoint shots treated as 4 lures
 > - color candidates (session 4, unverified): Chartreuse Sexy Shad, Chart Shad
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive-chartreuse back with scale pattern]

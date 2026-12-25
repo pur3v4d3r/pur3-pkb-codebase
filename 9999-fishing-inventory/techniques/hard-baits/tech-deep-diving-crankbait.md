@@ -49,6 +49,8 @@ baits_in_vault: 25
 claim_count: 89
 ai_claim_count: 9
 source_count: 9
+filter_season: summer
+filter_clarity: stained
 ---
 # Deep-Diving Crankbait
 
@@ -65,6 +67,69 @@ source_count: 9
 > - seasons: [[moc-season-summer|summer]], [[moc-season-winter|winter]]
 > - depth: 15 to 30 ft
 > - cover: open-water, rock, wood
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ● summer ○    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+│ Cover         open-water, rock, wood                         │
+│ Forage        -                                              │
+└──────────────────────────────────────────────────────────────┘
+
+Depth (ft)  0    5    10   15   20
+            |    |    |    |    |
+            ···············█████
+            15 to 30 ft (scale stops at 20)
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Bait not reaching bottom on short casts"| A0["Make a long cast to allow the bait to dive and run along the bottom."]
+  Q -->|"Bass following but not striking the bait"| A1["Speed up then slow down the retrieve to trigger an instinctive strike."]
+  Q -->|"Bait deflecting off cover without bites"| A2["Cast past the target to hit the sweet spot mid-retrieve for more strikes."]
+  Q -->|"Bogging down in weeds over submerged vegetation"| A3["Use heavy line to prevent the crankbait from diving too deep."]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

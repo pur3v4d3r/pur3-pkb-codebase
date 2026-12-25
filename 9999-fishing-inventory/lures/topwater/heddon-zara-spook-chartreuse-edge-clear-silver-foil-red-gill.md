@@ -69,6 +69,22 @@ depth_mode: surface
 > - color candidates (session 4, unverified): Clear
 > - size: standard 4.5 in accepted by user (S5)
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ████████████░░░░░░  good
+stained  ██████░░░░░░░░░░░░  situational
+clear    ████████████░░░░░░  good
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: chartreuse edge clear silver foil red gill]

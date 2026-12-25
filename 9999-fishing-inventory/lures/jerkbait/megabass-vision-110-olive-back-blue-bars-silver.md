@@ -72,6 +72,22 @@ depth_mode: suspending-fixed
 > - possible-same-lure: _SKP6371,_SKP6372 (top view amber/olive vs side view blue-barred; bars and olive head are consistent)
 > - color candidates (session 4, unverified): Killer Kawaguchi, Kohoku Reaction
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Water fit
+
+```text
+REGIONAL FIT BY WATER COLOR (north Florida)
+
+tannic   ██████░░░░░░░░░░░░  situational
+stained  ████████████░░░░░░  good
+clear    ██████████████████  strong
+```
+
+*General-practice rating from model traits and color family, not a tested result.*
+<!-- VISUALS-END -->
+
 ## Identification
 
 [**Colorway**:: olive head, translucent blue/black barred back, silver sides]

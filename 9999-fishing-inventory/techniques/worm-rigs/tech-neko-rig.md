@@ -54,6 +54,8 @@ baits_in_vault: 0
 claim_count: 85
 ai_claim_count: 15
 source_count: 6
+filter_season: pre-spawn
+filter_clarity: clear
 ---
 # Neko Rig
 
@@ -70,6 +72,66 @@ source_count: 6
 > - seasons: [[moc-season-pre-spawn|pre-spawn]], [[moc-season-post-spawn|post-spawn]], [[moc-season-summer|summer]], [[moc-season-fall|fall]], [[moc-season-winter|winter]]
 > - water: clear, stained
 > - cover: docks, laydowns, stumps, rock, points, ledges, grass-edges, flats
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ● pre-spawn ○ spawn ● post-spawn ● summer ●    │
+│               fall ● winter                                  │
+│ Water         ○ tannic ● stained ○ muddy ● clear             │
+│ Cover         docks, laydowns, stumps, rock, points, ledges, │
+│               grass-edges, flats                             │
+│ Forage        -                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Bass swims toward you, line zips through water"| A0["Set the hook immediately using a reel set rather than a sweeping motion"]
+  Q -->|"Bass are locked to the bottom"| A1["Use a heavier weight to reach the bottom quickly and target fish effectively"]
+  Q -->|"Water is stained or muddy"| A2["Stop fishing the Neko rig as it is a visual technique and ineffective here"]
+  Q -->|"Bass are suspending in the water column"| A3["Let the lightly weighted rig sink to spiral and undulate to prompt strikes"]
+  Q -->|"Bass are near dock pilings or boulder fields"| A4["Use aggressive hops near the cover to trigger strikes"]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

@@ -48,6 +48,8 @@ baits_in_vault: 0
 claim_count: 52
 ai_claim_count: 15
 source_count: 8
+filter_season: winter
+filter_clarity: stained
 ---
 # Slow-Sink Shad (Suicide Shad Style)
 
@@ -59,6 +61,65 @@ source_count: 8
 [**Family**:: Swimbaits and Flukes]
 [**Baits-in-vault**:: 0]
 [**Cited-claims**:: 52]
+
+<!-- VISUALS-START -->
+## Visual summary
+
+### When to throw it
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│ WHEN TO THROW IT                                             │
+├──────────────────────────────────────────────────────────────┤
+│ Seasons       ○ pre-spawn ○ spawn ○ post-spawn ○ summer ○    │
+│               fall ○ winter                                  │
+│ Water         ○ tannic ○ stained ○ muddy ○ clear             │
+│ Cover         grass-edges, docks, wood, rock                 │
+│ Forage        shad                                           │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### On the water
+
+```mermaid
+flowchart LR
+  Q{"What are you seeing?"}
+  Q -->|"Water is gin clear and sun is high"| A0["Use translucent colors with flake to match conditions"]
+  Q -->|"Water is stained or light is low"| A1["Switch to solid colors like black, white, or chartreuse"]
+  Q -->|"Bass are keyed in on small baitfish"| A2["Use a finesse paddle tail to match the small forage"]
+  Q -->|"Bass are feeding on medium-sized forage"| A3["Upsize to a 4-6 inch mid-size paddle tail swimbait"]
+  Q -->|"Bass are slow and lethargic in winter"| A4["Fish deeper with a slower, more deliberate retrieve"]
+```
+
+*AI-drawn from this note's claims and checked by a second model.*
+
+### Is today a match?
+
+```meta-bind
+INPUT[select(option(pre-spawn), option(spawn), option(post-spawn), option(summer), option(fall), option(winter), title(Season)):filter_season]
+```
+
+```meta-bind
+INPUT[select(option(tannic), option(stained), option(muddy), option(clear), title(Water)):filter_clarity]
+```
+
+```dataviewjs
+const c = dv.current();
+const has = (a, v) => Array.from(a || []).includes(v);
+const s = has(c.seasons, c.filter_season), w = has(c.clarities, c.filter_clarity);
+dv.paragraph(`Season ${c.filter_season}: **${s ? "listed" : "not listed"}** | Water ${c.filter_clarity}: **${w ? "listed" : "not listed"}** for this technique.`);
+```
+
+### Lures I own for it
+
+```dataviewjs
+const cats = Array.from(dv.current().model_categories || []);
+const models = dv.pages("#fishing/lure-model").where(p => cats.includes(p.subcategory) || cats.includes(p.category));
+if (!models.length) dv.paragraph("No photographed models for this technique yet.");
+else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.total_quantity, "desc").map(p =>
+  [p.file.link, p.total_quantity, `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`, p.buoyancy]));
+```
+<!-- VISUALS-END -->
 
 ## Rigging and setup
 

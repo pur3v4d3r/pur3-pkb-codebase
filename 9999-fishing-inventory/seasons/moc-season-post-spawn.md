@@ -21,6 +21,36 @@ link-related:
 > [!abstract] How to read this
 > Sourced regional notes first, then what my own box offers for this phase. Phases follow water temperature and fish behavior, not calendar months.
 
+<!-- VISUALS-START -->
+## Visual summary
+
+### Where this sits in the year
+
+```text
+pre-spawn  →  spawn  →  [POST-SPAWN]
+  →  summer  →  fall  →  winter
+```
+
+### Techniques listed for this phase, by family
+
+```chart
+type: bar
+labels: ["worm-rigs", "hard-baits", "swimbaits-flukes", "creature-craw-small-baits", "wire-baits-frogs", "jigs-heavy-cover"]
+series:
+  - title: "Techniques"
+    data: [9, 6, 4, 3, 2, 1]
+beginAtZero: true
+width: 80%
+```
+
+```dataviewjs
+const phase = dv.current().file.name.replace("moc-season-", "");
+const t = dv.pages("#fishing/technique").where(p => Array.from(p.seasons || []).includes(phase));
+dv.table(["Technique", "Water", "Depth ft"], t.sort(p => p.family).map(p =>
+  [p.file.link, Array.from(p.clarities || []).join(", "), `${p.depth_min_ft ?? "?"}-${p.depth_max_ft ?? "?"}`]));
+```
+<!-- VISUALS-END -->
+
 ## Sourced regional notes
 
 _No cited regional note for this phase yet._
