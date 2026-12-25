@@ -152,7 +152,7 @@ class TestDiagramSchema:
         d = Diagram(
             diagram_type="ascii",
             caption="  My Caption  ",
-            content="A --> B",
+            content="A --> B --> C",
         )
         assert d.caption == "My Caption"
 

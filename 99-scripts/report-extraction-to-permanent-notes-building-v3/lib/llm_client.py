@@ -343,6 +343,9 @@ class OllamaClient(AbstractContextManager["OllamaClient"]):
                 "num_ctx": chosen_ctx,
             },
         }
+        think = getattr(self, "think", None)  # opt-in; None keeps Ollama's default
+        if think is not None:
+            body["think"] = think
 
         payload = self._post_with_retries(f"{self.url}/api/chat", body)
         raw_text = self._extract_message(payload)

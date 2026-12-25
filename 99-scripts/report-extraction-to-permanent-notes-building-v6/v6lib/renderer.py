@@ -524,6 +524,8 @@ def render_note(
     today: dt.date,
     outline_contract: str,
     elaborate_contract: str,
+    omit_empty_links: bool = False,
+    no_figures: bool = False,
 ) -> str:
     """Render frontmatter + body as a single string (the final file content)."""
     fm = render_frontmatter(
@@ -532,6 +534,10 @@ def render_note(
         outline_contract=outline_contract,
         elaborate_contract=elaborate_contract,
     )
+    if omit_empty_links:
+        fm = re.sub(r'(?m)^[a-z-]+:\n  - "\[\[\]\]"\n', "", fm)
+    if no_figures:
+        elaborate = elaborate.model_copy(update={"key_figures": []})
     body = render_body(bundle, outline, elaborate)
     return f"{fm}\n\n{body}"
 

@@ -72,6 +72,7 @@ modified: '2026-12-20'
 
 ## Techniques
 
+- [[moc-fishing-permanent-notes|Fishing permanent notes]] (concept notes)
 - [[moc-fishing-techniques|Fishing Techniques]] (54 technique deep dives in 6 families)
 - [[dashboard-which-technique|Which technique now]], [[dashboard-technique-baits|Technique to baits]], [[dashboard-inventory-pending|Inventory pending]], [[guide-technique-by-conditions|Technique by conditions]], [[guide-technique-glossary|Technique glossary]]
 - [[moc-catalog-baits|Catalog baits]] (owned, not yet inventoried manufacturer lines)

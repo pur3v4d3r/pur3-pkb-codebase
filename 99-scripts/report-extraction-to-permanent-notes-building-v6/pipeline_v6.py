@@ -136,6 +136,8 @@ def convert_one_v6(
     bypass_cache: bool,
     today: dt.date,
     no_gate: bool,
+    omit_empty_links: bool = False,
+    no_figures: bool = False,
 ) -> V6Result:
     """Run two-pass elaboration + render + atomic write for one bundle.
 
@@ -198,6 +200,8 @@ def convert_one_v6(
             today=today,
             outline_contract=prompts.OUTLINE_CONTRACT_VERSION,
             elaborate_contract=prompts.ELABORATE_CONTRACT_VERSION,
+            omit_empty_links=omit_empty_links,
+            no_figures=no_figures,
         )
     except Exception as e:  # noqa: BLE001
         return V6Result(
@@ -241,6 +245,8 @@ def process_bundles(
     bypass_cache: bool,
     today: dt.date,
     no_gate: bool,
+    omit_empty_links: bool = False,
+    no_figures: bool = False,
 ) -> tuple[list[V6Result], V6Stats]:
     """Sequentially process every bundle. Returns ``(results, stats)``."""
     results: list[V6Result] = []
@@ -255,6 +261,7 @@ def process_bundles(
                     b, client, output_dir,
                     model=model, mode=mode, dry_run=dry_run,
                     bypass_cache=bypass_cache, today=today, no_gate=no_gate,
+                    omit_empty_links=omit_empty_links, no_figures=no_figures,
                 )
             except KeyboardInterrupt:
                 raise
@@ -389,6 +396,14 @@ def build_parser() -> argparse.ArgumentParser:
                    help=f"Ollama model (default: {config_v3.LLM_MODEL_SYNTHESIZE}).")
     p.add_argument("--no-gate", action="store_true",
                    help="Disable LLM worthiness gate (always run Pass B).")
+    p.add_argument("--omit-empty-links", action="store_true",
+                   help="Leave out frontmatter link fields that have no target.")
+    p.add_argument("--no-figures", action="store_true",
+                   help="Never write a Key Figures section (no invented people).")
+    p.add_argument("--no-think", action="store_true",
+                   help="Send think=false to Ollama (for thinking models such as qwen3).")
+    p.add_argument("--timeout", type=float, default=None,
+                   help="Per-request timeout in seconds (default: config value).")
     p.add_argument("--report-runs", type=Path, default=None,
                    help="Write a JSON audit log of all per-bundle outcomes.")
     p.add_argument("--strict", action="store_true",
@@ -478,9 +493,11 @@ def main(argv: list[str] | None = None) -> int:
             model=args.model,
             url=config_v3.OLLAMA_URL,
             cache_dir=config_v3.LLM_CACHE_DIR,
-            timeout_s=config_v3.LLM_REQUEST_TIMEOUT_S,
+            timeout_s=args.timeout or config_v3.LLM_REQUEST_TIMEOUT_S,
             max_retries=config_v3.LLM_MAX_RETRIES,
         ) as client:
+            if args.no_think:
+                client.think = False
             try:
                 results, stats = process_bundles(
                     bundles,
@@ -492,6 +509,8 @@ def main(argv: list[str] | None = None) -> int:
                     bypass_cache=args.bypass_cache,
                     today=today,
                     no_gate=args.no_gate,
+                    omit_empty_links=args.omit_empty_links,
+                    no_figures=args.no_figures,
                 )
             except OllamaUnavailableError as e:
                 logger.error("Ollama unreachable mid-run: %s", e); return 6

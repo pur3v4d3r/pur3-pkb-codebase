@@ -772,7 +772,7 @@ def _fix_mermaid_content(content: str) -> str:
 
     # ── Fix 11: split one-liner — diagram-type header from first node ─────────
     content = re.sub(
-        r"^((?:flowchart|graph|sequenceDiagram|classDiagram|stateDiagram-v2?|erDiagram)\s*\S*)\s+",
+        r"^((?:flowchart|graph|sequenceDiagram|classDiagram|stateDiagram-v2|stateDiagram|erDiagram)(?:[ \t]+(?:TB|TD|BT|RL|LR))?)[ \t]+(?!(?:TB|TD|BT|RL|LR)\b)",
         r"\1\n",
         content,
     )
@@ -1186,6 +1186,14 @@ def build_parser() -> argparse.ArgumentParser:
         help=f"Ollama model name (default: {DEFAULT_MODEL})",
     )
     parser.add_argument(
+        "--no-think", action="store_true",
+        help="Send think=false to Ollama (for thinking models such as qwen3).",
+    )
+    parser.add_argument(
+        "--timeout", type=float, default=None,
+        help="Per-request timeout in seconds.",
+    )
+    parser.add_argument(
         "-n", "--dry-run", action="store_true",
         help="Run LLM and print what would be written; make no file changes.",
     )
@@ -1276,6 +1284,10 @@ def main(argv: list[str] | None = None) -> int:
             model=args.model,
             cache_dir=config_v3.LLM_CACHE_DIR,
         )
+        if args.timeout:
+            client.timeout_s = args.timeout
+        if args.no_think:
+            client.think = False
     except Exception as e:
         logger.error("Failed to initialise Ollama client: %s", e)
         return 6

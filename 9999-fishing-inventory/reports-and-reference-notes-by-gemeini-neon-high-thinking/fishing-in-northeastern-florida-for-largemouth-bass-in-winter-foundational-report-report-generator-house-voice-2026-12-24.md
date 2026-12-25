@@ -89,10 +89,10 @@ treatment-type: foundational-analytical
 core-concepts: ["Florida Bass Thermal Physiology", "Cold-Front Barometric Mechanics", "Tidal St. Johns Hydrodynamics", "Pre-Spawn Staging Corridors"]
 key-distinctions: ["Florida Bass (M. salmoides) vs. Largemouth Bass (M. nigricans)", "Thermal Stabilization vs. Deep Dormancy", "Pre-Front Feeding Window vs. Post-Front Lockjaw"]
 prerequisites: ["[[florida-bass-taxonomy]]", "[[ectothermic-metabolism]]", "[[tannic-water-optics]]"]
-related: ["[[st-johns-river-tidal-dynamics]]", "[[rodman-reservoir]]", "[[submerged-aquatic-vegetation]]", "[[suspending-jerkbaits]]", "[[fwc-freshwater-regulations]]"]
+related: ["[[st-johns-river-tidal-dynamics]]", "[[loc-rodman-reservoir|rodman-reservoir]]", "[[submerged-aquatic-vegetation]]", "[[tech-suspending-jerkbait|suspending-jerkbaits]]", "[[fwc-freshwater-regulations]]"]
 broader: ["[[freshwater-angling-ecology]]"]
-narrower: ["[[post-front-grass-punching]]", "[[rodman-reservoir-shiner-tactics]]"]
-see-also: ["[[transfer-of-learning]]", "[[tackle-inventory-moc]]"]
+narrower: ["[[tech-punching|post-front-grass-punching]]", "[[wild-golden-shiners|rodman-reservoir-shiner-tactics]]"]
+see-also: ["[[transfer-of-learning]]", "[[moc-fishing-tackle-inventory|tackle-inventory-moc]]"]
 builds-on: ["[[florida-coastal-plain-hydrology]]"]
 enables: ["[[northeastern-florida-spring-spawn-transition]]"]
 
@@ -364,7 +364,7 @@ This behavioral shutdown is not merely folklore handed down at boat ramps, nor i
 > A transient period of sharply depressed feeding aggression and tightened cover orientation in black bass lasting roughly 24 to 48 hours after a cold front passes, characterized by rising barometric pressure, bright cloudless skies, northerly winds, and cooling surface layers.
 > **Boundary:** Does not mean bass cease all feeding permanently or evacuate shallow basins entirely; juvenile fish and tightly pinned adults will still strike slow, intrusive presentations placed directly inside their micro-sanctuaries.
 > **Report-Specific Significance:** Explains why anglers who keep power-fishing open flats after a front blank out, while those who shift to protected dark cover, shell beds, and ultra-slow retrieves continue to intercept fish.
-> **See also:** [[cold-front-physiology]], [[barometric-pressure-effects]], [[post-front-grass-punching]]
+> **See also:** [[cold-front-physiology]], [[barometric-pressure|barometric-pressure-effects]], [[tech-punching|post-front-grass-punching]]
 
 To understand where bass retreat during these post-frontal shocks, one must examine the thermal architecture of Florida's shallow basins. Unlike deep northern highland reservoirs where a bass can drop vertically twenty to forty feet into a stable thermal layer, most Northeastern Florida lakes and river backwaters are shallow bowls where ten feet qualifies as deep water and five feet serves as the operational midrange. Shallow water loses heat rapidly under dry north winds and radiative night cooling. Consequently, any localized feature that buffers thermal swing—a dredged basin or canal cut whose extra vertical volume resists rapid cooling, a south-facing shoreline shielded from northerly wind shear while absorbing full afternoon sun, a dark tannic backwater whose dissolved organic pigments capture solar radiation near the surface, or a thick floating canopy of matted hydrilla and hyacinth trapping a slightly warmer pocket beneath—becomes an ecological magnet.
 
@@ -463,7 +463,7 @@ When an Arctic front slams surface temperatures downward, attention must shift t
 > The transitional zone linking deeper winter thermal refuges (dredged cuts, river channels, outside weed edges) to shallow, wind-protected spawning flats (canals, pocket coves, hard-bottom sandbars), occupied by maturing bass when water temperatures approach 60°F.
 > **Boundary:** Distinct from active spawning beds (typically triggered more heavily as warming trends push temperatures toward the upper 60s°F and 70s°F, especially around full moons), though Florida's protracted December–May window causes staging and bedding fish to overlap spatially.
 > **Report-Specific Significance:** Pinpoints the highest-percentage winter locations—canal mouths, oxbow entrances, and inside channel turns—where migrating fish stack sequentially across January and February.
-> **See also:** [[pre-spawn-staging-corridors]], [[submerged-aquatic-vegetation]], [[shell-bed-microhabitats]]
+> **See also:** [[pre-spawn-staging|pre-spawn-staging-corridors]], [[submerged-aquatic-vegetation]], [[shell-bed-microhabitats]]
 
 Tracing the pre-spawn migration pathway reveals why residential and drainage canal mouths hold legendary status across Florida winter fisheries. A canal system simultaneously delivers protection from blistering north winds, darker solar-absorbing bottom sediments, and direct access to shallow dead-end spawning pockets. Rather than charging straight to the back of a canal during December, bass queue along the mouth and midrange ledges (roughly four to six feet deep), advancing inward during three-day warming trends and dropping back to the mouth's dredged edge whenever the next cold front hits. When a sustained warm spell lifts water temperatures toward the 70s°F in sync with a winter full moon, that staged population surges onto beds in rapid waves, creating the classic Florida scenario where pre-spawn, spawning, and early post-spawn bass coexist within a hundred yards of one another.
 
@@ -528,7 +528,7 @@ A distinct hallmark of Florida winter angling is that surface lures never fully 
 > A reaction-strike technique in which a lipless crankbait or bladed jig is intentionally allowed to contact the upper tips of submerged vegetation before being snapped free with a sharp rod pop, simulating a startled baitfish or crayfish breaking cover.
 > **Boundary:** Requires braided line or low-stretch fluorocarbon and crisp, living submerged grass; fails in filamentous slime algae or dead matted muck where hooks foul rather than rip cleanly.
 > **Report-Specific Significance:** Serves as the primary bridge allowing Northeastern Florida anglers to cover vast pre-spawn grass flats efficiently without abandoning cold-water strike triggers.
-> **See also:** [[lipless-crankbait-grass-ripping]], [[suspending-jerkbaits]], [[tannic-water-optics]]
+> **See also:** [[tech-lipless-crankbait|lipless-crankbait-grass-ripping]], [[tech-suspending-jerkbait|suspending-jerkbaits]], [[tannic-water-optics]]
 
 > [!example] **Three-Rod Winter Bank & Boat Rotation**
 > A streamlined winter setup for Northeastern Florida waters covers every frontal phase without deck clutter: (1) a medium-action casting or spinning rod spooled with 10–12 lb fluorocarbon carrying a suspending jerkbait (such as a Megabass Vision 110 in natural shad or gold-flash for stained water) for grass edges and dock lanes; (2) a medium-heavy moderate-fast rod carrying a 1/2 oz lipless crankbait or bladed jig in red-craw or black-blue to rip submerged hydrilla and probe shell beds; and (3) a heavy-action rod with braided line rigged with either a lightly weighted junebug stickbait/ribbon-tail worm or a pegged punching rig to dissect cypress knees, canal laydowns, and floating mats when post-front glare clamps down.
@@ -652,19 +652,19 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 > A 24-to-48-hour suppression of largemouth feeding aggression following cold-front passage, associated with sharp barometric pressure increases, cloudless high-glare skies, northerly winds, and cooling surface layers.
 > **Boundary:** Represents depressed strike radius and heightened selectivity rather than complete cessation of feeding; juvenile fish and pinned adults remain catchable with slow, tight-to-cover presentations.
 > **Report-Specific Significance:** Dictates the tactical pivot from open-flat reaction baits to punched mats, cypress wood, canal cuts, and extended pause cadences.
-> **See also:** [[cold-front-physiology]], [[barometric-pressure-effects]], [[post-front-grass-punching]]
+> **See also:** [[cold-front-physiology]], [[barometric-pressure|barometric-pressure-effects]], [[tech-punching|post-front-grass-punching]]
 
 > [!definition] **Pre-Spawn Staging Corridor (Regional Fisheries Ecology)**
 > Transitional structural pathways—such as canal mouths, old river channels, oxbow entrances, and outside grass edges—where Florida bass congregate around 60°F before pushing onto shallow hard-bottom spawning flats.
 > **Boundary:** Distinct from active nesting beds (typically intensifying near 70°F warming trends and full moons), though individuals in both phases frequently overlap during Florida's December–May window.
 > **Report-Specific Significance:** Identifies the primary horizontal highways concentrating trophy females across January and February.
-> **See also:** [[pre-spawn-staging-corridors]], [[rodman-reservoir]], [[shell-bed-microhabitats]]
+> **See also:** [[pre-spawn-staging|pre-spawn-staging-corridors]], [[loc-rodman-reservoir|rodman-reservoir]], [[shell-bed-microhabitats]]
 
 > [!definition] **Tannic Water Clarity (Limnology / Coastal Plain Hydrology)**
 > Tea-colored, dark-stained freshwater coloration produced by dissolved organic tannins leaching from decaying cypress, pine, and peat vegetation, typically restricting underwater visibility to one to three feet.
 > **Boundary:** Distinct from muddy, sediment-laden turbidity caused by clay runoff or wind scour; tannic water remains organically clean even while appearing dark amber or root-beer colored.
 > **Report-Specific Significance:** Accelerates afternoon solar warming in shallow pockets while favoring high-contrast dark or bright-flash lure silhouettes.
-> **See also:** [[tannic-water-optics]], [[florida-coastal-plain-hydrology]], [[color-family-taxonomy]]
+> **See also:** [[tannic-water-optics]], [[florida-coastal-plain-hydrology]], [[guide-color-coverage|color-family-taxonomy]]
 
 > [!definition] **Tidal Current Seam (Estuarine Hydrodynamics)**
 > The velocity boundary formed where moving incoming or outgoing tidal water sweeps past a stationary obstruction (dock piling, creek point, eelgrass edge, cypress knee), creating a low-velocity downcurrent eddy beside a faster forage lane.
@@ -676,13 +676,13 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 > Dense surface rafts of matted hydrilla, water hyacinth, duckweed, water lettuce, or floating mud tussocks forming a thick overhead roof above open water pockets underneath.
 > **Boundary:** Must retain sufficient water depth and open cavities underneath to hold bass; solid vegetation rooted all the way to muck with zero sub-canopy clearance rarely holds trophy fish.
 > **Report-Specific Significance:** Functions as a post-frontal thermal and light-blocking sanctuary housing some of the largest winter bass in a basin.
-> **See also:** [[submerged-aquatic-vegetation]], [[post-front-grass-punching]], [[microhabitat-insulation]]
+> **See also:** [[submerged-aquatic-vegetation]], [[tech-punching|post-front-grass-punching]], [[microhabitat-insulation]]
 
 > [!definition] **Grass-Rip Deflection Trigger (Applied Lure Mechanics)**
 > Deliberately letting a lipless crankbait or bladed jig snag the upper stems of submerged vegetation before snapping it loose with a crisp rod pop to provoke a reflexive ambush strike.
 > **Boundary:** Effective over firm, living hydrilla, eelgrass, or peppergrass; ineffective in dead decaying slime that coats trebles on contact.
 > **Report-Specific Significance:** Enables efficient winter flat coverage by triggering reactionary bites from cold-water fish reluctant to chase steady retrieves.
-> **See also:** [[lipless-crankbait-grass-ripping]], [[bladed-jigs]], [[cold-water-lure-cadence]]
+> **See also:** [[tech-lipless-crankbait|lipless-crankbait-grass-ripping]], [[tech-bladed-jig|bladed-jigs]], [[cold-water-lure-cadence]]
 
 > [!definition] **Single-Trophy Bag Regulation (FWC 2026–2027)**
 > Florida's statewide black bass harvest limit permitting five black bass daily with no minimum length, capped at no more than one fish measuring 16 inches or longer per angler per day.
@@ -900,7 +900,7 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 ### 8.9 Expansion Topics for the PKB
 
 > [!further-exploration] **Recommended Follow-Up Reports for the Knowledge Graph**
-> > [!topic-idea] **[[st-johns-river-tidal-bass-guide]]**
+> > [!topic-idea] **[[st-johns-river-tidal-dynamics|st-johns-river-tidal-bass-guide]]**
 > > **Description:** Granular operational manual mapping tidal phase lags, brackish salinity boundaries, spring-run sanctuaries (Lake George / Salt Springs / Silver Glen), and dock/eelgrass lure rotations from Jacksonville to Palatka.
 > > **Connection to This Report:** Expands Section 3's tidal archetype into actionable river-mile execution.
 > > **Priority:** Critical
@@ -908,15 +908,15 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 > > **Prerequisites:** [[st-johns-river-tidal-dynamics]], [[fwc-freshwater-regulations]]
 > 
 > 
-> > [!topic-idea] **[[rodman-reservoir-drawdown-and-timber-ecology]]**
+> > [!topic-idea] **[[rodman-reservoir-drawdown|rodman-reservoir-drawdown-and-timber-ecology]]**
 > > **Description:** Traces the hydrological history of the Cross Florida Barge Canal, periodic Rodman drawdowns, Ocklawaha River restoration debates, and how submerged timber plus hydrilla dynamics shape its January–April trophy peak.
 > > **Connection to This Report:** Deepens Section 3's Rodman staging analysis with ecological and historical context.
 > > **Priority:** High
 > > **Suggested Report Type:** Historical-Genealogical Report
-> > **Prerequisites:** [[rodman-reservoir]], [[florida-coastal-plain-hydrology]]
+> > **Prerequisites:** [[loc-rodman-reservoir|rodman-reservoir]], [[florida-coastal-plain-hydrology]]
 > 
 > 
-> > [!topic-idea] **[[barometric-pressure-vs-photoperiod-in-black-bass]]**
+> > [!topic-idea] **[[barometric-pressure|barometric-pressure-vs-photoperiod-in-black-bass]]**
 > > **Description:** Stress-tests competing scientific explanations for post-frontal feeding suppression—swim-bladder barometric stress, acute UV light penetration, and shallow surface cooling—across peer-reviewed telemetry studies.
 > > **Connection to This Report:** Directly investigates the core unresolved debate identified in Appendix 8.3.
 > > **Priority:** High
@@ -924,12 +924,12 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 > > **Prerequisites:** [[cold-front-physiology]], [[ectothermic-metabolism]]
 > 
 > 
-> > [!topic-idea] **[[tannic-water-lure-optics-and-color-selection]]**
+> > [!topic-idea] **[[tannic-water-optics|tannic-water-lure-optics-and-color-selection]]**
 > > **Description:** Evaluates wavelength attenuation in dissolved-organic tannic water against bass cone photoreceptors (dichromatic/red-green sensitivity) to build an empirical lure-color matrix for dark Florida lakes.
 > > **Connection to This Report:** Provides rigorous optical grounding for Section 5's tannic color recommendations and ties directly into tackle inventory color-family tags.
 > > **Priority:** Medium
 > > **Suggested Report Type:** Comparative Architecture
-> > **Prerequisites:** [[tannic-water-optics]], [[color-family-taxonomy]]
+> > **Prerequisites:** [[tannic-water-optics]], [[guide-color-coverage|color-family-taxonomy]]
 > 
 > 
 
@@ -947,21 +947,21 @@ Genuine empirical gaps remain worth tracking in your own field logs. Controlled 
 > 
 > **Downstream Applications (Enables):**
 > * [[northeastern-florida-spring-spawn-transition]] — Directly extends the 60°F staging corridors mapped in Section 4 into the 70°F full-moon bedding waves and post-spawn shad spawns of February through May.
-> * [[tackle-inventory-moc]] — Feeds concrete winter-season metadata (frontal phase, tannic contrast, grass-ripping vs. punching role, pause tuning) directly into permanent lure notes across suspending jerkbait, crankbait, and topwater categories.
-> * [[post-front-grass-punching]] — Enables a dedicated technical breakdown of heavy braid, tungsten weights, hook-shank geometry, and mat-reading cues derived from Section 4's vegetative canopy mechanics.
+> * [[moc-fishing-tackle-inventory|tackle-inventory-moc]] — Feeds concrete winter-season metadata (frontal phase, tannic contrast, grass-ripping vs. punching role, pause tuning) directly into permanent lure notes across suspending jerkbait, crankbait, and topwater categories.
+> * [[tech-punching|post-front-grass-punching]] — Enables a dedicated technical breakdown of heavy braid, tungsten weights, hook-shank geometry, and mat-reading cues derived from Section 4's vegetative canopy mechanics.
 > * [[catch-and-release-physiology]] — Translates Section 6's winter handling principles into a standardized field checklist for protecting gravid pre-spawn females across cold and warm seasons.
 > 
 > 
 > **Lateral Connections (Mutual Enrichment):**
 > * [[st-johns-river-tidal-dynamics]] — Cross-pollinates with winter bass positioning by linking freshwater ambush seams to broader estuarine ecology, including winter striped bass and blue crab dynamics around Lake George.
-> * [[rodman-reservoir]] — Connects general shallow-water winter principles to one of Florida's flagship impounded timber fisheries, highlighting channel highways and wild shiner traditions.
+> * [[loc-rodman-reservoir|rodman-reservoir]] — Connects general shallow-water winter principles to one of Florida's flagship impounded timber fisheries, highlighting channel highways and wild shiner traditions.
 > * [[cold-front-physiology]] — Bridges applied angling logs with meteorological barometric tracking, refining predictive timing across all four seasons of Florida freshwater fishing.
 > * [[transfer-of-learning]] — Uses winter angling's regime-shift and pacing principles as a concrete exemplar for structural abstraction into non-angling complex systems.
 > 
 > 
 > **Strengthened Nodes:**
-> * [[suspending-jerkbaits]] — Enriched with Florida-specific winter pause calibrations (2–3s in 60s°F vs. 5–8s post-front) and grass-edge/dock-lane deployment mechanics.
-> * [[lipless-crankbait-grass-ripping]] — Strengthened by distinguishing crisp green hydrilla/peppergrass deflection triggers from fouling winter detritus.
+> * [[tech-suspending-jerkbait|suspending-jerkbaits]] — Enriched with Florida-specific winter pause calibrations (2–3s in 60s°F vs. 5–8s post-front) and grass-edge/dock-lane deployment mechanics.
+> * [[tech-lipless-crankbait|lipless-crankbait-grass-ripping]] — Strengthened by distinguishing crisp green hydrilla/peppergrass deflection triggers from fouling winter detritus.
 > * [[fwc-freshwater-regulations]] — Updated with 2026–2027 species designation wording (*M. salmoides*) alongside statewide 5-fish / 1 ≥16" limits and St. Johns estuarine licensing caveats.
 > * [[submerged-aquatic-vegetation]] — Expanded to differentiate submerged meadow edges (eelgrass, hydrilla, peppergrass) from overhead floating thermal canopies (hyacinth, duckweed, matted hydrilla).
 > 
