@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 import sqlite3
+import subprocess
 import sys
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from common import VAULT, clean_body, parse_note  # noqa: E402
 
 DATA = Path(r"D:\01-projects\fishing-inventory\pipeline\data")
 OUT = Path(r"D:\01-projects\fishing-inventory\app_pack")
+EMBED_PYTHON = Path(r"D:\01-projects\fishing-inventory\tools\litert-venv\Scripts\python.exe")
 DOC_DIRS = ["lures", "models", "catalog", "techniques", "locations", "guides", "seasons", "permanent-notes", "mocs"]
 ROOT_DOCS = ["moc-fishing-tackle-inventory", "moc-region-north-florida"]  # index notes kept outside mocs/
 SKIP_DOCS = {"guide-plugin-workflows", "guide-using-ai-and-quickadd", "template-trip-log"}  # Obsidian-only
@@ -162,7 +164,9 @@ def main():
     for f in wanted:
         shutil.copy2(images[f], img_out / f)
     size = sum(p.stat().st_size for p in img_out.iterdir()) + (OUT / "content.db").stat().st_size
-    print("version", version, counts, "images", len(wanted), "size_mb", round(size / 1e6, 1))
+    print("version", version, counts, "images", len(wanted), "size_mb", round(size / 1e6, 1), flush=True)
+    # the advisor's search index, task 1.4; its own environment because it needs the on-device model library
+    subprocess.run([str(EMBED_PYTHON), "-B", str(HERE / "52_embed_chunks.py")], check=True)
 
 
 if __name__ == "__main__":

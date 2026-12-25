@@ -8,6 +8,9 @@ Dry run by default; add --apply to write. Safe to run twice.
 - removed on the phone: marked inventory_status: retired. Nothing is ever deleted.
 - added on the phone: one intake note each under _private/phone-intake/ (gitignored: free text may name private spots),
   photo in _attachments/intake/ (gitignored). Identifying them is a later pipeline job.
+- logged catches: one trip log per day and water under _private/trips/ (gitignored: it holds your spots and positions),
+  same frontmatter as _templates/tpl-trip-log.md so the trip dashboard reads it. New catches are added to an existing
+  log; fields you fill in by hand are kept. A catch already imported is never rewritten.
 The zip is data from outside the vault: ids and slugs are checked before any path is built from them."""
 import argparse
 import json
@@ -72,6 +75,110 @@ def valid(field, value):
     if field == "inventory_status":
         return value in STATUSES
     return field in ("condition_notes", "my_notes") and len(value) < 10000
+
+
+CATCH_ID = re.compile(r"catch-[0-9a-f-]{36}\Z")
+
+
+def number(text, kind=float):
+    try:
+        return kind(text)
+    except (TypeError, ValueError):
+        return None
+
+
+def one_line(text):
+    return " ".join(str(text or "").split()).replace("<!--", "< !--")
+
+
+def import_catches(z, vault, catches, apply, done, conflicts, skipped):
+    """Group the backup's catches into trip logs by day and water. Text from the zip only reaches file names as a slug."""
+    trips, photos = vault / "_private" / "trips", vault / "_attachments" / "intake"
+    models = {}
+    for p in (vault / "lures").rglob("*.md"):
+        m = FM.match(p.read_text(encoding="utf8"))
+        if m:
+            models[p.stem] = (yaml.safe_load(m.group(1)) or {}).get("model_slug")
+    seen = {}
+    for p in trips.glob("*.md") if trips.exists() else []:
+        m = FM.match(p.read_text(encoding="utf8"))
+        for c in ((yaml.safe_load(m.group(1)) or {}).get("catch_ids") or []) if m else []:
+            seen[c] = p
+    names = set(z.namelist())
+    groups = {}
+    for c in sorted(catches, key=lambda c: str(c.get("at"))):
+        cid, day = str(c.get("id", "")), str(c.get("at", ""))[:10]
+        if not CATCH_ID.match(cid) or not re.match(r"\d{4}-\d\d-\d\d\Z", day):
+            skipped.append("catch with a bad id or date")
+            continue
+        photo = cid + ".jpg"
+        has_photo = "photos/" + photo in names
+        if apply and has_photo and not (photos / photo).exists():
+            photos.mkdir(parents=True, exist_ok=True)
+            (photos / photo).write_bytes(z.read("photos/" + photo))
+        if cid in seen:
+            old = seen[cid].read_text(encoding="utf8")
+            if catch_block(c, has_photo) not in old.replace("\r", ""):
+                conflicts.append("catch %s was already imported and has changed since (edit %s by hand)" % (day, seen[cid].name))
+            continue
+        water = str(c.get("water_slug") or "")
+        name = water if re.match(r"loc-[a-z0-9-]+\Z", water) else one_line(c.get("water_name")) or "unknown water"
+        slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:60] or "water"
+        groups.setdefault((day, slug, name), []).append((c, has_photo))
+
+    for (day, slug, name), rows in groups.items():
+        path = trips / ("%s-%s-phone.md" % (day, slug))
+        if path.exists():
+            text = path.read_text(encoding="utf8")
+            m = FM.match(text)
+            if not m:
+                skipped.append("%s has no readable frontmatter" % path.name)
+                continue
+            fm, body = yaml.safe_load(m.group(1)) or {}, text[m.end():]
+        else:
+            fm = {"type": "fishing-trip", "tags": ["fishing/trip/private"], "date": day, "water": name, "time_of_day": "",
+                  "clarity": "", "water_temp_f": None, "wind": "", "front_or_weather": "", "fish_caught": 0, "biggest_lb": None,
+                  "lures_used": [], "best_lure": "", "techniques_used": [], "best_technique": "", "what_worked": "",
+                  "what_did_not": "", "verify_next": ""}
+            body = "# Trip: %s, %s\n" % (name, day)
+        for c, has_photo in rows:
+            fm["fish_caught"] = (fm.get("fish_caught") or 0) + 1
+            fm.setdefault("catch_ids", []).append(c["id"])
+            ounces = number(c.get("weight_oz"), int)
+            if ounces is not None and round(ounces / 16, 2) >= (fm.get("biggest_lb") or 0):
+                fm["biggest_lb"] = round(ounces / 16, 2)
+                fm["best_lure"] = models.get(c.get("item_slug")) or fm.get("best_lure") or ""
+            model = models.get(c.get("item_slug"))
+            technique = str(c.get("technique") or "").removeprefix("tech-")
+            for key, value in (("lures_used", model), ("techniques_used", technique if re.match(r"[a-z0-9-]+\Z", technique) else None)):
+                if value and value not in (fm.get(key) or []):
+                    fm[key] = (fm.get(key) or []) + [value]
+            fm["clarity"] = fm.get("clarity") or str(c.get("clarity") or "")
+            body = body.rstrip() + "\n\n" + catch_block(c, has_photo) + "\n"
+            done.append("catch: %s %s%s" % (day, name, " (with photo)" if has_photo else ""))
+        if apply:
+            trips.mkdir(parents=True, exist_ok=True)
+            path.write_text("---\n%s---\n%s" % (yaml.safe_dump(fm, sort_keys=False, allow_unicode=True), body), encoding="utf8")
+
+
+def catch_block(c, has_photo):
+    ounces = number(c.get("weight_oz"), int)
+    size = ["%d lb %d oz" % divmod(ounces, 16)] if ounces is not None else []
+    if c.get("length_in"):
+        size.append("%s in" % one_line(c["length_in"]))
+    lines = ["## %s %s" % (str(c.get("at", ""))[11:16], one_line(c.get("species")) or "Fish")]
+    for label, value in (("Size", ", ".join(size)), ("Lure", one_line(c.get("lure"))), ("Technique", one_line(c.get("technique"))),
+                         ("Water color", one_line(c.get("clarity")))):
+        if value:
+            lines.append("- %s: %s" % (label, value))
+    lat, lon = number(c.get("lat")), number(c.get("lon"))
+    if lat is not None and lon is not None:
+        lines.append("- Position: %.5f, %.5f" % (lat, lon))
+    if c.get("notes"):
+        lines.append("\n" + str(c["notes"]).replace("\r", "").replace("<!--", "< !--").strip())
+    if has_photo:
+        lines.append("\n![[%s.jpg]]" % c["id"])
+    return "\n".join(lines)
 
 
 def main():
@@ -148,6 +255,9 @@ def main():
                     photos.mkdir(parents=True, exist_ok=True)
                     with z.open("photos/" + photo) as src, open(photos / photo, "wb") as dst:
                         shutil.copyfileobj(src, dst)
+
+    with zipfile.ZipFile(args.backup) as z:
+        import_catches(z, vault, data.get("catch_log", []), args.apply, done, conflicts, skipped)
 
     if args.apply:
         for slug, text in texts.items():
