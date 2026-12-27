@@ -115,14 +115,8 @@ callout_count: "48"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-  - name: "Tri-Modal Nocturnal Intercept Framework"
-    type: "theoretical-integration"
-    epistemic_status: "well-motivated-synthesis"
-    validation_needed: true
-  - name: "Trout Creek Five-Zone Longitudinal Gradient Model"
-    type: "methodological-innovation"
-    epistemic_status: "well-motivated-synthesis"
-    validation_needed: true
+  - "Tri-Modal Nocturnal Intercept Framework | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Trout Creek Five-Zone Longitudinal Gradient Model | type: methodological-innovation | epistemic status: well-motivated-synthesis | validation needed: yes"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
@@ -130,10 +124,9 @@ review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-  high: ["[[Winter-Largemouth-Bass-Northeast-Florida]]", "[[Hardbait-Acoustics]]"]
-  medium: ["[[Kayak-Stealth-Positioning]]", "[[Tidal-Current-Dynamics]]"]
-  exploratory: ["[[Sensory-Ecology]]", "[[Transfer-of-Learning]]"]
+connection-strength-high: ["[[Winter-Largemouth-Bass-Northeast-Florida]]", "[[Hardbait-Acoustics]]"]
+connection-strength-medium: ["[[Kayak-Stealth-Positioning]]", "[[Tidal-Current-Dynamics]]"]
+connection-strength-exploratory: ["[[Sensory-Ecology]]", "[[Transfer-of-Learning]]"]
 ---
 
 

@@ -4,9 +4,9 @@
 # ═══════════════════════════════════════════════════════════════
 title: "Fishing Northeastern Florida for Largemouth Bass Using Jigs: Sensory Ecology, Hydrodynamic Architecture, and Tactile Inquiry in Coastal Plain Waters"
 aliases:
-* "NE Florida Bass Jig Fishing Foundational Report"
-* "Northeastern Florida Largemouth Bass Jigging"
-* "Blackwater and Tidal Bass Jig Systems"
+  - "NE Florida Bass Jig Fishing Foundational Report"
+  - "Northeastern Florida Largemouth Bass Jigging"
+  - "Blackwater and Tidal Bass Jig Systems"
 type: permanent-note
 status: evergreen
 confidence: high
@@ -14,13 +14,13 @@ confidence: high
 # CLASSIFICATION
 # ═══════════════════════════════════════════════════════════════
 tags:
-* permanent-note
-* foundational-report
-* academic-synthesis
-* freshwater-angling/jig-fishing
-* ecology/northeast-florida
-* empirical-research
-* evidence-based
+  - permanent-note
+  - foundational-report
+  - academic-synthesis
+  - freshwater-angling/jig-fishing
+  - ecology/northeast-florida
+  - empirical-research
+  - evidence-based
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
@@ -98,18 +98,18 @@ series_tier: "Tier 1: Foundations"
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 appendix_sections_included:
-* lexicon
-* key_figures
-* conceptual_tensions
-* references
-* methodology_note
-* argument_maps
-* practical_protocols
-* spaced_repetition_seeds
-* expansion_topics
-* pkb_connections
-* cross_report_navigation
-* quality_self_assessment
+  - lexicon
+  - key_figures
+  - conceptual_tensions
+  - references
+  - methodology_note
+  - argument_maps
+  - practical_protocols
+  - spaced_repetition_seeds
+  - expansion_topics
+  - pkb_connections
+  - cross_report_navigation
+  - quality_self_assessment
 lexicon_term_count: "10"
 reference_count: "10"
 flashcard_seed_count: "10"
@@ -120,29 +120,19 @@ callout_count: "64"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-* name: "Triad of Optical-Acoustic-Mechanical Compensation"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Tidal-Cover Phase Matrix for Blackwater Jigs"
-type: "novel-construct"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Extended Tactile-Proprioceptive Loop in Jig Presentation"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
+  - "Triad of Optical-Acoustic-Mechanical Compensation | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Tidal-Cover Phase Matrix for Blackwater Jigs | type: novel-construct | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Extended Tactile-Proprioceptive Loop in Jig Presentation | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
-## review-frequency: quarterly
+review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-high: ["[[st-johns-river]]", "[[aquatic-cover-archetypes]]", "[[bass-vision]]", "[[tackle-selection]]"]
-medium: ["[[cold-front-physiology]]", "[[optimal-foraging-theory]]", "[[catch-and-release-physiology]]"]
-exploratory: ["[[trophy-fishery-management]]", "[[aquatic-herbicide-treatment]]"]
+connection-strength-high: ["[[st-johns-river]]", "[[aquatic-cover-archetypes]]", "[[bass-vision]]", "[[tackle-selection]]"]
+connection-strength-medium: ["[[cold-front-physiology]]", "[[optimal-foraging-theory]]", "[[catch-and-release-physiology]]"]
+connection-strength-exploratory: ["[[trophy-fishery-management]]", "[[aquatic-herbicide-treatment]]"]
 ---
 
 

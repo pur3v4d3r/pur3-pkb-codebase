@@ -136,14 +136,8 @@ callout_count: "64"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-  - name: "Tri-Zone Longitudinal Stratification Model of Trout Creek"
-    type: "theoretical-integration"
-    epistemic_status: "well-motivated-synthesis"
-    validation_needed: true
-  - name: "Thermal-Tidal Overlap Matrix for Kayak Launch Choreography"
-    type: "methodological-innovation"
-    epistemic_status: "well-motivated-synthesis"
-    validation_needed: true
+  - "Tri-Zone Longitudinal Stratification Model of Trout Creek | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Thermal-Tidal Overlap Matrix for Kayak Launch Choreography | type: methodological-innovation | epistemic status: well-motivated-synthesis | validation needed: yes"
 
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
@@ -152,10 +146,9 @@ review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-  high: ["[[winter-bass-tactics]]", "[[st-johns-river-tidal-dynamics]]", "[[kayak-bass-fishing]]"]
-  medium: ["[[tannic-water-optics]]", "[[dock-fishing]]"]
-  exploratory: ["[[northeastern-florida-spring-spawn-transition]]"]
+connection-strength-high: ["[[winter-bass-tactics]]", "[[st-johns-river-tidal-dynamics]]", "[[kayak-bass-fishing]]"]
+connection-strength-medium: ["[[tannic-water-optics]]", "[[dock-fishing]]"]
+connection-strength-exploratory: ["[[northeastern-florida-spring-spawn-transition]]"]
 ---
 
 

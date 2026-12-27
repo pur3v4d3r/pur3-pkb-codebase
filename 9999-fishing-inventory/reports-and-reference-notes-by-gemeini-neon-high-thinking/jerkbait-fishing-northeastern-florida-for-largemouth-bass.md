@@ -4,9 +4,9 @@
 # ═══════════════════════════════════════════════════════════════
 title: "The Suspended Interruption: A Foundational Analysis of Jerkbait Angling for Largemouth Bass in Northeastern Florida"
 aliases:
-* "Northeastern Florida Jerkbait Bass Fishing"
-* "Hard Jerkbait Angling in Northeast Florida"
-* "Suspending Jerkbait Ecology and Mechanics in Florida Waters"
+  - "Northeastern Florida Jerkbait Bass Fishing"
+  - "Hard Jerkbait Angling in Northeast Florida"
+  - "Suspending Jerkbait Ecology and Mechanics in Florida Waters"
 type: permanent-note
 status: evergreen
 confidence: high
@@ -15,15 +15,15 @@ confidence: high
 # ═══════════════════════════════════════════════════════════════
 tags:
 # Content Type
-* permanent-note
-* foundational-report
-* academic-synthesis
+  - permanent-note
+  - foundational-report
+  - academic-synthesis
 # Domain (hierarchical)
-* "freshwater-angling/jerkbait-tactics"
-* "fisheries-ecology/northeast-florida"
+  - "freshwater-angling/jerkbait-tactics"
+  - "fisheries-ecology/northeast-florida"
 # Methodology
-* mixed-empirical-theoretical
-* evidence-based
+  - mixed-empirical-theoretical
+  - evidence-based
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
@@ -101,18 +101,18 @@ series_tier: "Tier 1: Foundations"
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 appendix_sections_included:
-* lexicon
-* key_figures
-* conceptual_tensions
-* references
-* methodology_note
-* argument_maps
-* practical_protocols
-* spaced_repetition_seeds
-* expansion_topics
-* pkb_connections
-* cross_report_navigation
-* quality_self_assessment
+  - lexicon
+  - key_figures
+  - conceptual_tensions
+  - references
+  - methodology_note
+  - argument_maps
+  - practical_protocols
+  - spaced_repetition_seeds
+  - expansion_topics
+  - pkb_connections
+  - cross_report_navigation
+  - quality_self_assessment
 lexicon_term_count: "10"
 reference_count: "10"
 flashcard_seed_count: "10"
@@ -123,29 +123,19 @@ callout_count: "78"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-* name: "The Kinematic Arrest Threshold"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "The Tidal-Thermal Window Matrix"
-type: "novel-construct"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Ecological Coupling as Attentional Discipline"
-type: "theoretical-integration"
-epistemic_status: "speculative-proposal"
-validation_needed: true
+  - "The Kinematic Arrest Threshold | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "The Tidal-Thermal Window Matrix | type: novel-construct | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Ecological Coupling as Attentional Discipline | type: theoretical-integration | epistemic status: speculative-proposal | validation needed: yes"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
-## review-frequency: quarterly
+review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-high: ["[[winter-bass-tactics]]", "[[lure-action-mechanics]]", "[[st-johns-river]]"]
-medium: ["[[optimal-foraging-theory]]", "[[tackle-selection]]", "[[catch-and-release-physiology]]"]
-exploratory: ["[[transfer-of-learning]]", "[[lure-conditioning]]"]
+connection-strength-high: ["[[winter-bass-tactics]]", "[[lure-action-mechanics]]", "[[st-johns-river]]"]
+connection-strength-medium: ["[[optimal-foraging-theory]]", "[[tackle-selection]]", "[[catch-and-release-physiology]]"]
+connection-strength-exploratory: ["[[transfer-of-learning]]", "[[lure-conditioning]]"]
 ---
 
 

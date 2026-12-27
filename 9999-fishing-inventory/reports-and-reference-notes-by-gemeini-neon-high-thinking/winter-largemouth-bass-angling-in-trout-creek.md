@@ -4,9 +4,9 @@
 # ═══════════════════════════════════════════════════════════════
 title: "Winter Kayak Bass Fishing on Trout Creek, Northeastern Florida: Tidal Blackwater Hydrology, Spatial Geomorphology, and Cold-Season Presentation Systems"
 aliases:
-* "Trout Creek Winter Kayak Bass Fishing"
-* "Winter Largemouth Bass Tactics for Trout Creek"
-* "Trout Creek St. Augustine Winter Fishing Report"
+  - "Trout Creek Winter Kayak Bass Fishing"
+  - "Winter Largemouth Bass Tactics for Trout Creek"
+  - "Trout Creek St. Augustine Winter Fishing Report"
 type: permanent-note
 status: evergreen
 confidence: high
@@ -15,16 +15,16 @@ confidence: high
 # ═══════════════════════════════════════════════════════════════
 tags:
 # Content Type
-* permanent-note
-* foundational-report
-* academic-synthesis
+  - permanent-note
+  - foundational-report
+  - academic-synthesis
 # Domain (hierarchical)
-* "fishing/winter-bass"
-* "ecology/tidal-blackwater"
-* "angling/kayak-tactics"
+  - "fishing/winter-bass"
+  - "ecology/tidal-blackwater"
+  - "angling/kayak-tactics"
 # Methodology
-* mixed-methods
-* evidence-based
+  - mixed-methods
+  - evidence-based
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
@@ -102,18 +102,18 @@ series_tier: "Tier 2: Watershed-Specific Operational Reference"
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 appendix_sections_included:
-* lexicon
-* key_figures
-* conceptual_tensions
-* references
-* methodology_note
-* argument_maps
-* practical_protocols
-* spaced_repetition_seeds
-* expansion_topics
-* pkb_connections
-* cross_report_navigation
-* quality_self_assessment
+  - lexicon
+  - key_figures
+  - conceptual_tensions
+  - references
+  - methodology_note
+  - argument_maps
+  - practical_protocols
+  - spaced_repetition_seeds
+  - expansion_topics
+  - pkb_connections
+  - cross_report_navigation
+  - quality_self_assessment
 lexicon_term_count: "10"
 reference_count: "10"
 flashcard_seed_count: "10"
@@ -124,25 +124,18 @@ callout_count: "64"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-* name: "Four-Zone Trout Creek Geomorphological Gradient"
-type: "methodological-innovation"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Dual-Threshold Cold-Tannic Sensory Matrix"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
+  - "Four-Zone Trout Creek Geomorphological Gradient | type: methodological-innovation | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Dual-Threshold Cold-Tannic Sensory Matrix | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
-## review-frequency: quarterly
+review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-high: ["[[winter-bass-tactics]]", "[[st-johns-river-tidal-dynamics]]", "[[kayak-bass-fishing]]"]
-medium: ["[[tannic-water-optics]]", "[[optimal-foraging-theory]]"]
-exploratory: ["[[northeastern-florida-spring-spawn-transition]]"]
+connection-strength-high: ["[[winter-bass-tactics]]", "[[st-johns-river-tidal-dynamics]]", "[[kayak-bass-fishing]]"]
+connection-strength-medium: ["[[tannic-water-optics]]", "[[optimal-foraging-theory]]"]
+connection-strength-exploratory: ["[[northeastern-florida-spring-spawn-transition]]"]
 ---
 
 

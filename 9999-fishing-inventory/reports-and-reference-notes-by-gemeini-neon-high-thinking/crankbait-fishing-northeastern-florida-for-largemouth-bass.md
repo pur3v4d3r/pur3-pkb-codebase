@@ -4,9 +4,9 @@
 # ═══════════════════════════════════════════════════════════════
 title: "Crankbait Angling for Largemouth Bass in Northeastern Florida: Hydrodynamics, Sensory Ecology, and Coastal-Plain Systems"
 aliases:
-* "Northeastern Florida Crankbait Bass Fishing"
-* "NE Florida Largemouth Bass Crankbait Report"
-* "Coastal-Plain Crankbait Ecology and Mechanics"
+  - "Northeastern Florida Crankbait Bass Fishing"
+  - "NE Florida Largemouth Bass Crankbait Report"
+  - "Coastal-Plain Crankbait Ecology and Mechanics"
 type: permanent-note
 status: evergreen
 confidence: high
@@ -14,14 +14,14 @@ confidence: high
 # CLASSIFICATION
 # ═══════════════════════════════════════════════════════════════
 tags:
-* permanent-note
-* foundational-report
-* academic-synthesis
-* "freshwater-angling/crankbait-mechanics"
-* "fisheries-ecology/northeast-florida"
-* "sensory-biology/centrarchid-predation"
-* mixed-evidence
-* evidence-based
+  - permanent-note
+  - foundational-report
+  - academic-synthesis
+  - "freshwater-angling/crankbait-mechanics"
+  - "fisheries-ecology/northeast-florida"
+  - "sensory-biology/centrarchid-predation"
+  - mixed-evidence
+  - evidence-based
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
@@ -99,18 +99,18 @@ series_tier: "Tier 1: Foundations"
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 appendix_sections_included:
-* lexicon
-* key_figures
-* conceptual_tensions
-* references
-* methodology_note
-* argument_maps
-* practical_protocols
-* spaced_repetition_seeds
-* expansion_topics
-* pkb_connections
-* cross_report_navigation
-* quality_self_assessment
+  - lexicon
+  - key_figures
+  - conceptual_tensions
+  - references
+  - methodology_note
+  - argument_maps
+  - practical_protocols
+  - spaced_repetition_seeds
+  - expansion_topics
+  - pkb_connections
+  - cross_report_navigation
+  - quality_self_assessment
 lexicon_term_count: "9"
 reference_count: "10"
 flashcard_seed_count: "10"
@@ -121,29 +121,19 @@ callout_count: "78"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-* name: "Tri-Axial Sensory Envelope Model for Tannic Crankbait Predation"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Hydrodynamic Instability-Override Hypothesis in Vegetated Low-Gradient Systems"
-type: "novel-construct"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Impedance-Matched Crankbait Tackle Coupling Framework"
-type: "methodological-innovation"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: false
+  - "Tri-Axial Sensory Envelope Model for Tannic Crankbait Predation | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Hydrodynamic Instability-Override Hypothesis in Vegetated Low-Gradient Systems | type: novel-construct | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Impedance-Matched Crankbait Tackle Coupling Framework | type: methodological-innovation | epistemic status: well-motivated-synthesis | validation needed: no"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
-## review-frequency: quarterly
+review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-high: ["[[st-johns-river]]", "[[lure-action-mechanics]]", "[[tannic-water-optics]]"]
-medium: ["[[winter-bass-tactics]]", "[[catch-and-release-physiology]]"]
-exploratory: ["[[transfer-of-learning]]", "[[trophy-fishery-management]]"]
+connection-strength-high: ["[[st-johns-river]]", "[[lure-action-mechanics]]", "[[tannic-water-optics]]"]
+connection-strength-medium: ["[[winter-bass-tactics]]", "[[catch-and-release-physiology]]"]
+connection-strength-exploratory: ["[[transfer-of-learning]]", "[[trophy-fishery-management]]"]
 ---
 
 

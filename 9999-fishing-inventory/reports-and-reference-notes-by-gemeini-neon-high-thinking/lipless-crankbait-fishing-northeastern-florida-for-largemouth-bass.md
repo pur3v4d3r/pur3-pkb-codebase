@@ -4,9 +4,9 @@
 # ═══════════════════════════════════════════════════════════════
 title: "Fishing Northeastern Florida for Largemouth Bass Using a Lipless Crankbait: Hydrodynamics, Sensory Ecology, and Grass-Deflection Mechanics"
 aliases:
-* "NE Florida Lipless Crankbait Foundational Report"
-* "Lipless Crankbait Fishing in Northeastern Florida"
-* "Hydrodynamics and Ecology of Lipless Crankbaits for Florida Bass"
+  - "NE Florida Lipless Crankbait Foundational Report"
+  - "Lipless Crankbait Fishing in Northeastern Florida"
+  - "Hydrodynamics and Ecology of Lipless Crankbaits for Florida Bass"
 type: permanent-note
 status: evergreen
 confidence: high
@@ -15,16 +15,16 @@ confidence: high
 # ═══════════════════════════════════════════════════════════════
 tags:
 # Content Type
-* permanent-note
-* foundational-report
-* academic-synthesis
+  - permanent-note
+  - foundational-report
+  - academic-synthesis
 # Domain (hierarchical)
-* freshwater-angling/lure-mechanics
-* freshwater-ecology/northeast-florida
-* fish-physiology/sensory-biology
+  - freshwater-angling/lure-mechanics
+  - freshwater-ecology/northeast-florida
+  - fish-physiology/sensory-biology
 # Methodology
-* mixed-methods
-* evidence-based
+  - mixed-methods
+  - evidence-based
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
@@ -102,18 +102,18 @@ series_tier: "Tier 1: Foundations"
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 appendix_sections_included:
-* lexicon
-* key_figures
-* conceptual_tensions
-* references
-* methodology_note
-* argument_maps
-* practical_protocols
-* spaced_repetition_seeds
-* expansion_topics
-* pkb_connections
-* cross_report_navigation
-* quality_self_assessment
+  - lexicon
+  - key_figures
+  - conceptual_tensions
+  - references
+  - methodology_note
+  - argument_maps
+  - practical_protocols
+  - spaced_repetition_seeds
+  - expansion_topics
+  - pkb_connections
+  - cross_report_navigation
+  - quality_self_assessment
 lexicon_term_count: "10"
 reference_count: "10"
 flashcard_seed_count: "10"
@@ -124,29 +124,19 @@ callout_count: "54"
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
 original_contributions:
-* name: "Tri-Modal Sensory Convergence Envelope in Tannic Grass Fisheries"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Elastic-Impulse Rip-Out Model for Submerged Aquatic Vegetation"
-type: "novel-construct"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
-* name: "Compliant Leverage Damping Framework for Exposed Treble Retention"
-type: "theoretical-integration"
-epistemic_status: "well-motivated-synthesis"
-validation_needed: true
+  - "Tri-Modal Sensory Convergence Envelope in Tannic Grass Fisheries | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Elastic-Impulse Rip-Out Model for Submerged Aquatic Vegetation | type: novel-construct | epistemic status: well-motivated-synthesis | validation needed: yes"
+  - "Compliant Leverage Damping Framework for Exposed Treble Retention | type: theoretical-integration | epistemic status: well-motivated-synthesis | validation needed: yes"
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
-## review-frequency: quarterly
+review-frequency: quarterly
 mastery-stage: budding
 importance: "high"
 foundational-for-future-learning: true
-connection-strength:
-high: ["[[winter-bass-tactics]]", "[[st-johns-river]]", "[[grass-contact-deflection-trigger]]", "[[rattle-acoustics]]"]
-medium: ["[[chatterbait-fishing]]", "[[tackle-selection]]", "[[rodman-reservoir-drawdown]]"]
-exploratory: ["[[transfer-of-learning]]", "[[optimal-foraging-theory]]", "[[lure-conditioning]]"]
+connection-strength-high: ["[[winter-bass-tactics]]", "[[st-johns-river]]", "[[grass-contact-deflection-trigger]]", "[[rattle-acoustics]]"]
+connection-strength-medium: ["[[chatterbait-fishing]]", "[[tackle-selection]]", "[[rodman-reservoir-drawdown]]"]
+connection-strength-exploratory: ["[[transfer-of-learning]]", "[[optimal-foraging-theory]]", "[[lure-conditioning]]"]
 ---
 
 
