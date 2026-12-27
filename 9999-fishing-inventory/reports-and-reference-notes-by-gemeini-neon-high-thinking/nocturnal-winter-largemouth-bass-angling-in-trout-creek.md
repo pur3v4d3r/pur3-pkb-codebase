@@ -10,7 +10,6 @@ aliases:
 type: permanent-note
 status: evergreen
 confidence: high
-
 # ═══════════════════════════════════════════════════════════════
 # CLASSIFICATION
 # ═══════════════════════════════════════════════════════════════
@@ -24,13 +23,11 @@ tags:
   - tactical-fieldwork/kayak-angling
   - mixed-methodology
   - evidence-based
-
 # ═══════════════════════════════════════════════════════════════
 # TEMPORAL
 # ═══════════════════════════════════════════════════════════════
 created: "2026-12-26"
 updated: "2026-12-26"
-
 # ═══════════════════════════════════════════════════════════════
 # DOCUMENT IDENTIFICATION (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
@@ -41,26 +38,22 @@ doc_modified: "2026-12-26"
 author: "AI Knowledge Architect — Single-Pass Foundational Synthesis"
 house_voice: "Examined Witness"
 house_voice_version: "1.0.0"
-
 # ═══════════════════════════════════════════════════════════════
 # CLASSIFICATION & DISCOVERY
 # ═══════════════════════════════════════════════════════════════
 primary_domain: "Freshwater Angling & Ichthyological Ecology"
 secondary_domains: ["Blackwater Estuarine Hydrology", "Sensory Neurobiology", "Kayak Tactical Positioning"]
 knowledge_level: "comprehensive foundational treatment"
-
 # ═══════════════════════════════════════════════════════════════
 # QUALITY & STATUS
 # ═══════════════════════════════════════════════════════════════
 maturity: "highly developed"
-
 # ═══════════════════════════════════════════════════════════════
 # REASONING ARCHITECTURE
 # ═══════════════════════════════════════════════════════════════
 reasoning_tier: "Tier 1: Foundational Understanding"
 reasoning_methods: ["Analytical exposition", "Spatial satellite cartography", "Sensory-ecological modeling", "Cross-domain synthesis"]
 reasoning_technique: "Single-pass layered chain-of-density with satellite terrain integration"
-
 # ═══════════════════════════════════════════════════════════════
 # EPISTEMIC & VALIDATION
 # ═══════════════════════════════════════════════════════════════
@@ -68,7 +61,6 @@ epistemic_status: "well-established"
 validation_methods: ["Peer-reviewed ichthyology", "Regional fisheries management literature", "Direct satellite imagery analysis", "Hydrodynamic mechanics"]
 factual_verification: "Grounded in established centrarchid biology, Lower St. Johns hydrology, and uploaded satellite cartography"
 hallucination_check: true
-
 # ═══════════════════════════════════════════════════════════════
 # SOURCE & ATTRIBUTION
 # ═══════════════════════════════════════════════════════════════
@@ -77,7 +69,6 @@ source-type: academic-synthesis
 research-base: "mixed"
 evidence-quality: "high"
 key-researchers: ["Keith A. Jones", "Steven J. Cooke", "David P. Philipp", "Sheryl Coombs", "Buck Perry"]
-
 # ═══════════════════════════════════════════════════════════════
 # CONTENT CHARACTERISTICS
 # ═══════════════════════════════════════════════════════════════
@@ -86,7 +77,6 @@ complexity-level: advanced-practitioner
 target-audience: "Advanced kayak anglers; ecological autodidacts; Northeast Florida bass specialists"
 depth-level: comprehensive
 treatment-type: foundational-analytical
-
 # ═══════════════════════════════════════════════════════════════
 # KNOWLEDGE GRAPH INTEGRATION
 # ═══════════════════════════════════════════════════════════════
@@ -99,7 +89,6 @@ narrower: ["[[Trout-Creek-St-Johns-County]]"]
 see-also: ["[[Transfer-of-Learning]]", "[[Metacognition]]", "[[Sensory-Ecology]]"]
 builds-on: ["[[Winter-Largemouth-Bass-Northeast-Florida]]"]
 enables: ["[[Nocturnal-Tidal-Creek-Field-Protocols]]"]
-
 # ═══════════════════════════════════════════════════════════════
 # APPENDIX & DENSITY TRACKING (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
@@ -122,7 +111,6 @@ flashcard_seed_count: "10"
 expansion_topic_count: "5"
 wiki_link_count: "58"
 callout_count: "48"
-
 # ═══════════════════════════════════════════════════════════════
 # ORIGINAL CONTRIBUTIONS (Pipeline-Compatible)
 # ═══════════════════════════════════════════════════════════════
@@ -135,7 +123,6 @@ original_contributions:
     type: "methodological-innovation"
     epistemic_status: "well-motivated-synthesis"
     validation_needed: true
-
 # ═══════════════════════════════════════════════════════════════
 # PERSONAL KNOWLEDGE MANAGEMENT
 # ═══════════════════════════════════════════════════════════════
