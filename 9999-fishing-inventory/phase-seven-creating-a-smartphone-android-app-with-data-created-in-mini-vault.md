@@ -76,4 +76,25 @@ I have a project that Im working on, its a min-vault for Obsidian that is an inv
   - `D:\10_pur3v4d3r's-vault\.github\agents\pkb-script-builder-agent.md`
   - `D:\10_pur3v4d3r's-vault\.github\agents\pkb-scripting-architect.md`
   - `D:\10_pur3v4d3r's-vault\.github\agents\prompt-multiple-agents-prompt-engineering-20260107025078.md`
-  - `
+  
+
+## ADDING IN KNOT TYING GUIDES FOR FISHING KNOTS
+- The app should include a section for knot tying guides, allowing users to learn and reference various fishing knots [as-many-as-we-can-find-step-by-step-images-for]. This section should include step-by-step instructions, diagrams/images for tying different types of knots used in fishing. I should be able to search for specific knots and save my favorite ones for quick access.
+  - The knot tying guides should also include tips and best practices for tying knots effectively, as well as information on which knots are best suited for different fishing scenarios and types of fish.
+  - We will need to download images from online, they must be step by step images for guidence of tying the knots.
+  - It needs the ability to potentially add in animated assets from another app if I get permission, **NOTE**: I have emailed the *"Knots 3D"* creator for permission. In the mean time just have the knot tying guides link to each of the knots in the *"Knots 3D"* app.
+
+
+## ADDITONAL FEATURES
+- [x] **Weather Integration**: The app should provide real-time weather updates and forecasts for the user's current location, helping them plan their fishing trips more effectively. This feature can include information on temperature, wind speed, precipitation, and other relevant weather conditions that may affect fishing.
+- [x] **Regulations and Licensing**: The app should include information on local fishing regulations and licensing requirements for the user's location. This feature can help users stay compliant with local laws and avoid fines or penalties while fishing.
+- [x] **Analytics and Insights**: The app can include analytics features that provide users with insights into their fishing habits, such as the types of lures used, success rates for different techniques, and patterns in their fishing trips. This information can help users make informed decisions and improve their fishing strategies over time.
+- **Integration with External APIs**: The app can integrate with external APIs to provide additional functionality and data sources. This can include APIs for weather data, fishing reports, mapping services, and other relevant information that can enhance the user's fishing experience.
+- **Integration with Mapping and Navigation Services**: The app can integrate with mapping and navigation services to provide users with directions to fishing spots, access to maps of local waterways, and information on nearby amenities such as bait shops and boat ramps. This feature can enhance the user's fishing experience by providing valuable location-based information.
+
+
+## FIXING AND ADDING NEW FEATURES
+Two thing I want to fix something and add a  new feature. to the fishing app.
+
+- First, under the library button on the home screen and then under concept notes. Some of these notes use the mermaid diagramming syntax to create visual representations of concepts. I want to add a feature that allows users to view these mermaid diagrams directly within the app, rendering them as interactive diagrams that can be zoomed in and out, and potentially edited or annotated by the user.
+- Second, I would like to have a button somewere, possibly on each of the water-ways home page, that allows me top take a pictures of the waterway and save thenm to that waterway as visual reference for later use. This feature can enhance the user's fishing experience by providing a visual record of the waterway, allowing them to track changes over time and reference specific locations for future fishing trips. It could also be cool to use a vision model to analyze the photo and provide information about the waterway, such as identifying fish species present, water conditions, and any potential hazards or points of interest. This feature can enhance the user's fishing experience by providing valuable insights based on visual data captured in real-time. But im not sure how well that could work.
