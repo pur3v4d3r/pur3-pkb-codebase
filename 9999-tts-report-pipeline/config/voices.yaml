@@ -1,0 +1,37 @@
+# engine: kokoro  -> voice is a preset name
+# engine: design  -> Qwen3-TTS VoiceDesign writes a new voice from 'describe'
+# engine: clone   -> Qwen3-TTS copies the voice in 'ref' (path relative to the vault root)
+
+kokoro-emma:
+  engine: kokoro
+  voice: bf_emma
+
+kokoro-isabella:
+  engine: kokoro
+  voice: bf_isabella
+
+design-british:
+  engine: design
+  describe: >-
+    A woman in her thirties with a British English accent. Warm, low-pitched and
+    slightly husky. Speaks clearly and unhurriedly, like an engaging documentary
+    narrator who enjoys the subject.
+
+design-australian:
+  engine: design
+  describe: >-
+    A woman in her early thirties with a natural Australian English accent. Warm,
+    relaxed and clear, mid-to-low pitch. Speaks at a steady, unhurried pace, like
+    a friendly expert explaining something to a keen listener.
+
+clone-sophia:
+  engine: clone
+  ref: "99-scripts/reports-to-tts/samples/voice_preview_sophia - young australian female.mp3"
+
+clone-raspy-02:
+  engine: clone
+  ref: "99-scripts/reports-to-tts/samples/voice_preview_raspy-women-02.mp3"
+
+clone-raspy-03:
+  engine: clone
+  ref: "99-scripts/reports-to-tts/samples/voice_preview_raspy-women-03.mp3"

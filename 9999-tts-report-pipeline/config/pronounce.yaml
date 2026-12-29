@@ -1,0 +1,13 @@
+# Fixes that only suit one engine, applied just before speaking.
+
+kokoro:      # [word](/phonemes/) spells out the sounds
+  "Micropterus salmoides": "[Micropterus salmoides](/mIkɹˈɒptəɹəs salmˈYdiːz/)"
+  "Micropterus nigricans": "[Micropterus nigricans](/mIkɹˈɒptəɹəs nˈɪɡɹɪkanz/)"
+  "M. salmoides": "[M. salmoides](/ˈɛm salmˈYdiːz/)"
+  "M. nigricans": "[M. nigricans](/ˈɛm nˈɪɡɹɪkanz/)"
+  "Micropterus": "[Micropterus](/mIkɹˈɒptəɹəs/)"
+
+qwen:        # respellings; capitalised Bass is said as the fish more often
+  "bass": "Bass"
+  "Micropterus salmoides": "my-CROP-ter-us sal-MOY-deez"
+  "Micropterus nigricans": "my-CROP-ter-us NY-grih-kanz"

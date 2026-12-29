@@ -1,0 +1,92 @@
+# Listening profile. Edit freely; audio is only re-rendered for text that changes.
+
+paths:
+  data: 'D:\01-projects\tts-report-pipeline'          # models, voices, work files, audio
+  reports: '../9999-fishing-inventory/reports-and-reference-notes-by-gemeini-neon-high-thinking'
+
+llm:                      # used only for tables and ASCII diagrams
+  host: 'http://127.0.0.1:11434'
+  model: 'qwen3.8:27b'
+  temperature: 0.2
+  num_ctx: 8192
+
+voice: kokoro-emma        # picked at the 2026-12-27 audition
+speed: 1.0
+
+pauses_ms:
+  paragraph: 550
+  sentence_split: 220     # between clips when one paragraph is split
+  list_item: 350
+  before_heading: {1: 1500, 2: 1500, 3: 1100, 4: 900}
+  after_heading: 700
+  around_callout: 800
+  quiz_answer: 3500       # thinking time between flashcard question and answer
+
+# 'run.py check' reports a word on the left if it is heard as one on the right.
+watch_words:
+  bass: [base, bays, boss, bank, based]
+
+# Qwen voices copy a short recording. Recording this line first, and checking that it was
+# said correctly, teaches them the fish. Every word in watch_words should appear in it.
+primer: >-
+  The largemouth Bass is patient in winter. A Florida Bass holds near the grass,
+  and when the sun warms the bank, the Bass begin to feed.
+retries: 4                # re-record a clip this many times if a watched word is wrong
+
+earcons: true             # soft chime before major sections
+max_clip_chars: 450
+loudness_lufs: -16
+bitrate: '80k'
+
+# Headings whose whole section is not read (matched anywhere in the heading, any case).
+skip_sections:
+  - references
+  - methodology
+  - quality self-assessment
+  - connections to the pkb
+  - pkb connections
+  - cross-report navigation
+  - expansion topics
+  - related topics
+  - integration & expansion
+  - table of contents
+  - document metadata
+  - completion summary
+
+# Callouts. 'skip' = never read. 'quiz' = question, pause, answer.
+# Any other text is the spoken label placed before the callout's title.
+callouts:
+  cite: skip
+  navigation: skip
+  connections-and-links: skip
+  quality-assessment: skip
+  further-exploration: skip
+  topic-idea: skip
+  methodology-and-sources: skip
+  flashcard: quiz
+  definition: Definition
+  key-claim: Key claim
+  warning: Warning
+  example: Example
+  person: Key figure
+  claude-insight: Insight
+  original-synthesis: Original synthesis
+  section-summary: ''
+  reflection: ''
+  situation-model: ''
+  schema-activation: Before we begin
+  far-transfer: Far transfer
+  tension: Open tension
+  open-question: Open question
+  failure-mode: Failure mode
+  field-note: Field note
+  checklist: Checklist
+  protocol: Protocol
+  decision-tree: Decision guide
+  diagram: ''
+  scenario: Scenario
+  debate: Debate
+  abstract: ''
+
+# Bold-labelled lines inside a callout that are dropped.
+skip_callout_fields: [source, difficulty, tags, recommended sections]
