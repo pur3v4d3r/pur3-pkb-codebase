@@ -5,7 +5,14 @@
 > Report Naming Convention -> [INSERT-KEYWORD-HERE]-[SEASON-HERE]-kayak-ne-florida-foundational-report
 
 
-squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-crankbait-reports-gemeini-neon-high
+> GIthub Commit Message Naming Convention -> chatterbait-suspending-jerkbait-walking-bait-bluegill-pattern-crankbait-reports-gemeini-neon-high
+
+Can you fix the YMAL in these Reports if it needs it?
+
+`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\bluegill-pattern-crankbait-winter-kayak-ne-florida-foundational-report.md`
+`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\chatterbait-winter-kayak-ne-florida-foundational-report.md`
+`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\suspending-jerkbait-winter-kayak-ne-florida-foundational-report.md`
+`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\walking-bait-winter-kayak-ne-florida-foundational-report.md`
 
 
 
@@ -31,7 +38,7 @@ squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-cr
 - [ ] Micro Crankbait
 - [ ] Crawfish Pattern Crankbait
 - [ ] Shad Pattern Crankbait
-- [ ] Bluegill Pattern Crankbait
+- [x] Bluegill Pattern Crankbait
 
 ### Jigs
 - [x] Swim Jig
@@ -39,8 +46,8 @@ squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-cr
 - [ ] Finesse Jig
 - [ ] Casting Jig
 - [ ] Structure Jig
-- [ ] Hack Attack Jig
-- [ ] Chatterbait (Bladed Jig)
+- [x] Hack Attack Jig
+- [x] Chatterbait (Bladed Jig)
 - [ ] Punching Jig
 - [ ] Flipping Jig
 - [ ] Arkie Jig
@@ -56,7 +63,7 @@ squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-cr
 ### Jerkbait
 - [ ] Vision 110
 - [ ] SP Pointer
-- [ ] Suspending Jerkbait
+- [x] Suspending Jerkbait
 - [ ] Floating Jerkbait
 - [ ] Sinking Jerkbait
 - [ ] Shallow Jerkbait
@@ -70,7 +77,7 @@ squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-cr
 - [ ] Hollow Body Frog
 - [ ] Popping Frog
 - [ ] Toad (Buzzing Frog)
-- [ ] Walking Bait
+- [x] Walking Bait
 - [ ] Popper
 - [ ] Buzzbait
 - [ ] Prop Bait
@@ -589,7 +596,7 @@ squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-cr
 Run the Foundational Report Prompt below using these inputs.
 
 ```
-TOPIC KEYWORD: [Flat-Sided Crankbait]
+TOPIC KEYWORD: [Bluegill Pattern Crankbait]
 SEASON OR CONDITIONS: [Winter]
 EXTRA ANGLE OR QUESTIONS: [none]
 ```
