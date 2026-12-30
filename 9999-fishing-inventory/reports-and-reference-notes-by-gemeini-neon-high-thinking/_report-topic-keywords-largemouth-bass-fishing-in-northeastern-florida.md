@@ -2,555 +2,566 @@
 
 > **Already have a report:** Crankbaits (general), Lipless Crankbait, Jerkbaits (general), Jigs (general), Trout Creek (winter, night), Rodman Reservoir (winter kayak), Lake Santa Fe (winter kayak).
 
+> Report Naming Convention -> [INSERT-KEYWORD-HERE]-[SEASON-HERE]-kayak-ne-florida-foundational-report
+
+
+squarebill-crankbait-swim-0jig-football-jig-medium-diving-crankbait-flatsided-crankbait-reports-gemeini-neon-high
+
+
+
+
+-winter-kayak-ne-florida-foundational-report
+
+
 ## BAIT TYPES AND TECHNIQUES
 
 ### Crankbait
-- Squarebill Crankbait
-- Lipless Crankbait
-- Medium Diving Crankbait
-- Deep Diving Crankbait
-- Circuit Board Bill Crankbait
-- Flat-Sided Crankbait
-- Balsa Crankbait
-- Silent Crankbait
-- Rattling Crankbait
-- Wake Bait Crankbait
-- Shallow Diving Crankbait
-- Suspending Crankbait
-- Micro Crankbait
-- Crawfish Pattern Crankbait
-- Shad Pattern Crankbait
-- Bluegill Pattern Crankbait
+- [x] Squarebill Crankbait
+- [x] Lipless Crankbait
+- [x] Medium Diving Crankbait
+- [ ] Deep Diving Crankbait
+- [ ] Circuit Board Bill Crankbait
+- [x] Flat-Sided Crankbait
+- [ ] Balsa Crankbait
+- [ ] Silent Crankbait
+- [ ] Rattling Crankbait
+- [ ] Wake Bait Crankbait
+- [ ] Shallow Diving Crankbait
+- [ ] Suspending Crankbait
+- [ ] Micro Crankbait
+- [ ] Crawfish Pattern Crankbait
+- [ ] Shad Pattern Crankbait
+- [ ] Bluegill Pattern Crankbait
 
 ### Jigs
-- Swim Jig
-- Football Jig
-- Finesse Jig
-- Casting Jig
-- Structure Jig
-- Hack Attack Jig
-- Chatterbait (Bladed Jig)
-- Punching Jig
-- Flipping Jig
-- Arkie Jig
-- Grass Jig
-- Skipping Jig
-- Hair Jig
-- Bucktail Jig
-- Marabou Jig
-- Ned Rig Jig
-- Jig Trailers
-- Jig Skirt Colors
+- [x] Swim Jig
+- [x] Football Jig
+- [ ] Finesse Jig
+- [ ] Casting Jig
+- [ ] Structure Jig
+- [ ] Hack Attack Jig
+- [ ] Chatterbait (Bladed Jig)
+- [ ] Punching Jig
+- [ ] Flipping Jig
+- [ ] Arkie Jig
+- [ ] Grass Jig
+- [ ] Skipping Jig
+- [ ] Hair Jig
+- [ ] Bucktail Jig
+- [ ] Marabou Jig
+- [ ] Ned Rig Jig
+- [ ] Jig Trailers
+- [ ] Jig Skirt Colors
 
 ### Jerkbait
-- Vision 110
-- SP Pointer
-- Suspending Jerkbait
-- Floating Jerkbait
-- Sinking Jerkbait
-- Shallow Jerkbait
-- Deep Diving Jerkbait
-- Rip Bait
-- Soft Jerkbait (Fluke)
-- Magnum Jerkbait
-- Minnow Bait Twitching
+- [ ] Vision 110
+- [ ] SP Pointer
+- [ ] Suspending Jerkbait
+- [ ] Floating Jerkbait
+- [ ] Sinking Jerkbait
+- [ ] Shallow Jerkbait
+- [ ] Deep Diving Jerkbait
+- [ ] Rip Bait
+- [ ] Soft Jerkbait (Fluke)
+- [ ] Magnum Jerkbait
+- [ ] Minnow Bait Twitching
 
 ### Topwater
-- Hollow Body Frog
-- Popping Frog
-- Toad (Buzzing Frog)
-- Walking Bait
-- Popper
-- Buzzbait
-- Prop Bait
-- Wake Bait
-- Plopper Style Bait
-- Floating Worm
-- Weightless Fluke on Top
-- Topwater Mouse and Rat
+- [ ] Hollow Body Frog
+- [ ] Popping Frog
+- [ ] Toad (Buzzing Frog)
+- [ ] Walking Bait
+- [ ] Popper
+- [ ] Buzzbait
+- [ ] Prop Bait
+- [ ] Wake Bait
+- [ ] Plopper Style Bait
+- [ ] Floating Worm
+- [ ] Weightless Fluke on Top
+- [ ] Topwater Mouse and Rat
 
 ### Swimbait / Glidebait
-- Paddle Tail Swimbait
-- Weighted Hook Swimbait
-- Swimbait on a Jighead
-- Line Through Swimbait
-- Hard Jointed Swimbait
-- Glide Bait
-- Magnum Swimbait
-- Small Swimbait
-- Bluegill Swimbait
-- Shiner Imitation Swimbait
-- Underspin
+- [ ] Paddle Tail Swimbait
+- [ ] Weighted Hook Swimbait
+- [ ] Swimbait on a Jighead
+- [ ] Line Through Swimbait
+- [ ] Hard Jointed Swimbait
+- [ ] Glide Bait
+- [ ] Magnum Swimbait
+- [ ] Small Swimbait
+- [ ] Bluegill Swimbait
+- [ ] Shiner Imitation Swimbait
+- [ ] Underspin
 
 ### Spinnerbaits and Bladed Baits
-- Spinnerbait
-- Colorado Blade Spinnerbait
-- Willow Blade Spinnerbait
-- Slow Rolling Spinnerbait
-- Night Spinnerbait
-- Inline Spinner
-- Beetle Spin
-- Blade Bait
-- Tail Spinner
-- Flutter Spoon
-- Weedless Spoon
+- [ ] Spinnerbait
+- [ ] Colorado Blade Spinnerbait
+- [ ] Willow Blade Spinnerbait
+- [ ] Slow Rolling Spinnerbait
+- [ ] Night Spinnerbait
+- [ ] Inline Spinner
+- [ ] Beetle Spin
+- [ ] Blade Bait
+- [ ] Tail Spinner
+- [ ] Flutter Spoon
+- [ ] Weedless Spoon
 
 ### Soft Plastic Baits
-- Senko Style Stickbait
-- Ribbon Tail Worm
-- Speed Worm
-- Magnum Worm
-- Finesse Worm
-- Trick Worm
-- Creature Bait
-- Crawfish Imitation
-- Beaver Style Bait
-- Tube Bait
-- Lizard
-- Grub
-- Fluke
-- Soft Plastic Color Selection
-- Scented Plastics
+- [ ] Senko Style Stickbait
+- [ ] Ribbon Tail Worm
+- [ ] Speed Worm
+- [ ] Magnum Worm
+- [ ] Finesse Worm
+- [ ] Trick Worm
+- [ ] Creature Bait
+- [ ] Crawfish Imitation
+- [ ] Beaver Style Bait
+- [ ] Tube Bait
+- [ ] Lizard
+- [ ] Grub
+- [ ] Fluke
+- [ ] Soft Plastic Color Selection
+- [ ] Scented Plastics
 
 ### Live Bait (check local rules)
-- Wild Golden Shiners
-- Free Lining Shiners
-- Shiners Under a Float
-- Shad as Bait
-- Bluegill as Bait (legal methods)
-- Crawfish as Bait
-- Nightcrawlers
+- [ ] Wild Golden Shiners
+- [ ] Free Lining Shiners
+- [ ] Shiners Under a Float
+- [ ] Shad as Bait
+- [ ] Bluegill as Bait (legal methods)
+- [ ] Crawfish as Bait
+- [ ] Nightcrawlers
 
 ### Fly Fishing
-- Bass Bugs and Poppers
-- Streamers
-- Crawfish Flies
-- Weedless Fly Patterns
+- [ ] Bass Bugs and Poppers
+- [ ] Streamers
+- [ ] Crawfish Flies
+- [ ] Weedless Fly Patterns
 
 ## TECHNIQUES
 
 ### Worms and Creature Baits
-- Texas Rig
-- Dead Sticking
-- Wacky Worm
-- Shaky Head
-- Weightless Texas Rig
-- Carolina Rig
-- Drop Shot
-- Neko Rig
-- Ned Rig
-- Tokyo Rig
-- Free Rig
-- Swing Head
-- Punch Rig
-- Flipping
-- Pitching
-- Skipping Docks
-- Swimming a Worm
+- [ ] Texas Rig
+- [ ] Dead Sticking
+- [ ] Wacky Worm
+- [ ] Shaky Head
+- [ ] Weightless Texas Rig
+- [ ] Carolina Rig
+- [ ] Drop Shot
+- [ ] Neko Rig
+- [ ] Ned Rig
+- [ ] Tokyo Rig
+- [ ] Free Rig
+- [ ] Swing Head
+- [ ] Punch Rig
+- [ ] Flipping
+- [ ] Pitching
+- [ ] Skipping Docks
+- [ ] Swimming a Worm
 
 ### Crankbaits
-- Deflecting off Cover
-- Ripping from Grass
-- Burning
-- Stop and Go
-- Slow Rolling
-- Long Lining (Trolling from a Kayak)
-- Matching Dive Depth to Cover
-- Crankbait Color in Tannic Water
+- [ ] Deflecting off Cover
+- [ ] Ripping from Grass
+- [ ] Burning
+- [ ] Stop and Go
+- [ ] Slow Rolling
+- [ ] Long Lining (Trolling from a Kayak)
+- [ ] Matching Dive Depth to Cover
+- [ ] Crankbait Color in Tannic Water
 
 ### Jerkbaits
-- Twitch Twitch Pause
-- Long Pause in Cold Water
-- Aggressive Warm Water Cadence
-- Jerking over Submerged Grass
-- Matching Suspension to Water Temperature
+- [ ] Twitch Twitch Pause
+- [ ] Long Pause in Cold Water
+- [ ] Aggressive Warm Water Cadence
+- [ ] Jerking over Submerged Grass
+- [ ] Matching Suspension to Water Temperature
 
 ### Jigs
-- Dragging
-- Hopping
-- Swimming
-- Stroking
-- Punching Mats
-- Pitching to Cypress Knees
-- Skipping under Overhangs
-- Bite Detection
-- Hook Setting
+- [ ] Dragging
+- [ ] Hopping
+- [ ] Swimming
+- [ ] Stroking
+- [ ] Punching Mats
+- [ ] Pitching to Cypress Knees
+- [ ] Skipping under Overhangs
+- [ ] Bite Detection
+- [ ] Hook Setting
 
 ### Topwater
-- Walking the Dog
-- Frogging Matted Vegetation
-- Frogging Lily Pads
-- Buzzing Flats
-- Follow-Up Baits for Missed Strikes
+- [ ] Walking the Dog
+- [ ] Frogging Matted Vegetation
+- [ ] Frogging Lily Pads
+- [ ] Buzzing Flats
+- [ ] Follow-Up Baits for Missed Strikes
 
 ### Search and Locating
-- Search Bait Rotation
-- Pattern Fishing
-- Fan Casting
-- Power Fishing
-- Finesse Fishing
-- Sight Fishing
-- Blind Casting Beds
-- Milk Run Planning
-- Reaction Strike Triggers
-- Fishing Pressured Bass
+- [ ] Search Bait Rotation
+- [ ] Pattern Fishing
+- [ ] Fan Casting
+- [ ] Power Fishing
+- [ ] Finesse Fishing
+- [ ] Sight Fishing
+- [ ] Blind Casting Beds
+- [ ] Milk Run Planning
+- [ ] Reaction Strike Triggers
+- [ ] Fishing Pressured Bass
 
 ## WATERWAYS AND LOCATIONS
 
 ### St. Johns River System
-- St. Johns River (Lower Basin)
-- Palatka Reach
-- Welaka Reach
-- Little Lake George
-- Lake George
-- Dunns Creek
-- Crescent Lake
-- Haw Creek
-- Dead Lake
-- Lake Disston
-- Rice Creek
-- Deep Creek
-- Murphy Creek
-- Lake Stella
+- [ ] St. Johns River (Lower Basin)
+- [ ] Palatka Reach
+- [ ] Welaka Reach
+- [ ] Little Lake George
+- [ ] Lake George
+- [ ] Dunns Creek
+- [ ] Crescent Lake
+- [ ] Haw Creek
+- [ ] Dead Lake
+- [ ] Lake Disston
+- [ ] Rice Creek
+- [ ] Deep Creek
+- [ ] Murphy Creek
+- [ ] Lake Stella
 
 ### Jacksonville, Clay and St. Johns County Creeks
-- Trout Creek
-- Black Creek
-- North Fork Black Creek
-- South Fork Black Creek
-- Julington Creek
-- Durbin Creek
-- Six Mile Creek
-- Doctors Lake
-- Ortega River
-- Cedar River
-- Arlington River
-- Pottsburg Creek
-- Trout River
-- Goodbys Creek
+- [x] Trout Creek
+- [ ] Black Creek
+- [ ] North Fork Black Creek
+- [ ] South Fork Black Creek
+- [ ] Julington Creek
+- [ ] Durbin Creek
+- [ ] Six Mile Creek
+- [ ] Doctors Lake
+- [ ] Ortega River
+- [ ] Cedar River
+- [ ] Arlington River
+- [ ] Pottsburg Creek
+- [ ] Trout River
+- [ ] Goodbys Creek
 
 ### Ocklawaha and Rodman
-- Rodman Reservoir
-- Ocklawaha River
-- Kirkpatrick Dam Tailwater
-- Cross Florida Barge Canal
-- Orange Creek
-- Rodman Drawdown
-- Submerged River Channel and Timber
+- [x] Rodman Reservoir
+- [ ] Ocklawaha River
+- [ ] Kirkpatrick Dam Tailwater
+- [ ] Cross Florida Barge Canal
+- [ ] Orange Creek
+- [ ] Rodman Drawdown
+- [ ] Submerged River Channel and Timber
 
 ### Lakes
-- Lake Santa Fe
-- Little Lake Santa Fe
-- Kingsley Lake
-- Lake Geneva
-- Lake Brooklyn
-- Georges Lake
-- Lake Broward
-- Lake Asbury
-- Swan Lake (Melrose)
-- Lake Sampson
-- Lake Rowell
+- [x] Lake Santa Fe
+- [ ] Little Lake Santa Fe
+- [ ] Kingsley Lake
+- [ ] Lake Geneva
+- [ ] Lake Brooklyn
+- [ ] Georges Lake
+- [ ] Lake Broward
+- [ ] Lake Asbury
+- [ ] Swan Lake (Melrose)
+- [ ] Lake Sampson
+- [ ] Lake Rowell
 
 ### Coastal and Northern Waters
-- Guana Lake
-- St. Marys River
-- Nassau River (Upper Fresh Reaches)
+- [ ] Guana Lake
+- [ ] St. Marys River
+- [ ] Nassau River (Upper Fresh Reaches)
 
 ### Further Afield (North Central Florida)
-- Orange Lake
-- Lochloosa Lake
-- Newnans Lake
-- Lake Wauburg
+- [ ] Orange Lake
+- [ ] Lochloosa Lake
+- [ ] Newnans Lake
+- [ ] Lake Wauburg
 
 ### Small and Local Waters
-- Retention Ponds
-- Neighborhood Ponds
-- City Park Lakes
-- Residential Canals
-- Borrow Pits
-- Phosphate and Mine Pits
-- Golf Course Ponds (with permission)
-- Fish Management Areas
-- Hanna Park Lake
+- [ ] Retention Ponds
+- [ ] Neighborhood Ponds
+- [ ] City Park Lakes
+- [ ] Residential Canals
+- [ ] Borrow Pits
+- [ ] Phosphate and Mine Pits
+- [ ] Golf Course Ponds (with permission)
+- [ ] Fish Management Areas
+- [ ] Hanna Park Lake
 
 ### Water Body Types
-- Tidal Creeks
-- Blackwater Creeks
-- Spring-Fed Waters
-- Sandhill Lakes
-- Flatwoods Lakes
-- Cypress Swamps
-- Shallow Natural Lakes
-- Reservoirs
-- Brackish Transition Zones
+- [ ] Tidal Creeks
+- [ ] Blackwater Creeks
+- [ ] Spring-Fed Waters
+- [ ] Sandhill Lakes
+- [ ] Flatwoods Lakes
+- [ ] Cypress Swamps
+- [ ] Shallow Natural Lakes
+- [ ] Reservoirs
+- [ ] Brackish Transition Zones
 
 ## SEASONS AND SPAWN
 
 ### Calendar
-- Winter Fishing
-- Spring Fishing
-- Summer Fishing
-- Fall Fishing
-- January through December Monthly Guide
+- [ ] Winter Fishing
+- [ ] Spring Fishing
+- [ ] Summer Fishing
+- [ ] Fall Fishing
+- [ ] January through December Monthly Guide
 
 ### Spawn Cycle
-- Pre-Spawn Staging
-- Spawn and Bed Fishing
-- Post-Spawn Recovery
-- Fry Guarding
-- Shad Spawn
-- Bluegill Spawn
-- Fall Feed
+- [ ] Pre-Spawn Staging
+- [ ] Spawn and Bed Fishing
+- [ ] Post-Spawn Recovery
+- [ ] Fry Guarding
+- [ ] Shad Spawn
+- [ ] Bluegill Spawn
+- [ ] Fall Feed
 
 ### Seasonal Events
-- Winter Warming Trend
-- Summer Heat and Low Oxygen
-- Wet Season High Water
-- Dry Season Low Water
-- Mayfly Hatch
-- Mullet Run
-- Hurricane Season
+- [ ] Winter Warming Trend
+- [ ] Summer Heat and Low Oxygen
+- [ ] Wet Season High Water
+- [ ] Dry Season Low Water
+- [ ] Mayfly Hatch
+- [ ] Mullet Run
+- [ ] Hurricane Season
 
 ## WEATHER AND TIMING
 
 ### Weather
-- Cold Front
-- Pre-Frontal Feeding
-- Post-Frontal High Pressure
-- Barometric Pressure
-- Wind Direction and Speed
-- Cloud Cover
-- Rain and Runoff
-- Thunderstorms
-- Fog
-- Tropical Storm Aftermath
-- Drought
+- [ ] Cold Front
+- [ ] Pre-Frontal Feeding
+- [ ] Post-Frontal High Pressure
+- [ ] Barometric Pressure
+- [ ] Wind Direction and Speed
+- [ ] Cloud Cover
+- [ ] Rain and Runoff
+- [ ] Thunderstorms
+- [ ] Fog
+- [ ] Tropical Storm Aftermath
+- [ ] Drought
 
 ### Time
-- Night Fishing
-- Dawn Bite
-- Dusk Bite
-- Midday Heat
-- Moon Phase
-- Solunar Tables
-- Tide Timing on the St. Johns
+- [ ] Night Fishing
+- [ ] Dawn Bite
+- [ ] Dusk Bite
+- [ ] Midday Heat
+- [ ] Moon Phase
+- [ ] Solunar Tables
+- [ ] Tide Timing on the St. Johns
 
 ## WATER CONDITIONS
 
 ### Water
-- Water Temperature
-- Tannic Water
-- Muddy Water
-- Clear Water
-- Dissolved Oxygen
-- Thermal Stratification
-- Water Level Changes
-- River Gauge Reading
-- Tidal Current
-- Wind Driven Current
-- Salinity
-- Algae Blooms
-- Spring Inflow
-- Lake Turnover
+- [ ] Water Temperature
+- [ ] Tannic Water
+- [ ] Muddy Water
+- [ ] Clear Water
+- [ ] Dissolved Oxygen
+- [ ] Thermal Stratification
+- [ ] Water Level Changes
+- [ ] River Gauge Reading
+- [ ] Tidal Current
+- [ ] Wind Driven Current
+- [ ] Salinity
+- [ ] Algae Blooms
+- [ ] Spring Inflow
+- [ ] Lake Turnover
 
 ## COVER AND STRUCTURE
 
 ### Vegetation
-- Hydrilla
-- Eelgrass
-- Lily Pads
-- Spatterdock
-- Maidencane
-- Kissimmee Grass
-- Bulrush
-- Cattails
-- Pickerelweed
-- Water Hyacinth Mats
-- Water Lettuce
-- Coontail
-- Hydrocotyle
-- Torpedograss
-- Grass Edges and Holes
-- Effects of Herbicide Spraying
+- [ ] Hydrilla
+- [ ] Eelgrass
+- [ ] Lily Pads
+- [ ] Spatterdock
+- [ ] Maidencane
+- [ ] Kissimmee Grass
+- [ ] Bulrush
+- [ ] Cattails
+- [ ] Pickerelweed
+- [ ] Water Hyacinth Mats
+- [ ] Water Lettuce
+- [ ] Coontail
+- [ ] Hydrocotyle
+- [ ] Torpedograss
+- [ ] Grass Edges and Holes
+- [ ] Effects of Herbicide Spraying
 
 ### Wood and Hard Cover
-- Cypress Knees
-- Laydowns
-- Standing Timber
-- Stumps
-- Docks and Pilings
-- Bridges
-- Riprap
-- Bulkheads
-- Overhanging Trees
-- Fish Attractors
+- [ ] Cypress Knees
+- [ ] Laydowns
+- [ ] Standing Timber
+- [ ] Stumps
+- [ ] Docks and Pilings
+- [ ] Bridges
+- [ ] Riprap
+- [ ] Bulkheads
+- [ ] Overhanging Trees
+- [ ] Fish Attractors
 
 ### Bottom and Depth
-- Shell Beds
-- Hard Bottom Transitions
-- Ledges and Drop-Offs
-- Points
-- River Bends
-- Creek Mouths
-- Flats
-- Deep Holes
-- Old River Channel
-- Offshore Structure
-- Culverts and Water Control Structures
+- [ ] Shell Beds
+- [ ] Hard Bottom Transitions
+- [ ] Ledges and Drop-Offs
+- [ ] Points
+- [ ] River Bends
+- [ ] Creek Mouths
+- [ ] Flats
+- [ ] Deep Holes
+- [ ] Old River Channel
+- [ ] Offshore Structure
+- [ ] Culverts and Water Control Structures
 
 ## FORAGE
 
 ### Prey
-- Golden Shiners
-- Threadfin Shad
-- Gizzard Shad
-- Bluegill
-- Redear Sunfish
-- Redbreast Sunfish
-- Crawfish
-- Grass Shrimp
-- Mullet
-- Killifish
-- Silversides
-- Mosquitofish
-- Lake Chubsucker
-- American Eel
-- Frogs
-- Sirens and Salamanders
-- Apple Snails
-- Matching the Hatch
+- [ ] Golden Shiners
+- [ ] Threadfin Shad
+- [ ] Gizzard Shad
+- [ ] Bluegill
+- [ ] Redear Sunfish
+- [ ] Redbreast Sunfish
+- [ ] Crawfish
+- [ ] Grass Shrimp
+- [ ] Mullet
+- [ ] Killifish
+- [ ] Silversides
+- [ ] Mosquitofish
+- [ ] Lake Chubsucker
+- [ ] American Eel
+- [ ] Frogs
+- [ ] Sirens and Salamanders
+- [ ] Apple Snails
+- [ ] Matching the Hatch
 
 ## BASS BIOLOGY AND BEHAVIOR
 
 ### Biology
-- Florida Bass vs Northern Largemouth
-- Trophy Genetics
-- Growth Rates
-- Vision and Color Perception
-- Lateral Line
-- Hearing
-- Smell and Taste
-- Metabolism and Digestion
-- Thermal Preference
+- [ ] Florida Bass vs Northern Largemouth
+- [ ] Trophy Genetics
+- [ ] Growth Rates
+- [ ] Vision and Color Perception
+- [ ] Lateral Line
+- [ ] Hearing
+- [ ] Smell and Taste
+- [ ] Metabolism and Digestion
+- [ ] Thermal Preference
 
 ### Behavior
-- Ambush Predation
-- Feeding Windows
-- Schooling Bass
-- Suspended Bass
-- Seasonal Movement
-- Home Range
-- Lure Conditioning
-- Short Strikes
-- Cold Front Lockjaw
+- [ ] Ambush Predation
+- [ ] Feeding Windows
+- [ ] Schooling Bass
+- [ ] Suspended Bass
+- [ ] Seasonal Movement
+- [ ] Home Range
+- [ ] Lure Conditioning
+- [ ] Short Strikes
+- [ ] Cold Front Lockjaw
 
 ## KAYAK FISHING
 
 ### Platform and Rigging
-- Kayak Selection
-- Pedal vs Paddle vs Motor
-- Kayak Trolling Motor
-- Shallow Water Anchor Pin
-- Drag Chain and Anchor Trolley
-- Rod Holder and Crate Layout
-- Fish Finder Installation
-- Battery Management
-- Standing and Casting Stability
+- [ ] Kayak Selection
+- [ ] Pedal vs Paddle vs Motor
+- [ ] Kayak Trolling Motor
+- [ ] Shallow Water Anchor Pin
+- [ ] Drag Chain and Anchor Trolley
+- [ ] Rod Holder and Crate Layout
+- [ ] Fish Finder Installation
+- [ ] Battery Management
+- [ ] Standing and Casting Stability
 
 ### On the Water
-- Boat Control in Wind
-- Boat Control in Current
-- Stealth Approach
-- Fighting and Landing Big Bass
-- Launch Sites and Access
-- Trip Planning and Float Plans
-- One Rod vs Multiple Rod Setups
-- Kayak Tournament Fishing
-- Photo Catch and Release
+- [ ] Boat Control in Wind
+- [ ] Boat Control in Current
+- [ ] Stealth Approach
+- [ ] Fighting and Landing Big Bass
+- [ ] Launch Sites and Access
+- [ ] Trip Planning and Float Plans
+- [ ] One Rod vs Multiple Rod Setups
+- [ ] Kayak Tournament Fishing
+- [ ] Photo Catch and Release
 
 ### Safety
-- PFD Selection
-- Cold Water Immersion
-- Heat Illness and Hydration
-- Lightning
-- Alligators
-- Snakes
-- Boat Traffic and Wakes
-- Night Navigation Lights
-- Self Rescue and Re-Entry
+- [ ] PFD Selection
+- [ ] Cold Water Immersion
+- [ ] Heat Illness and Hydration
+- [ ] Lightning
+- [ ] Alligators
+- [ ] Snakes
+- [ ] Boat Traffic and Wakes
+- [ ] Night Navigation Lights
+- [ ] Self Rescue and Re-Entry
 
 ## TACKLE AND GEAR
 
 ### Rods and Reels
-- Baitcasting Setups
-- Spinning Setups
-- Rod Power and Action
-- Rod Length for Kayaks
-- Reel Gear Ratio
-- Drag Setting
-- Backlash Prevention
-- Minimal Rod Arsenal
+- [ ] Baitcasting Setups
+- [ ] Spinning Setups
+- [ ] Rod Power and Action
+- [ ] Rod Length for Kayaks
+- [ ] Reel Gear Ratio
+- [ ] Drag Setting
+- [ ] Backlash Prevention
+- [ ] Minimal Rod Arsenal
 
 ### Line and Terminal
-- Braided Line
-- Fluorocarbon
-- Monofilament
-- Leader Selection
-- Fishing Knots
-- Hook Styles and Sizes
-- Treble Hook Swaps
-- Tungsten Weights
-- Split Rings
-- Hook Sharpening
+- [ ] Braided Line
+- [ ] Fluorocarbon
+- [ ] Monofilament
+- [ ] Leader Selection
+- [ ] Fishing Knots
+- [ ] Hook Styles and Sizes
+- [ ] Treble Hook Swaps
+- [ ] Tungsten Weights
+- [ ] Split Rings
+- [ ] Hook Sharpening
 
 ### Accessories
-- Polarized Sunglasses
-- Landing Net
-- Fish Grips and Scales
-- Pliers and Cutters
-- Tackle Storage
-- Lure Maintenance
-- Sun Protective Clothing
+- [ ] Polarized Sunglasses
+- [ ] Landing Net
+- [ ] Fish Grips and Scales
+- [ ] Pliers and Cutters
+- [ ] Tackle Storage
+- [ ] Lure Maintenance
+- [ ] Sun Protective Clothing
 
 ## ELECTRONICS AND SCOUTING
 
 ### Electronics
-- 2D Sonar
-- Down Imaging
-- Side Imaging
-- Forward Facing Sonar
-- GPS Waypoints
-- Contour Maps
+- [ ] 2D Sonar
+- [ ] Down Imaging
+- [ ] Side Imaging
+- [ ] Forward Facing Sonar
+- [ ] GPS Waypoints
+- [ ] Contour Maps
 
 ### Scouting
-- Satellite Imagery Scouting
-- Reading the Shoreline
-- Reading Surface Signs
-- Breaking Down New Water
-- Fishing Log Keeping
-- FWC Survey Data
+- [ ] Satellite Imagery Scouting
+- [ ] Reading the Shoreline
+- [ ] Reading Surface Signs
+- [ ] Breaking Down New Water
+- [ ] Fishing Log Keeping
+- [ ] FWC Survey Data
 
 ## CONSERVATION, RULES AND COMMUNITY
 
 ### Rules
-- Freshwater License
-- FWC Bass Regulations
-- Freshwater and Saltwater Boundary
-- Private Land and Access Law
+- [ ] Freshwater License
+- [ ] FWC Bass Regulations
+- [ ] Freshwater and Saltwater Boundary
+- [ ] Private Land and Access Law
 
 ### Stewardship
-- Catch and Release Handling
-- Deep Hooked Fish
-- Hot Weather Fish Care
-- Barotrauma
-- Largemouth Bass Virus
-- Fish Kills
-- Invasive Plants and Animals
-- Clean Drain Dry
-- Line and Plastic Litter
-- Habitat Restoration
-- TrophyCatch Program
-- Rodman Restoration Debate
+- [ ] Catch and Release Handling
+- [ ] Deep Hooked Fish
+- [ ] Hot Weather Fish Care
+- [ ] Barotrauma
+- [ ] Largemouth Bass Virus
+- [ ] Fish Kills
+- [ ] Invasive Plants and Animals
+- [ ] Clean Drain Dry
+- [ ] Line and Plastic Litter
+- [ ] Habitat Restoration
+- [ ] TrophyCatch Program
+- [ ] Rodman Restoration Debate
 
 
 
@@ -578,9 +589,9 @@
 Run the Foundational Report Prompt below using these inputs.
 
 ```
-TOPIC KEYWORD: [INSERT ONE KEYWORD HERE]
-SEASON OR CONDITIONS: [INSERT HERE, or write "all seasons"]
-EXTRA ANGLE OR QUESTIONS: [PASTE HERE, or write "none"]
+TOPIC KEYWORD: [Flat-Sided Crankbait]
+SEASON OR CONDITIONS: [Winter]
+EXTRA ANGLE OR QUESTIONS: [none]
 ```
 
 - **Generate a report on:** Kayak fishing for largemouth bass in Northeastern Florida, focused on the TOPIC KEYWORD above, under the SEASON OR CONDITIONS above.

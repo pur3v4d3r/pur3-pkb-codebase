@@ -2205,7 +2205,7 @@
         "apiKeyRef": "quickadd-ai-openai",
         "id": "openai",
         "lastModelSync": {
-          "at": 1798525486623
+          "at": 1798656994150
         }
       },
       {
@@ -2420,11 +2420,11 @@
         "apiKeyRef": "quickadd-ai-gemini",
         "id": "gemini",
         "lastModelSync": {
-          "at": 1798525486782
+          "at": 1798656994361
         }
       }
     ],
-    "lastModelAutoSyncAt": 1798525486782
+    "lastModelAutoSyncAt": 1798656994361
   },
   "migrations": {
     "migrateToMacroIDFromEmbeddedMacro": true,
