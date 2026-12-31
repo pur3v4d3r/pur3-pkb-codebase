@@ -580,6 +580,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks, grass-edges, submerged-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-creature-bait|Creature Bait protocols]]
+
 ## Related techniques
 
 - [[tech-flipping|Flipping]]

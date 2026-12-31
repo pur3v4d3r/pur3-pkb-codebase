@@ -533,6 +533,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: ledges, shallow-grass, submerged-grass, wood)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-shaky-head|Shaky Head protocols]]
+- [[proto-finesse-fishing|Finesse Fishing protocols]]
+- [[proto-finesse-worm|Finesse Worm protocols]]
+
 ## Related techniques
 
 - [[tech-weightless-texas-rig|Weightless Texas Rig / Texposed]]

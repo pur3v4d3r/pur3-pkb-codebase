@@ -565,6 +565,20 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-broward|Lake Broward]] (cited cover: docks)
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks)
 
+## Field protocols (AI-generated)
+
+- [[proto-vision-110|Megabass Vision 110 protocols]]
+- [[proto-sp-pointer|Lucky Craft Pointer SP protocols]]
+- [[proto-suspending-jerkbait|Suspending Jerkbait protocols]]
+- [[proto-sinking-jerkbait|Sinking Jerkbait protocols]]
+- [[proto-shallow-jerkbait|Shallow Jerkbait protocols]]
+- [[proto-deep-diving-jerkbait|Deep Diving Jerkbait protocols]]
+- [[proto-long-pause-cold|Long Pause in Cold Water protocols]]
+- [[proto-jerking-over-grass|Jerking over Submerged Grass protocols]]
+- [[proto-suspension-temperature|Matching Suspension to Water Temperature protocols]]
+- [[proto-hook-setting|Hook Setting protocols]]
+- [[proto-docks-and-pilings|Docks and Pilings Playbook protocols]]
+
 ## Related techniques
 
 - [[tech-weightless-fluke|Weightless Fluke / Super Fluke]]

@@ -600,6 +600,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, shallow-grass, submerged-grass)
 - [[loc-lake-george|Lake George]] (cited cover: docks, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-bite-detection|Bite Detection protocols]]
+- [[proto-texas-rig|Texas Rig protocols]]
+- [[proto-swimming-a-worm|Swimming a Worm protocols]]
+- [[proto-ribbon-tail-worm|Ribbon Tail Worm protocols]]
+- [[proto-speed-worm|Speed Worm protocols]]
+
 ## Related techniques
 
 - [[tech-flipping|Flipping]]

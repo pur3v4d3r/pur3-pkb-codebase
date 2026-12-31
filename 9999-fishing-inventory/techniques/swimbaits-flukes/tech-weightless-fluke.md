@@ -453,6 +453,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: grass-edges, riprap, shallow-grass)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: laydowns, stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-soft-jerkbait-fluke|Soft Jerkbait (Fluke) protocols]]
+- [[proto-pressured-bass|Fishing Pressured Bass protocols]]
+- [[proto-hydrilla-eelgrass|Submerged Grass Playbook protocols]]
+- [[proto-weightless-fluke-top|Weightless Fluke on Top protocols]]
+- [[proto-follow-up-baits|Follow-Up Baits for Missed Strikes protocols]]
+
 ## Related techniques
 
 - [[tech-jerkbait-cadence|Twitch-and-Pause Cadence]]

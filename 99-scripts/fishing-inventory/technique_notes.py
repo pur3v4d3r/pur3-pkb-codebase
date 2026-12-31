@@ -166,6 +166,9 @@ def build(ctx):
             if ws:
                 b.append("## Waters with matching cited cover\n\n" + "\n".join(
                     f"- {wl(w['slug'], w['title'])} (cited cover: {', '.join(sorted(set(w['cover_tags']) & set(r['cover'])))})" for w in ws[:8]) + "\n")
+        pr = ctx.get("protos", {}).get(s)
+        if pr:
+            b.append("## Field protocols (AI-generated)\n\n" + "\n".join(f"- {wl('proto-' + k, n + ' protocols')}" for k, n in pr) + "\n")
         b.append("## Related techniques\n\n" + "\n".join(f"- {wl(tslug(x), recs[x]['name'])}" for x in rel[s][:8]) + "\n")
         if r.get("unfound"):
             b.append("> [!attention]- Not found / dropped\n" + "\n".join("> - " + u for u in r["unfound"][:8]) + "\n")
@@ -199,7 +202,7 @@ def build(ctx):
     t += "[**Technique-Count**:: " + str(n_all) + "]\n[**Flagships**:: " + str(sum(1 for s in order if recs[s].get('flagship'))) + "]\n\n"
     t += "## Families\n\n" + "\n".join(f"- {wl(fam_moc(f), ctx['FAMS'][f])} ({len(ss)}): {FAM_BLURB[f]}" for f, ss in by_fam.items()) + "\n\n"
     t += "## Flagships\n\n" + "\n".join(f"- {wl(tslug(s), recs[s]['name'])}" for s in order if recs[s].get("flagship")) + "\n\n"
-    t += f"## Tools\n\n- {wl('dashboard-which-technique', 'Which technique now')}\n- {wl('dashboard-technique-baits', 'Technique to baits')}\n- {wl('dashboard-inventory-pending', 'Inventory pending')}\n- {wl('guide-technique-by-conditions', 'Technique by conditions')}\n- {wl('guide-technique-glossary', 'Technique glossary')}\n- {wl('moc-catalog-baits', 'Catalog baits')}\n- {wl('moc-region-north-florida', 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
+    t += f"## Tools\n\n- {wl('dashboard-which-technique', 'Which technique now')}\n- {wl('dashboard-technique-baits', 'Technique to baits')}\n- {wl('dashboard-inventory-pending', 'Inventory pending')}\n- {wl('guide-technique-by-conditions', 'Technique by conditions')}\n- {wl('guide-technique-glossary', 'Technique glossary')}\n- {wl('moc-fishing-protocols', 'Fishing protocols')}\n- {wl('moc-catalog-baits', 'Catalog baits')}\n- {wl('moc-region-north-florida', 'North Florida region')}\n- {wl(ROOT_MOC, 'Fishing Tackle Inventory')}\n"
     out[f"mocs/{HUB}.md"] = fm_block(fm) + t
 
     # ---- conditions guide

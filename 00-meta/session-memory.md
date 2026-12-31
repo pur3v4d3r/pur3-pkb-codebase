@@ -590,3 +590,12 @@ All dependencies resolved:
 **Artifacts Created**: 9 files
 **Status**: ✅ Complete
 **Handoff Notes**: All SPES components integrated and documented
+
+
+---
+
+### Session: 2026-12-31 - Fishing Phase 8 protocols
+
+**Agent**: Claude Code
+**Completed:** 111 AI-labelled field protocol pages (9999-fishing-inventory/protocols), generator scripts, app content export and debug build.
+**Open:** phone install, advisor eval re-run, on-water review, commit. State: PROJECT_PLAN_PHASE8.md in the fishing pipeline folder.

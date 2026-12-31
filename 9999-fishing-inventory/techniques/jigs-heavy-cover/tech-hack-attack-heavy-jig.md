@@ -426,6 +426,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-black-creek|Black Creek]] (cited cover: shallow-grass, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-hack-attack-jig|Hack Attack Jig protocols]]
+- [[proto-punching-jig|Punching Jig protocols]]
+- [[proto-flipping-jig|Flipping Jig protocols]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

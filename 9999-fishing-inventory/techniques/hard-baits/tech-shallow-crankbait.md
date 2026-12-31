@@ -400,6 +400,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-trout-river|Trout River]] (cited cover: riprap, rock, stumps, wood)
 - [[loc-orange-lake|Orange Lake]] (cited cover: grass-edges, lily-pads, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-squarebill-crankbait|Squarebill Crankbait protocols]]
+- [[proto-flat-sided-crankbait|Flat-Sided Crankbait protocols]]
+- [[proto-bluegill-pattern-crankbait|Bluegill Pattern Crankbait protocols]]
+- [[proto-matching-dive-depth|Matching Dive Depth to Cover protocols]]
+- [[proto-wake-bait|Wake Bait protocols]]
+
 ## Related techniques
 
 - [[tech-squarebill-crankbait|Squarebill Crankbait]]

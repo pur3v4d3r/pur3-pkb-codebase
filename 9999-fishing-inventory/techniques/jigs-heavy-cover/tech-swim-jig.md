@@ -537,6 +537,15 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass)
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-swim-jig|Swim Jig protocols]]
+- [[proto-casting-jig|Casting Jig protocols]]
+- [[proto-grass-jig|Grass Jig protocols]]
+- [[proto-skipping-jig|Skipping Jig protocols]]
+- [[proto-hopping|Hopping protocols]]
+- [[proto-swimming|Swimming a Jig protocols]]
+
 ## Related techniques
 
 - [[tech-hack-attack-heavy-jig|Hack Attack / Heavy Flipping Jig]]

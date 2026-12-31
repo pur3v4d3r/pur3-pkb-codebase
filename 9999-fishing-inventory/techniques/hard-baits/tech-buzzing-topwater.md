@@ -437,6 +437,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, grass-edges)
 - [[loc-lake-stella|Lake Stella]] (cited cover: docks, grass-edges)
 
+## Field protocols (AI-generated)
+
+- [[proto-buzzbait|Buzzbait protocols]]
+- [[proto-wake-bait|Wake Bait protocols]]
+- [[proto-buzzing-flats|Buzzing Flats protocols]]
+
 ## Related techniques
 
 - [[tech-walking-dog|Walking the Dog]]

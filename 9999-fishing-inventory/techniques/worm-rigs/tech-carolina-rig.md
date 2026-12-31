@@ -530,6 +530,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-black-creek|Black Creek]] (cited cover: grass-edges, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: grass-edges, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-dragging|Dragging protocols]]
+- [[proto-carolina-rig|Carolina Rig protocols]]
+
 ## Related techniques
 
 - [[tech-texas-rig|Texas Rig]]

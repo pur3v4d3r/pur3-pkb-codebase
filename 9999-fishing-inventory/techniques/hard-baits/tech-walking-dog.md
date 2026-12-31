@@ -485,6 +485,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: flats, open-water)
 - [[loc-trout-river|Trout River]] (cited cover: laydowns, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-walking-bait|Walking Bait protocols]]
+- [[proto-walking-the-dog|Walking the Dog protocols]]
+
 ## Related techniques
 
 - [[tech-popper|Popper]]

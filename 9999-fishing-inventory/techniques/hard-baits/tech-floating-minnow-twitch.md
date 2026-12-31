@@ -378,6 +378,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[megabass-vision-110|Megabass Ito Vision 110]] x3 (Jerkbaits)
 - [[megabass-vision-110-fx-tour-premium|Megabass Ito Vision 110 FX Tour Premium]] x1 (Jerkbaits)
 
+## Field protocols (AI-generated)
+
+- [[proto-floating-jerkbait|Floating Jerkbait protocols]]
+- [[proto-shallow-jerkbait|Shallow Jerkbait protocols]]
+
 ## Related techniques
 
 - [[tech-suspending-jerkbait|Suspending Jerkbait]]

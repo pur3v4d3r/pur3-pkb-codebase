@@ -491,6 +491,19 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: grass-edges, riprap, rock, shallow-grass)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: laydowns, stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-squarebill-crankbait|Squarebill Crankbait protocols]]
+- [[proto-flat-sided-crankbait|Flat-Sided Crankbait protocols]]
+- [[proto-shad-pattern-crankbait|Shad Pattern Crankbait protocols]]
+- [[proto-bluegill-pattern-crankbait|Bluegill Pattern Crankbait protocols]]
+- [[proto-deflecting-off-cover|Deflecting off Cover protocols]]
+- [[proto-burning|Burning a Crankbait protocols]]
+- [[proto-stop-and-go|Stop and Go protocols]]
+- [[proto-crankbait-color-tannic|Crankbait Color in Tannic Water protocols]]
+- [[proto-reaction-strikes|Reaction Strike Triggers protocols]]
+- [[proto-cypress-and-wood|Cypress and Wood Playbook protocols]]
+
 ## Related techniques
 
 - [[tech-bladed-jig|Bladed Jig (ChatterBait)]]

@@ -367,6 +367,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 
 - [[cat-gary-yamamoto-double-tail-hula-grub|Gary Yamamoto Double Tail Hula Grub]]
 
+## Field protocols (AI-generated)
+
+- [[proto-grub|Grub protocols]]
+
 ## Related techniques
 
 - [[tech-paddle-tail-jig-head|Paddle-Tail on a Jig Head]]

@@ -425,6 +425,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 - [[loc-orange-lake|Orange Lake]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-paddle-tail-swimbait|Paddle Tail Swimbait protocols]]
+- [[proto-weighted-hook-swimbait|Weighted Hook Swimbait protocols]]
+
 ## Related techniques
 
 - [[tech-paddle-tail-jig-head|Paddle-Tail on a Jig Head]]

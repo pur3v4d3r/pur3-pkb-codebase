@@ -399,6 +399,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, shallow-grass)
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, grass-edges, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-dead-sticking|Dead Sticking protocols]]
+- [[proto-senko-stickbait|Senko Style Stickbait protocols]]
+- [[proto-follow-up-baits|Follow-Up Baits for Missed Strikes protocols]]
+
 ## Related techniques
 
 - [[tech-weightless-texas-rig|Weightless Texas Rig / Texposed]]

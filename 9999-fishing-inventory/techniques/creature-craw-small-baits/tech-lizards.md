@@ -390,6 +390,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: submerged-grass)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-lizard|Lizard protocols]]
+
 ## Related techniques
 
 - [[tech-texas-rig|Texas Rig]]

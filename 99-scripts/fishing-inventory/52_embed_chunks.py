@@ -20,7 +20,7 @@ DB = ROOT / "app_pack" / "content.db"
 MODEL = ROOT / "models" / "embed" / "embeddinggemma-2-text-270m.litertlm"
 CACHE = ROOT / "pipeline" / "data" / "embed_cache.sqlite"   # outside app_pack, which is bundled into the app
 MAX_CHARS = 1700
-KINDS = {"fishing-technique", "fishing-location", "fishing-lure-model", "fishing-catalog-bait", "permanent-note"}
+KINDS = {"fishing-technique", "fishing-location", "fishing-lure-model", "fishing-catalog-bait", "permanent-note", "fishing-protocol"}
 # guides and index pages mix explanation with tables and lists: only their prose is indexed
 PROSE_ONLY = {"fishing-guide", "moc"}
 SKIP_HEADINGS = re.compile(r"see also|visual|^where|from my box|related|colorways|connections|open questions|example baits|not yet sourced|role in my", re.I)
@@ -43,6 +43,8 @@ def chunks(kind, body):
     for heading, lines in sections(body):
         if kind in PROSE_ONLY:
             lines = [l for l in lines if not NOT_PROSE.match(l)]
+        if kind == "fishing-protocol" and (not heading or heading.endswith(" protocols")):
+            continue  # the page header is only the AI-generated warning; each guide carries its own label
         full = [l for l in lines if l.strip()]
         if not full or SKIP_HEADINGS.search(heading) or sum(bool(LINK_ITEM.match(l)) for l in full) > 0.6 * len(full):
             continue

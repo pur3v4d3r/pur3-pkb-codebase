@@ -364,6 +364,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: submerged-grass)
 - [[loc-lake-george|Lake George]] (cited cover: submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-sinking-jerkbait|Sinking Jerkbait protocols]]
+
 ## Related techniques
 
 - [[tech-suspending-jerkbait|Suspending Jerkbait]]

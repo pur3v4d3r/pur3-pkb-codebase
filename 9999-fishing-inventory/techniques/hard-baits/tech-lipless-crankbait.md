@@ -518,6 +518,17 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: grass-edges, submerged-grass)
 - [[loc-lake-george|Lake George]] (cited cover: grass-edges, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-lipless-crankbait|Lipless Crankbait protocols]]
+- [[proto-ripping-from-grass|Ripping from Grass protocols]]
+- [[proto-burning|Burning a Crankbait protocols]]
+- [[proto-slow-rolling|Slow Rolling protocols]]
+- [[proto-crankbait-color-tannic|Crankbait Color in Tannic Water protocols]]
+- [[proto-search-bait-rotation|Search Bait Rotation protocols]]
+- [[proto-reaction-strikes|Reaction Strike Triggers protocols]]
+- [[proto-hydrilla-eelgrass|Submerged Grass Playbook protocols]]
+
 ## Related techniques
 
 - [[tech-bladed-jig|Bladed Jig (ChatterBait)]]

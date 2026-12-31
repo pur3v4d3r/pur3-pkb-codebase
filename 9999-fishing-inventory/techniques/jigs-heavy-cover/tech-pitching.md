@@ -559,6 +559,14 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, shallow-grass, submerged-grass)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-pitching-cypress-knees|Pitching to Cypress Knees protocols]]
+- [[proto-skipping-overhangs|Skipping under Overhangs protocols]]
+- [[proto-bite-detection|Bite Detection protocols]]
+- [[proto-pitching|Pitching protocols]]
+- [[proto-cypress-and-wood|Cypress and Wood Playbook protocols]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

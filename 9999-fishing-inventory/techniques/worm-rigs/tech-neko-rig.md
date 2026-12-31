@@ -463,6 +463,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, ledges)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, stumps)
 
+## Field protocols (AI-generated)
+
+- [[proto-neko-rig|Neko Rig protocols]]
+- [[proto-pressured-bass|Fishing Pressured Bass protocols]]
+
 ## Related techniques
 
 - [[tech-weightless-texas-rig|Weightless Texas Rig / Texposed]]

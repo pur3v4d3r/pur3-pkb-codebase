@@ -507,6 +507,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-chatterbait|Chatterbait (Bladed Jig) protocols]]
+- [[proto-search-bait-rotation|Search Bait Rotation protocols]]
+- [[proto-power-fishing|Power Fishing protocols]]
+
 ## Related techniques
 
 - [[tech-swim-jig|Swim Jig]]

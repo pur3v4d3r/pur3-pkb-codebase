@@ -430,6 +430,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, shallow-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-jig-trailers|Jig Trailers protocols]]
+- [[proto-jig-skirt-colors|Jig Skirt Colors protocols]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

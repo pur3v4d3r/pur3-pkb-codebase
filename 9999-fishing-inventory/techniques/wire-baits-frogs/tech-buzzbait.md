@@ -455,6 +455,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-st-johns-river-at-palatka|St. Johns River at Palatka]] (cited cover: docks, flats, open-water, submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-buzzbait|Buzzbait protocols]]
+- [[proto-buzzing-flats|Buzzing Flats protocols]]
+
 ## Related techniques
 
 - [[tech-prop-bait|Prop Bait / Wopper Plopper]]

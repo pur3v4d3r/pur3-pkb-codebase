@@ -435,6 +435,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-crawfish-imitation|Crawfish Imitation protocols]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

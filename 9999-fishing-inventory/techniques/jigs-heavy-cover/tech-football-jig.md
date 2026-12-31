@@ -538,6 +538,16 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-big-lake-johnson|Big Lake Johnson]] (cited cover: grass-edges)
 - [[loc-black-creek|Black Creek]] (cited cover: grass-edges)
 
+## Field protocols (AI-generated)
+
+- [[proto-football-jig|Football Jig protocols]]
+- [[proto-casting-jig|Casting Jig protocols]]
+- [[proto-structure-jig|Structure Jig protocols]]
+- [[proto-dragging|Dragging protocols]]
+- [[proto-hopping|Hopping protocols]]
+- [[proto-stroking|Stroking protocols]]
+- [[proto-bite-detection|Bite Detection protocols]]
+
 ## Related techniques
 
 - [[tech-hack-attack-heavy-jig|Hack Attack / Heavy Flipping Jig]]

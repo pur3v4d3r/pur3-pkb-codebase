@@ -323,6 +323,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: grass-edges, ledges, shallow-grass)
 - [[loc-trout-river|Trout River]] (cited cover: rock, stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-carolina-rig|Carolina Rig protocols]]
+
 ## Related techniques
 
 - [[tech-carolina-rig|Carolina Rig]]

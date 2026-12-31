@@ -459,6 +459,16 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-santa-fe|Lake Santa Fe]] (cited cover: docks)
 - [[loc-lake-stella|Lake Stella]] (cited cover: docks)
 
+## Field protocols (AI-generated)
+
+- [[proto-vision-110|Megabass Vision 110 protocols]]
+- [[proto-sp-pointer|Lucky Craft Pointer SP protocols]]
+- [[proto-twitch-twitch-pause|Twitch Twitch Pause protocols]]
+- [[proto-long-pause-cold|Long Pause in Cold Water protocols]]
+- [[proto-aggressive-warm-cadence|Aggressive Warm Water Cadence protocols]]
+- [[proto-jerking-over-grass|Jerking over Submerged Grass protocols]]
+- [[proto-reaction-strikes|Reaction Strike Triggers protocols]]
+
 ## Related techniques
 
 - [[tech-weightless-fluke|Weightless Fluke / Super Fluke]]

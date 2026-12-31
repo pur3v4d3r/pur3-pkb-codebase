@@ -503,6 +503,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, shallow-grass)
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-glide-bait|Glide Bait protocols]]
+
 ## Related techniques
 
 - [[tech-hard-body-swimbaits|Hard-Body Swimbaits]]

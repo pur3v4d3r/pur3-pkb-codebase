@@ -457,6 +457,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: wood)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-deep-diving-crankbait|Deep Diving Crankbait protocols]]
+- [[proto-long-lining|Long Lining from a Kayak protocols]]
+- [[proto-matching-dive-depth|Matching Dive Depth to Cover protocols]]
+
 ## Related techniques
 
 - [[tech-carolina-rig|Carolina Rig]]

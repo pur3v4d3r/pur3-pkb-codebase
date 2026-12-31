@@ -51,6 +51,7 @@ link-up: '[[moc-fishing-tackle-inventory]]'
 - [[dashboard-inventory-pending|Inventory pending]]
 - [[guide-technique-by-conditions|Technique by conditions]]
 - [[guide-technique-glossary|Technique glossary]]
+- [[moc-fishing-protocols|Fishing protocols]]
 - [[moc-catalog-baits|Catalog baits]]
 - [[moc-region-north-florida|North Florida region]]
 - [[moc-fishing-tackle-inventory|Fishing Tackle Inventory]]

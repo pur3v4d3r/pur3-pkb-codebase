@@ -581,6 +581,13 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-george|Lake George]] (cited cover: docks, rock, shallow-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, rock, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-hook-setting|Hook Setting protocols]]
+- [[proto-hollow-body-frog|Hollow Body Frog protocols]]
+- [[proto-frogging-matted|Frogging Matted Vegetation protocols]]
+- [[proto-frogging-pads|Frogging Lily Pads protocols]]
+
 ## Related techniques
 
 - [[tech-punching|Punching]]

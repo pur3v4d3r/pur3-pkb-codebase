@@ -464,6 +464,12 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-black-creek|Black Creek]] (cited cover: submerged-grass)
 - [[loc-doctors-lake|Doctors Lake]] (cited cover: submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-drop-shot|Drop Shot protocols]]
+- [[proto-finesse-fishing|Finesse Fishing protocols]]
+- [[proto-finesse-worm|Finesse Worm protocols]]
+
 ## Related techniques
 
 - [[tech-neko-rig|Neko Rig]]

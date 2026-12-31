@@ -461,6 +461,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: docks, shallow-grass)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: docks, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-ned-rig|Ned Rig protocols]]
+- [[proto-finesse-fishing|Finesse Fishing protocols]]
+
 ## Related techniques
 
 - [[tech-neko-rig|Neko Rig]]

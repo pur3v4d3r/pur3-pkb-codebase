@@ -489,6 +489,13 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: grass-edges, shallow-grass, submerged-grass)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: grass-edges, shallow-grass, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-punching-jig|Punching Jig protocols]]
+- [[proto-punching-mats|Punching Mats protocols]]
+- [[proto-punch-rig|Punch Rig protocols]]
+- [[proto-hydrilla-eelgrass|Submerged Grass Playbook protocols]]
+
 ## Related techniques
 
 - [[tech-hack-attack-heavy-jig|Hack Attack / Heavy Flipping Jig]]

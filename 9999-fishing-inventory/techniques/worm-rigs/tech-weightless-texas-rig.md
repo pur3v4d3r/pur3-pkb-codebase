@@ -479,6 +479,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass)
 - [[loc-lake-george|Lake George]] (cited cover: docks, grass-edges, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-weightless-texas-rig|Weightless Texas Rig protocols]]
+- [[proto-trick-worm|Trick Worm protocols]]
+
 ## Related techniques
 
 - [[tech-texas-rig|Texas Rig]]

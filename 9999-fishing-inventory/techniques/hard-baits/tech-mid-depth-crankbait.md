@@ -466,6 +466,15 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: rock, submerged-grass)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-medium-diving-crankbait|Medium Diving Crankbait protocols]]
+- [[proto-shad-pattern-crankbait|Shad Pattern Crankbait protocols]]
+- [[proto-stop-and-go|Stop and Go protocols]]
+- [[proto-slow-rolling|Slow Rolling protocols]]
+- [[proto-long-lining|Long Lining from a Kayak protocols]]
+- [[proto-matching-dive-depth|Matching Dive Depth to Cover protocols]]
+
 ## Related techniques
 
 - [[tech-squarebill-crankbait|Squarebill Crankbait]]

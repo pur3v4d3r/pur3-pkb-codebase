@@ -436,6 +436,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, stumps, wood)
 - [[loc-trout-river|Trout River]] (cited cover: laydowns, rock, stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-beaver-bait|Beaver Style Bait protocols]]
+
 ## Related techniques
 
 - [[tech-punching|Punching]]

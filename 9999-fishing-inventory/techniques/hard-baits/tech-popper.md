@@ -422,6 +422,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, submerged-grass)
 - [[loc-lake-george|Lake George]] (cited cover: docks, submerged-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-popper|Popper protocols]]
+
 ## Related techniques
 
 - [[tech-hard-body-swimbaits|Hard-Body Swimbaits]]

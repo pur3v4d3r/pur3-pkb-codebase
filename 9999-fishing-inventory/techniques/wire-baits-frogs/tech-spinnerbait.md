@@ -488,6 +488,15 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, ledges, shallow-grass, submerged-grass)
 - [[loc-ronnie-van-zant-memorial-park-pond|Ronnie Van Zant Memorial Park pond]] (cited cover: docks, laydowns, stumps, wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-search-bait-rotation|Search Bait Rotation protocols]]
+- [[proto-power-fishing|Power Fishing protocols]]
+- [[proto-spinnerbait|Spinnerbait protocols]]
+- [[proto-colorado-spinnerbait|Colorado Blade Spinnerbait protocols]]
+- [[proto-willow-spinnerbait|Willow Blade Spinnerbait protocols]]
+- [[proto-night-spinnerbait|Night Spinnerbait protocols]]
+
 ## Related techniques
 
 - [[tech-swim-jig|Swim Jig]]

@@ -395,6 +395,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lochloosa-lake|Lochloosa Lake]] (cited cover: wood)
 - [[loc-newnans-lake|Newnans Lake]] (cited cover: wood)
 
+## Field protocols (AI-generated)
+
+- [[proto-finesse-jig|Finesse Jig protocols]]
+- [[proto-arkie-jig|Arkie Jig protocols]]
+
 ## Related techniques
 
 - [[tech-football-jig|Football Jig]]

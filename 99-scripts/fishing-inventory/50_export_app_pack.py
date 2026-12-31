@@ -17,7 +17,7 @@ from common import VAULT, clean_body, parse_note  # noqa: E402
 DATA = Path(r"D:\01-projects\fishing-inventory\pipeline\data")
 OUT = Path(r"D:\01-projects\fishing-inventory\app_pack")
 EMBED_PYTHON = Path(r"D:\01-projects\fishing-inventory\tools\litert-venv\Scripts\python.exe")
-DOC_DIRS = ["lures", "models", "catalog", "techniques", "locations", "guides", "seasons", "permanent-notes", "mocs"]
+DOC_DIRS = ["lures", "models", "catalog", "techniques", "locations", "guides", "seasons", "permanent-notes", "protocols", "mocs"]
 ROOT_DOCS = ["moc-fishing-tackle-inventory", "moc-region-north-florida"]  # index notes kept outside mocs/
 SKIP_DOCS = {"guide-plugin-workflows", "guide-using-ai-and-quickadd", "template-trip-log"}  # Obsidian-only
 EMBED = re.compile(r"!\[\[([^\]|]+\.(?:webp|png|jpe?g))(?:\\?\|[^\]]*)?\]\]", re.I)

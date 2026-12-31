@@ -536,6 +536,10 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, shallow-grass)
 - [[loc-lower-st-johns-river|Lower St. Johns River (Jacksonville to Palatka)]] (cited cover: docks, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-jig-trailers|Jig Trailers protocols]]
+
 ## Related techniques
 
 - [[tech-paddle-tail-ewg|Paddle-Tail on an EWG / Belly Weight Hook]]

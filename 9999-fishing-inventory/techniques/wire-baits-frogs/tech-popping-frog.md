@@ -415,6 +415,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-lake-crescent|Lake Crescent]] (cited cover: docks, grass-edges, shallow-grass)
 - [[loc-lake-grandin|Lake Grandin]] (cited cover: docks, grass-edges, shallow-grass)
 
+## Field protocols (AI-generated)
+
+- [[proto-popping-frog|Popping Frog protocols]]
+- [[proto-frogging-pads|Frogging Lily Pads protocols]]
+
 ## Related techniques
 
 - [[tech-popper|Popper]]

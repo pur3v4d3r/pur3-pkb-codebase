@@ -488,6 +488,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 - [[loc-rodman-reservoir|Rodman Reservoir and the Ocklawaha River]] (cited cover: ledges)
 - [[loc-trout-river|Trout River]] (cited cover: rock)
 
+## Field protocols (AI-generated)
+
+- [[proto-paddle-tail-swimbait|Paddle Tail Swimbait protocols]]
+- [[proto-jighead-swimbait|Swimbait on a Jighead protocols]]
+
 ## Related techniques
 
 - [[tech-swim-jig|Swim Jig]]

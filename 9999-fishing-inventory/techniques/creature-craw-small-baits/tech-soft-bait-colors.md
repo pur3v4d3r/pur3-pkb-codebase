@@ -284,6 +284,11 @@ else dv.table(["Model", "Lures", "Depth ft", "Buoyancy"], models.sort(p => p.tot
 > [!info] Owned, not yet inventoried
 > The baits for this technique are in the tackle box but have not been photographed or added to the vault yet. This is an inventory to-do, not a gap.
 
+## Field protocols (AI-generated)
+
+- [[proto-jig-skirt-colors|Jig Skirt Colors protocols]]
+- [[proto-soft-plastic-colors|Soft Plastic Color Selection protocols]]
+
 ## Related techniques
 
 - [[tech-texas-rig|Texas Rig]]

@@ -1071,6 +1071,11 @@ def main():
     for _rel, _txt in _cout.items():
         write(VAULT / _rel, _txt)
     import technique_notes as _tn
+    import protocol_notes as _pn
+    _protos = {}
+    for _t in _pn.load(WORK):
+        for _s in _t["src"]:
+            _protos.setdefault(_s, []).append((_t["slug"], _t["name"]))
     _tlocs = []
     for f_ in sorted((VAULT / "locations").rglob("loc-*.md")):
         _m = re.match(r"---\n(.*?)\n---\n", f_.read_text(encoding="utf8"), re.S)
@@ -1079,11 +1084,18 @@ def main():
             continue
         _tlocs.append({"slug": f_.stem, "title": (_y.get("aliases") or [f_.stem])[0], "cover_tags": _y.get("cover_tags") or []})
     _tout = _tn.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC, models=models, mlink=mlink, model_title=model_title,
-                           tax=TAX, recs=TREC, catalog=CATALOG, catcol=CATCOLC, att_ok=_att_ok, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat))
+                           tax=TAX, recs=TREC, catalog=CATALOG, catcol=CATCOLC, att_ok=_att_ok, locs=_tlocs, PHASES=PHASES, FAMS=TFAMS, CAT_LABEL=CAT_LABEL, moc_cat=moc_cat, protos=_protos))
     for _old in list((VAULT / "techniques").rglob("*.md")) if (VAULT / "techniques").exists() else []:
         if str(_old.relative_to(VAULT)).replace("\\", "/") not in _tout:
             _old.unlink()
     for _rel, _txt in _tout.items():
+        write(VAULT / _rel, _txt)
+    # ------------------------------------------------------------------ application protocols (Phase 8)
+    _pout = _pn.build(dict(wl=wl, fm_block=fm_block, TODAY="2026-12-31", ROOT_MOC=ROOT_MOC, trec=TREC, data_dir=WORK))
+    for _old in list((VAULT / "protocols").rglob("*.md")) if (VAULT / "protocols").exists() else []:
+        if str(_old.relative_to(VAULT)).replace("\\", "/") not in _pout:
+            _old.unlink()
+    for _rel, _txt in _pout.items():
         write(VAULT / _rel, _txt)
     import phase5_features as _p5
     for _rel, _txt in _p5.build(dict(wl=wl, fm_block=fm_block, TODAY=TODAY, ROOT_MOC=ROOT_MOC)).items():
