@@ -3,21 +3,31 @@
 > **Already have a report:** Crankbaits (general), Lipless Crankbait, Jerkbaits (general), Jigs (general), Trout Creek (winter, night), Rodman Reservoir (winter kayak), Lake Santa Fe (winter kayak).
 
 > Report Naming Convention -> [INSERT-KEYWORD-HERE]-[SEASON-HERE]-kayak-ne-florida-foundational-report
+> - [LURE-TYPE]-[SEASON-HERE]-kayak-ne-florida-foundational-report
+> - [TECHNIQUE-NAME]-[SEASON-HERE]-kayak-ne-florida-foundational-report
+> - [LOCATION]-[SEASON-HERE]-kayak-ne-florida-foundational-report
 
 
-> GIthub Commit Message Naming Convention -> chatterbait-suspending-jerkbait-walking-bait-bluegill-pattern-crankbait-reports-gemeini-neon-high
+> GIthub Commit Message Naming Convention
+> - [LURE-TYPE-LURE-TYPE-LURE-TYPE-TECHNIQUE-LURE-TYPE-LOCATION]-reports-gemeini-neon-high
+
+> Fixing YMAL in Gemini generated reports -> `Can you fix the YMAL in these Reports if it needs it?`
 
 Can you fix the YMAL in these Reports if it needs it?
+- `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\deep-diving-crankbait-winter-kayak-ne-florida-foundational-report.md`
+- `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\hack-attack-jig-winter-kayak-ne-florida-foundational-report.md`
+- `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\punching-jig-winter-kayak-ne-florida-foundational-report.md`
+- `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\soft-jerkbait-fluke-winter-kayak-ne-florida-foundational-report.md`
+- `D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\technique-crankbaits-deflecting-off-cover-winter-kayak-ne-florida-foundational-report.md`
 
-`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\bluegill-pattern-crankbait-winter-kayak-ne-florida-foundational-report.md`
-`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\chatterbait-winter-kayak-ne-florida-foundational-report.md`
-`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\suspending-jerkbait-winter-kayak-ne-florida-foundational-report.md`
-`D:\10_pur3v4d3r's-vault\9999-fishing-inventory\reports-and-reference-notes-by-gemeini-neon-high-thinking\walking-bait-winter-kayak-ne-florida-foundational-report.md`
+## REPORTS IN PROGRESS SAVING
+
+`[LURE-TYPE]-winter-kayak-ne-florida-foundational-report`
+`technique-[TECHNIQUE-NAME]-winter-kayak-ne-florida-foundational-report`
 
 
+deep-diving-crankbait-hack-attack-jig-punching-jig-soft-jerkbait-fluke-technique-crankbaits-deflecting-off-cover-reports-gemeini-neon-high
 
-
--winter-kayak-ne-florida-foundational-report
 
 
 ## BAIT TYPES AND TECHNIQUES
@@ -26,7 +36,7 @@ Can you fix the YMAL in these Reports if it needs it?
 - [x] Squarebill Crankbait
 - [x] Lipless Crankbait
 - [x] Medium Diving Crankbait
-- [ ] Deep Diving Crankbait
+- [x] Deep Diving Crankbait
 - [ ] Circuit Board Bill Crankbait
 - [x] Flat-Sided Crankbait
 - [ ] Balsa Crankbait
@@ -48,7 +58,7 @@ Can you fix the YMAL in these Reports if it needs it?
 - [ ] Structure Jig
 - [x] Hack Attack Jig
 - [x] Chatterbait (Bladed Jig)
-- [ ] Punching Jig
+- [x] Punching Jig
 - [ ] Flipping Jig
 - [ ] Arkie Jig
 - [ ] Grass Jig
@@ -148,70 +158,70 @@ Can you fix the YMAL in these Reports if it needs it?
 ## TECHNIQUES
 
 ### Worms and Creature Baits
-- [ ] Texas Rig
-- [ ] Dead Sticking
-- [ ] Wacky Worm
-- [ ] Shaky Head
-- [ ] Weightless Texas Rig
-- [ ] Carolina Rig
-- [ ] Drop Shot
-- [ ] Neko Rig
-- [ ] Ned Rig
-- [ ] Tokyo Rig
-- [ ] Free Rig
-- [ ] Swing Head
-- [ ] Punch Rig
-- [ ] Flipping
-- [ ] Pitching
-- [ ] Skipping Docks
-- [ ] Swimming a Worm
+- [ ] TECHNIQUE -> Texas Rig
+- [ ] TECHNIQUE -> Dead Sticking
+- [ ] TECHNIQUE -> Wacky Worm
+- [ ] TECHNIQUE -> Shaky Head
+- [ ] TECHNIQUE -> Weightless Texas Rig
+- [ ] TECHNIQUE -> Carolina Rig
+- [ ] TECHNIQUE -> Drop Shot
+- [ ] TECHNIQUE -> Neko Rig
+- [ ] TECHNIQUE -> Ned Rig
+- [ ] TECHNIQUE -> Tokyo Rig
+- [ ] TECHNIQUE -> Free Rig
+- [ ] TECHNIQUE -> Swing Head
+- [ ] TECHNIQUE -> Punch Rig
+- [ ] TECHNIQUE -> Flipping
+- [ ] TECHNIQUE -> Pitching
+- [ ] TECHNIQUE -> Skipping Docks
+- [ ] TECHNIQUE -> Swimming a Worm
 
 ### Crankbaits
-- [ ] Deflecting off Cover
-- [ ] Ripping from Grass
-- [ ] Burning
-- [ ] Stop and Go
-- [ ] Slow Rolling
-- [ ] Long Lining (Trolling from a Kayak)
-- [ ] Matching Dive Depth to Cover
-- [ ] Crankbait Color in Tannic Water
+- [x] TECHNIQUE -> Crankbaits Deflecting off Cover
+- [ ] TECHNIQUE -> Crankbaits Ripping from Grass
+- [ ] TECHNIQUE -> Crankbaits Burning
+- [ ] TECHNIQUE -> Crankbaits Stop and Go
+- [ ] TECHNIQUE -> Crankbaits Slow Rolling
+- [ ] TECHNIQUE -> Crankbaits Long Lining (Trolling from a Kayak)
+- [ ] TECHNIQUE -> Crankbaits Matching Dive Depth to Cover
+- [ ] TECHNIQUE -> Crankbait Color in Tannic Water
 
 ### Jerkbaits
-- [ ] Twitch Twitch Pause
-- [ ] Long Pause in Cold Water
-- [ ] Aggressive Warm Water Cadence
-- [ ] Jerking over Submerged Grass
-- [ ] Matching Suspension to Water Temperature
+- [ ] TECHNIQUE -> Jerkbaits Twitch Twitch Pause
+- [ ] TECHNIQUE -> Jerkbaits Long Pause in Cold Water
+- [ ] TECHNIQUE -> Jerkbaits Aggressive Warm Water Cadence
+- [ ] TECHNIQUE -> Jerkbaits Jerking over Submerged Grass
+- [ ] TECHNIQUE -> Jerkbaits Matching Suspension to Water Temperature
 
 ### Jigs
-- [ ] Dragging
-- [ ] Hopping
-- [ ] Swimming
-- [ ] Stroking
-- [ ] Punching Mats
-- [ ] Pitching to Cypress Knees
-- [ ] Skipping under Overhangs
-- [ ] Bite Detection
-- [ ] Hook Setting
+- [ ] TECHNIQUE -> Jigs Dragging
+- [ ] TECHNIQUE -> Jigs Hopping
+- [ ] TECHNIQUE -> Jigs Swimming
+- [ ] TECHNIQUE -> Jigs Stroking
+- [ ] TECHNIQUE -> Jigs Punching Mats
+- [ ] TECHNIQUE -> Jigs Pitching to Cypress Knees
+- [ ] TECHNIQUE -> Jigs Skipping under Overhangs
+- [ ] TECHNIQUE -> Jigs Bite Detection
+- [ ] TECHNIQUE -> Jigs Hook Setting
 
 ### Topwater
-- [ ] Walking the Dog
-- [ ] Frogging Matted Vegetation
-- [ ] Frogging Lily Pads
-- [ ] Buzzing Flats
-- [ ] Follow-Up Baits for Missed Strikes
+- [ ] TECHNIQUE -> Topwater Walking the Dog
+- [ ] TECHNIQUE -> Topwater Frogging Matted Vegetation
+- [ ] TECHNIQUE -> Topwater Frogging Lily Pads
+- [ ] TECHNIQUE -> Topwater Buzzing Flats
+- [ ] TECHNIQUE -> Topwater Follow-Up Baits for Missed Strikes
 
 ### Search and Locating
-- [ ] Search Bait Rotation
-- [ ] Pattern Fishing
-- [ ] Fan Casting
-- [ ] Power Fishing
-- [ ] Finesse Fishing
-- [ ] Sight Fishing
-- [ ] Blind Casting Beds
-- [ ] Milk Run Planning
-- [ ] Reaction Strike Triggers
-- [ ] Fishing Pressured Bass
+- [ ] TECHNIQUE -> Search Bait Rotation
+- [ ] TECHNIQUE -> Pattern Fishing
+- [ ] TECHNIQUE -> Fan Casting
+- [ ] TECHNIQUE -> Power Fishing
+- [ ] TECHNIQUE -> Finesse Fishing
+- [ ] TECHNIQUE -> Sight Fishing
+- [ ] TECHNIQUE -> Blind Casting Beds
+- [ ] TECHNIQUE -> Milk Run Planning
+- [ ] TECHNIQUE -> Reaction Strike Triggers
+- [ ] TECHNIQUE -> Fishing Pressured Bass
 
 ## WATERWAYS AND LOCATIONS
 
@@ -596,7 +606,7 @@ Can you fix the YMAL in these Reports if it needs it?
 Run the Foundational Report Prompt below using these inputs.
 
 ```
-TOPIC KEYWORD: [Bluegill Pattern Crankbait]
+TOPIC KEYWORD: [Soft Jerkbait (Fluke)]
 SEASON OR CONDITIONS: [Winter]
 EXTRA ANGLE OR QUESTIONS: [none]
 ```
